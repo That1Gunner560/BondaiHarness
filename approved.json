@@ -587,7 +587,8 @@
     "S575724158200N01": "sources/owner/sharedIdentityRequest.txt",
     "S575724158200N02": "sources/research/sharedIdentityProposal.txt",
     "S784848072419N01": "sources/owner/namingChange.txt",
-    "S243359284510N01": "sources/owner/researchCoordinationRequest.txt"
+    "S243359284510N01": "sources/owner/researchCoordinationRequest.txt",
+    "S768556642392N01": "sources/research/g2OptimizationScout.md"
   },
   "files": {
     ".gitattributes": [
@@ -665,6 +666,10 @@
       "D008",
       "D645092098413N01",
       "D645092098413N02"
+    ],
+    "collaboration/tasks/task768556642392.json": [
+      "D006",
+      "D243359284510N02"
     ],
     "collaboration/tasks/task784848072419.json": [
       "D001",

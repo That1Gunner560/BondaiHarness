@@ -34,6 +34,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-26 · C768556642392N01
+
+Record three G2 research questions on inference requests, diagnostic recovery and local tools.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task768556642392.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **research** · Generation **g2** · System **context** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02
+
+Checked the governance records, task and regression suite on a local snapshot from GitHub. Indexed excerpts only. No live model tests.
+
 ### Change · 2026-12-26 · C243359284510N01
 
 Require early work intent claims and semantic conflict escalation; add role-specific bounded research, handoff issues and post-push intake.
