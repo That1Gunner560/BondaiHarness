@@ -8,6 +8,12 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2026-12-26 · C243359284510N01
+
+Publish work intent before substantive thinking or editing, escalate potential semantic or path conflicts, and use the new account-specific scout/deep research profiles and research lead inbox. Prevent duplicate or conflicting effort and preserve the owner’s usage while handing promising investigations to the coworker.
+
+**Next step** — Sync main, update your AI instructions from contributorGuide.md, select your own research profile and budget, and check researchLead issues at each repo interaction.
+
 ### 2026-12-26 · C784848072419N01
 
 Bonsai now uses lowerCamelCase (LCC) for filenames, directories and new shared names. This replaces the naming guidance in C645092098413N01. Old paths and bookmarks may fail on case-sensitive systems. Existing Task IDs and schema keys stay the same.
@@ -27,6 +33,18 @@ A shared contributor guide and per-user update check are now available. Both age
 **Next step** — Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login.
 
 ## Work history
+
+### Change · 2026-12-26 · C243359284510N01
+
+Require early work intent claims and semantic conflict escalation; add role-specific bounded research, handoff issues and post-push intake.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task243359284510.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **governance** · Generation **shared** · System **collaboration** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D007, D243359284510N01, D243359284510N02, D243359284510N03
+
+Local governance base, branch and identity checks and 47 regression tests including research policy validation; checked relative links, unchanged historical ledgers, shared claim and issue intake procedures. No runtime code or automation is introduced.
 
 ### Change · 2026-12-26 · C784848072419N01
 

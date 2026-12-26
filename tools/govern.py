@@ -158,7 +158,8 @@ def decisions(rows, catalog, files):
 
 CONVENTIONS = {'AGENTS.md', 'contributorGuide.md', 'docs/naming.md', 'docs/protocol.md',
                'collaboration/workflow.md', 'collaboration/taskRegister.md',
-               'governance/contributors.json', 'docs/teamUpdates.md'}
+               'governance/contributors.json', 'docs/teamUpdates.md', 'docs/researchProtocol.md',
+               'governance/researchPolicy.json'}
 
 
 def validate_notice(row):
@@ -228,7 +229,7 @@ def check_changes(rows, catalog, rulings, active, files, local):
         if not (p.endswith('.md') and ('/' not in p or p.startswith(('docs/', '.github/', 'governance/', 'collaboration/')))
                 or p in {'.gitattributes','.gitignore','tools/govern.py','tests/testGovern.py','tools/coordinate.py','tests/testCoordinate.py',
                          '.github/workflows/governance.yml','tools/team.py','tests/testTeam.py',
-                         'governance/contributors.json'} or coordinate.is_task(p)):
+                         'governance/contributors.json','governance/researchPolicy.json'} or coordinate.is_task(p)):
             require(any(d['area'] == 'product' and d['permission'] == 'implementation'
                         and p in d['required_files'] + d['checks'] for d in active.values()),
                     f'no approved product coverage for {p}')
@@ -257,9 +258,29 @@ def compare(base, records):
     return additions
 
 
+def validate_research_policy(policy, registry):
+    """Verify the shared configuration; individual session limits require human instructions."""
+    fieldset(policy, 'schemaVersion ownerContributorId defaultProfile profiles '
+                     'deepProfileRequiresContributorOptIn checkResearchQueueOnEveryRepoInteraction leadIssuePrefix')
+    owners = [m['ContributorId'] for m in registry['Members'] if m['Role'] == 'Owner']
+    require(type(policy['schemaVersion']) is int and policy['schemaVersion'] == 1
+            and policy['ownerContributorId'] in owners and policy['defaultProfile'] == 'scout',
+            'invalid research policy identity or default')
+    require(policy['deepProfileRequiresContributorOptIn'] is True
+            and policy['checkResearchQueueOnEveryRepoInteraction'] is True
+            and policy['leadIssuePrefix'] == '[researchLead]', 'invalid research intake policy')
+    fieldset(policy['profiles'], 'scout deep')
+    for limits in policy['profiles'].values():
+        fieldset(limits, 'researchBudgetTokens maxSourceReads maxFollowUpRounds')
+        require(all(type(n) is int and n > 0 for n in limits.values()), 'invalid research budget')
+
+
+
 def generate(catalog, rulings, changes, active, superseded, tracked):
     config = parse((ROOT/'governance/contributors.json').read_bytes())
     team.validate_registry(config)
+    policy_path = ROOT / "governance/researchPolicy.json"
+    validate_research_policy(parse(policy_path.read_bytes()), config)
     data = dict(schema=2, authority='owner decisions only', active=list(active),
                 superseded_by=superseded, history=list(rulings.values()),
                 source_register=LEDGERS[0], legacy_path_map=MOVES, change_history=LEDGERS[2],

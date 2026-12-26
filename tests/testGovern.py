@@ -48,6 +48,37 @@ class GovernanceTests(unittest.TestCase):
             Attribution=dict(ContributorId='12345',Username='Reviewer',Agent='Test',
                              Generation='shared',System='tests',ChangeType='testing'))))
 
+    def test_research_policy_defaults_validate(self):
+        policy = json.loads((self.root/'governance/researchPolicy.json').read_bytes())
+        registry = json.loads((self.root/'governance/contributors.json').read_bytes())
+        g.validate_research_policy(policy, registry)
+        self.assertLess(policy['profiles']['scout']['researchBudgetTokens'],
+                        policy['profiles']['deep']['researchBudgetTokens'])
+
+    def test_research_budget_rejects_invalid_values(self):
+        registry = json.loads((self.root/'governance/contributors.json').read_bytes())
+        for invalid in (0, -1, True, 2.5, '4000'):
+            policy = json.loads((self.root/'governance/researchPolicy.json').read_bytes())
+            policy['profiles']['deep']['researchBudgetTokens'] = invalid
+            with self.subTest(invalid=invalid), self.assertRaisesRegex(ValueError, 'invalid research budget'):
+                g.validate_research_policy(policy, registry)
+
+    def test_research_policy_requires_identity_and_opt_in(self):
+        registry = json.loads((self.root/'governance/contributors.json').read_bytes())
+        policy = json.loads((self.root/'governance/researchPolicy.json').read_bytes())
+        policy['ownerContributorId'] = '999'
+        with self.assertRaisesRegex(ValueError, 'invalid research policy identity'):
+            g.validate_research_policy(policy, registry)
+        policy['ownerContributorId'] = '246554485'
+        policy['deepProfileRequiresContributorOptIn'] = False
+        with self.assertRaisesRegex(ValueError, 'invalid research intake policy'):
+            g.validate_research_policy(policy, registry)
+
+    def test_research_convention_requires_notice(self):
+        for name in ('docs/researchProtocol.md', 'governance/researchPolicy.json'):
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, 'needs a Notice'):
+                g.validate_notice({'id':'C123456789012N01','files':{name:'x'}})
+
     def test_clean_base_and_reproducible_views(self):
         g.run('HEAD', write=True)
         g.run('HEAD')

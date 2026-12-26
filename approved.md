@@ -21,6 +21,9 @@ Owner decisions in ledger order. Approval alone does not establish delivery or r
 - **D575724158200N03 · Attribute and filter changes** — Identify the submitting GitHub account and declared agent. Support filtering history by contributor, agent, system and generation.
 - **D784848072419N01 · Use lowerCamelCase (LCC)** — Use lowerCamelCase for project filenames, directories and new shared names. Keep both agents’ guidance consistent and retain platform entry points, stable identifiers and existing schema contracts.
 - **D784848072419N02 · Maintain a contributor guide** — Give both humans a shared guide to AI setup, lowerCamelCase naming, current conventions and approval authority.
+- **D243359284510N01 · Publish work intent before substantial work** — Both agents publish a short work intent before substantial research, planning, design or implementation using the existing task claim, compare file and semantic overlap, pause affected scope and seek human permission and peer agreement before resuming; retain owner approval rules. Routine questions and brief triage are exempt.
+- **D243359284510N02 · Conserve owner research usage and delegate promising leads** — The owner agent uses bounded scouting and hands promising discoveries to the coworker agent with evidence, context and next steps. Apply configurable per-investigation limits, disclose metering limitations and respect personal overrides. Research is not implementation authority.
+- **D243359284510N03 · Check research intake on repository interactions** — The coworker agent can opt into deeper research under its own authenticated account and configurable per-investigation budget. Check shared research leads on each repository interaction, including after main advances, and avoid duplicate investigations. An idle session cannot be triggered by GitHub pushes without an explicitly authorized execution integration.
 
 ### Product
 
@@ -118,3 +121,21 @@ Use lowerCamelCase for project filenames, directories and new shared names. Keep
 2026-12-26 · active · implementation · [S645092098413N01](./sources/owner/contributorGuideRequest.txt), [S784848072419N01](./sources/owner/namingChange.txt) · replace D645092098413N01
 
 Give both humans a shared guide to AI setup, lowerCamelCase naming, current conventions and approval authority.
+
+### D243359284510N01 · Publish work intent before substantial work
+
+2026-12-26 · active · implementation · [S243359284510N01](./sources/owner/researchCoordinationRequest.txt)
+
+Both agents publish a short work intent before substantial research, planning, design or implementation using the existing task claim, compare file and semantic overlap, pause affected scope and seek human permission and peer agreement before resuming; retain owner approval rules. Routine questions and brief triage are exempt.
+
+### D243359284510N02 · Conserve owner research usage and delegate promising leads
+
+2026-12-26 · active · implementation · [S243359284510N01](./sources/owner/researchCoordinationRequest.txt)
+
+The owner agent uses bounded scouting and hands promising discoveries to the coworker agent with evidence, context and next steps. Apply configurable per-investigation limits, disclose metering limitations and respect personal overrides. Research is not implementation authority.
+
+### D243359284510N03 · Check research intake on repository interactions
+
+2026-12-26 · active · implementation · [S243359284510N01](./sources/owner/researchCoordinationRequest.txt)
+
+The coworker agent can opt into deeper research under its own authenticated account and configurable per-investigation budget. Check shared research leads on each repository interaction, including after main advances, and avoid duplicate investigations. An idle session cannot be triggered by GitHub pushes without an explicitly authorized execution integration.

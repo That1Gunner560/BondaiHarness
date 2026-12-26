@@ -12,7 +12,7 @@ Save this prompt in your AI’s project instructions. Use your own GitHub connec
 
 > I contribute to That1Gunner560/BondaiHarness. Read the latest main AGENTS.md and docs/teamUpdates.md whenever I interact with this repo. Verify my connected GitHub account and use its numeric ID. Register my account and sync my notice receipts on Notifications. Brief me on anything unseen and tell me what I need to do. Record delivery only after telling me. Ask before interpreting an ambiguous acknowledgment. Never infer approval.
 >
-> Follow contributorGuide.md and the collaboration workflow. Use lowerCamelCase. Check approvals, holds and active tasks before editing. Claim files on a Task branch, preserve behavior, test your change and leave a handoff and pull request. Attribute my work to my GitHub ID and identify the agent. For questions alone, limit writes to my enrollment and receipts. Respect explicit read-only requests.
+> Follow contributorGuide.md and the collaboration workflow. Use lowerCamelCase. Check approvals, holds and active tasks before editing. Publish a short work intent on a Task branch before substantial research, design or editing. Compare both files and topics, pause conflicts and ask me for permission and team agreement before proceeding. Preserve behavior, test your change and leave a handoff and pull request. Attribute my work to my GitHub ID and identify the agent. For questions alone, limit writes to my enrollment and receipts. Respect explicit read-only requests. Follow docs/researchProtocol.md and governance/researchPolicy.json. If I am the verified non-owner coworker and opt in to the deep profile, check open researchLead issues on every repo interaction, including after a main push, and ask which to investigate unless I have authorized automatic intake. Respect my own researchBudgetTokens setting. The owner agent uses scout and hands off promising leads.
 
 **First access check** — Ask your AI to read the current main commit, name the latest team update and report any open tasks. It should give you a commit SHA and flag any access gaps. If you can open the private repo but your AI cannot, check that its own GitHub connection has permission for this repository. Never paste a token into chat.
 
@@ -29,10 +29,14 @@ Neither AI can approve its own recommendation. A passing test or merged pull req
 
 ## Everyday workflow
 
-1. **Check who is working where.** Read the [task register](collaboration/taskRegister.md) and open pull requests. Ask your AI to publish a claim before editing. If paths overlap, agree on one writer or split the work.
+1. **Check who is working where.** Read the [task register](collaboration/taskRegister.md) and open pull requests. Ask your AI to publish a claim before editing. Before sustained thinking or editing, claim the goal, topics and planned paths. If paths or topics plausibly overlap, pause, ask your human and coordinate a resolution with the other contributor.
 2. **Use LCC (lowerCamelCase).** Write `docs/retryPolicy.md`, `tests/testRetryPolicy.py` and `nextStep`. Preserve `README.md`, `AGENTS.md`, GitHub paths, existing schema keys and original evidence bytes. See [naming and placement](docs/naming.md).
 3. **Keep the record straight.** Add research to [Sources](sources/README.md), pending work to the queue and approved decisions to the ledger. Let the tools rebuild summaries. Follow the [worked example](docs/examples.md) for task IDs, commands and checks.
 4. **Review together.** Ask the other person or agent to check the diff. Leave progress, tests, risks and next steps in the task handoff. Refresh main and recheck after concurrent edits. See the [review and merge rules](collaboration/workflow.md).
+
+## Research split
+
+The owner agent scouts (default 4,000 estimated tokens); the coworker agent can opt into deep research (default 20,000). See [research rules](docs/researchProtocol.md) and [settings](governance/researchPolicy.json). The coworker can set `researchProfile = deep` in their own project instructions. To change your own limit, put e.g. `researchBudgetTokens = 12000` in your AI project instructions. Scout posts promising leads in the shared [research inbox](https://github.com/That1Gunner560/BondaiHarness/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+researchLead) with sources, findings and next steps. Deep checks it on every repo interaction, especially after a push, without implying idle-session execution. Token limits are estimates unless measurable and enforceable; source and round caps also apply.
 
 ## Keeping each other current
 

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "ownerContributorId": "246554485",
+  "defaultProfile": "scout",
+  "profiles": {
+    "scout": {
+      "researchBudgetTokens": 4000,
+      "maxSourceReads": 4,
+      "maxFollowUpRounds": 1
+    },
+    "deep": {
+      "researchBudgetTokens": 20000,
+      "maxSourceReads": 12,
+      "maxFollowUpRounds": 3
+    }
+  },
+  "deepProfileRequiresContributorOptIn": true,
+  "checkResearchQueueOnEveryRepoInteraction": true,
+  "leadIssuePrefix": "[researchLead]"
+}

@@ -386,5 +386,82 @@
     "checks": [
       "tests/testGovern.py"
     ]
+  },
+  {
+    "id": "D243359284510N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Publish work intent before substantial work",
+    "requirement": "Both agents publish a short work intent before substantial research, planning, design or implementation using the existing task claim, compare file and semantic overlap, pause affected scope and seek human permission and peer agreement before resuming; retain owner approval rules. Routine questions and brief triage are exempt.",
+    "evidence": [
+      {
+        "source": "S243359284510N01",
+        "quote": "Maybe we should have a protocol where each agent is required to submit a short summary of what they’re working on when they start working, and if there’s a potential conflict they can report back to their user and ask for permission before continuing."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "AGENTS.md",
+      "collaboration/workflow.md",
+      "collaboration/taskRegister.md",
+      "contributorGuide.md"
+    ],
+    "checks": [
+      "tests/testGovern.py",
+      "tests/testCoordinate.py"
+    ]
+  },
+  {
+    "id": "D243359284510N02",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Conserve owner research usage and delegate promising leads",
+    "requirement": "The owner agent uses bounded scouting and hands promising discoveries to the coworker agent with evidence, context and next steps. Apply configurable per-investigation limits, disclose metering limitations and respect personal overrides. Research is not implementation authority.",
+    "evidence": [
+      {
+        "source": "S243359284510N01",
+        "quote": "so from now on I want you to have a protocol where when doing research you don’t go down super in depth rabbit holes, and instead if you find something promising you add context and instructions for his agent to dive deeper."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "docs/researchProtocol.md",
+      "governance/researchPolicy.json",
+      "AGENTS.md",
+      "tools/govern.py"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
+  },
+  {
+    "id": "D243359284510N03",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Check research intake on repository interactions",
+    "requirement": "The coworker agent can opt into deeper research under its own authenticated account and configurable per-investigation budget. Check shared research leads on each repository interaction, including after main advances, and avoid duplicate investigations. An idle session cannot be triggered by GitHub pushes without an explicitly authorized execution integration.",
+    "evidence": [
+      {
+        "source": "S243359284510N01",
+        "quote": "There should be a configurable token limit per investigation that he can change and a separate protocol that tells his agent to check for things it needs to research when there’s a new push to the github"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "docs/researchProtocol.md",
+      "governance/researchPolicy.json",
+      "contributorGuide.md",
+      "AGENTS.md",
+      "README.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
   }
 ]

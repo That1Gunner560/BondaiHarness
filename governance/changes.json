@@ -234,5 +234,46 @@
       "Why": "Old paths and bookmarks may fail on case-sensitive systems. Existing Task IDs and schema keys stay the same.",
       "Action": "Sync main, refresh your AI prompt from contributorGuide.md and use docs/naming.md for examples."
     }
+  },
+  {
+    "id": "C243359284510N01",
+    "date": "2026-12-26",
+    "summary": "Require early work intent claims and semantic conflict escalation; add role-specific bounded research, handoff issues and post-push intake.",
+    "decisions": [
+      "D007",
+      "D243359284510N01",
+      "D243359284510N02",
+      "D243359284510N03"
+    ],
+    "sources": [
+      "S243359284510N01"
+    ],
+    "verification": "Local governance base, branch and identity checks and 47 regression tests including research policy validation; checked relative links, unchanged historical ledgers, shared claim and issue intake procedures. No runtime code or automation is introduced.",
+    "files": {
+      "AGENTS.md": "e28aa8a88cdd1e2049bd28481bd1cac5b8fc68cdffe976dc37311f9b1e14f1db",
+      "README.md": "f66e799e458df4493a8bcb9cb2dcd6e669e8a4a35844db0beea16a0581d44764",
+      "contributorGuide.md": "cf50e5f35aa08c4c43234072fa9da0c2d2b1f4f1c8e427b9918d9d03a5f66675",
+      "collaboration/workflow.md": "b0c8c43ae20ce18d3c28f1c11236e296d7d4af8cc03b7c36be3c87abcaad8cc2",
+      "collaboration/taskRegister.md": "463f186bccf22dee4c9248aa50c1c33f79a68ccb3a1845ed9cceae8b39515832",
+      "docs/researchProtocol.md": "106dd8a5d0a61f7e1d16bbcb5a80062679ec8b640f922c954446c790cba33a14",
+      "governance/researchPolicy.json": "f5abd67cecc57bdd0ee10f697a744eed4f99988d237597739a09d695e2f89710",
+      "governance/queue.md": "89e1ff2fcbe9d7b87e4731daadfab34fdb7b74ffc8d4a42b303d1300b29fb01c",
+      "tools/govern.py": "971332ccdb00f173310b3fcc39c71804674431d2dc3c4b81421e2f841cd42fad",
+      "tests/testGovern.py": "5b84aa00e4cf208fd24b68a05a2dbe8fdb2f3dffb579fd0833b3601634e2b141",
+      "collaboration/tasks/task243359284510.json": "5f8c353c1ba8016a663bb9d6c942527ac2ff61b6c320eaaa659b0aad6820034f"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "collaboration"
+    },
+    "Notice": {
+      "WhatChanged": "Publish work intent before substantive thinking or editing, escalate potential semantic or path conflicts, and use the new account-specific scout/deep research profiles and research lead inbox.",
+      "Why": "Prevent duplicate or conflicting effort and preserve the owner’s usage while handing promising investigations to the coworker.",
+      "Action": "Sync main, update your AI instructions from contributorGuide.md, select your own research profile and budget, and check researchLead issues at each repo interaction."
+    }
   }
 ]
