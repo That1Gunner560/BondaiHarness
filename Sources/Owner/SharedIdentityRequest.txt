@@ -1,0 +1,3 @@
+How about each ChatGPT account connected can just have a unique identifier and the repo itself can track which id’s have been updated for the current latest feature. That would also allow the github to track exactly who made what changes in the changelog. Does that work?
+
+Ok go ahead and add that

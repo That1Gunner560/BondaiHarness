@@ -1,6 +1,6 @@
 ## Task and authority
 
-- Task ID, contributor, agent and receipt link
+- Task ID, contributor login and numeric GitHub ID, agent, collaborators and receipt link
 - Original base SHA and latest main checked
 - Decision IDs, exact evidence, exclusions and dependencies
 

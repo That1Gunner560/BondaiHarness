@@ -11,7 +11,10 @@
     "D007",
     "D008",
     "D645092098413N01",
-    "D645092098413N02"
+    "D645092098413N02",
+    "D575724158200N01",
+    "D575724158200N02",
+    "D575724158200N03"
   ],
   "superseded_by": {},
   "history": [
@@ -257,6 +260,93 @@
       "checks": [
         "Tests/TestGovern.py"
       ]
+    },
+    {
+      "id": "D575724158200N01",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Identify GitHub contributors",
+      "requirement": "Use authenticated GitHub account IDs. Enroll new contributors with limited permissions and retain owner approval authority.",
+      "evidence": [
+        {
+          "source": "S575724158200N02",
+          "quote": "New contributors could be registered automatically with limited permissions pending owner authorization."
+        },
+        {
+          "source": "S575724158200N01",
+          "quote": "Ok go ahead and add that"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "Governance/Contributors.json",
+        "Tools/Team.py",
+        "Tools/Coordinate.py"
+      ],
+      "checks": [
+        "Tests/TestTeam.py",
+        "Tests/TestGovern.py"
+      ]
+    },
+    {
+      "id": "D575724158200N02",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Synchronize team updates",
+      "requirement": "Keep per-account receipts on Notifications, separate delivery from acknowledgment and approval, and retain a private fallback for read-only access.",
+      "evidence": [
+        {
+          "source": "S575724158200N02",
+          "quote": "I'd store notification receipts on a dedicated `Notifications` branch, separate from `main`."
+        },
+        {
+          "source": "S575724158200N01",
+          "quote": "Ok go ahead and add that"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "Docs/TeamUpdates.md",
+        "Tools/Team.py",
+        "AGENTS.md"
+      ],
+      "checks": [
+        "Tests/TestTeam.py",
+        "Tests/TestGovern.py"
+      ]
+    },
+    {
+      "id": "D575724158200N03",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Attribute and filter changes",
+      "requirement": "Identify the submitting GitHub account and declared agent. Support filtering history by contributor, agent, system and generation.",
+      "evidence": [
+        {
+          "source": "S575724158200N02",
+          "quote": "We could then automatically generate a filterable history of contributions by person, agent, generation or system."
+        },
+        {
+          "source": "S575724158200N01",
+          "quote": "Ok go ahead and add that"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "Tools/Govern.py",
+        "Tools/Team.py",
+        ".github/workflows/Governance.yml"
+      ],
+      "checks": [
+        "Tests/TestTeam.py",
+        "Tests/TestGovern.py"
+      ]
     }
   ],
   "source_register": "Sources/Registry.json",
@@ -289,7 +379,9 @@
     "S019": "Sources/Archive/Bonsai-G2-Lab.html",
     "S020": "Sources/Research/Sources.csv",
     "S021": "Sources/Owner/CollaborationRequest.txt",
-    "S645092098413N01": "Sources/Owner/ContributorGuideRequest.txt"
+    "S645092098413N01": "Sources/Owner/ContributorGuideRequest.txt",
+    "S575724158200N01": "Sources/Owner/SharedIdentityRequest.txt",
+    "S575724158200N02": "Sources/Research/SharedIdentityProposal.txt"
   },
   "files": {
     ".gitattributes": [
@@ -303,22 +395,22 @@
       "D008"
     ],
     ".github/pull_request_template.md": [
-      "D001",
-      "D005",
-      "D007",
-      "D008",
-      "D645092098413N01",
-      "D645092098413N02"
-    ],
-    ".github/workflows/Governance.yml": [
-      "D001",
-      "D002",
-      "D003",
       "D004",
       "D005",
-      "D006",
       "D007",
-      "D008"
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
+    ],
+    ".github/workflows/Governance.yml": [
+      "D004",
+      "D005",
+      "D007",
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
     ],
     ".gitignore": [
       "D001",
@@ -329,12 +421,13 @@
       "D006"
     ],
     "AGENTS.md": [
-      "D001",
+      "D004",
       "D005",
       "D007",
-      "D008",
-      "D645092098413N01",
-      "D645092098413N02"
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
     ],
     "Collaboration/TaskRegister.md": [
       "D001",
@@ -346,6 +439,15 @@
       "D007",
       "D008"
     ],
+    "Collaboration/Tasks/Task575724158200.json": [
+      "D004",
+      "D005",
+      "D007",
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
+    ],
     "Collaboration/Tasks/Task645092098413.json": [
       "D001",
       "D005",
@@ -355,32 +457,31 @@
       "D645092098413N02"
     ],
     "Collaboration/Workflow.md": [
-      "D001",
-      "D002",
-      "D003",
       "D004",
       "D005",
-      "D006",
       "D007",
-      "D008"
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
     ],
     "ContributorGuide.md": [
-      "D001",
-      "D005",
-      "D007",
-      "D008",
-      "D645092098413N01",
-      "D645092098413N02"
-    ],
-    "Docs/Examples.md": [
-      "D001",
-      "D002",
-      "D003",
       "D004",
       "D005",
-      "D006",
       "D007",
-      "D008"
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
+    ],
+    "Docs/Examples.md": [
+      "D004",
+      "D005",
+      "D007",
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
     ],
     "Docs/Naming.md": [
       "D001",
@@ -403,12 +504,31 @@
       "D008"
     ],
     "Docs/Protocol.md": [
-      "D001",
+      "D004",
       "D005",
       "D007",
-      "D008",
-      "D645092098413N01",
-      "D645092098413N02"
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
+    ],
+    "Docs/TeamUpdates.md": [
+      "D004",
+      "D005",
+      "D007",
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
+    ],
+    "Governance/Contributors.json": [
+      "D004",
+      "D005",
+      "D007",
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
     ],
     "Governance/Queue.md": [
       "D001",
@@ -421,20 +541,22 @@
       "D008"
     ],
     "README.md": [
-      "D001",
+      "D004",
       "D005",
       "D007",
-      "D008",
-      "D645092098413N01",
-      "D645092098413N02"
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
     ],
     "State.md": [
-      "D001",
+      "D004",
       "D005",
       "D007",
-      "D008",
-      "D645092098413N01",
-      "D645092098413N02"
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
     ],
     "Tests/TestCoordinate.py": [
       "D001",
@@ -447,30 +569,49 @@
       "D008"
     ],
     "Tests/TestGovern.py": [
-      "D001",
-      "D005",
-      "D007",
-      "D008",
-      "D645092098413N01",
-      "D645092098413N02"
-    ],
-    "Tools/Coordinate.py": [
-      "D001",
-      "D002",
-      "D003",
       "D004",
       "D005",
-      "D006",
       "D007",
-      "D008"
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
     ],
-    "Tools/Govern.py": [
-      "D001",
+    "Tests/TestTeam.py": [
+      "D004",
       "D005",
       "D007",
-      "D008",
-      "D645092098413N01",
-      "D645092098413N02"
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
+    ],
+    "Tools/Coordinate.py": [
+      "D004",
+      "D005",
+      "D007",
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
+    ],
+    "Tools/Govern.py": [
+      "D004",
+      "D005",
+      "D007",
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
+    ],
+    "Tools/Team.py": [
+      "D004",
+      "D005",
+      "D007",
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
     ]
   }
 }

@@ -28,3 +28,5 @@ Browse the [research bibliography](Research/Sources.csv) or follow the links ins
 - **S020** · reference · [Research bibliography · 100 entries](Research/Sources.csv)
 - **S021** · owner · [Shared repository and naming request](Owner/CollaborationRequest.txt)
 - **S645092098413N01** · owner · [Contributor guide and first-interaction notifications](Owner/ContributorGuideRequest.txt)
+- **S575724158200N01** · owner · [Shared identity request and authorization](Owner/SharedIdentityRequest.txt)
+- **S575724158200N02** · recommendation · [Account identity, attribution and notification proposal](Research/SharedIdentityProposal.txt)

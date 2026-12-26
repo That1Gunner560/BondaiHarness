@@ -126,5 +126,56 @@
       "Why": "Both agents can follow the same approval and UpperCamelCase conventions and brief their own users when rules change.",
       "Action": "Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login."
     }
+  },
+  {
+    "id": "C575724158200N01",
+    "date": "2026-12-26",
+    "summary": "Register numeric GitHub IDs, separate shared receipts from main and add filterable contributor history.",
+    "decisions": [
+      "D004",
+      "D005",
+      "D007",
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
+    ],
+    "sources": [
+      "S575724158200N01",
+      "S575724158200N02"
+    ],
+    "verification": "All 39 local tests passed. Simulated GitHub API tests cover enrollment, concurrent writes, read-only access and identity mismatch. Owner registration verified through the GitHub connector.",
+    "files": {
+      "ContributorGuide.md": "9e12745ccefd52845ba2f6da64a6e5f4b6d7d187bea51526af16de666c1472a8",
+      "AGENTS.md": "680c57136b697218162dc8fc56b4363ae2a8c50e97759e3d50fd8fd8aae2b65d",
+      "README.md": "c4bf15e315556ebb28baef6eb22ebd441341d8e9d6466e59bab6567750e57424",
+      "State.md": "95fb80e1d405239a0738756295d93b931d775f671c0c49f28cc0c9b27d550837",
+      "Docs/Protocol.md": "a9837a6471d2bcf3285509401eda65d2d14539cd08138cc41a4e4d9ccfd47c05",
+      "Docs/Examples.md": "82707c37690603c7009c5894f99780b881e06c14d23ababd69f76b7a57b97a18",
+      "Docs/TeamUpdates.md": "b12f6c6a99a3565a7861c70994f46a21c4101359a9210a98989fc840f262fa2d",
+      "Collaboration/Workflow.md": "3d9ec3d8b24d8c7cdc7452db8109e56d9cce5cd4004458b8eabeff580fb5a270",
+      "Governance/Contributors.json": "e8788d8cd2bff1f047999ad8785e32646fcba2dc4912aeece4a45dd855537c06",
+      "Tools/Govern.py": "d71495f3feebb8636788401833917c71dea2c9770829086c3b84445ad9efe4d3",
+      "Tools/Team.py": "a0090a53c4a2350e3d978f8a849fdd5c781f4a253167d723eaef753144d31f0f",
+      "Tools/Coordinate.py": "bfd8797db5843ce8990fc3bd01bc942c1050c1a29848be4eba9f85a92fbd74f2",
+      "Tests/TestTeam.py": "29766031500f6432292f80d324a0a5e3742a835bd1d4bc89dc911955ddd404da",
+      "Tests/TestGovern.py": "847f3442c773fb86b9d97ae3a19eecf77753dfe05d6eb1e8659dfc0fd73f162c",
+      ".github/workflows/Governance.yml": "129d47e5e93b21c61659ecb28814978df9ebf3df83421b644451c61844768ca4",
+      ".github/pull_request_template.md": "04564c615c68ae8b7857599ea05d09de31a8e4c8c2012ebcc24eba7d92aa6df1",
+      "Collaboration/Tasks/Task575724158200.json": "5690935ac9fea168ac714c3aabcbfb6d2ca995481cc09c08605b65a9eedcfdcd"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "Governance",
+      "Generation": "Shared",
+      "System": "Collaboration"
+    },
+    "Notice": {
+      "WhatChanged": "Agents now use numeric GitHub IDs for shared updates and changelog attribution.",
+      "Why": "Delivery follows each account across devices. Repository readers can see registration and delivery times. Acknowledgment never grants approval.",
+      "Action": "Use your own GitHub account and refresh the prompt in ContributorGuide.md. Choose read-only mode to keep new receipt writes local."
+    }
   }
 ]

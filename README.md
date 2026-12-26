@@ -23,6 +23,10 @@ For questions or review alone, skip the claim. A new agent needs no private chat
 | [Sources](Sources/README.md) · [bibliography](Sources/Research/Sources.csv) | Historical materials, external references and original evidence |
 | [Task register](Collaboration/TaskRegister.md) | Active claims, dependencies, ownership and handoffs |
 
+## Account and notice tracking
+
+Use your own GitHub account. See [TeamUpdates](Docs/TeamUpdates.md) for shared receipt visibility, registration, acknowledgment and contribution filters. Use `python3 Tools/Team.py Check --read-only` to preview without writing. The optional command-line connection uses authenticated GitHub CLI. GitHub-only agents can use the connector procedure instead.
+
 ## Check the checkout
 
 Use Git and Python 3.11+ from the repository root. On Windows, substitute `py -3` for `python3`.

@@ -23,7 +23,9 @@ jobs:
         if: github.event_name == 'pull_request'
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
+          PR_USER: ${{ github.event.pull_request.user.id }}
+          PR_LOGIN: ${{ github.event.pull_request.user.login }}
           BRANCH: ${{ github.head_ref }}
         run: |
-          python3 Tools/Govern.py --base "$BASE" --branch "$BRANCH"
+          python3 Tools/Govern.py --base "$BASE" --branch "$BRANCH" --pr-user "$PR_USER" --pr-login "$PR_LOGIN"
           python3 Tools/Coordinate.py Check "$BRANCH"

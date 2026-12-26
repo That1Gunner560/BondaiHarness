@@ -174,5 +174,21 @@
     "path": "Sources/Owner/ContributorGuideRequest.txt",
     "origin": "Owner message in Bonsai Harness, 26 December 2026. Full text with final newline added.",
     "sha256": "9fda29de4205d8fe3d3101daed2cba12492230ccaeeb8cd4bf0e32b29d5158ea"
+  },
+  {
+    "id": "S575724158200N01",
+    "kind": "owner",
+    "title": "Shared identity request and authorization",
+    "path": "Sources/Owner/SharedIdentityRequest.txt",
+    "origin": "Owner messages in Bonsai Harness, 26 December 2026. Two complete messages. The intervening recommendation is excerpted separately.",
+    "sha256": "48907796c918bd6dd62c3e291d7a8b12c79a12698dba1ad1a711df37b222264a"
+  },
+  {
+    "id": "S575724158200N02",
+    "kind": "recommendation",
+    "title": "Account identity, attribution and notification proposal",
+    "path": "Sources/Research/SharedIdentityProposal.txt",
+    "origin": "Bonsai assistant, 26 December 2026. Selected excerpts of the recommendation immediately preceding owner assent. Intervening paragraphs and examples omitted.",
+    "sha256": "2bca40e4b6333acbcaff665bb433dd9a6a483f77de790b22c9c2d5bb0a4c5a33"
   }
 ]

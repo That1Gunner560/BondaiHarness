@@ -1,6 +1,6 @@
 # Current state
 
-**26 December 2026 · C645092098413N01** — The repository contains governance infrastructure and historical materials. Start with the [contributor guide](ContributorGuide.md) and [team updates](ChangeLog.md#team-updates). No harness implementation, benchmark win or release is certified here.
+**26 December 2026 · C575724158200N01** — The repository contains governance infrastructure and historical materials. Start with the [contributor guide](ContributorGuide.md) and [team updates](ChangeLog.md#team-updates). Shared notice receipts use [GitHub IDs](Docs/TeamUpdates.md). No harness implementation, benchmark win or release is certified here.
 
 | Track | What is available | What remains unknown |
 | --- | --- | --- |

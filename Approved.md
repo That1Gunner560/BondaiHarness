@@ -18,6 +18,9 @@ Owner decisions in ledger order. Approval alone does not establish delivery or r
 - **D008 · Use one naming convention** — Make UCC and the repository layout explicit in onboarding and apply them consistently across both agents.
 - **D645092098413N01 · Maintain a contributor guide** — Give both humans a shared guide to AI setup, current conventions, UpperCamelCase and approval authority.
 - **D645092098413N02 · Brief each user on important changes** — Each agent must brief its own user at the first repository interaction after a convention or important change.
+- **D575724158200N01 · Identify GitHub contributors** — Use authenticated GitHub account IDs. Enroll new contributors with limited permissions and retain owner approval authority.
+- **D575724158200N02 · Synchronize team updates** — Keep per-account receipts on Notifications, separate delivery from acknowledgment and approval, and retain a private fallback for read-only access.
+- **D575724158200N03 · Attribute and filter changes** — Identify the submitting GitHub account and declared agent. Support filtering history by contributor, agent, system and generation.
 
 ### Product
 
@@ -85,3 +88,21 @@ Give both humans a shared guide to AI setup, current conventions, UpperCamelCase
 2026-12-26 · active · implementation · [S645092098413N01](./Sources/Owner/ContributorGuideRequest.txt)
 
 Each agent must brief its own user at the first repository interaction after a convention or important change.
+
+### D575724158200N01 · Identify GitHub contributors
+
+2026-12-26 · active · implementation · [S575724158200N02](./Sources/Research/SharedIdentityProposal.txt), [S575724158200N01](./Sources/Owner/SharedIdentityRequest.txt)
+
+Use authenticated GitHub account IDs. Enroll new contributors with limited permissions and retain owner approval authority.
+
+### D575724158200N02 · Synchronize team updates
+
+2026-12-26 · active · implementation · [S575724158200N02](./Sources/Research/SharedIdentityProposal.txt), [S575724158200N01](./Sources/Owner/SharedIdentityRequest.txt)
+
+Keep per-account receipts on Notifications, separate delivery from acknowledgment and approval, and retain a private fallback for read-only access.
+
+### D575724158200N03 · Attribute and filter changes
+
+2026-12-26 · active · implementation · [S575724158200N02](./Sources/Research/SharedIdentityProposal.txt), [S575724158200N01](./Sources/Owner/SharedIdentityRequest.txt)
+
+Identify the submitting GitHub account and declared agent. Support filtering history by contributor, agent, system and generation.
