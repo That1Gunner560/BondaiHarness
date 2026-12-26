@@ -139,5 +139,60 @@
     "checks": [
       "tests/test_govern.py"
     ]
+  },
+  {
+    "id": "D007",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Coordinate multiple contributors and agents",
+    "requirement": "Give both agents shared onboarding, work coordination, conflict handling, review and handoffs.",
+    "evidence": [
+      {
+        "source": "S021",
+        "quote": "add all the infrastructure for successful collaboration between our agents"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "AGENTS.md",
+      "Docs/ProjectVision.md",
+      "Collaboration/TaskRegister.md",
+      "Collaboration/Workflow.md",
+      "Tools/Coordinate.py",
+      ".github/pull_request_template.md",
+      ".github/workflows/Governance.yml"
+    ],
+    "checks": [
+      "Tests/TestCoordinate.py",
+      "Tests/TestGovern.py"
+    ]
+  },
+  {
+    "id": "D008",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Use one naming convention",
+    "requirement": "Make UCC and the repository layout explicit in onboarding and apply them consistently across both agents.",
+    "evidence": [
+      {
+        "source": "S021",
+        "quote": "make sure everything is named/organized with ucc and that that’s made clear in the onboarding instructions so both AIs use the same organization and naming conventions."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "README.md",
+      "AGENTS.md",
+      "Docs/Naming.md",
+      "Tools/Coordinate.py"
+    ],
+    "checks": [
+      "Tests/TestCoordinate.py",
+      "Tests/TestGovern.py"
+    ]
   }
 ]

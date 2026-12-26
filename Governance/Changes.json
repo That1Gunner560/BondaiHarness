@@ -1,0 +1,97 @@
+[
+  {
+    "id": "C001",
+    "date": "2026-12-26",
+    "summary": "Set up the Bonsai governance records, scope checks, documentation and historical source archive.",
+    "decisions": [
+      "D001",
+      "D002",
+      "D003",
+      "D004",
+      "D005",
+      "D006"
+    ],
+    "sources": [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020"
+    ],
+    "verification": "Local check passed with Python 3.12.16. All 17 governance tests passed using python3 -m unittest discover -s tests -p test_govern.py. No harness runtime or release was tested.",
+    "files": {
+      "README.md": "88e2e2c7af96feeba2f0e7b6bf1bee1ee7a0d6b2b62c885bdcabc15923c5b14b",
+      "AGENTS.md": "78ee831710cedc6de450fd3ffee1357cc239bb40a6c3305d7e8d807f7f6caae9",
+      "STATE.md": "607e27f6d031a50e32a9c0350785283cd0ae1edb7be9bd26abe49c1d6e219a7a",
+      "docs/protocol.md": "9ae07a4a71caa9533983bec9879d0dfe60b728b4ab4b9b075c7b63a7ba365c7b",
+      "docs/examples.md": "d8f5a2c812ec4d097a53f7b0391a22a127a37b459f7a1492efa78f336ddd76a4",
+      "governance/queue.md": "30a889f48f44f4acfb8e33480a058648f9cfbc8f969c58e30de89d50bf747fa1",
+      "tools/govern.py": "8387a4caa4e608407d1eb2f9d093deb3647e497b1d80b87ba2a6ca4e7393f007",
+      "tests/test_govern.py": "588f54204c9bc793586b904881d73c95ed8f00d6cfa478bb85abe32724882f8b",
+      ".gitignore": "1acc26388dbf0800422f6e2c1711e48839c5ac05f71f8c30c161e22e5acd5c3d",
+      ".gitattributes": "e4556798b199d103b7cee2c6137b62dcd84992b151ff6b2634018002e471494a",
+      ".github/workflows/governance.yml": "77afd65e180f805d9fd396c7227ff3f9e3a8285498a3924589d57fe7ba077305",
+      ".github/pull_request_template.md": "3705bdd8011098200c72563023f8fab8d3f698d741be08dddf89a23e20843dbb"
+    }
+  },
+  {
+    "id": "C002",
+    "date": "2026-12-26",
+    "summary": "Introduce shared task branches, scope checks, handoffs and review. Migrate project paths to UpperCamelCase while retaining all historical evidence and approval records.",
+    "decisions": [
+      "D001",
+      "D002",
+      "D003",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D008"
+    ],
+    "sources": [
+      "S021"
+    ],
+    "verification": "All 24 tests passed locally with Python 3.12.16. Two fresh clones of a temporary remote confirmed duplicate-path rejection, independent task claims, the documented handoff, and removal from the active list after merge. Preserved all prior ledger entries and source bytes.",
+    "files": {
+      "STATE.md": null,
+      "docs/protocol.md": null,
+      "docs/examples.md": null,
+      "governance/queue.md": null,
+      "tools/govern.py": null,
+      "tests/test_govern.py": null,
+      ".github/workflows/governance.yml": null,
+      "README.md": "45d572552c3ae1f7cb86920f775980d9d5748e21406343a6a27cf12c98308bbd",
+      "AGENTS.md": "faae7fdd3d1a4946f814e95424a9b02d5c9c412274ef204803a89335e06ad260",
+      "State.md": "1ff48ffc5d4b9acce5b104393ec9ed9f091f546a9dd0075aac148417ff5d8fbe",
+      ".gitattributes": "7da78c514366103a162c5e6ba0c0bd14b19c5ec6c68ed23d23ff47a837c717ca",
+      ".github/pull_request_template.md": "e4fbf73a35cf9cc3be3645c4063fed8961986fc3f994098f698e14ea0ff77573",
+      ".github/workflows/Governance.yml": "d2e7d983143f7c4080fa0b805792d1dc044c419550813a0a8a5aa4a171e1f736",
+      "Docs/Examples.md": "74269ba1c910fb0e9d2f6138ca0b6f5136a13dfbf7c2f845c55257a8a653b92f",
+      "Docs/Protocol.md": "078d325ad97494e6c149652a630356fe02c54e66b8ddcb6f3b14c3869f5c2230",
+      "Governance/Queue.md": "30a889f48f44f4acfb8e33480a058648f9cfbc8f969c58e30de89d50bf747fa1",
+      "Tools/Govern.py": "bde9fca901f6b3d2d5054b89a014c5003202c37fb1d895d0176989d93e118566",
+      "Tests/TestGovern.py": "bfe29b0f1629ae9b593f2e77f425e63e812ef3564276ebcdfe6bee54b72896d3",
+      "Docs/ProjectVision.md": "ced6f647df08826e971dbfab6f99aec48a3e0f9afda789c70a4083aaa7d77b85",
+      "Collaboration/TaskRegister.md": "20df72b161dd24d1b92ac9272f931f61c18488ede3ae7e97d1f43565a999cd07",
+      "Collaboration/Workflow.md": "dbac1154b4ebd415da0c0e25a9746fbaafd829f31a276d986cd3efcd2eb47b05",
+      "Tools/Coordinate.py": "fb6990c2cae70980da9e22dbc0ab056abd1a736fa4e06435f94213f760d2be42",
+      "Docs/Naming.md": "ae7787559d9d9e1a4d003d99fe6c5b1a3688d23e9784e2d3eb450fd9bb903991",
+      "Tests/TestCoordinate.py": "cdf9d1368d790aba888871c7d817683622cbd52ba5cd94a4a31ea22851cb083a"
+    }
+  }
+]

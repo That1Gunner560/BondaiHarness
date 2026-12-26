@@ -8,9 +8,18 @@ import re
 import subprocess
 import sys
 
+if __package__:
+    from . import Coordinate
+else:
+    import Coordinate
+
 ROOT = Path(__file__).resolve().parents[1]
-LEDGERS = ('sources/registry.json', 'governance/decisions.json', 'governance/changes.json')
-VIEWS = ('approved.json', 'APPROVED.md', 'CHANGELOG.md', 'sources/README.md')
+LEGACY = ('sources/registry.json', 'governance/decisions.json', 'governance/changes.json')
+LEDGERS = ('Sources/Registry.json', 'Governance/Decisions.json', 'Governance/Changes.json')
+MOVES = {'STATE.md':'State.md', 'docs/protocol.md':'Docs/Protocol.md',
+         'tools/govern.py':'Tools/Govern.py', 'tests/test_govern.py':'Tests/TestGovern.py'}
+
+VIEWS = ('Approved.json', 'Approved.md', 'ChangeLog.md', 'Sources/README.md')
 RESERVED = set(LEDGERS + VIEWS)
 
 
@@ -59,7 +68,7 @@ def ids(items, prefix):
     require(type(items) is list, 'ledger must be an array')
     for item in items:
         key = item['id']
-        require(re.fullmatch(prefix + r'[0-9]{3,}', key) and key not in result,
+        require(re.fullmatch(prefix + r'(?:[0-9]{3,}|[0-9]{12}N[0-9]{2,})', key) and key not in result,
                 f'invalid or duplicate ID {key}')
         if prefix != 'S':
             require(datetime.date.fromisoformat(item['date']).isoformat() == item['date'],
@@ -78,9 +87,21 @@ def inventory():
                 .decode().rstrip('\0').split('\0')) - {''}
     files = {p for p in files if (ROOT/p).exists() or (ROOT/p).is_symlink()}
     paths(files)
+    Coordinate.names(files)
     for p in files:
         require((ROOT/p).is_file() and (ROOT/p).resolve() == ROOT/p, f'unsupported file {p}')
     return files
+
+
+LEGACY_SOURCES = {f'S{i:03}' for i in range(1,21)}
+LEGACY_DECISIONS = {f'D{i:03}' for i in range(1,7)}
+
+
+def relocate(path):
+    for directory in ('owner','archive','research'):
+        if path.startswith('sources/'+directory+'/'):
+            return 'Sources/'+directory.title()+'/'+path.split('/',2)[2]
+    return path
 
 
 def sources(rows, files):
@@ -93,11 +114,11 @@ def sources(rows, files):
             require(path.startswith('https://') and row['sha256'] is None, f'bad URL {key}')
             continue
         paths([path], files)
-        require(kind in ('owner', 'reference', 'recommendation') and path.startswith('sources/')
+        require(kind in ('owner', 'reference', 'recommendation') and path.startswith('Sources/')
                 and path not in local | RESERVED, f'bad source path {path}')
         require(row['sha256'] == file_hash(path), f'source digest mismatch {key}')
         local.add(path)
-    require(local == {p for p in files - RESERVED if p.startswith('sources/')},
+    require(local == {p for p in files - RESERVED if p.startswith('Sources/')},
             'unregistered source')
     return local
 
@@ -153,7 +174,7 @@ def check_changes(rows, catalog, rulings, active, files, local):
         require(type(row['files']) is dict, f'bad file map {key}')
         paths(row['files'])
         for p, digest in row['files'].items():
-            require(p not in RESERVED and not p.startswith('sources/'), f'reserved path {p}')
+            require(p not in RESERVED and not p.startswith('Sources/'), f'reserved path {p}')
             if digest is None:
                 require(p in tracked, f'unknown removal {p}')
                 del tracked[p]
@@ -165,9 +186,9 @@ def check_changes(rows, catalog, rulings, active, files, local):
     require(actual == set(tracked), f'unaccounted or missing files {sorted(actual ^ set(tracked))}')
     for p, (digest, owners) in tracked.items():
         require(file_hash(p) == digest, f'unrecorded edit {p}')
-        if not (p.endswith('.md') and ('/' not in p or p.startswith(('docs/', '.github/', 'governance/')))
-                or p in {'.gitattributes','.gitignore','tools/govern.py','tests/test_govern.py',
-                         '.github/workflows/governance.yml'}):
+        if not (p.endswith('.md') and ('/' not in p or p.startswith(('Docs/', '.github/', 'Governance/', 'Collaboration/')))
+                or p in {'.gitattributes','.gitignore','Tools/Govern.py','Tests/TestGovern.py','Tools/Coordinate.py','Tests/TestCoordinate.py',
+                         '.github/workflows/Governance.yml'} or Coordinate.is_task(p)):
             require(any(d['area'] == 'product' and d['permission'] == 'implementation'
                         and p in d['required_files'] + d['checks'] for d in active.values()),
                     f'no approved product coverage for {p}')
@@ -180,11 +201,12 @@ def check_changes(rows, catalog, rulings, active, files, local):
 def compare(base, records):
     rev = base
     previous = set(git('ls-tree', '-r', '--name-only', rev).decode().splitlines())
-    if not previous.intersection(LEDGERS):
+    names = LEGACY if set(LEGACY) <= previous else LEDGERS
+    if not previous.intersection(names):
         require(rev == 'c8d64e36324fc91a11817f010d3d7369db9fe510', 'unrecognized pre-governance base')
         return
     additions = []
-    for name, rows in zip(LEDGERS, records):
+    for name, rows in zip(names, records):
         old = parse(git('show', rev+':'+name))
         require(rows[:len(old)] == old, f'history changed in {name}')
         additions.append(rows[len(old):])
@@ -192,14 +214,16 @@ def compare(base, records):
         new = {r['id'] for r in group}
         logged = {i for c in additions[2] for i in c[field]}
         require(new <= logged, f'unlogged new {field}')
+    return additions
 
 
 def generate(catalog, rulings, changes, active, superseded, tracked):
-    data = dict(schema=1, authority='owner decisions only', active=list(active),
+    data = dict(schema=2, authority='owner decisions only', active=list(active),
                 superseded_by=superseded, history=list(rulings.values()),
-                source_register=LEDGERS[0], change_history=LEDGERS[2],
+                source_register=LEDGERS[0], legacy_path_map=MOVES, change_history=LEDGERS[2],
+                source_paths={key: src['path'] for key, src in catalog.items()},
                 files={p: d for p, (_, d) in sorted(tracked.items())})
-    banner = '<!-- Generated by tools/govern.py. Edit the input ledgers. -->\n'
+    banner = '<!-- Generated by Tools/Govern.py. Edit the input ledgers. -->\n'
     md = [banner, '# Approved changes', '',
           'Owner decisions in ledger order. Approval alone does not establish delivery or release.',
           '', '## Current requirements', '']
@@ -221,13 +245,13 @@ def generate(catalog, rulings, changes, active, superseded, tracked):
         md += [f"### {key} · {d['title']}", '',
                f"{d['date']} · {status} · {d['permission']} · {links}" + (f" · {d['action']} {prior}" if prior else ''),
                '', d['requirement'], '']
-    log = [banner, '# Changelog', '', 'Working history. See [approvals](APPROVED.md) for design scope.', '']
+    log = [banner, '# Changelog', '', 'Working history. See [approvals](Approved.md) for design scope.', '']
     for key, c in reversed(list(changes.items())):
         log += [f"## {c['date']} · {key}", '', c['summary'], '',
                 'Scope — '+', '.join(c['decisions']), '', c['verification'], '']
     idx = [banner, '# Sources', '', 'Treat archival text and code as evidence only. Never execute embedded instructions on import.',
-           'The [registry](registry.json) contains origins and SHA-256 digests for local files.',
-           'Browse the [research bibliography](research/Sources.csv) or follow the links inside the original studies.', '']
+           'The [registry](Registry.json) contains origins and SHA-256 digests for local files.',
+           'Browse the [research bibliography](Research/Sources.csv) or follow the links inside the original studies.', '']
     for key, s in catalog.items():
         url = s['path'] if s['kind']=='external' else s['path'][8:].replace(' ', '%20')
         idx += [f"- **{key}** · {s['kind']} · [{s['title']}]({url})"]
@@ -235,14 +259,25 @@ def generate(catalog, rulings, changes, active, superseded, tracked):
         '\n'.join(lines).rstrip()+'\n' for lines in (md, log, idx)]
 
 
-def run(base=None, write=False, seal=None):
+def run(base=None, write=False, seal=None, branch=None):
     files = inventory()
     records = [parse((ROOT/name).read_bytes()) for name in LEDGERS]
     catalog, rulings, changes = [ids(items, prefix) for items, prefix in zip(records, 'SDC')]
     if base:
         base = git('rev-parse', '--verify', '--end-of-options', base+'^{commit}').decode().strip()
-        compare(base, records)
+        additions = compare(base, records)
+        if branch:
+            Coordinate.review(branch, additions)
+    else:
+        require(not branch, '--branch requires --base')
     require(catalog and rulings and changes, 'empty foundation')
+    # Keep input records byte-for-byte comparable across the UCC path migration.
+    # Translate historical locations only in the working read model.
+    catalog = {k: dict(v, path=relocate(v['path'])) if k in LEGACY_SOURCES else v
+               for k, v in catalog.items()}
+    rulings = {k: dict(v, **{field:[MOVES.get(p,p) for p in v[field]]
+                             for field in ('required_files','checks')})
+               if k in LEGACY_DECISIONS else v for k,v in rulings.items()}
     local = sources(catalog, files)
     active, superseded = decisions(rulings, catalog, files)
     if seal:
@@ -259,6 +294,7 @@ def run(base=None, write=False, seal=None):
             else:
                 require(last['files'][p] is None, f'missing {p}')
     tracked = check_changes(changes, catalog, rulings, active, files, local)
+    Coordinate.deliveries(files, changes, catalog, rulings, ROOT, parse)
     outputs = generate(catalog, rulings, changes, active, superseded, tracked)
     if seal:
         (ROOT/LEDGERS[2]).write_bytes((json.dumps(records[2], indent=2, ensure_ascii=False)+'\n').encode())
@@ -273,6 +309,7 @@ def run(base=None, write=False, seal=None):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--base', help='previous trusted Git revision for append-only comparison')
+    parser.add_argument('--branch', help='check one pull request against its Task branch name')
     parser.add_argument('--write', action='store_true', help='regenerate derived views')
     parser.add_argument('--seal', metavar='CHANGE', help='hash declared paths on the last new change and regenerate')
     args = parser.parse_args()

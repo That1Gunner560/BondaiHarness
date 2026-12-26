@@ -158,5 +158,13 @@
     "path": "sources/research/Sources.csv",
     "origin": "Exact export of Sources.csv from Bonsai-Research-Kit.zip. Historical citations, not reverified.",
     "sha256": "297ea9d43ec1c87725bb939972960bae428c3c5e972c4a76c28dbed5cc47e4a4"
+  },
+  {
+    "id": "S021",
+    "kind": "owner",
+    "title": "Shared repository and naming request",
+    "path": "Sources/Owner/CollaborationRequest.txt",
+    "origin": "Bonsai Harness, 26 December 2026. Two consecutive owner messages with the intervening assistant response omitted. Final newline added.",
+    "sha256": "6fb62438741522ceb295c0d2322fe9b5e7a7aa336da6f53d34e73b05a550d2b0"
   }
 ]

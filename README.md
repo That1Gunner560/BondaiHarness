@@ -1,27 +1,33 @@
 # Bonsai Harness
 
-Development documentation and research for Bonsai, a coding harness project investigating how much verified work survives long sessions and follow-up changes.
+Bonsai investigates how to keep AI coding sessions productive while preserving previously verified behavior. This repository holds research, decisions and the tools two contributors and their agents use to coordinate.
 
-**Start with [current state](STATE.md) and [approved changes](APPROVED.md).** This repository distinguishes owner decisions from experiments and implementation evidence.
+## Start here, especially for a new AI
 
-| If you need to… | Open |
+**UCC means UpperCamelCase.** Write `Docs/ProjectVision.md` and `Tools/Coordinate.py`. Keep the exact casing. Read [Naming](Docs/Naming.md) before creating a path. The repository slug is `That1Gunner560/BondaiHarness`. Use **Bonsai** in project text.
+
+1. Read [AGENTS.md](AGENTS.md) for the operating rules, then [ProjectVision](Docs/ProjectVision.md) and [State](State.md) to understand the project.
+2. Check the [queue and holds](Governance/Queue.md) and [live task register](Collaboration/TaskRegister.md). Refresh remote branches before assuming a path is free.
+3. Look up relevant active decisions in [Approved.json](Approved.json) or [the readable summary](Approved.md). Verify the linked owner evidence before acting.
+4. To edit, follow the [shared workflow](Collaboration/Workflow.md) and [worked example](Docs/Examples.md). Publish a claim first. Finish with a handoff and pull request.
+
+For questions or review alone, skip the claim. A new agent needs no private chat history to follow this process.
+
+| Where to look | Purpose |
 | --- | --- |
-| Resume a task as an agent | [Agent instructions](AGENTS.md) and [machine-readable approvals](approved.json) |
-| See what changed and why | [Changelog](CHANGELOG.md) and [file-level history](governance/changes.json) |
-| Check the exact basis of a requirement | [Decision ledger](governance/decisions.json) and [source register](sources/README.md) |
-| Find research, examples or original evidence | [Source archive](sources/README.md) and [research bibliography](sources/research/Sources.csv) |
-| Review proposals or blockers | [Open work](governance/queue.md) |
-| Record a change | [Protocol](docs/protocol.md) and [worked examples](docs/examples.md) |
+| [Protocol](Docs/Protocol.md) | Approval, evidence, preservation and release rules |
+| [Decision ledger](Governance/Decisions.json) | Original approvals and their exact supporting excerpts |
+| [ChangeLog](ChangeLog.md) · [file history](Governance/Changes.json) | What changed, what was tested and what remains unverified |
+| [Sources](Sources/README.md) · [bibliography](Sources/Research/Sources.csv) | Historical materials, external references and original evidence |
+| [Task register](Collaboration/TaskRegister.md) | Active claims, dependencies, ownership and handoffs |
 
-## Check a checkout
+## Check the checkout
 
-From the repository root with Git and Python 3.11+ installed, run the following. On Windows, use `py -3` in place of `python3`.
+Use Git and Python 3.11+ from the repository root. On Windows, substitute `py -3` for `python3`.
 
 ```sh
-python3 tools/govern.py
-python3 -m unittest discover -s tests -p "test_govern.py" -v
+python3 Tools/Govern.py
+python3 -m unittest discover -s Tests -p "Test*.py" -v
 ```
 
-For a review, add `--base <trusted-commit>` to the first command to detect edits to prior records. Use the actual pre-change commit. The first command alone checks internal consistency. Neither command runs the historical kits.
-
-The [GitHub workflow](.github/workflows/governance.yml) runs the base comparison and regression suite on pull requests and pushes to main when Actions is enabled. Making that check mandatory before merging is a separate repository setting.
+For a review include `--base origin/main --branch Task123456789012` with the actual task branch and freshly fetched base. [GitHub Actions](.github/workflows/Governance.yml) checks pull requests and pushes to main. Branch protection is a separate setting.

@@ -1,0 +1,3 @@
+I’m going to be sharing this GitHub with my coworker and his ai, so with that knowledge do you think the instructions for the organization in the readme are clear enough for another ai to interpret?
+
+Ok, go ahead and add all the infrastructure for successful collaboration between our agents—and make sure everything is named/organized with ucc and that that’s made clear in the onboarding instructions so both AIs use the same organization and naming conventions.

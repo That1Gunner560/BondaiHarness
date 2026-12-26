@@ -1,10 +1,13 @@
-## Scope
-- Change ID, approval IDs and evidence
-- Expected behavior and exclusions
-- Existing behavior at risk, new files and intentional removals
+## Task and authority
 
-## Evidence
-- Base commit and governance check
-- Commands, results, skipped checks and remaining risks
-- Changelog and state updated where applicable
-- Any release or hold decision requires separate evidence
+- Task ID, contributor, agent and receipt link
+- Original base SHA and latest main checked
+- Decision IDs, exact evidence, exclusions and dependencies
+
+## Review
+
+- Behavior preserved, intentional removals and risks
+- Board refresh, path overlaps and their resolution
+- UCC naming, generated views and ledger history checked
+- Governance and product commands, results and skips
+- Independent reviewer, findings, disposition and next step
