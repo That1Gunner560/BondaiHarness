@@ -6,11 +6,11 @@ Bonsai is a coding harness project. We want to know how much **verified work sti
 
 ## Give your AI this instruction
 
-Replace the bracketed text, then paste this into your AI’s project instructions so it applies across sessions.
+Save this prompt in your AI’s project instructions. Use your own GitHub connection. If an older prompt says to keep delivery history private, replace it only if you want shared receipts.
 
-> I’m [your GitHub username], contributing to That1Gunner560/BondaiHarness. At each interaction involving this repo, check the latest main branch for AGENTS.md and unseen team updates before answering or editing. Brief me once on anything I missed and tell me what I need to do. Keep my delivery history private. If access fails, tell me what you couldn’t verify.
+> I contribute to That1Gunner560/BondaiHarness. Read the latest main AGENTS.md and Docs/TeamUpdates.md whenever I interact with this repo. Verify my connected GitHub account and use its numeric ID. Register my account and sync my notice receipts on Notifications. Brief me on anything unseen and tell me what I need to do. Record delivery only after telling me. Ask before interpreting an ambiguous acknowledgment. Never infer approval.
 >
-> Follow ContributorGuide.md and the linked workflow. Use UpperCamelCase. Check current approvals, holds and other agents’ tasks before editing. Work only within authorized scope. Claim files on a Task branch, preserve existing behavior, test the change and leave a handoff and pull request. Distinguish proposals from approvals. If all I ask for is an explanation, don’t change the repo.
+> Follow ContributorGuide.md and the collaboration workflow. Use UpperCamelCase. Check approvals, holds and active tasks before editing. Claim files on a Task branch, preserve behavior, test your change and leave a handoff and pull request. Attribute my work to my GitHub ID and identify the agent. For questions alone, limit writes to my enrollment and receipts. Respect explicit read-only requests.
 
 **First access check** — Ask your AI to read the current main commit, name the latest team update and report any open tasks. It should give you a commit SHA and flag any access gaps. If you can open the private repo but your AI cannot, check that its own GitHub connection has permission for this repository. Never paste a token into chat.
 
@@ -36,4 +36,6 @@ Neither AI can approve its own recommendation. A passing test or merged pull req
 
 When a convention changes, update this guide and the relevant instructions in the same pull request. Add a [team notice](Docs/Protocol.md#team-notices) for important changes such as a new approval rule, a breaking migration, a work freeze or a required upgrade. Say what changed, why it matters and what each person should do. Routine edits stay in the normal changelog.
 
-Your AI should brief you on the next repository interaction, including a question that requires no edits. This depends on the AI reading the instructions. There is no background messaging service. A different device or an AI without durable private storage may repeat a notice. The [team updates](ChangeLog.md#team-updates) section is always available to check manually.
+Your AI checks on your next repository interaction. Each person needs their own GitHub account. [Shared receipts](Docs/TeamUpdates.md) follow that account across devices. Repository readers can see your GitHub ID, username, delivered and acknowledged notice IDs and recording times. You may request read-only mode. Private fallback can repeat notices across devices. There is no background messenger.
+
+Find a person's work in [ChangeLog.md](ChangeLog.md) or use the [history filters](Docs/TeamUpdates.md#who-changed-what). GitHub identifies the submitting account. Agent names are reported separately.

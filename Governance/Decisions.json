@@ -241,5 +241,92 @@
     "checks": [
       "Tests/TestGovern.py"
     ]
+  },
+  {
+    "id": "D575724158200N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Identify GitHub contributors",
+    "requirement": "Use authenticated GitHub account IDs. Enroll new contributors with limited permissions and retain owner approval authority.",
+    "evidence": [
+      {
+        "source": "S575724158200N02",
+        "quote": "New contributors could be registered automatically with limited permissions pending owner authorization."
+      },
+      {
+        "source": "S575724158200N01",
+        "quote": "Ok go ahead and add that"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "Governance/Contributors.json",
+      "Tools/Team.py",
+      "Tools/Coordinate.py"
+    ],
+    "checks": [
+      "Tests/TestTeam.py",
+      "Tests/TestGovern.py"
+    ]
+  },
+  {
+    "id": "D575724158200N02",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Synchronize team updates",
+    "requirement": "Keep per-account receipts on Notifications, separate delivery from acknowledgment and approval, and retain a private fallback for read-only access.",
+    "evidence": [
+      {
+        "source": "S575724158200N02",
+        "quote": "I'd store notification receipts on a dedicated `Notifications` branch, separate from `main`."
+      },
+      {
+        "source": "S575724158200N01",
+        "quote": "Ok go ahead and add that"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "Docs/TeamUpdates.md",
+      "Tools/Team.py",
+      "AGENTS.md"
+    ],
+    "checks": [
+      "Tests/TestTeam.py",
+      "Tests/TestGovern.py"
+    ]
+  },
+  {
+    "id": "D575724158200N03",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Attribute and filter changes",
+    "requirement": "Identify the submitting GitHub account and declared agent. Support filtering history by contributor, agent, system and generation.",
+    "evidence": [
+      {
+        "source": "S575724158200N02",
+        "quote": "We could then automatically generate a filterable history of contributions by person, agent, generation or system."
+      },
+      {
+        "source": "S575724158200N01",
+        "quote": "Ok go ahead and add that"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "Tools/Govern.py",
+      "Tools/Team.py",
+      ".github/workflows/Governance.yml"
+    ],
+    "checks": [
+      "Tests/TestTeam.py",
+      "Tests/TestGovern.py"
+    ]
   }
 ]

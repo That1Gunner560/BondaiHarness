@@ -52,6 +52,9 @@ def line(value):
 def validate(record, ready=False):
     fields = {'TaskId','Contributor','Agent','BaseCommit','Updated','Status','Scope',
               'Paths','DependsOn','Blockers','Handoff'}
+    if isinstance(record, dict) and 'ContributorId' in record:
+        fields.add('ContributorId')
+        check(re.fullmatch('[1-9][0-9]*',record['ContributorId']), 'invalid contributor ID')
     check(isinstance(record, dict) and set(record) == fields, 'invalid task fields')
     key = record['TaskId']
     check(re.fullmatch(TASK, key), 'bad task ID')
@@ -124,8 +127,15 @@ def start(args):
     base = git('rev-parse', 'refs/remotes/origin/main')
     check(not git('status','--porcelain') and git('rev-parse','HEAD') == base,
           'start from clean, freshly fetched main')
+    if __package__:
+        from . import Team
+    else:
+        import Team
+    uid, login = Team.account()
+    check(not args.contributor or args.contributor.lower() == login.lower(),
+          'requested contributor does not match the connected account')
     key = 'Task' + f'{secrets.randbelow(10**12):012d}'
-    claim = dict(TaskId=key, Contributor=args.contributor, Agent=args.agent, BaseCommit=base,
+    claim = dict(TaskId=key, Contributor=login, ContributorId=uid, Agent=args.agent, BaseCommit=base,
                  Updated=str(datetime.datetime.now(datetime.timezone.utc).date()), Status='Claimed',
                  Scope=args.scope, Paths=args.paths, DependsOn=args.depends, Blockers=[],
                  Handoff=dict.fromkeys(DETAILS, ''))
@@ -166,6 +176,12 @@ def deliveries(files, changes, catalog, rulings, root, parse):
             if source.startswith('S'+serial+'N') and catalog[source]['kind'] != 'external':
                 writes.add(catalog[source]['path'])
         check(writes <= set(row['Paths']), f'unclaimed changes: {sorted(writes-set(row["Paths"]))}')
+        if key != 'C645092098413N01':
+            a = entry.get('Attribution', {})
+            check(row.get('ContributorId') and
+                  (row['ContributorId'], row['Contributor'], row['Agent']) ==
+                  (a.get('ContributorId'), a.get('Username'), a.get('Agent')),
+                  'attribution must match task ID, login and agent')
         finished.add(name)
     check(len(receipts) == len(finished), 'orphan task receipt')
     for records, prefix, limit, field in ((catalog,'S',21,'sources'), (rulings,'D',8,'decisions')):
@@ -199,7 +215,8 @@ if __name__ == '__main__':
     commands.add_parser('Board')
     commands.add_parser('Check').add_argument('branch')
     new = commands.add_parser('Start')
-    for arg in ('contributor','agent','scope'):
+    new.add_argument('--contributor', help='optional expected login, checked against gh api user')
+    for arg in ('agent','scope'):
         new.add_argument('--'+arg, required=True)
     new.add_argument('--depends', action='append', default=[])
     new.add_argument('paths', nargs='+')

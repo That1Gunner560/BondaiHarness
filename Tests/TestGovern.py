@@ -34,7 +34,7 @@ class GovernanceTests(unittest.TestCase):
         path.write_text(json.dumps(obj), encoding='utf-8')
 
     def new_change(self, extra, changed):
-        claim = dict(TaskId='Task123456789012', Contributor='Reviewer', Agent='Test',
+        claim = dict(TaskId='Task123456789012', Contributor='Reviewer', ContributorId='12345', Agent='Test',
                      BaseCommit=g.git('rev-parse','HEAD').decode().strip(),
                      Updated='2026-12-26', Status='Review', Scope='Synthetic task',
                      Paths=list(changed) or ['State.md'], DependsOn=[], Blockers=[],
@@ -44,7 +44,9 @@ class GovernanceTests(unittest.TestCase):
         (self.root/path).write_text(json.dumps(claim))
         changed[path] = g.file_hash(path)
         self.edit(g.LEDGERS[2], lambda rows: rows.append(dict(
-            {k:v for k,v in rows[-1].items() if k != 'Notice'}, id='C123456789012N01', files=changed, decisions=extra, sources=[])))
+            {k:v for k,v in rows[-1].items() if k != 'Notice'}, id='C123456789012N01', files=changed, decisions=extra, sources=[],
+            Attribution=dict(ContributorId='12345',Username='Reviewer',Agent='Test',
+                             Generation='Shared',System='Tests',ChangeType='Testing'))))
 
     def test_clean_base_and_reproducible_views(self):
         g.run('HEAD', write=True)

@@ -2,7 +2,7 @@
 
 ## Example A · Archive a research note
 
-This fictional example uses Git, Python 3.11+ and an origin remote. Substitute your own identity and the generated task number. On Windows use `py -3` as needed. Commands that push require an authorized repository account.
+This fictional example uses Git, Python 3.11+ an origin remote and authenticated GitHub CLI. Substitute your own identity and the generated task number. On Windows use `py -3` as needed. Commands that push require an authorized repository account.
 
 ### Claim and check
 
@@ -14,7 +14,7 @@ python3 Tools/Coordinate.py Board
 python3 Tools/Coordinate.py Start --contributor ExampleHuman --agent ExampleAgent --scope "Archive one note, no runtime changes" Sources/Research/CacheStudy.md
 ```
 
-Start requires a clean checkout at the fetched main revision. It checks published claims and creates a local Task branch with a matching file. Add `--depends Task987654321012` for a prerequisite. Review the generated record first. The commands below assume it returned Task123456789012.
+Start identifies the connected GitHub user and checks the optional expected login. Follow [TeamUpdates](TeamUpdates.md) for the connector alternative. Start requires a clean checkout at the fetched main revision. It checks published claims and creates a local Task branch with a matching file. Add `--depends Task987654321012` for a prerequisite. Review the generated record first. The commands below assume it returned Task123456789012.
 
 ```sh
 git add Collaboration/Tasks/Task123456789012.json
@@ -30,6 +30,7 @@ If another agent claimed the same path, resolve the overlap before proceeding. C
 {
   "TaskId": "Task123456789012",
   "Contributor": "ExampleHuman",
+  "ContributorId": "12345",
   "Agent": "ExampleAgent",
   "BaseCommit": "0123456789abcdef0123456789abcdef01234567",
   "Updated": "2026-12-27",
@@ -67,6 +68,14 @@ Append this shape to `Governance/Changes.json`. Include the receipt and all modi
   "id": "C123456789012N01",
   "date": "2026-12-27",
   "summary": "Archive the cache study for future comparison.",
+  "Attribution": {
+    "ContributorId": "12345",
+    "Username": "ExampleHuman",
+    "Agent": "ExampleAgent",
+    "ChangeType": "Research",
+    "Generation": "Shared",
+    "System": "Context"
+  },
   "decisions": ["D006"],
   "sources": ["S123456789012N01"],
   "verification": "Compared the note with its original. Measurement not reproduced.",

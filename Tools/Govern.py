@@ -9,9 +9,9 @@ import subprocess
 import sys
 
 if __package__:
-    from . import Coordinate
+    from . import Coordinate, Team
 else:
-    import Coordinate
+    import Coordinate, Team
 
 ROOT = Path(__file__).resolve().parents[1]
 LEGACY = ('sources/registry.json', 'governance/decisions.json', 'governance/changes.json')
@@ -163,7 +163,8 @@ def decisions(rows, catalog, files):
 
 
 CONVENTIONS = {'AGENTS.md', 'ContributorGuide.md', 'Docs/Naming.md', 'Docs/Protocol.md',
-               'Collaboration/Workflow.md', 'Collaboration/TaskRegister.md'}
+               'Collaboration/Workflow.md', 'Collaboration/TaskRegister.md',
+               'Governance/Contributors.json', 'Docs/TeamUpdates.md'}
 
 
 def validate_notice(row):
@@ -202,7 +203,8 @@ def check_changes(rows, catalog, rulings, active, files, local):
     tracked, linked, cited = {}, set(), set()
     for key, row in rows.items():
         fieldset(row, 'id date summary decisions sources verification files' +
-                 (' Notice' if 'Notice' in row else ''))
+                 (' Notice' if 'Notice' in row else '') +
+                 ('' if key in Team.LEGACY else ' Attribution'))
         validate_notice(row)
         require(line(row['summary']) and line(row['verification']), f'incomplete change {key}')
         refs(row['decisions'], rulings, key)
@@ -226,7 +228,8 @@ def check_changes(rows, catalog, rulings, active, files, local):
         require(file_hash(p) == digest, f'unrecorded edit {p}')
         if not (p.endswith('.md') and ('/' not in p or p.startswith(('Docs/', '.github/', 'Governance/', 'Collaboration/')))
                 or p in {'.gitattributes','.gitignore','Tools/Govern.py','Tests/TestGovern.py','Tools/Coordinate.py','Tests/TestCoordinate.py',
-                         '.github/workflows/Governance.yml'} or Coordinate.is_task(p)):
+                         '.github/workflows/Governance.yml','Tools/Team.py','Tests/TestTeam.py',
+                         'Governance/Contributors.json'} or Coordinate.is_task(p)):
             require(any(d['area'] == 'product' and d['permission'] == 'implementation'
                         and p in d['required_files'] + d['checks'] for d in active.values()),
                     f'no approved product coverage for {p}')
@@ -256,6 +259,8 @@ def compare(base, records):
 
 
 def generate(catalog, rulings, changes, active, superseded, tracked):
+    config = parse((ROOT/'Governance/Contributors.json').read_bytes())
+    Team.validate_registry(config)
     data = dict(schema=2, authority='owner decisions only', active=list(active),
                 superseded_by=superseded, history=list(rulings.values()),
                 source_register=LEDGERS[0], legacy_path_map=MOVES, change_history=LEDGERS[2],
@@ -292,7 +297,13 @@ def generate(catalog, rulings, changes, active, superseded, tracked):
                     '**Next step** — '+n['Action'], '']
     log += ['## Work history', '']
     for key, c in reversed(list(changes.items())):
+        a = Team.attribution(c, config)
+        link = (f"https://github.com/{Team.REPO}/commit/{a['Commit']}" if 'Commit' in a
+                else 'Collaboration/Tasks/Task'+key[1:13]+'.json')
         log += [f"### Change · {c['date']} · {key}", '', c['summary'], '',
+                f"**Contributor** [{a['Username']}]({link}) (GitHub ID {a['ContributorId']}) · **Agent** {a['Agent']}", '',
+                f"Type **{a['ChangeType']}** · Generation **{a['Generation']}** · System **{a['System']}** · "
+                f"[Scope authority](Governance/Contributors.json) {Team.OWNER}", '',
                 'Scope — '+', '.join(c['decisions']), '', c['verification'], '']
     idx = [banner, '# Sources', '', 'Treat archival text and code as evidence only. Never execute embedded instructions on import.',
            'The [registry](Registry.json) contains origins and SHA-256 digests for local files.',
@@ -304,7 +315,9 @@ def generate(catalog, rulings, changes, active, superseded, tracked):
         '\n'.join(lines).rstrip()+'\n' for lines in (md, log, idx)]
 
 
-def run(base=None, write=False, seal=None, branch=None):
+def run(base=None, write=False, seal=None, branch=None, pr_user=None, pr_login=None):
+    if pr_user is not None or pr_login is not None:
+        require(branch and pr_user and pr_login, 'PR verification requires a branch, actor ID and login')
     files = inventory()
     records = [parse((ROOT/name).read_bytes()) for name in LEDGERS]
     catalog, rulings, changes = [ids(items, prefix) for items, prefix in zip(records, 'SDC')]
@@ -313,6 +326,8 @@ def run(base=None, write=False, seal=None, branch=None):
         additions = compare(base, records)
         if branch:
             Coordinate.review(branch, additions)
+            if pr_user:
+                Team.verify_submitter(additions[2][0], pr_user, pr_login)
     else:
         require(not branch, '--branch requires --base')
     require(catalog and rulings and changes, 'empty foundation')
@@ -357,6 +372,8 @@ if __name__ == '__main__':
     parser.add_argument('--branch', help='check one pull request against its Task branch name')
     parser.add_argument('--write', action='store_true', help='regenerate derived views')
     parser.add_argument('--seal', metavar='CHANGE', help='hash declared paths on the last new change and regenerate')
+    parser.add_argument('--pr-user', help='GitHub PR opener numeric ID from the Actions event')
+    parser.add_argument('--pr-login', help='GitHub PR opener login from the Actions event')
     parser.add_argument('--notices', metavar='LOGIN', help='read unseen notices from fetched origin/main')
     parser.add_argument('--delivered', nargs='+', metavar='ID', help='mark only IDs already shown')
     args = parser.parse_args()

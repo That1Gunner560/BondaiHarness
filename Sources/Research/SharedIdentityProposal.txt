@@ -1,0 +1,15 @@
+**We can use each contributor's unique GitHub account ID.**
+
+New contributors could be registered automatically with limited permissions pending owner authorization.
+
+I'd also distinguish between three notification states:
+
+- **Delivered** — The AI presented the information.
+- **Acknowledged** — The human explicitly confirmed awareness.
+- **Approved** — The human authorized the decision.
+
+We could then automatically generate a filterable history of contributions by person, agent, generation or system.
+
+I'd store notification receipts on a dedicated `Notifications` branch, separate from `main`.
+
+I'd implement all four systems together, including automatic contributor identification and a fallback for read-only agents.

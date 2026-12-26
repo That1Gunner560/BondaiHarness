@@ -8,6 +8,8 @@ Keep final design, removal, governance and release decisions with the owner unti
 
 ## Reserve work
 
+Follow [TeamUpdates](../Docs/TeamUpdates.md) to establish the connected account. Start discovers the login and ContributorId using GitHub CLI. A connector-only agent fills them from the authenticated GitHub account. Keep the submitting account, agent and any additional collaborators clear in the handoff. Use the matching Attribution fields in the change entry. Shared notice receipts never reserve files or confer authority.
+
 1. From a clean, current main, fetch all origin branches, run the [board](TaskRegister.md) and inspect open PRs. Include shared interfaces and test fixtures in impact review.
 2. Run [Start](../Docs/Examples.md) with exact files. It creates a local branch and claim without publishing. Commit just the claim and push that branch with normal Git access. Refresh and check for overlaps before editing. A GitHub-only agent can make the equivalent branch and claim using the example schema.
 3. Scope includes every edited or deleted path and new source file. Omit the three append-only ledgers, four generated views and the task's own receipt. These are reconciled separately. When scope expands, update the claim, publish it and rescan first. Coordinate cross-file interface changes even when paths differ.
