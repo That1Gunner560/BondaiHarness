@@ -13,7 +13,7 @@ Bonsai investigates how to keep AI coding sessions productive while preserving p
 3. Look up relevant active decisions in [approved.json](approved.json) or [the readable summary](approved.md). Verify the linked owner evidence before acting.
 4. To edit, follow the [shared workflow](collaboration/workflow.md) and [worked example](docs/examples.md). Publish a claim first. Finish with a handoff and pull request.
 
-For questions or review alone, skip the claim. A new agent needs no private chat history to follow this process.
+For routine questions or brief read-only review alone, skip the claim. Publish it before sustained design or research even when code is not yet being edited. See the [research protocol](docs/researchProtocol.md) and [research inbox](https://github.com/That1Gunner560/BondaiHarness/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+researchLead). A new agent needs no private chat history to follow this process.
 
 | Where to look | Purpose |
 | --- | --- |

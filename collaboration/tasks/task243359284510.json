@@ -5,7 +5,7 @@
   "Agent": "Codex",
   "BaseCommit": "0c34c37c0e614ad8222260ac8643e4ee78918c25",
   "Updated": "2026-12-26",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Extend published claims to substantive thinking and research, require human conflict escalation, set account-specific research budgets and a shared follow-up issue queue. No product changes, background agent execution, or approval delegation.",
   "Paths": [
     "AGENTS.md",
@@ -23,12 +23,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Extended work intent claims and documented semantic conflict escalation; added scout/deep profiles, configurable budget limits and shared lead issue intake.",
+    "Rationale": "Reduce duplicated thinking and conserve owner usage while enabling a deeper follow-up by the coworker agent.",
+    "Assumptions": "Use existing task branches and GitHub issues, not a second claim board. Defaults are 4000 and 20000 estimated tokens, configurable by each human. Deep requires verified coworker opt-in.",
+    "Checks": "See the change record for governance checks and tests.",
+    "Risks": "Claims are cooperative not atomic; token metering may be unavailable, and an idle ChatGPT session is not push-triggered.",
+    "NextStep": "Review the policy and configure the coworker agent’s own project instructions. Check open researchLead issues at future repo interactions.",
+    "References": "docs/researchProtocol.md, governance/researchPolicy.json, collaboration/workflow.md and C243359284510N01"
   }
 }

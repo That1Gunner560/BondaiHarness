@@ -198,5 +198,13 @@
     "path": "sources/owner/namingChange.txt",
     "origin": "Owner message in Bonsai Harness, 26 December 2026. Full text with final newline added.",
     "sha256": "ecf55ce3e8f0039376d9064435c7b16286809747e7f5eb82994571fc026c78af"
+  },
+  {
+    "id": "S243359284510N01",
+    "kind": "owner",
+    "title": "Coordinate concurrent work and delegate deeper research",
+    "path": "sources/owner/researchCoordinationRequest.txt",
+    "origin": "Owner message in Bonsai Harness, 26 December 2026. Full text with final newline added.",
+    "sha256": "31364673b5ab2b79b4a22bba437667ca564c53e4bed5f55c3e0e7154fa5fa497"
   }
 ]
