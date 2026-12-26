@@ -1,0 +1,4 @@
+* text=auto eol=lf
+sources/** -text
+sources/registry.json text eol=lf
+sources/README.md text eol=lf

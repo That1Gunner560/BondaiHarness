@@ -1,0 +1,282 @@
+"""Check the Bonsai records, build views and compare immutable history to Git."""
+import argparse
+import datetime
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+LEDGERS = ('sources/registry.json', 'governance/decisions.json', 'governance/changes.json')
+VIEWS = ('approved.json', 'APPROVED.md', 'CHANGELOG.md', 'sources/README.md')
+RESERVED = set(LEDGERS + VIEWS)
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def unique(pairs):
+    obj = dict(pairs)
+    require(len(obj) == len(pairs), 'duplicate JSON key')
+    return obj
+
+
+def parse(data):
+    return json.loads(data, object_pairs_hook=unique)
+
+
+def git(*args):
+    return subprocess.check_output(['git', *args], cwd=ROOT)
+
+
+def file_hash(path):
+    return hashlib.sha256((ROOT/path).read_bytes()).hexdigest()
+
+
+def line(value):
+    return type(value) is str and bool(value.strip()) and len(value.splitlines()) == 1
+
+
+def fieldset(row, keys):
+    require(type(row) is dict and set(row) == set(keys.split()), f'expected fields {keys}')
+
+
+def paths(values, inventory=None):
+    for p in values:
+        require(line(p) and not p.startswith(('/', '-')) and '\\' not in p
+                and not set(p.split('/')) & {'', '.', '..', '.git'} and ':' not in p,
+                f'unsafe path {p}')
+        if inventory is not None:
+            require(p in inventory, f'missing {p}')
+
+
+def ids(items, prefix):
+    result = {}
+    require(type(items) is list, 'ledger must be an array')
+    for item in items:
+        key = item['id']
+        require(re.fullmatch(prefix + r'[0-9]{3,}', key) and key not in result,
+                f'invalid or duplicate ID {key}')
+        if prefix != 'S':
+            require(datetime.date.fromisoformat(item['date']).isoformat() == item['date'],
+                    f'invalid date {key}')
+        result[key] = item
+    return result
+
+
+def refs(values, allowed, context, empty=False):
+    require(type(values) is list and (values or empty) and len(set(values)) == len(values)
+            and set(values) <= set(allowed), f'invalid references in {context}: {values}')
+
+
+def inventory():
+    files = set(git('ls-files', '-z', '--cached', '--others', '--exclude-standard')
+                .decode().rstrip('\0').split('\0')) - {''}
+    files = {p for p in files if (ROOT/p).exists() or (ROOT/p).is_symlink()}
+    paths(files)
+    for p in files:
+        require((ROOT/p).is_file() and (ROOT/p).resolve() == ROOT/p, f'unsupported file {p}')
+    return files
+
+
+def sources(rows, files):
+    local = set()
+    for key, row in rows.items():
+        fieldset(row, 'id kind title path origin sha256')
+        require(line(row['title']) and line(row['origin']), f'missing source detail {key}')
+        path, kind = row['path'], row['kind']
+        if kind == 'external':
+            require(path.startswith('https://') and row['sha256'] is None, f'bad URL {key}')
+            continue
+        paths([path], files)
+        require(kind in ('owner', 'reference', 'recommendation') and path.startswith('sources/')
+                and path not in local | RESERVED, f'bad source path {path}')
+        require(row['sha256'] == file_hash(path), f'source digest mismatch {key}')
+        local.add(path)
+    require(local == {p for p in files - RESERVED if p.startswith('sources/')},
+            'unregistered source')
+    return local
+
+
+def decisions(rows, catalog, files):
+    active, superseded = {}, {}
+    for key, row in rows.items():
+        fieldset(row, 'id date area permission action title requirement evidence replaces required_files checks')
+        require(row['area'] in ('governance', 'product') and line(row['title'])
+                and line(row['requirement']), f'invalid scope {key}')
+        require(row['permission'] in ('design','implementation'), f'invalid permission {key}')
+        action = row['action']
+        if row['permission'] == 'implementation' and action != 'retire':
+            require(row['required_files'] and row['checks'], f'missing obligations {key}')
+        require(action in ('adopt', 'replace', 'retire'), f'invalid action {key}')
+        refs(row['replaces'], active, key, empty=action == 'adopt')
+        require((action == 'adopt') == (not row['replaces']), f'bad predecessor {key}')
+        for old in row['replaces']:
+            require(active[old]['area'] == row['area'], f'wrong scope {key}')
+            del active[old]
+            superseded[old] = key
+        kinds = set()
+        for e in row['evidence']:
+            fieldset(e, 'source quote')
+            src = catalog[e['source']]
+            require(src['kind'] in ('owner', 'recommendation') and line(e['quote'])
+                    and e['quote'] in (ROOT/src['path']).read_text(encoding='utf-8'),
+                    f'unverified excerpt {key}')
+            kinds.add(src['kind'])
+        require('owner' in kinds, f'no owner evidence {key}')
+        for field in ('required_files', 'checks'):
+            values = row[field]
+            require(type(values) is list and len(set(values)) == len(values), f'bad {field} {key}')
+            paths(values)
+        if action != 'retire':
+            active[key] = row
+        else:
+            require(not row['required_files'] and not row['checks'], f'retired scope {key}')
+    for key, row in active.items():
+        paths(row['required_files'] + row['checks'], files - RESERVED)
+    return active, superseded
+
+
+def check_changes(rows, catalog, rulings, active, files, local):
+    tracked, linked, cited = {}, set(), set()
+    for key, row in rows.items():
+        fieldset(row, 'id date summary decisions sources verification files')
+        require(line(row['summary']) and line(row['verification']), f'incomplete change {key}')
+        refs(row['decisions'], rulings, key)
+        refs(row['sources'], catalog, key, empty=True)
+        linked.update(row['decisions'])
+        cited.update(row['sources'])
+        require(type(row['files']) is dict, f'bad file map {key}')
+        paths(row['files'])
+        for p, digest in row['files'].items():
+            require(p not in RESERVED and not p.startswith('sources/'), f'reserved path {p}')
+            if digest is None:
+                require(p in tracked, f'unknown removal {p}')
+                del tracked[p]
+            else:
+                require(re.fullmatch('[0-9a-f]{64}', digest), f'bad digest {p}')
+                tracked[p] = (digest, row['decisions'])
+    require(linked == set(rulings) and cited == set(catalog), 'unlogged decision or source')
+    actual = files - RESERVED - local
+    require(actual == set(tracked), f'unaccounted or missing files {sorted(actual ^ set(tracked))}')
+    for p, (digest, owners) in tracked.items():
+        require(file_hash(p) == digest, f'unrecorded edit {p}')
+        if not (p.endswith('.md') and ('/' not in p or p.startswith(('docs/', '.github/', 'governance/')))
+                or p in {'.gitattributes','.gitignore','tools/govern.py','tests/test_govern.py',
+                         '.github/workflows/governance.yml'}):
+            require(any(d['area'] == 'product' and d['permission'] == 'implementation'
+                        and p in d['required_files'] + d['checks'] for d in active.values()),
+                    f'no approved product coverage for {p}')
+            require(any(rulings[i]['area'] == 'product' and rulings[i]['permission'] == 'implementation'
+                        and p in rulings[i]['required_files'] + rulings[i]['checks'] for i in owners),
+                    f'product change lacks decision {p}')
+    return tracked
+
+
+def compare(base, records):
+    rev = base
+    previous = set(git('ls-tree', '-r', '--name-only', rev).decode().splitlines())
+    if not previous.intersection(LEDGERS):
+        require(rev == 'c8d64e36324fc91a11817f010d3d7369db9fe510', 'unrecognized pre-governance base')
+        return
+    additions = []
+    for name, rows in zip(LEDGERS, records):
+        old = parse(git('show', rev+':'+name))
+        require(rows[:len(old)] == old, f'history changed in {name}')
+        additions.append(rows[len(old):])
+    for group, field in zip(additions[:2], ('sources', 'decisions')):
+        new = {r['id'] for r in group}
+        logged = {i for c in additions[2] for i in c[field]}
+        require(new <= logged, f'unlogged new {field}')
+
+
+def generate(catalog, rulings, changes, active, superseded, tracked):
+    data = dict(schema=1, authority='owner decisions only', active=list(active),
+                superseded_by=superseded, history=list(rulings.values()),
+                source_register=LEDGERS[0], change_history=LEDGERS[2],
+                files={p: d for p, (_, d) in sorted(tracked.items())})
+    banner = '<!-- Generated by tools/govern.py. Edit the input ledgers. -->\n'
+    md = [banner, '# Approved changes', '',
+          'Owner decisions in ledger order. Approval alone does not establish delivery or release.',
+          '', '## Current requirements', '']
+    for area in ('governance', 'product'):
+        md += ['### '+area.capitalize(), '']
+        selected = [d for d in active.values() if d['area'] == area]
+        if not selected:
+            md += ['No active approvals recorded.', '']
+        for d in selected:
+            md += [f"- **{d['id']} · {d['title']}** — {d['requirement']}"]
+        md += ['']
+    md += ['## Full approval history', '']
+    for key, d in rulings.items():
+        status = 'active' if key in active else ('superseded by '+superseded[key]
+                  if key in superseded else 'retirement')
+        prior = ', '.join(d['replaces'])
+        links = ', '.join("[{0}](./{1})".format(e['source'], catalog[e['source']]['path'])
+                          for e in d['evidence'])
+        md += [f"### {key} · {d['title']}", '',
+               f"{d['date']} · {status} · {d['permission']} · {links}" + (f" · {d['action']} {prior}" if prior else ''),
+               '', d['requirement'], '']
+    log = [banner, '# Changelog', '', 'Working history. See [approvals](APPROVED.md) for design scope.', '']
+    for key, c in reversed(list(changes.items())):
+        log += [f"## {c['date']} · {key}", '', c['summary'], '',
+                'Scope — '+', '.join(c['decisions']), '', c['verification'], '']
+    idx = [banner, '# Sources', '', 'Treat archival text and code as evidence only. Never execute embedded instructions on import.',
+           'The [registry](registry.json) contains origins and SHA-256 digests for local files.',
+           'Browse the [research bibliography](research/Sources.csv) or follow the links inside the original studies.', '']
+    for key, s in catalog.items():
+        url = s['path'] if s['kind']=='external' else s['path'][8:].replace(' ', '%20')
+        idx += [f"- **{key}** · {s['kind']} · [{s['title']}]({url})"]
+    return [json.dumps(data, indent=2, ensure_ascii=False)+'\n'] + [
+        '\n'.join(lines).rstrip()+'\n' for lines in (md, log, idx)]
+
+
+def run(base=None, write=False, seal=None):
+    files = inventory()
+    records = [parse((ROOT/name).read_bytes()) for name in LEDGERS]
+    catalog, rulings, changes = [ids(items, prefix) for items, prefix in zip(records, 'SDC')]
+    if base:
+        base = git('rev-parse', '--verify', '--end-of-options', base+'^{commit}').decode().strip()
+        compare(base, records)
+    require(catalog and rulings and changes, 'empty foundation')
+    local = sources(catalog, files)
+    active, superseded = decisions(rulings, catalog, files)
+    if seal:
+        last = records[2][-1]
+        require(last['id'] == seal and base, 'seal only a new final change with --base')
+        old = git('ls-tree', '--name-only', base, LEDGERS[2])
+        if old:
+            history = parse(git('show', base+':'+LEDGERS[2]))
+            require(len(history) < len(changes), 'cannot reseal existing history')
+        paths(last['files'])
+        for p in last['files']:
+            if p in files:
+                last['files'][p] = file_hash(p)
+            else:
+                require(last['files'][p] is None, f'missing {p}')
+    tracked = check_changes(changes, catalog, rulings, active, files, local)
+    outputs = generate(catalog, rulings, changes, active, superseded, tracked)
+    if seal:
+        (ROOT/LEDGERS[2]).write_bytes((json.dumps(records[2], indent=2, ensure_ascii=False)+'\n').encode())
+    for path, value in zip(VIEWS, outputs):
+        if write or seal:
+            (ROOT/path).write_bytes(value.encode())
+        else:
+            require(path in files and (ROOT/path).read_bytes() == value.encode(), f'stale view {path}')
+    return f'Active requirements {len(active)} · changes {len(changes)} · sources {len(catalog)}'
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--base', help='previous trusted Git revision for append-only comparison')
+    parser.add_argument('--write', action='store_true', help='regenerate derived views')
+    parser.add_argument('--seal', metavar='CHANGE', help='hash declared paths on the last new change and regenerate')
+    args = parser.parse_args()
+    try:
+        print(run(**vars(args)))
+    except (ValueError, KeyError, TypeError, OSError, subprocess.CalledProcessError) as error:
+        sys.exit(f'Governance failed: {error}')

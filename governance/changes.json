@@ -1,0 +1,52 @@
+[
+  {
+    "id": "C001",
+    "date": "2026-12-26",
+    "summary": "Set up the Bonsai governance records, scope checks, documentation and historical source archive.",
+    "decisions": [
+      "D001",
+      "D002",
+      "D003",
+      "D004",
+      "D005",
+      "D006"
+    ],
+    "sources": [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020"
+    ],
+    "verification": "Local check passed with Python 3.12.16. All 17 governance tests passed using python3 -m unittest discover -s tests -p test_govern.py. No harness runtime or release was tested.",
+    "files": {
+      "README.md": "88e2e2c7af96feeba2f0e7b6bf1bee1ee7a0d6b2b62c885bdcabc15923c5b14b",
+      "AGENTS.md": "78ee831710cedc6de450fd3ffee1357cc239bb40a6c3305d7e8d807f7f6caae9",
+      "STATE.md": "607e27f6d031a50e32a9c0350785283cd0ae1edb7be9bd26abe49c1d6e219a7a",
+      "docs/protocol.md": "9ae07a4a71caa9533983bec9879d0dfe60b728b4ab4b9b075c7b63a7ba365c7b",
+      "docs/examples.md": "d8f5a2c812ec4d097a53f7b0391a22a127a37b459f7a1492efa78f336ddd76a4",
+      "governance/queue.md": "30a889f48f44f4acfb8e33480a058648f9cfbc8f969c58e30de89d50bf747fa1",
+      "tools/govern.py": "8387a4caa4e608407d1eb2f9d093deb3647e497b1d80b87ba2a6ca4e7393f007",
+      "tests/test_govern.py": "588f54204c9bc793586b904881d73c95ed8f00d6cfa478bb85abe32724882f8b",
+      ".gitignore": "1acc26388dbf0800422f6e2c1711e48839c5ac05f71f8c30c161e22e5acd5c3d",
+      ".gitattributes": "e4556798b199d103b7cee2c6137b62dcd84992b151ff6b2634018002e471494a",
+      ".github/workflows/governance.yml": "77afd65e180f805d9fd396c7227ff3f9e3a8285498a3924589d57fe7ba077305",
+      ".github/pull_request_template.md": "3705bdd8011098200c72563023f8fab8d3f698d741be08dddf89a23e20843dbb"
+    }
+  }
+]
