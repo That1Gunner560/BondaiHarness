@@ -5,7 +5,7 @@
   "Agent": "Codex",
   "BaseCommit": "00e751f32702006c4729dac6535944b9f2048542",
   "Updated": "2026-12-26",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Scout open questions in G2 evidence selection, context continuity and recovery. Identify studies and publish researchLead handoffs. Topics evidenceSelection, contextReuse, stallRecovery. D243359284510N01–N03, Q001, P002. No existing issue, implementation, approval, or live trials. Shared estimated ceiling 4000 research tokens, exact telemetry unavailable, four source reads and one follow-up round.",
   "Paths": [
     "sources/research/g2OptimizationScout.md"
@@ -13,14 +13,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Claim only",
-    "Rationale": "Locate unanswered G2 optimization questions.",
-    "Assumptions": "No G1 baseline verified.",
-    "Checks": "Checked main, open PRs and prior claims.",
-    "Risks": "Transfer to G1 unknown.",
-    "NextStep": "Refresh claims and triage sources.",
-    "References": [
-      "docs/researchProtocol.md"
-    ]
+    "Completed": "Recorded four paper excerpts and opened research leads #5, #6 and #7. Research triage only.",
+    "Rationale": "Distinguish requests from searches, issue difficulty from stalls, and reusable procedures from ad hoc work.",
+    "Assumptions": "Q001 unresolved. No G1 implementation or trace assumed.",
+    "Checks": "Connector snapshot of main. Run python3 tools/govern.py against the snapshot base, tools/coordinate.py Check and unittest discovery. No product tests apply.",
+    "Risks": "Evidence comes from indexed abstracts and excerpts. Costs and restart effects may differ on Bonsai.",
+    "NextStep": "Review the note. Claim one open issue separately for deeper study before proposing a change.",
+    "References": "S768556642392N01, D006, D243359284510N02, S018, issues #5–#7"
   }
 }

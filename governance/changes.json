@@ -275,5 +275,29 @@
       "Why": "Prevent duplicate or conflicting effort and preserve the owner’s usage while handing promising investigations to the coworker.",
       "Action": "Sync main, update your AI instructions from contributorGuide.md, select your own research profile and budget, and check researchLead issues at each repo interaction."
     }
+  },
+  {
+    "id": "C768556642392N01",
+    "date": "2026-12-26",
+    "summary": "Record three G2 research questions on inference requests, diagnostic recovery and local tools.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "research",
+      "Generation": "g2",
+      "System": "context"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02"
+    ],
+    "sources": [
+      "S768556642392N01"
+    ],
+    "verification": "Checked the governance records, task and regression suite on a local snapshot from GitHub. Indexed excerpts only. No live model tests.",
+    "files": {
+      "collaboration/tasks/task768556642392.json": "1c367c43a45a2c0ffbe30269aecd0159bb28a6c3f11641fbe7be3a154ae191c1"
+    }
   }
 ]

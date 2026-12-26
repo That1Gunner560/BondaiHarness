@@ -206,5 +206,13 @@
     "path": "sources/owner/researchCoordinationRequest.txt",
     "origin": "Owner message in Bonsai Harness, 26 December 2026. Full text with final newline added.",
     "sha256": "31364673b5ab2b79b4a22bba437667ca564c53e4bed5f55c3e0e7154fa5fa497"
+  },
+  {
+    "id": "S768556642392N01",
+    "kind": "reference",
+    "title": "G2 optimization scout and research leads",
+    "path": "sources/research/g2OptimizationScout.md",
+    "origin": "Codex, 26 December 2026. Complete scout note on four linked arXiv excerpts, GitHub issues #5 through #7. No private logs.",
+    "sha256": "668ed02302600019a26d86dd4398a171a0e3d16c041b9b0ca6feaadc2c15c27a"
   }
 ]

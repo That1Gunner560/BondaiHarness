@@ -32,3 +32,4 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S575724158200N02** · recommendation · [Account identity, attribution and notification proposal](research/sharedIdentityProposal.txt)
 - **S784848072419N01** · owner · [Switch the project to lowerCamelCase](owner/namingChange.txt)
 - **S243359284510N01** · owner · [Coordinate concurrent work and delegate deeper research](owner/researchCoordinationRequest.txt)
+- **S768556642392N01** · reference · [G2 optimization scout and research leads](research/g2OptimizationScout.md)
