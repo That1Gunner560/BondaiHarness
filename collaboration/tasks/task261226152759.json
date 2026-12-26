@@ -1,0 +1,25 @@
+{
+  "TaskId": "Task261226152759",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "00e751f32702006c4729dac6535944b9f2048542",
+  "Updated": "2026-12-26",
+  "Status": "Claimed",
+  "Scope": "Archive two complementary research recommendations already investigated privately while repository access was read-only; question: how to measure preserved, changed and unmet obligations over successive development checkpoints while using scoped evidence handoffs. Topics longitudinalEvaluation, activeObligations, requirementRevision, checkpointEvidence. D006 and D243359284510N02-N03; related P001/P002, not a takeover of open #5-#7 or PR #8; no change to those claims, queue status, product/runtime, permissions, approved decisions, or live trials. User authorized a 45-minute research review; actual usage unknown; deep synthesis of previously reviewed primary work, no additional live studies. Reserve exact new research notes. Separate review required.",
+  "Paths": [
+    "sources/research/longHorizonEvaluation.md",
+    "sources/research/activeObligationContextStudy.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
