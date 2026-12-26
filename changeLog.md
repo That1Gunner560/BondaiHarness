@@ -34,6 +34,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-26 · C261226152759N01
+
+Archive proposed checks for retained behavior, revised obligations and evidence handoffs across development checkpoints.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226152759.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **evaluation** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D243359284510N03
+
+Windows, Python 3.13.3, pinned main 00e751f3. Local seal, base, branch, declared PR identity and claim checks passed with 47 regression tests. S017 figures come from prior static review. No benchmark reproduction, product test or live trial.
+
 ### Change · 2026-12-26 · C243359284510N01
 
 Require early work intent claims and semantic conflict escalation; add role-specific bounded research, handoff issues and post-push intake.

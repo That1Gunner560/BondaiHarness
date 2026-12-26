@@ -206,5 +206,21 @@
     "path": "sources/owner/researchCoordinationRequest.txt",
     "origin": "Owner message in Bonsai Harness, 26 December 2026. Full text with final newline added.",
     "sha256": "31364673b5ab2b79b4a22bba437667ca564c53e4bed5f55c3e0e7154fa5fa497"
+  },
+  {
+    "id": "S261226152759N01",
+    "kind": "recommendation",
+    "title": "What still works after the next change?",
+    "path": "sources/research/longHorizonEvaluation.md",
+    "origin": "Agent dot for contributor 58309536, 26 December 2026, Task261226152759. Complete original research note at sources/research/longHorizonEvaluation.md, with selected findings linked to primary sources. No private records included.",
+    "sha256": "57965962e2e83e9859411301e018438b9cef5c1c6a72cc162c82f6fb2143ed16"
+  },
+  {
+    "id": "S261226152759N02",
+    "kind": "recommendation",
+    "title": "Which evidence should survive a handoff?",
+    "path": "sources/research/activeObligationContextStudy.md",
+    "origin": "Agent dot for contributor 58309536, 26 December 2026, Task261226152759. Complete original research note at sources/research/activeObligationContextStudy.md, with selected findings linked to primary sources. No private records included.",
+    "sha256": "63f05160d11be33d702494aa3bbdc619a3609cf883304f2399da4acd705a29cd"
   }
 ]

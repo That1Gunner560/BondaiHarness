@@ -587,7 +587,9 @@
     "S575724158200N01": "sources/owner/sharedIdentityRequest.txt",
     "S575724158200N02": "sources/research/sharedIdentityProposal.txt",
     "S784848072419N01": "sources/owner/namingChange.txt",
-    "S243359284510N01": "sources/owner/researchCoordinationRequest.txt"
+    "S243359284510N01": "sources/owner/researchCoordinationRequest.txt",
+    "S261226152759N01": "sources/research/longHorizonEvaluation.md",
+    "S261226152759N02": "sources/research/activeObligationContextStudy.md"
   },
   "files": {
     ".gitattributes": [
@@ -646,6 +648,11 @@
     "collaboration/tasks/task243359284510.json": [
       "D007",
       "D243359284510N01",
+      "D243359284510N02",
+      "D243359284510N03"
+    ],
+    "collaboration/tasks/task261226152759.json": [
+      "D006",
       "D243359284510N02",
       "D243359284510N03"
     ],

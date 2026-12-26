@@ -275,5 +275,31 @@
       "Why": "Prevent duplicate or conflicting effort and preserve the owner’s usage while handing promising investigations to the coworker.",
       "Action": "Sync main, update your AI instructions from contributorGuide.md, select your own research profile and budget, and check researchLead issues at each repo interaction."
     }
+  },
+  {
+    "id": "C261226152759N01",
+    "date": "2026-12-26",
+    "summary": "Archive proposed checks for retained behavior, revised obligations and evidence handoffs across development checkpoints.",
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "evaluation"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D243359284510N03"
+    ],
+    "sources": [
+      "S261226152759N01",
+      "S261226152759N02"
+    ],
+    "verification": "Windows, Python 3.13.3, pinned main 00e751f3. Local seal, base, branch, declared PR identity and claim checks passed with 47 regression tests. S017 figures come from prior static review. No benchmark reproduction, product test or live trial.",
+    "files": {
+      "collaboration/tasks/task261226152759.json": "de97aa4983096ea8b62c63eb69c88bf6037cb0b996e67b17047169989de202ab"
+    }
   }
 ]
