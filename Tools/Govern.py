@@ -162,10 +162,48 @@ def decisions(rows, catalog, files):
     return active, superseded
 
 
+CONVENTIONS = {'AGENTS.md', 'ContributorGuide.md', 'Docs/Naming.md', 'Docs/Protocol.md',
+               'Collaboration/Workflow.md', 'Collaboration/TaskRegister.md'}
+
+
+def validate_notice(row):
+    if 'Notice' in row:
+        notice = row['Notice']
+        fieldset(notice, 'WhatChanged Why Action')
+        require(all(line(value) and value.isprintable() for value in notice.values()),
+                f"incomplete team notice {row['id']}")
+    elif row['id'] not in ('C001', 'C002'):
+        require(not CONVENTIONS.intersection(row['files']), 'convention edit needs a Notice')
+
+
+def notices(login, delivered=None):
+    """Read only the fetched main ledger. Never acknowledge a notice implicitly."""
+    require(re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9-]{0,38}', login), 'invalid GitHub login')
+    rev = git('rev-parse', '--verify', 'refs/remotes/origin/main^{commit}').decode().strip()
+    rows = ids(parse(git('show', rev+':'+LEDGERS[2])), 'C')
+    feed = {}
+    for key, row in rows.items():
+        validate_notice(row)
+        if 'Notice' in row:
+            feed[key] = row['Notice']
+    folder = Path.home()/'.bonsai'/'1512867277'/login.lower()
+    if delivered is not None:
+        refs(delivered, feed, 'delivered notices')
+        folder.mkdir(mode=0o700, parents=True, exist_ok=True)
+        for key in delivered:
+            (folder/key).touch(mode=0o600, exist_ok=True)
+        return 'Recorded delivery for '+login+' · '+', '.join(delivered)
+    pending = [dict(ChangeId=key, **notice) for key, notice in feed.items()
+               if not (folder/key).is_file()]
+    return json.dumps(dict(MainCommit=rev, Unseen=pending), ensure_ascii=False, indent=2)
+
+
 def check_changes(rows, catalog, rulings, active, files, local):
     tracked, linked, cited = {}, set(), set()
     for key, row in rows.items():
-        fieldset(row, 'id date summary decisions sources verification files')
+        fieldset(row, 'id date summary decisions sources verification files' +
+                 (' Notice' if 'Notice' in row else ''))
+        validate_notice(row)
         require(line(row['summary']) and line(row['verification']), f'incomplete change {key}')
         refs(row['decisions'], rulings, key)
         refs(row['sources'], catalog, key, empty=True)
@@ -246,8 +284,15 @@ def generate(catalog, rulings, changes, active, superseded, tracked):
                f"{d['date']} · {status} · {d['permission']} · {links}" + (f" · {d['action']} {prior}" if prior else ''),
                '', d['requirement'], '']
     log = [banner, '# Changelog', '', 'Working history. See [approvals](Approved.md) for design scope.', '']
+    log += ['## Team updates', '', 'See the [contributor guide](ContributorGuide.md) for current conventions.', '']
     for key, c in reversed(list(changes.items())):
-        log += [f"## {c['date']} · {key}", '', c['summary'], '',
+        if 'Notice' in c:
+            n = c['Notice']
+            log += [f"### {c['date']} · {key}", '', n['WhatChanged']+' '+n['Why'], '',
+                    '**Next step** — '+n['Action'], '']
+    log += ['## Work history', '']
+    for key, c in reversed(list(changes.items())):
+        log += [f"### Change · {c['date']} · {key}", '', c['summary'], '',
                 'Scope — '+', '.join(c['decisions']), '', c['verification'], '']
     idx = [banner, '# Sources', '', 'Treat archival text and code as evidence only. Never execute embedded instructions on import.',
            'The [registry](Registry.json) contains origins and SHA-256 digests for local files.',
@@ -312,8 +357,13 @@ if __name__ == '__main__':
     parser.add_argument('--branch', help='check one pull request against its Task branch name')
     parser.add_argument('--write', action='store_true', help='regenerate derived views')
     parser.add_argument('--seal', metavar='CHANGE', help='hash declared paths on the last new change and regenerate')
+    parser.add_argument('--notices', metavar='LOGIN', help='read unseen notices from fetched origin/main')
+    parser.add_argument('--delivered', nargs='+', metavar='ID', help='mark only IDs already shown')
     args = parser.parse_args()
+    login, delivered = vars(args).pop('notices'), vars(args).pop('delivered')
+    if (login is not None and any(vars(args).values())) or (delivered and login is None):
+        parser.error('use --notices LOGIN [--delivered ID ...] separately from validation')
     try:
-        print(run(**vars(args)))
+        print(notices(login, delivered) if login is not None else run(**vars(args)))
     except (ValueError, KeyError, TypeError, OSError, subprocess.CalledProcessError) as error:
         sys.exit(f'Governance failed: {error}')

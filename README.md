@@ -2,6 +2,8 @@
 
 Bonsai investigates how to keep AI coding sessions productive while preserving previously verified behavior. This repository holds research, decisions and the tools two contributors and their agents use to coordinate.
 
+**Joining the project?** Open the [contributor guide](ContributorGuide.md) for a copyable AI instruction, approval rules and naming examples. Returning contributors can jump to [team updates](ChangeLog.md#team-updates).
+
 ## Start here, especially for a new AI
 
 **UCC means UpperCamelCase.** Write `Docs/ProjectVision.md` and `Tools/Coordinate.py`. Keep the exact casing. Read [Naming](Docs/Naming.md) before creating a path. The repository slug is `That1Gunner560/BondaiHarness`. Use **Bonsai** in project text.

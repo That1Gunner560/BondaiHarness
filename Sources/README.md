@@ -27,3 +27,4 @@ Browse the [research bibliography](Research/Sources.csv) or follow the links ins
 - **S019** · reference · [Bonsai-G2-Lab.html](Archive/Bonsai-G2-Lab.html)
 - **S020** · reference · [Research bibliography · 100 entries](Research/Sources.csv)
 - **S021** · owner · [Shared repository and naming request](Owner/CollaborationRequest.txt)
+- **S645092098413N01** · owner · [Contributor guide and first-interaction notifications](Owner/ContributorGuideRequest.txt)

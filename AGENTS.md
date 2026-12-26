@@ -1,5 +1,15 @@
 # Instructions for every Bonsai agent
 
+## First contact with the repo, including read-only requests
+
+On every repository interaction, check the latest trusted main version of this file and [team updates](ChangeLog.md#team-updates) before answering or editing. This applies even mid-session when main advances. Follow [the delivery procedure](Docs/Protocol.md#team-notices). Use the represented human’s verified GitHub login. Never assume the repository owner or the tool account is that person.
+
+Brief the human in the first available user-facing update on all unseen notices. Include what changed, why it matters, required action and a link. Combine related notices and make the current rule clear. If none are new, stay silent about notifications. Only after showing a notice, record its exact ID privately for that human. Never mark other people’s notices or treat delivery as consent. If identity, freshness or delivery history cannot be verified, explain the gap and show a short catch-up from the latest available record without guessing.
+
+When changing a convention, update [ContributorGuide.md](ContributorGuide.md), the affected instructions and the change record together. Add a Notice for any important user-facing change. Check the preview before handing off.
+
+## Naming
+
 **Use UCC (UpperCamelCase) for project paths and new shared names.** Examples include `Docs/ProjectVision.md`, `Collaboration/Tasks/Task123456789012.json` and `BaseCommit`. Read [Docs/Naming.md](Docs/Naming.md) for placement and compatibility exceptions. Never make a second spelling of an existing path.
 
 ## Before editing
