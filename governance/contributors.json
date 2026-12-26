@@ -1,0 +1,32 @@
+{
+  "RepositoryId": "1512867277",
+  "DefaultRole": "Contributor",
+  "Roles": {
+    "Owner": {
+      "CanPropose": true,
+      "CanImplement": true,
+      "CanApprove": true,
+      "CanRelease": true
+    },
+    "Contributor": {
+      "CanPropose": true,
+      "CanImplement": false,
+      "CanApprove": false,
+      "CanRelease": false
+    }
+  },
+  "Members": [
+    {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Role": "Owner"
+    }
+  ],
+  "EnrollmentBranch": "Notifications",
+  "EnrollmentPattern": "contributors/user{ContributorId}.json",
+  "HistoricalChanges": {
+    "C001": "651f39842e6ef48b4d5ae916b90932018a318633",
+    "C002": "00cdcc9dc132ed6bbdcaad77069d0588236fcbe2",
+    "C645092098413N01": "e5e53591b48ea75623330bd7ad519687eecc338e"
+  }
+}

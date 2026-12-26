@@ -1,0 +1,202 @@
+[
+  {
+    "id": "S001",
+    "kind": "owner",
+    "title": "Repository infrastructure request",
+    "path": "sources/owner/2026-12-26-infrastructure.txt",
+    "origin": "Owner message in Bonsai Harness, 2026-12-26. Full request, final newline added.",
+    "sha256": "e57c1362c78709e6456e629b24e8938b4937107b8bdf889c9ddb4ec211631f95"
+  },
+  {
+    "id": "S002",
+    "kind": "external",
+    "title": "DQ · Documentation protocol v1.2.0",
+    "path": "https://github.com/That1Gunner560/dqBetterContact/blob/ee69a8aa69b29cf2f9bb2f241436c943f33d2e9a/docs/governance/documentationProtocol.md",
+    "origin": "Reference pattern only. Access requires DQ repository permissions.",
+    "sha256": null
+  },
+  {
+    "id": "S003",
+    "kind": "external",
+    "title": "DQ · Batch questions and follow-up",
+    "path": "https://github.com/That1Gunner560/dqBetterContact/blob/ee69a8aa69b29cf2f9bb2f241436c943f33d2e9a/docs/governance/batchQuestionProtocol.md",
+    "origin": "Reference pattern only. Access requires DQ repository permissions.",
+    "sha256": null
+  },
+  {
+    "id": "S004",
+    "kind": "external",
+    "title": "DQ · Requirements traceability",
+    "path": "https://github.com/That1Gunner560/dqBetterContact/blob/ee69a8aa69b29cf2f9bb2f241436c943f33d2e9a/docs/governance/requirementsTraceability.md",
+    "origin": "Reference pattern only. Access requires DQ repository permissions.",
+    "sha256": null
+  },
+  {
+    "id": "S005",
+    "kind": "external",
+    "title": "DQ · Decision register",
+    "path": "https://github.com/That1Gunner560/dqBetterContact/blob/ee69a8aa69b29cf2f9bb2f241436c943f33d2e9a/docs/governance/decisionRegister.md",
+    "origin": "Reference pattern only. Access requires DQ repository permissions.",
+    "sha256": null
+  },
+  {
+    "id": "S006",
+    "kind": "external",
+    "title": "DQ · Agent instructions",
+    "path": "https://github.com/That1Gunner560/dqBetterContact/blob/ee69a8aa69b29cf2f9bb2f241436c943f33d2e9a/AGENTS.md",
+    "origin": "Reference pattern only. Access requires DQ repository permissions.",
+    "sha256": null
+  },
+  {
+    "id": "S007",
+    "kind": "reference",
+    "title": "Harness-Reference-Kit.zip",
+    "path": "sources/archive/Harness-Reference-Kit.zip",
+    "origin": "Saved project material · 2026-12-25 · libfile_ac0e746b66b081919d386a87344c79ab",
+    "sha256": "ee5aeb1447c9d3db1bd35e9708691774bf711026ddc6b883f5fc9a9dd287f51c"
+  },
+  {
+    "id": "S008",
+    "kind": "reference",
+    "title": "Harness-Blueprint.md",
+    "path": "sources/archive/Harness-Blueprint.md",
+    "origin": "Saved project material · 2026-12-25 · libfile_94c9a57bcbfc81919891f17d3870dddf",
+    "sha256": "56aee405007caa9e71a2cffa9a80a14cf76f61dac2e79841d601d1d09fa1954f"
+  },
+  {
+    "id": "S009",
+    "kind": "reference",
+    "title": "Harness-Summary.md",
+    "path": "sources/archive/Harness-Summary.md",
+    "origin": "Saved project material · 2026-12-26 · libfile_3295347743748191914438cd038e61c8",
+    "sha256": "d5f64aa1c499823d86a187404f53dbbd1d3f810fdf33b33b8a4b364531060b3d"
+  },
+  {
+    "id": "S010",
+    "kind": "reference",
+    "title": "Harness-Implementation.md",
+    "path": "sources/archive/Harness-Implementation.md",
+    "origin": "Saved project material · 2026-12-26 · libfile_e305b3a0dd448191bc311a33c73563b3",
+    "sha256": "8eec4ad46aa1f96642d3d2c1f96f8362355a3f7f72ee96c8d733afe5a67ed0ff"
+  },
+  {
+    "id": "S011",
+    "kind": "reference",
+    "title": "Harness-Conversation.md",
+    "path": "sources/archive/Harness-Conversation.md",
+    "origin": "Saved project material · 2026-12-26 · libfile_411c158e3b048191afa6d9d2d3846872",
+    "sha256": "f051dfa35ab3510fc8e773b7bcf439a5b56589707ee77714b2f14e4ec68def05"
+  },
+  {
+    "id": "S012",
+    "kind": "reference",
+    "title": "Harness-Bench-v1.zip",
+    "path": "sources/archive/Harness-Bench-v1.zip",
+    "origin": "Saved project material · 2026-12-26 · libfile_3a92a34a56c88191a42eda011db0a394",
+    "sha256": "58dbb1a119934d35fdeb8e49793b577d00f9c8adfd0dbd17ab0e077973eeda24"
+  },
+  {
+    "id": "S013",
+    "kind": "reference",
+    "title": "Harness-Documentation.zip",
+    "path": "sources/archive/Harness-Documentation.zip",
+    "origin": "Saved project material · 2026-12-26 · libfile_4b83ccc3a19481919bba5d2208f50397",
+    "sha256": "6a2881e36791d9330360d1f9fe17c5e0cbc1e7f5a8ec43f13180b129d651c9e3"
+  },
+  {
+    "id": "S014",
+    "kind": "reference",
+    "title": "Bonsai-Research.pdf",
+    "path": "sources/archive/Bonsai-Research.pdf",
+    "origin": "Saved project material · 2026-12-26 · libfile_457f44e88e288191aa47f525a67f0e00",
+    "sha256": "6e096c474ff26bf8d0fff3715a92d7d26caf4edf1c686a0be8c31f8bcbb25cd2"
+  },
+  {
+    "id": "S015",
+    "kind": "reference",
+    "title": "Bonsai-Research-Kit.zip",
+    "path": "sources/archive/Bonsai-Research-Kit.zip",
+    "origin": "Saved project material · 2026-12-26 · libfile_7c8f274536488191b7979f4bfd5a1058",
+    "sha256": "1b6edd9bf32e039badf1dbacce8076b717486c8103f614862e906a9cd4085d40"
+  },
+  {
+    "id": "S016",
+    "kind": "reference",
+    "title": "Bonsai-Subscription-Design.md",
+    "path": "sources/archive/Bonsai-Subscription-Design.md",
+    "origin": "Saved project material · 2026-12-26 · libfile_1a0dc84c326c8191b92945e57d76dcd3",
+    "sha256": "9a5744271628441ed785fee251e3483abd224ef41c165c14da3e83926b490532"
+  },
+  {
+    "id": "S017",
+    "kind": "reference",
+    "title": "Bonsai-G0-Probe.zip",
+    "path": "sources/archive/Bonsai-G0-Probe.zip",
+    "origin": "Saved project material · 2026-12-26 · libfile_2644064b32e481918234f9ef75eb6bff",
+    "sha256": "862596c1e03b6f7b73060824023e80f2264b022410d54c68a35a559c76bf3504"
+  },
+  {
+    "id": "S018",
+    "kind": "reference",
+    "title": "Bonsai-G2-Playbook.html",
+    "path": "sources/archive/Bonsai-G2-Playbook.html",
+    "origin": "Saved project material · 2026-12-26 · libfile_a8207c3c6bcc81919e8a6711989265a7",
+    "sha256": "5368d493dfa0d6ffd4450ef81739d10eb253cd3ee05b2e1394b41eaa23f199b8"
+  },
+  {
+    "id": "S019",
+    "kind": "reference",
+    "title": "Bonsai-G2-Lab.html",
+    "path": "sources/archive/Bonsai-G2-Lab.html",
+    "origin": "Saved project material · 2026-12-26 · libfile_11a58910a6588191b3bac1bbbdc6ee68",
+    "sha256": "1698b2a94b8d85ac11f5746ac1b736b26289aa2e051391f92a9c496a20f5bd69"
+  },
+  {
+    "id": "S020",
+    "kind": "reference",
+    "title": "Research bibliography · 100 entries",
+    "path": "sources/research/Sources.csv",
+    "origin": "Exact export of Sources.csv from Bonsai-Research-Kit.zip. Historical citations, not reverified.",
+    "sha256": "297ea9d43ec1c87725bb939972960bae428c3c5e972c4a76c28dbed5cc47e4a4"
+  },
+  {
+    "id": "S021",
+    "kind": "owner",
+    "title": "Shared repository and naming request",
+    "path": "Sources/Owner/CollaborationRequest.txt",
+    "origin": "Bonsai Harness, 26 December 2026. Two consecutive owner messages with the intervening assistant response omitted. Final newline added.",
+    "sha256": "6fb62438741522ceb295c0d2322fe9b5e7a7aa336da6f53d34e73b05a550d2b0"
+  },
+  {
+    "id": "S645092098413N01",
+    "kind": "owner",
+    "title": "Contributor guide and first-interaction notifications",
+    "path": "Sources/Owner/ContributorGuideRequest.txt",
+    "origin": "Owner message in Bonsai Harness, 26 December 2026. Full text with final newline added.",
+    "sha256": "9fda29de4205d8fe3d3101daed2cba12492230ccaeeb8cd4bf0e32b29d5158ea"
+  },
+  {
+    "id": "S575724158200N01",
+    "kind": "owner",
+    "title": "Shared identity request and authorization",
+    "path": "Sources/Owner/SharedIdentityRequest.txt",
+    "origin": "Owner messages in Bonsai Harness, 26 December 2026. Two complete messages. The intervening recommendation is excerpted separately.",
+    "sha256": "48907796c918bd6dd62c3e291d7a8b12c79a12698dba1ad1a711df37b222264a"
+  },
+  {
+    "id": "S575724158200N02",
+    "kind": "recommendation",
+    "title": "Account identity, attribution and notification proposal",
+    "path": "Sources/Research/SharedIdentityProposal.txt",
+    "origin": "Bonsai assistant, 26 December 2026. Selected excerpts of the recommendation immediately preceding owner assent. Intervening paragraphs and examples omitted.",
+    "sha256": "2bca40e4b6333acbcaff665bb433dd9a6a483f77de790b22c9c2d5bb0a4c5a33"
+  },
+  {
+    "id": "S784848072419N01",
+    "kind": "owner",
+    "title": "Switch the project to lowerCamelCase",
+    "path": "sources/owner/namingChange.txt",
+    "origin": "Owner message in Bonsai Harness, 26 December 2026. Full text with final newline added.",
+    "sha256": "ecf55ce3e8f0039376d9064435c7b16286809747e7f5eb82994571fc026c78af"
+  }
+]

@@ -1,0 +1,390 @@
+[
+  {
+    "id": "D001",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Document the project",
+    "requirement": "Keep a starting point, current state, operating procedure and agent instructions so a new session can resume work.",
+    "evidence": [
+      {
+        "source": "S001",
+        "quote": "good documentation"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "README.md",
+      "STATE.md",
+      "AGENTS.md",
+      "docs/protocol.md"
+    ],
+    "checks": [
+      "tests/test_govern.py"
+    ]
+  },
+  {
+    "id": "D002",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Keep a cumulative AI record",
+    "requirement": "Preserve every approved change in a machine-readable history with an unambiguous active set.",
+    "evidence": [
+      {
+        "source": "S001",
+        "quote": "an ai readable accumulation of all the approved changes"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "tools/govern.py",
+      "tests/test_govern.py"
+    ],
+    "checks": [
+      "tests/test_govern.py"
+    ]
+  },
+  {
+    "id": "D003",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Summarize approvals for people",
+    "requirement": "Provide a plain-language summary covering current and superseded approvals.",
+    "evidence": [
+      {
+        "source": "S001",
+        "quote": "a human readable summary of all the approved changes"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "tools/govern.py",
+      "tests/test_govern.py"
+    ],
+    "checks": [
+      "tests/test_govern.py"
+    ]
+  },
+  {
+    "id": "D004",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Protect feature scope",
+    "requirement": "Trace approved scope to evidence, work and checks. Preserve earlier obligations and flag undocumented additions or removals.",
+    "evidence": [
+      {
+        "source": "S001",
+        "quote": "safeguards like we have for dq to make sure features don’t get lost or accidentally created"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "tools/govern.py",
+      "tests/test_govern.py",
+      "docs/protocol.md"
+    ],
+    "checks": [
+      "tests/test_govern.py"
+    ]
+  },
+  {
+    "id": "D005",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Maintain a changelog",
+    "requirement": "Keep a dated history of work with scope and verification notes.",
+    "evidence": [
+      {
+        "source": "S001",
+        "quote": "a changelog"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "tools/govern.py",
+      "tests/test_govern.py"
+    ],
+    "checks": [
+      "tests/test_govern.py"
+    ]
+  },
+  {
+    "id": "D006",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Centralize sources",
+    "requirement": "Catalog original project evidence and external references in one place.",
+    "evidence": [
+      {
+        "source": "S001",
+        "quote": "a place that contains all of our sources"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "tools/govern.py",
+      "tests/test_govern.py"
+    ],
+    "checks": [
+      "tests/test_govern.py"
+    ]
+  },
+  {
+    "id": "D007",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Coordinate multiple contributors and agents",
+    "requirement": "Give both agents shared onboarding, work coordination, conflict handling, review and handoffs.",
+    "evidence": [
+      {
+        "source": "S021",
+        "quote": "add all the infrastructure for successful collaboration between our agents"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "AGENTS.md",
+      "Docs/ProjectVision.md",
+      "Collaboration/TaskRegister.md",
+      "Collaboration/Workflow.md",
+      "Tools/Coordinate.py",
+      ".github/pull_request_template.md",
+      ".github/workflows/Governance.yml"
+    ],
+    "checks": [
+      "Tests/TestCoordinate.py",
+      "Tests/TestGovern.py"
+    ]
+  },
+  {
+    "id": "D008",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Use one naming convention",
+    "requirement": "Make UCC and the repository layout explicit in onboarding and apply them consistently across both agents.",
+    "evidence": [
+      {
+        "source": "S021",
+        "quote": "make sure everything is named/organized with ucc and that that’s made clear in the onboarding instructions so both AIs use the same organization and naming conventions."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "README.md",
+      "AGENTS.md",
+      "Docs/Naming.md",
+      "Tools/Coordinate.py"
+    ],
+    "checks": [
+      "Tests/TestCoordinate.py",
+      "Tests/TestGovern.py"
+    ]
+  },
+  {
+    "id": "D645092098413N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Maintain a contributor guide",
+    "requirement": "Give both humans a shared guide to AI setup, current conventions, UpperCamelCase and approval authority.",
+    "evidence": [
+      {
+        "source": "S645092098413N01",
+        "quote": "It should include how to instruct his ai, conventions like approval authority and naming (yes I did mean upper camel case for that)"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "ContributorGuide.md",
+      "README.md"
+    ],
+    "checks": [
+      "Tests/TestGovern.py"
+    ]
+  },
+  {
+    "id": "D645092098413N02",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Brief each user on important changes",
+    "requirement": "Each agent must brief its own user at the first repository interaction after a convention or important change.",
+    "evidence": [
+      {
+        "source": "S645092098413N01",
+        "quote": "notify the user the first time they interact with the github after a convention change or any important change we should know about as users."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "AGENTS.md",
+      "Docs/Protocol.md",
+      "Tools/Govern.py"
+    ],
+    "checks": [
+      "Tests/TestGovern.py"
+    ]
+  },
+  {
+    "id": "D575724158200N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Identify GitHub contributors",
+    "requirement": "Use authenticated GitHub account IDs. Enroll new contributors with limited permissions and retain owner approval authority.",
+    "evidence": [
+      {
+        "source": "S575724158200N02",
+        "quote": "New contributors could be registered automatically with limited permissions pending owner authorization."
+      },
+      {
+        "source": "S575724158200N01",
+        "quote": "Ok go ahead and add that"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "Governance/Contributors.json",
+      "Tools/Team.py",
+      "Tools/Coordinate.py"
+    ],
+    "checks": [
+      "Tests/TestTeam.py",
+      "Tests/TestGovern.py"
+    ]
+  },
+  {
+    "id": "D575724158200N02",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Synchronize team updates",
+    "requirement": "Keep per-account receipts on Notifications, separate delivery from acknowledgment and approval, and retain a private fallback for read-only access.",
+    "evidence": [
+      {
+        "source": "S575724158200N02",
+        "quote": "I'd store notification receipts on a dedicated `Notifications` branch, separate from `main`."
+      },
+      {
+        "source": "S575724158200N01",
+        "quote": "Ok go ahead and add that"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "Docs/TeamUpdates.md",
+      "Tools/Team.py",
+      "AGENTS.md"
+    ],
+    "checks": [
+      "Tests/TestTeam.py",
+      "Tests/TestGovern.py"
+    ]
+  },
+  {
+    "id": "D575724158200N03",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Attribute and filter changes",
+    "requirement": "Identify the submitting GitHub account and declared agent. Support filtering history by contributor, agent, system and generation.",
+    "evidence": [
+      {
+        "source": "S575724158200N02",
+        "quote": "We could then automatically generate a filterable history of contributions by person, agent, generation or system."
+      },
+      {
+        "source": "S575724158200N01",
+        "quote": "Ok go ahead and add that"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "Tools/Govern.py",
+      "Tools/Team.py",
+      ".github/workflows/Governance.yml"
+    ],
+    "checks": [
+      "Tests/TestTeam.py",
+      "Tests/TestGovern.py"
+    ]
+  },
+  {
+    "id": "D784848072419N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "replace",
+    "title": "Use lowerCamelCase (LCC)",
+    "requirement": "Use lowerCamelCase for project filenames, directories and new shared names. Keep both agents’ guidance consistent and retain platform entry points, stable identifiers and existing schema contracts.",
+    "evidence": [
+      {
+        "source": "S784848072419N01",
+        "quote": "Can you change the naming convention to LCC and update the file names"
+      }
+    ],
+    "replaces": [
+      "D008"
+    ],
+    "required_files": [
+      "README.md",
+      "AGENTS.md",
+      "docs/naming.md",
+      "tools/coordinate.py",
+      "contributorGuide.md"
+    ],
+    "checks": [
+      "tests/testCoordinate.py",
+      "tests/testGovern.py"
+    ]
+  },
+  {
+    "id": "D784848072419N02",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "replace",
+    "title": "Maintain a contributor guide",
+    "requirement": "Give both humans a shared guide to AI setup, lowerCamelCase naming, current conventions and approval authority.",
+    "evidence": [
+      {
+        "source": "S645092098413N01",
+        "quote": "Can you create one more file that acts as a summary for my coworker?"
+      },
+      {
+        "source": "S784848072419N01",
+        "quote": "Can you change the naming convention to LCC and update the file names"
+      }
+    ],
+    "replaces": [
+      "D645092098413N01"
+    ],
+    "required_files": [
+      "contributorGuide.md",
+      "README.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
+  }
+]

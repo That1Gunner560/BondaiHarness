@@ -1,0 +1,745 @@
+{
+  "schema": 2,
+  "authority": "owner decisions only",
+  "active": [
+    "D001",
+    "D002",
+    "D003",
+    "D004",
+    "D005",
+    "D006",
+    "D007",
+    "D645092098413N02",
+    "D575724158200N01",
+    "D575724158200N02",
+    "D575724158200N03",
+    "D784848072419N01",
+    "D784848072419N02"
+  ],
+  "superseded_by": {
+    "D008": "D784848072419N01",
+    "D645092098413N01": "D784848072419N02"
+  },
+  "history": [
+    {
+      "id": "D001",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Document the project",
+      "requirement": "Keep a starting point, current state, operating procedure and agent instructions so a new session can resume work.",
+      "evidence": [
+        {
+          "source": "S001",
+          "quote": "good documentation"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "README.md",
+        "state.md",
+        "AGENTS.md",
+        "docs/protocol.md"
+      ],
+      "checks": [
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D002",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Keep a cumulative AI record",
+      "requirement": "Preserve every approved change in a machine-readable history with an unambiguous active set.",
+      "evidence": [
+        {
+          "source": "S001",
+          "quote": "an ai readable accumulation of all the approved changes"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "tools/govern.py",
+        "tests/testGovern.py"
+      ],
+      "checks": [
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D003",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Summarize approvals for people",
+      "requirement": "Provide a plain-language summary covering current and superseded approvals.",
+      "evidence": [
+        {
+          "source": "S001",
+          "quote": "a human readable summary of all the approved changes"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "tools/govern.py",
+        "tests/testGovern.py"
+      ],
+      "checks": [
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D004",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Protect feature scope",
+      "requirement": "Trace approved scope to evidence, work and checks. Preserve earlier obligations and flag undocumented additions or removals.",
+      "evidence": [
+        {
+          "source": "S001",
+          "quote": "safeguards like we have for dq to make sure features don’t get lost or accidentally created"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "tools/govern.py",
+        "tests/testGovern.py",
+        "docs/protocol.md"
+      ],
+      "checks": [
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D005",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Maintain a changelog",
+      "requirement": "Keep a dated history of work with scope and verification notes.",
+      "evidence": [
+        {
+          "source": "S001",
+          "quote": "a changelog"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "tools/govern.py",
+        "tests/testGovern.py"
+      ],
+      "checks": [
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D006",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Centralize sources",
+      "requirement": "Catalog original project evidence and external references in one place.",
+      "evidence": [
+        {
+          "source": "S001",
+          "quote": "a place that contains all of our sources"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "tools/govern.py",
+        "tests/testGovern.py"
+      ],
+      "checks": [
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D007",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Coordinate multiple contributors and agents",
+      "requirement": "Give both agents shared onboarding, work coordination, conflict handling, review and handoffs.",
+      "evidence": [
+        {
+          "source": "S021",
+          "quote": "add all the infrastructure for successful collaboration between our agents"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "AGENTS.md",
+        "docs/projectVision.md",
+        "collaboration/taskRegister.md",
+        "collaboration/workflow.md",
+        "tools/coordinate.py",
+        ".github/pull_request_template.md",
+        ".github/workflows/governance.yml"
+      ],
+      "checks": [
+        "tests/testCoordinate.py",
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D008",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Use one naming convention",
+      "requirement": "Make UCC and the repository layout explicit in onboarding and apply them consistently across both agents.",
+      "evidence": [
+        {
+          "source": "S021",
+          "quote": "make sure everything is named/organized with ucc and that that’s made clear in the onboarding instructions so both AIs use the same organization and naming conventions."
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "README.md",
+        "AGENTS.md",
+        "docs/naming.md",
+        "tools/coordinate.py"
+      ],
+      "checks": [
+        "tests/testCoordinate.py",
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D645092098413N01",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Maintain a contributor guide",
+      "requirement": "Give both humans a shared guide to AI setup, current conventions, UpperCamelCase and approval authority.",
+      "evidence": [
+        {
+          "source": "S645092098413N01",
+          "quote": "It should include how to instruct his ai, conventions like approval authority and naming (yes I did mean upper camel case for that)"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "contributorGuide.md",
+        "README.md"
+      ],
+      "checks": [
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D645092098413N02",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Brief each user on important changes",
+      "requirement": "Each agent must brief its own user at the first repository interaction after a convention or important change.",
+      "evidence": [
+        {
+          "source": "S645092098413N01",
+          "quote": "notify the user the first time they interact with the github after a convention change or any important change we should know about as users."
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "AGENTS.md",
+        "docs/protocol.md",
+        "tools/govern.py"
+      ],
+      "checks": [
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D575724158200N01",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Identify GitHub contributors",
+      "requirement": "Use authenticated GitHub account IDs. Enroll new contributors with limited permissions and retain owner approval authority.",
+      "evidence": [
+        {
+          "source": "S575724158200N02",
+          "quote": "New contributors could be registered automatically with limited permissions pending owner authorization."
+        },
+        {
+          "source": "S575724158200N01",
+          "quote": "Ok go ahead and add that"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "governance/contributors.json",
+        "tools/team.py",
+        "tools/coordinate.py"
+      ],
+      "checks": [
+        "tests/testTeam.py",
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D575724158200N02",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Synchronize team updates",
+      "requirement": "Keep per-account receipts on Notifications, separate delivery from acknowledgment and approval, and retain a private fallback for read-only access.",
+      "evidence": [
+        {
+          "source": "S575724158200N02",
+          "quote": "I'd store notification receipts on a dedicated `Notifications` branch, separate from `main`."
+        },
+        {
+          "source": "S575724158200N01",
+          "quote": "Ok go ahead and add that"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "docs/teamUpdates.md",
+        "tools/team.py",
+        "AGENTS.md"
+      ],
+      "checks": [
+        "tests/testTeam.py",
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D575724158200N03",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Attribute and filter changes",
+      "requirement": "Identify the submitting GitHub account and declared agent. Support filtering history by contributor, agent, system and generation.",
+      "evidence": [
+        {
+          "source": "S575724158200N02",
+          "quote": "We could then automatically generate a filterable history of contributions by person, agent, generation or system."
+        },
+        {
+          "source": "S575724158200N01",
+          "quote": "Ok go ahead and add that"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "tools/govern.py",
+        "tools/team.py",
+        ".github/workflows/governance.yml"
+      ],
+      "checks": [
+        "tests/testTeam.py",
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D784848072419N01",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "replace",
+      "title": "Use lowerCamelCase (LCC)",
+      "requirement": "Use lowerCamelCase for project filenames, directories and new shared names. Keep both agents’ guidance consistent and retain platform entry points, stable identifiers and existing schema contracts.",
+      "evidence": [
+        {
+          "source": "S784848072419N01",
+          "quote": "Can you change the naming convention to LCC and update the file names"
+        }
+      ],
+      "replaces": [
+        "D008"
+      ],
+      "required_files": [
+        "README.md",
+        "AGENTS.md",
+        "docs/naming.md",
+        "tools/coordinate.py",
+        "contributorGuide.md"
+      ],
+      "checks": [
+        "tests/testCoordinate.py",
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D784848072419N02",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "replace",
+      "title": "Maintain a contributor guide",
+      "requirement": "Give both humans a shared guide to AI setup, lowerCamelCase naming, current conventions and approval authority.",
+      "evidence": [
+        {
+          "source": "S645092098413N01",
+          "quote": "Can you create one more file that acts as a summary for my coworker?"
+        },
+        {
+          "source": "S784848072419N01",
+          "quote": "Can you change the naming convention to LCC and update the file names"
+        }
+      ],
+      "replaces": [
+        "D645092098413N01"
+      ],
+      "required_files": [
+        "contributorGuide.md",
+        "README.md"
+      ],
+      "checks": [
+        "tests/testGovern.py"
+      ]
+    }
+  ],
+  "source_register": "sources/registry.json",
+  "legacy_path_map": {
+    ".github/workflows/Governance.yml": ".github/workflows/governance.yml",
+    "Approved.json": "approved.json",
+    "Approved.md": "approved.md",
+    "ChangeLog.md": "changeLog.md",
+    "Collaboration/TaskRegister.md": "collaboration/taskRegister.md",
+    "Collaboration/Tasks/Task575724158200.json": "collaboration/tasks/task575724158200.json",
+    "Collaboration/Tasks/Task645092098413.json": "collaboration/tasks/task645092098413.json",
+    "Collaboration/Workflow.md": "collaboration/workflow.md",
+    "ContributorGuide.md": "contributorGuide.md",
+    "Docs/Examples.md": "docs/examples.md",
+    "Docs/Naming.md": "docs/naming.md",
+    "Docs/ProjectVision.md": "docs/projectVision.md",
+    "Docs/Protocol.md": "docs/protocol.md",
+    "Docs/TeamUpdates.md": "docs/teamUpdates.md",
+    "Governance/Changes.json": "governance/changes.json",
+    "Governance/Contributors.json": "governance/contributors.json",
+    "Governance/Decisions.json": "governance/decisions.json",
+    "Governance/Queue.md": "governance/queue.md",
+    "Sources/Archive/Bonsai-G0-Probe.zip": "sources/archive/bonsaiG0Probe.zip",
+    "Sources/Archive/Bonsai-G2-Lab.html": "sources/archive/bonsaiG2Lab.html",
+    "Sources/Archive/Bonsai-G2-Playbook.html": "sources/archive/bonsaiG2Playbook.html",
+    "Sources/Archive/Bonsai-Research-Kit.zip": "sources/archive/bonsaiResearchKit.zip",
+    "Sources/Archive/Bonsai-Research.pdf": "sources/archive/bonsaiResearch.pdf",
+    "Sources/Archive/Bonsai-Subscription-Design.md": "sources/archive/bonsaiSubscriptionDesign.md",
+    "Sources/Archive/Harness-Bench-v1.zip": "sources/archive/harnessBenchV1.zip",
+    "Sources/Archive/Harness-Blueprint.md": "sources/archive/harnessBlueprint.md",
+    "Sources/Archive/Harness-Conversation.md": "sources/archive/harnessConversation.md",
+    "Sources/Archive/Harness-Documentation.zip": "sources/archive/harnessDocumentation.zip",
+    "Sources/Archive/Harness-Implementation.md": "sources/archive/harnessImplementation.md",
+    "Sources/Archive/Harness-Reference-Kit.zip": "sources/archive/harnessReferenceKit.zip",
+    "Sources/Archive/Harness-Summary.md": "sources/archive/harnessSummary.md",
+    "Sources/Owner/2026-12-26-infrastructure.txt": "sources/owner/infrastructureRequest20261226.txt",
+    "Sources/Owner/CollaborationRequest.txt": "sources/owner/collaborationRequest.txt",
+    "Sources/Owner/ContributorGuideRequest.txt": "sources/owner/contributorGuideRequest.txt",
+    "Sources/Owner/SharedIdentityRequest.txt": "sources/owner/sharedIdentityRequest.txt",
+    "Sources/README.md": "sources/README.md",
+    "Sources/Registry.json": "sources/registry.json",
+    "Sources/Research/SharedIdentityProposal.txt": "sources/research/sharedIdentityProposal.txt",
+    "Sources/Research/Sources.csv": "sources/research/sources.csv",
+    "State.md": "state.md",
+    "Tests/TestCoordinate.py": "tests/testCoordinate.py",
+    "Tests/TestGovern.py": "tests/testGovern.py",
+    "Tests/TestTeam.py": "tests/testTeam.py",
+    "Tools/Coordinate.py": "tools/coordinate.py",
+    "Tools/Govern.py": "tools/govern.py",
+    "Tools/Team.py": "tools/team.py",
+    "STATE.md": "state.md",
+    "tests/test_govern.py": "tests/testGovern.py",
+    "sources/archive/Bonsai-G0-Probe.zip": "sources/archive/bonsaiG0Probe.zip",
+    "sources/archive/Bonsai-G2-Lab.html": "sources/archive/bonsaiG2Lab.html",
+    "sources/archive/Bonsai-G2-Playbook.html": "sources/archive/bonsaiG2Playbook.html",
+    "sources/archive/Bonsai-Research-Kit.zip": "sources/archive/bonsaiResearchKit.zip",
+    "sources/archive/Bonsai-Research.pdf": "sources/archive/bonsaiResearch.pdf",
+    "sources/archive/Bonsai-Subscription-Design.md": "sources/archive/bonsaiSubscriptionDesign.md",
+    "sources/archive/Harness-Bench-v1.zip": "sources/archive/harnessBenchV1.zip",
+    "sources/archive/Harness-Blueprint.md": "sources/archive/harnessBlueprint.md",
+    "sources/archive/Harness-Conversation.md": "sources/archive/harnessConversation.md",
+    "sources/archive/Harness-Documentation.zip": "sources/archive/harnessDocumentation.zip",
+    "sources/archive/Harness-Implementation.md": "sources/archive/harnessImplementation.md",
+    "sources/archive/Harness-Reference-Kit.zip": "sources/archive/harnessReferenceKit.zip",
+    "sources/archive/Harness-Summary.md": "sources/archive/harnessSummary.md",
+    "sources/owner/2026-12-26-infrastructure.txt": "sources/owner/infrastructureRequest20261226.txt",
+    "sources/owner/CollaborationRequest.txt": "sources/owner/collaborationRequest.txt",
+    "sources/owner/ContributorGuideRequest.txt": "sources/owner/contributorGuideRequest.txt",
+    "sources/owner/SharedIdentityRequest.txt": "sources/owner/sharedIdentityRequest.txt",
+    "sources/research/SharedIdentityProposal.txt": "sources/research/sharedIdentityProposal.txt",
+    "sources/research/Sources.csv": "sources/research/sources.csv"
+  },
+  "change_history": "governance/changes.json",
+  "source_paths": {
+    "S001": "sources/owner/infrastructureRequest20261226.txt",
+    "S002": "https://github.com/That1Gunner560/dqBetterContact/blob/ee69a8aa69b29cf2f9bb2f241436c943f33d2e9a/docs/governance/documentationProtocol.md",
+    "S003": "https://github.com/That1Gunner560/dqBetterContact/blob/ee69a8aa69b29cf2f9bb2f241436c943f33d2e9a/docs/governance/batchQuestionProtocol.md",
+    "S004": "https://github.com/That1Gunner560/dqBetterContact/blob/ee69a8aa69b29cf2f9bb2f241436c943f33d2e9a/docs/governance/requirementsTraceability.md",
+    "S005": "https://github.com/That1Gunner560/dqBetterContact/blob/ee69a8aa69b29cf2f9bb2f241436c943f33d2e9a/docs/governance/decisionRegister.md",
+    "S006": "https://github.com/That1Gunner560/dqBetterContact/blob/ee69a8aa69b29cf2f9bb2f241436c943f33d2e9a/AGENTS.md",
+    "S007": "sources/archive/harnessReferenceKit.zip",
+    "S008": "sources/archive/harnessBlueprint.md",
+    "S009": "sources/archive/harnessSummary.md",
+    "S010": "sources/archive/harnessImplementation.md",
+    "S011": "sources/archive/harnessConversation.md",
+    "S012": "sources/archive/harnessBenchV1.zip",
+    "S013": "sources/archive/harnessDocumentation.zip",
+    "S014": "sources/archive/bonsaiResearch.pdf",
+    "S015": "sources/archive/bonsaiResearchKit.zip",
+    "S016": "sources/archive/bonsaiSubscriptionDesign.md",
+    "S017": "sources/archive/bonsaiG0Probe.zip",
+    "S018": "sources/archive/bonsaiG2Playbook.html",
+    "S019": "sources/archive/bonsaiG2Lab.html",
+    "S020": "sources/research/sources.csv",
+    "S021": "sources/owner/collaborationRequest.txt",
+    "S645092098413N01": "sources/owner/contributorGuideRequest.txt",
+    "S575724158200N01": "sources/owner/sharedIdentityRequest.txt",
+    "S575724158200N02": "sources/research/sharedIdentityProposal.txt",
+    "S784848072419N01": "sources/owner/namingChange.txt"
+  },
+  "files": {
+    ".gitattributes": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    ".github/pull_request_template.md": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    ".github/workflows/governance.yml": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    ".gitignore": [
+      "D001",
+      "D002",
+      "D003",
+      "D004",
+      "D005",
+      "D006"
+    ],
+    "AGENTS.md": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "README.md": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "collaboration/taskRegister.md": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "collaboration/tasks/task575724158200.json": [
+      "D004",
+      "D005",
+      "D007",
+      "D645092098413N02",
+      "D575724158200N01",
+      "D575724158200N02",
+      "D575724158200N03"
+    ],
+    "collaboration/tasks/task645092098413.json": [
+      "D001",
+      "D005",
+      "D007",
+      "D008",
+      "D645092098413N01",
+      "D645092098413N02"
+    ],
+    "collaboration/tasks/task784848072419.json": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "collaboration/workflow.md": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "contributorGuide.md": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "docs/examples.md": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "docs/naming.md": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "docs/projectVision.md": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "docs/protocol.md": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "docs/teamUpdates.md": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "governance/contributors.json": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "governance/queue.md": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "state.md": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "tests/testCoordinate.py": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "tests/testGovern.py": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "tests/testTeam.py": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "tools/coordinate.py": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "tools/govern.py": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ],
+    "tools/team.py": [
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D784848072419N01",
+      "D784848072419N02"
+    ]
+  }
+}
