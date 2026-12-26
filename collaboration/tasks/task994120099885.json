@@ -11,7 +11,8 @@
     "AGENTS.md",
     "contributorGuide.md",
     "docs/researchProtocol.md",
-    "sources/owner/researchCompletionRequest.txt"
+    "sources/owner/researchCompletionRequest.txt",
+    "sources/research/researchCompletionProposal.txt"
   ],
   "DependsOn": [
     "Task297162547456"
