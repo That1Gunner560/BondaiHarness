@@ -1,0 +1,40 @@
+{
+  "TaskId": "Task575724158200",
+  "Contributor": "That1Gunner560",
+  "Agent": "Codex",
+  "BaseCommit": "f944c808d1923934206688750c52ad971712cffe",
+  "Updated": "2026-12-26",
+  "Status": "Claimed",
+  "Scope": "Register GitHub account IDs, attribute changes and synchronize notice delivery separately. No product or authority changes.",
+  "Paths": [
+    "ContributorGuide.md",
+    "AGENTS.md",
+    "README.md",
+    "State.md",
+    "Docs/Protocol.md",
+    "Docs/Examples.md",
+    "Docs/TeamUpdates.md",
+    "Collaboration/Workflow.md",
+    "Governance/Contributors.json",
+    "Tools/Govern.py",
+    "Tools/Team.py",
+    "Tools/Coordinate.py",
+    "Tests/TestTeam.py",
+    "Tests/TestGovern.py",
+    ".github/workflows/Governance.yml",
+    ".github/pull_request_template.md",
+    "Sources/Owner/SharedIdentityRequest.txt",
+    "Sources/Research/SharedIdentityProposal.txt"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
