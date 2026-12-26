@@ -1,0 +1,31 @@
+{
+  "TaskId": "Task645092098413",
+  "Contributor": "That1Gunner560",
+  "Agent": "Codex",
+  "BaseCommit": "00cdcc9dc132ed6bbdcaad77069d0588236fcbe2",
+  "Updated": "2026-12-26",
+  "Status": "Claimed",
+  "Scope": "Create a coworker guide and user-specific update checks. Preserve existing approval authority and product scope.",
+  "Paths": [
+    "ContributorGuide.md",
+    "AGENTS.md",
+    "README.md",
+    "State.md",
+    "Docs/Protocol.md",
+    "Tools/Govern.py",
+    "Tests/TestGovern.py",
+    ".github/pull_request_template.md",
+    "Sources/Owner/ContributorGuideRequest.txt"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
