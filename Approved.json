@@ -9,7 +9,9 @@
     "D005",
     "D006",
     "D007",
-    "D008"
+    "D008",
+    "D645092098413N01",
+    "D645092098413N02"
   ],
   "superseded_by": {},
   "history": [
@@ -208,6 +210,53 @@
         "Tests/TestCoordinate.py",
         "Tests/TestGovern.py"
       ]
+    },
+    {
+      "id": "D645092098413N01",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Maintain a contributor guide",
+      "requirement": "Give both humans a shared guide to AI setup, current conventions, UpperCamelCase and approval authority.",
+      "evidence": [
+        {
+          "source": "S645092098413N01",
+          "quote": "It should include how to instruct his ai, conventions like approval authority and naming (yes I did mean upper camel case for that)"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "ContributorGuide.md",
+        "README.md"
+      ],
+      "checks": [
+        "Tests/TestGovern.py"
+      ]
+    },
+    {
+      "id": "D645092098413N02",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Brief each user on important changes",
+      "requirement": "Each agent must brief its own user at the first repository interaction after a convention or important change.",
+      "evidence": [
+        {
+          "source": "S645092098413N01",
+          "quote": "notify the user the first time they interact with the github after a convention change or any important change we should know about as users."
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "AGENTS.md",
+        "Docs/Protocol.md",
+        "Tools/Govern.py"
+      ],
+      "checks": [
+        "Tests/TestGovern.py"
+      ]
     }
   ],
   "source_register": "Sources/Registry.json",
@@ -239,7 +288,8 @@
     "S018": "Sources/Archive/Bonsai-G2-Playbook.html",
     "S019": "Sources/Archive/Bonsai-G2-Lab.html",
     "S020": "Sources/Research/Sources.csv",
-    "S021": "Sources/Owner/CollaborationRequest.txt"
+    "S021": "Sources/Owner/CollaborationRequest.txt",
+    "S645092098413N01": "Sources/Owner/ContributorGuideRequest.txt"
   },
   "files": {
     ".gitattributes": [
@@ -254,13 +304,11 @@
     ],
     ".github/pull_request_template.md": [
       "D001",
-      "D002",
-      "D003",
-      "D004",
       "D005",
-      "D006",
       "D007",
-      "D008"
+      "D008",
+      "D645092098413N01",
+      "D645092098413N02"
     ],
     ".github/workflows/Governance.yml": [
       "D001",
@@ -282,13 +330,11 @@
     ],
     "AGENTS.md": [
       "D001",
-      "D002",
-      "D003",
-      "D004",
       "D005",
-      "D006",
       "D007",
-      "D008"
+      "D008",
+      "D645092098413N01",
+      "D645092098413N02"
     ],
     "Collaboration/TaskRegister.md": [
       "D001",
@@ -300,6 +346,14 @@
       "D007",
       "D008"
     ],
+    "Collaboration/Tasks/Task645092098413.json": [
+      "D001",
+      "D005",
+      "D007",
+      "D008",
+      "D645092098413N01",
+      "D645092098413N02"
+    ],
     "Collaboration/Workflow.md": [
       "D001",
       "D002",
@@ -309,6 +363,14 @@
       "D006",
       "D007",
       "D008"
+    ],
+    "ContributorGuide.md": [
+      "D001",
+      "D005",
+      "D007",
+      "D008",
+      "D645092098413N01",
+      "D645092098413N02"
     ],
     "Docs/Examples.md": [
       "D001",
@@ -342,13 +404,11 @@
     ],
     "Docs/Protocol.md": [
       "D001",
-      "D002",
-      "D003",
-      "D004",
       "D005",
-      "D006",
       "D007",
-      "D008"
+      "D008",
+      "D645092098413N01",
+      "D645092098413N02"
     ],
     "Governance/Queue.md": [
       "D001",
@@ -362,23 +422,19 @@
     ],
     "README.md": [
       "D001",
-      "D002",
-      "D003",
-      "D004",
       "D005",
-      "D006",
       "D007",
-      "D008"
+      "D008",
+      "D645092098413N01",
+      "D645092098413N02"
     ],
     "State.md": [
       "D001",
-      "D002",
-      "D003",
-      "D004",
       "D005",
-      "D006",
       "D007",
-      "D008"
+      "D008",
+      "D645092098413N01",
+      "D645092098413N02"
     ],
     "Tests/TestCoordinate.py": [
       "D001",
@@ -392,13 +448,11 @@
     ],
     "Tests/TestGovern.py": [
       "D001",
-      "D002",
-      "D003",
-      "D004",
       "D005",
-      "D006",
       "D007",
-      "D008"
+      "D008",
+      "D645092098413N01",
+      "D645092098413N02"
     ],
     "Tools/Coordinate.py": [
       "D001",
@@ -412,13 +466,11 @@
     ],
     "Tools/Govern.py": [
       "D001",
-      "D002",
-      "D003",
-      "D004",
       "D005",
-      "D006",
       "D007",
-      "D008"
+      "D008",
+      "D645092098413N01",
+      "D645092098413N02"
     ]
   }
 }

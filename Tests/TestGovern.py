@@ -44,7 +44,7 @@ class GovernanceTests(unittest.TestCase):
         (self.root/path).write_text(json.dumps(claim))
         changed[path] = g.file_hash(path)
         self.edit(g.LEDGERS[2], lambda rows: rows.append(dict(
-            rows[-1], id='C123456789012N01', files=changed, decisions=extra, sources=[])))
+            {k:v for k,v in rows[-1].items() if k != 'Notice'}, id='C123456789012N01', files=changed, decisions=extra, sources=[])))
 
     def test_clean_base_and_reproducible_views(self):
         g.run('HEAD', write=True)
@@ -165,3 +165,48 @@ class GovernanceTests(unittest.TestCase):
         (self.root/'Tests/TestFeature.py').unlink()
         with self.assertRaisesRegex(ValueError, 'missing'):
             g.run('HEAD')
+
+    def test_instruction_edit_requires_notice(self):
+        self.new_change(['D001'], {'AGENTS.md': None})
+        self.edit(g.LEDGERS[2], lambda rows: rows[-1].pop('Notice', None))
+        with self.assertRaisesRegex(ValueError, 'needs a Notice'):
+            g.run('HEAD', seal='C123456789012N01')
+
+    def test_notice_requires_action(self):
+        with self.assertRaisesRegex(ValueError, 'incomplete team notice'):
+            g.validate_notice(dict(id='C003', Notice=dict(WhatChanged='New rule', Why='Impact', Action=' ')))
+
+    def test_per_human_and_explicit_delivery(self):
+        g.git('update-ref', 'refs/remotes/origin/main', 'HEAD')
+        with patch.object(Path, 'home', return_value=self.root/'Private'):
+            def pending(login):
+                return [n['ChangeId'] for n in json.loads(g.notices(login))['Unseen']]
+            first = pending('One')
+            self.assertTrue(first)
+            self.assertEqual(first, pending('One'))
+            with self.assertRaises(ValueError):
+                g.notices('One', [first[0], 'C001'])
+            self.assertEqual(first, pending('One'))
+            g.notices('One', first)
+            self.assertEqual([], pending('one'))
+            self.assertEqual(first, pending('Two'))
+            with self.assertRaises(ValueError):
+                g.notices('../One', first)
+
+    def test_only_fetched_main_and_no_accidental_delivery(self):
+        ref = 'refs/remotes/origin/main'
+        g.git('update-ref', ref, 'HEAD')
+        with patch.object(Path, 'home', return_value=self.root/'Private'):
+            def pending():
+                return [n['ChangeId'] for n in json.loads(g.notices('Two'))['Unseen']]
+            before = pending()
+            extra = 'C567812349012N01'
+            self.edit(g.LEDGERS[2], lambda rows: rows.append(dict(
+                id=extra, date='2026-12-26', files={},
+                Notice=dict(WhatChanged='New process.', Why='Concurrent work.', Action='Review.'))))
+            g.git('add', g.LEDGERS[2])
+            g.git('-c','user.name=Fixture','-c','user.email=test@example.invalid','commit','-qm','next')
+            self.assertEqual(before, pending())
+            g.git('update-ref', ref, 'HEAD')
+            g.notices('Two', before)
+            self.assertEqual([extra], pending())

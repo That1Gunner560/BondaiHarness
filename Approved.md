@@ -16,6 +16,8 @@ Owner decisions in ledger order. Approval alone does not establish delivery or r
 - **D006 · Centralize sources** — Catalog original project evidence and external references in one place.
 - **D007 · Coordinate multiple contributors and agents** — Give both agents shared onboarding, work coordination, conflict handling, review and handoffs.
 - **D008 · Use one naming convention** — Make UCC and the repository layout explicit in onboarding and apply them consistently across both agents.
+- **D645092098413N01 · Maintain a contributor guide** — Give both humans a shared guide to AI setup, current conventions, UpperCamelCase and approval authority.
+- **D645092098413N02 · Brief each user on important changes** — Each agent must brief its own user at the first repository interaction after a convention or important change.
 
 ### Product
 
@@ -71,3 +73,15 @@ Give both agents shared onboarding, work coordination, conflict handling, review
 2026-12-26 · active · implementation · [S021](./Sources/Owner/CollaborationRequest.txt)
 
 Make UCC and the repository layout explicit in onboarding and apply them consistently across both agents.
+
+### D645092098413N01 · Maintain a contributor guide
+
+2026-12-26 · active · implementation · [S645092098413N01](./Sources/Owner/ContributorGuideRequest.txt)
+
+Give both humans a shared guide to AI setup, current conventions, UpperCamelCase and approval authority.
+
+### D645092098413N02 · Brief each user on important changes
+
+2026-12-26 · active · implementation · [S645092098413N01](./Sources/Owner/ContributorGuideRequest.txt)
+
+Each agent must brief its own user at the first repository interaction after a convention or important change.

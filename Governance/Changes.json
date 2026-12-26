@@ -93,5 +93,38 @@
       "Docs/Naming.md": "ae7787559d9d9e1a4d003d99fe6c5b1a3688d23e9784e2d3eb450fd9bb903991",
       "Tests/TestCoordinate.py": "cdf9d1368d790aba888871c7d817683622cbd52ba5cd94a4a31ea22851cb083a"
     }
+  },
+  {
+    "id": "C645092098413N01",
+    "date": "2026-12-26",
+    "summary": "Publish the contributor guide and add per-user delivery tracking for important changes.",
+    "decisions": [
+      "D001",
+      "D005",
+      "D007",
+      "D008",
+      "D645092098413N01",
+      "D645092098413N02"
+    ],
+    "sources": [
+      "S645092098413N01"
+    ],
+    "verification": "All 28 local tests passed. Two fresh clones confirmed that delivery for one login persists across clones sharing a home and leaves a second login pending. Checked internal guide links. No product code changed.",
+    "files": {
+      "ContributorGuide.md": "06fb6cd8ffa2a4865603628ca82ec6b8197526c1478427e8c9a25ee05938e4fa",
+      "AGENTS.md": "2a723ee944841da85891f6df845b76e30b1cfa4589b50e74955fa7a3ccfbc3f9",
+      "README.md": "dff0cba12b896214fdeb944c5b31f7d4f500133285aef263305c7d774a55e510",
+      "State.md": "0d9429ae82a122da6ad9c5efe9496a2b5d291b5414440646cf163d5fba7a2ca2",
+      "Docs/Protocol.md": "803de55507cd2c0641faa9248f0080438e5e9087e2b8ba0ecfe7290c035bc11f",
+      "Tools/Govern.py": "fe03d976c2daf134c2948bc4a1b043af71b170951afb8e8e4413817697ffc5ff",
+      "Tests/TestGovern.py": "3d508a49c09bd4105f797458bb1b3ae47676fa3f3be9b37736b18e8630f5b1f9",
+      ".github/pull_request_template.md": "a2b1aaf885a9f4e20224123e4f8f4a606edd4c3f69dc542fb81169bb027997ed",
+      "Collaboration/Tasks/Task645092098413.json": "e2f7300be537e6fc4cb62ea6fed23e3551e47e427cccfa51de9056efe7de6c1f"
+    },
+    "Notice": {
+      "WhatChanged": "A shared contributor guide and per-user update check are now available.",
+      "Why": "Both agents can follow the same approval and UpperCamelCase conventions and brief their own users when rules change.",
+      "Action": "Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login."
+    }
   }
 ]

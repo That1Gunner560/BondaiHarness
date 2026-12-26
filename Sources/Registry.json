@@ -166,5 +166,13 @@
     "path": "Sources/Owner/CollaborationRequest.txt",
     "origin": "Bonsai Harness, 26 December 2026. Two consecutive owner messages with the intervening assistant response omitted. Final newline added.",
     "sha256": "6fb62438741522ceb295c0d2322fe9b5e7a7aa336da6f53d34e73b05a550d2b0"
+  },
+  {
+    "id": "S645092098413N01",
+    "kind": "owner",
+    "title": "Contributor guide and first-interaction notifications",
+    "path": "Sources/Owner/ContributorGuideRequest.txt",
+    "origin": "Owner message in Bonsai Harness, 26 December 2026. Full text with final newline added.",
+    "sha256": "9fda29de4205d8fe3d3101daed2cba12492230ccaeeb8cd4bf0e32b29d5158ea"
   }
 ]
