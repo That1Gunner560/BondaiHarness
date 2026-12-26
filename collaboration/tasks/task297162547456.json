@@ -1,0 +1,31 @@
+{
+  "TaskId": "Task297162547456",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "Codex",
+  "BaseCommit": "00e751f32702006c4729dac6535944b9f2048542",
+  "Updated": "2026-12-26",
+  "Status": "Claimed",
+  "Scope": "Owner request to create an experiment backlog, route local questions away from literature work and triage open #5–7 in place. Topics experimentIntake, researchRouting. D006, D007, D243359284510N01–N03. Documentation and queue administration only. Preserve PR #8 scout archive and Task261226152759 evaluation work. No new research, study execution, product approvals or budget changes.",
+  "Paths": [
+    "AGENTS.md",
+    "README.md",
+    "contributorGuide.md",
+    "docs/researchProtocol.md",
+    "docs/experiments/backlog.md",
+    "docs/experiments/trialTemplate.md",
+    "governance/queue.md",
+    "sources/owner/experimentBacklogRequest.txt"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
