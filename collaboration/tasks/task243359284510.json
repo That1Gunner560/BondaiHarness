@@ -1,0 +1,34 @@
+{
+  "TaskId": "Task243359284510",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "Codex",
+  "BaseCommit": "0c34c37c0e614ad8222260ac8643e4ee78918c25",
+  "Updated": "2026-12-26",
+  "Status": "Claimed",
+  "Scope": "Extend published claims to substantive thinking and research, require human conflict escalation, set account-specific research budgets and a shared follow-up issue queue. No product changes, background agent execution, or approval delegation.",
+  "Paths": [
+    "AGENTS.md",
+    "README.md",
+    "contributorGuide.md",
+    "collaboration/workflow.md",
+    "collaboration/taskRegister.md",
+    "docs/researchProtocol.md",
+    "governance/researchPolicy.json",
+    "governance/queue.md",
+    "tools/govern.py",
+    "tests/testGovern.py",
+    "sources/owner/researchCoordinationRequest.txt"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
