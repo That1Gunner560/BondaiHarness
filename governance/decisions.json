@@ -463,5 +463,31 @@
     "checks": [
       "tests/testGovern.py"
     ]
+  },
+  {
+    "id": "D297162547456N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Separate experimental questions from external research",
+    "requirement": "Maintain a dedicated area for questions that require Bonsai experiments, including reasoning effort by decision type. Keep useful external research leads open and distinguish them from workload-specific measurements.",
+    "evidence": [
+      {
+        "source": "S297162547456N01",
+        "quote": "If there isn’t already, create a new area on the repo that’s dedicated to things we need to discover experimentally. If there’s still things that make sense to research keep the leads open but things like “how much reasoning effort each individual decision require” seem to be basically impossible or extremely inefficient to determine based on research alone."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "AGENTS.md",
+      "contributorGuide.md",
+      "docs/researchProtocol.md",
+      "docs/experiments/backlog.md",
+      "docs/experiments/trialTemplate.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
   }
 ]

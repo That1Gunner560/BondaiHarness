@@ -24,6 +24,7 @@ Owner decisions in ledger order. Approval alone does not establish delivery or r
 - **D243359284510N01 · Publish work intent before substantial work** — Both agents publish a short work intent before substantial research, planning, design or implementation using the existing task claim, compare file and semantic overlap, pause affected scope and seek human permission and peer agreement before resuming; retain owner approval rules. Routine questions and brief triage are exempt.
 - **D243359284510N02 · Conserve owner research usage and delegate promising leads** — The owner agent uses bounded scouting and hands promising discoveries to the coworker agent with evidence, context and next steps. Apply configurable per-investigation limits, disclose metering limitations and respect personal overrides. Research is not implementation authority.
 - **D243359284510N03 · Check research intake on repository interactions** — The coworker agent can opt into deeper research under its own authenticated account and configurable per-investigation budget. Check shared research leads on each repository interaction, including after main advances, and avoid duplicate investigations. An idle session cannot be triggered by GitHub pushes without an explicitly authorized execution integration.
+- **D297162547456N01 · Separate experimental questions from external research** — Maintain a dedicated area for questions that require Bonsai experiments, including reasoning effort by decision type. Keep useful external research leads open and distinguish them from workload-specific measurements.
 
 ### Product
 
@@ -139,3 +140,9 @@ The owner agent uses bounded scouting and hands promising discoveries to the cow
 2026-12-26 · active · implementation · [S243359284510N01](./sources/owner/researchCoordinationRequest.txt)
 
 The coworker agent can opt into deeper research under its own authenticated account and configurable per-investigation budget. Check shared research leads on each repository interaction, including after main advances, and avoid duplicate investigations. An idle session cannot be triggered by GitHub pushes without an explicitly authorized execution integration.
+
+### D297162547456N01 · Separate experimental questions from external research
+
+2026-12-26 · active · implementation · [S297162547456N01](./sources/owner/experimentBacklogRequest.txt)
+
+Maintain a dedicated area for questions that require Bonsai experiments, including reasoning effort by decision type. Keep useful external research leads open and distinguish them from workload-specific measurements.

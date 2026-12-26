@@ -5,7 +5,7 @@
   "Agent": "Codex",
   "BaseCommit": "00e751f32702006c4729dac6535944b9f2048542",
   "Updated": "2026-12-26",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Owner request to create an experiment backlog, route local questions away from literature work and triage open #5–7 in place. Topics experimentIntake, researchRouting. D006, D007, D243359284510N01–N03. Documentation and queue administration only. Preserve PR #8 scout archive and Task261226152759 evaluation work. No new research, study execution, product approvals or budget changes.",
   "Paths": [
     "AGENTS.md",
@@ -20,12 +20,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Created a dedicated backlog with 11 candidate comparisons and a reusable trial plan. Routed local versus external questions in guides and scoped issue intake for #5–7.",
+    "Rationale": "Use direct measurements for workload-dependent choices and reserve literature work for decision-changing gaps.",
+    "Assumptions": "Entry order and experiment designs are proposals. No baseline, model capability, execution budget or rollout assumed.",
+    "Checks": "Local GitHub snapshot. Checked governance against base, PR identity, task, Markdown links, experiment IDs, notice and regression suite. No runtime changes or product tests.",
+    "Risks": "G1 baseline Q001 is open. Other PRs can advance shared ledgers and require regeneration before merge.",
+    "NextStep": "Review the routing and comparisons. Resolve Q001 and confirm available controls before planning a funded trial.",
+    "References": "D297162547456N01, S297162547456N01, docs/experiments/backlog.md, issues #5–7, PR #8"
   }
 }
