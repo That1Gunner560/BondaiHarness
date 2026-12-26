@@ -275,5 +275,42 @@
       "Why": "Prevent duplicate or conflicting effort and preserve the owner’s usage while handing promising investigations to the coworker.",
       "Action": "Sync main, update your AI instructions from contributorGuide.md, select your own research profile and budget, and check researchLead issues at each repo interaction."
     }
+  },
+  {
+    "id": "C297162547456N01",
+    "date": "2026-12-26",
+    "summary": "Create the experiment backlog and trial template. Separate questions for Bonsai trials from external research leads.",
+    "decisions": [
+      "D297162547456N01",
+      "D243359284510N02",
+      "D243359284510N03"
+    ],
+    "sources": [
+      "S297162547456N01"
+    ],
+    "verification": "Checked the base, task scope, attribution, local links, backlog entries and governance regressions on a connector snapshot. Documentation only. No model trials.",
+    "files": {
+      "AGENTS.md": "846d8615222ef3e605553f2c47d56c6ddfd62ff0619e211ff86f06c9e2f861f5",
+      "README.md": "d30cee25d6bfb4e0a4d463fff243e5e9a419d1cf9ddbe5bbab618a9a76ee3a56",
+      "contributorGuide.md": "c76fb762e3a383dcf044f59d651103d368616cb03af33af53d7b34eb8799ed4b",
+      "docs/researchProtocol.md": "5af24d47c445a79e2a8e936801a3cf85623793bbfa59ded8efb6e098b91c590f",
+      "docs/experiments/backlog.md": "1d276c14d57f9bc9acf42203b0c1f0af8bd6b30c6558d231b9940f83118a4768",
+      "docs/experiments/trialTemplate.md": "2e46865b12cddcfd8e45d25f4d183ca87073484431696cbaf11436cdc63642bd",
+      "governance/queue.md": "b472b12f5bb708f8ff9a02c9bba9d0a0c7b5c33b6bef275d65354ffae5f81d08",
+      "collaboration/tasks/task297162547456.json": "efda61d219ac324582bf96cd3b210921e40023990583b488eb4c9345fba95561"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "research"
+    },
+    "Notice": {
+      "WhatChanged": "Bonsai now tracks local comparisons in docs/experiments/backlog.md. The research inbox covers external questions that could change a decision.",
+      "Why": "The right settings depend on Bonsai workloads and need local measurements.",
+      "Action": "Both agents should check the backlog before starting a literature search. Link mixed questions and keep local trials out of automatic research intake."
+    }
   }
 ]

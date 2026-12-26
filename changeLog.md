@@ -8,6 +8,12 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2026-12-26 · C297162547456N01
+
+Bonsai now tracks local comparisons in docs/experiments/backlog.md. The research inbox covers external questions that could change a decision. The right settings depend on Bonsai workloads and need local measurements.
+
+**Next step** — Both agents should check the backlog before starting a literature search. Link mixed questions and keep local trials out of automatic research intake.
+
 ### 2026-12-26 · C243359284510N01
 
 Publish work intent before substantive thinking or editing, escalate potential semantic or path conflicts, and use the new account-specific scout/deep research profiles and research lead inbox. Prevent duplicate or conflicting effort and preserve the owner’s usage while handing promising investigations to the coworker.
@@ -33,6 +39,18 @@ A shared contributor guide and per-user update check are now available. Both age
 **Next step** — Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login.
 
 ## Work history
+
+### Change · 2026-12-26 · C297162547456N01
+
+Create the experiment backlog and trial template. Separate questions for Bonsai trials from external research leads.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task297162547456.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **governance** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D297162547456N01, D243359284510N02, D243359284510N03
+
+Checked the base, task scope, attribution, local links, backlog entries and governance regressions on a connector snapshot. Documentation only. No model trials.
 
 ### Change · 2026-12-26 · C243359284510N01
 

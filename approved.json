@@ -17,7 +17,8 @@
     "D784848072419N02",
     "D243359284510N01",
     "D243359284510N02",
-    "D243359284510N03"
+    "D243359284510N03",
+    "D297162547456N01"
   ],
   "superseded_by": {
     "D008": "D784848072419N01",
@@ -488,6 +489,32 @@
       "checks": [
         "tests/testGovern.py"
       ]
+    },
+    {
+      "id": "D297162547456N01",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Separate experimental questions from external research",
+      "requirement": "Maintain a dedicated area for questions that require Bonsai experiments, including reasoning effort by decision type. Keep useful external research leads open and distinguish them from workload-specific measurements.",
+      "evidence": [
+        {
+          "source": "S297162547456N01",
+          "quote": "If there isn’t already, create a new area on the repo that’s dedicated to things we need to discover experimentally. If there’s still things that make sense to research keep the leads open but things like “how much reasoning effort each individual decision require” seem to be basically impossible or extremely inefficient to determine based on research alone."
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "AGENTS.md",
+        "contributorGuide.md",
+        "docs/researchProtocol.md",
+        "docs/experiments/backlog.md",
+        "docs/experiments/trialTemplate.md"
+      ],
+      "checks": [
+        "tests/testGovern.py"
+      ]
     }
   ],
   "source_register": "sources/registry.json",
@@ -587,7 +614,8 @@
     "S575724158200N01": "sources/owner/sharedIdentityRequest.txt",
     "S575724158200N02": "sources/research/sharedIdentityProposal.txt",
     "S784848072419N01": "sources/owner/namingChange.txt",
-    "S243359284510N01": "sources/owner/researchCoordinationRequest.txt"
+    "S243359284510N01": "sources/owner/researchCoordinationRequest.txt",
+    "S297162547456N01": "sources/owner/experimentBacklogRequest.txt"
   },
   "files": {
     ".gitattributes": [
@@ -626,14 +654,12 @@
       "D006"
     ],
     "AGENTS.md": [
-      "D007",
-      "D243359284510N01",
+      "D297162547456N01",
       "D243359284510N02",
       "D243359284510N03"
     ],
     "README.md": [
-      "D007",
-      "D243359284510N01",
+      "D297162547456N01",
       "D243359284510N02",
       "D243359284510N03"
     ],
@@ -646,6 +672,11 @@
     "collaboration/tasks/task243359284510.json": [
       "D007",
       "D243359284510N01",
+      "D243359284510N02",
+      "D243359284510N03"
+    ],
+    "collaboration/tasks/task297162547456.json": [
+      "D297162547456N01",
       "D243359284510N02",
       "D243359284510N03"
     ],
@@ -682,8 +713,7 @@
       "D243359284510N03"
     ],
     "contributorGuide.md": [
-      "D007",
-      "D243359284510N01",
+      "D297162547456N01",
       "D243359284510N02",
       "D243359284510N03"
     ],
@@ -695,6 +725,16 @@
       "D007",
       "D784848072419N01",
       "D784848072419N02"
+    ],
+    "docs/experiments/backlog.md": [
+      "D297162547456N01",
+      "D243359284510N02",
+      "D243359284510N03"
+    ],
+    "docs/experiments/trialTemplate.md": [
+      "D297162547456N01",
+      "D243359284510N02",
+      "D243359284510N03"
     ],
     "docs/naming.md": [
       "D001",
@@ -724,8 +764,7 @@
       "D784848072419N02"
     ],
     "docs/researchProtocol.md": [
-      "D007",
-      "D243359284510N01",
+      "D297162547456N01",
       "D243359284510N02",
       "D243359284510N03"
     ],
@@ -748,8 +787,7 @@
       "D784848072419N02"
     ],
     "governance/queue.md": [
-      "D007",
-      "D243359284510N01",
+      "D297162547456N01",
       "D243359284510N02",
       "D243359284510N03"
     ],

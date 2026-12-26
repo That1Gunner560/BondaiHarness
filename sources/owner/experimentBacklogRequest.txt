@@ -1,0 +1,1 @@
+If there isn’t already, create a new area on the repo that’s dedicated to things we need to discover experimentally. If there’s still things that make sense to research keep the leads open but things like “how much reasoning effort each individual decision require” seem to be basically impossible or extremely inefficient to determine based on research alone.
