@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261226221100",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "c544d3a265017eba2ac9e9be35c176998e2216e5",
+  "Updated": "2026-12-27",
+  "Status": "Review",
+  "Scope": "External methods investigation and evidence-only archive for first eligible high-priority leads #43–48 in issue-number order: #43 contextInvalidation, provenance, versionedEvidence; #44 harnessOptimizer, trajectoryLearning, failureClustering; #45 specializedExplorer, delegation, codeLocalization; #46 observationCompression, evidencePreservation; #47 repositoryNavigation, fileScaffold, partialGraph; #48 modelCascade, stepRouter, modelHandoff. Independent subresearch lanes; #45 explorer cost/interface distinct from #47 repository representation; no competing implementation or other branch modification. Claim only six new source notes; exact external method scope, primary-source validation, counterevidence, actionable limits. Deep profile; per lead 20,000 estimated ceiling, max 12 meaningful source reads, max 3 follow-up rounds, actual token telemetry unknown; stop when sufficient, route local effects to proposed/unrun comparison separately. Q001/P001 deferred, P002 existing authorized redacted data only; no actual trials, model requests through product, new paid spend, default or product adoption, other scope or release. Owner PR40 and decision ids D821604731592N01/N03, D297162547456N01 and D609671560904N01/N02; preserve all prior evidence/limits.",
+  "Paths": [
+    "sources/research/investigationIssue43.md",
+    "sources/research/investigationIssue44.md",
+    "sources/research/investigationIssue45.md",
+    "sources/research/investigationIssue46.md",
+    "sources/research/investigationIssue47.md",
+    "sources/research/investigationIssue48.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Archived independently prepared source notes for #43, #44, #45, #46, #47, #48; evidence only.",
+    "Rationale": "Separate external methods from local performance; preserve contrary evidence and limitations.",
+    "Assumptions": "Per-note conclusions/counters preserved verbatim; no new authority or retroactive budget inference. Q001/P001 deferred; P002 existing authorized accessible redacted data only, awaiting suitable inputs. No product adoption.",
+    "Checks": "Exact current main c544d3a265017eba2ac9e9be35c176998e2216e5, tree d4436823fdd27dd38ee1c90a8635dbeb7d6baa08; published claim head 29e329ba9d3051ffc51ba428aa2add7266d89ca4, tree bb665997eec20e9ce411e60583f7e57ccf9fba06, original claim base c544d3a265017eba2ac9e9be35c176998e2216e5 preserved. Exact source paths/bytes/footers, unchanged historical ledger prefixes, seal, base, branch, contributor and staged whitespace; baseline/candidate 65/65 local regressions. No remote CI, provider trial or product tests.",
+    "Risks": "External methods do not establish local benefit, actual provider compatibility or safety; any held or incomplete lead remains open until separately dispositioned.",
+    "NextStep": "Use each source note’s seven-field footer for status, stopping reason and actual counters; where experimentRequired, durable proposed/unrun local backlog entry is needed before closure/reroute. No trial or new allocation by archival. Root verifies exact published result and issues separately.",
+    "References": "https://github.com/That1Gunner560/BondaiHarness/issues/43#issuecomment-8113600907; https://github.com/That1Gunner560/BondaiHarness/issues/44#issuecomment-8113602091; https://github.com/That1Gunner560/BondaiHarness/issues/45#issuecomment-8113602683; https://github.com/That1Gunner560/BondaiHarness/issues/46#issuecomment-8113603920; https://github.com/That1Gunner560/BondaiHarness/issues/47#issuecomment-8113604825; https://github.com/That1Gunner560/BondaiHarness/issues/48#issuecomment-8113605904; source IDs S261226221100N01, S261226221100N02, S261226221100N03, S261226221100N04, S261226221100N05, S261226221100N06; current authority D297162547456N01, D243359284510N02, D243359284510N03, D609671560904N01, D609671560904N02, D821604731592N01, D821604731592N03"
+  }
+}
