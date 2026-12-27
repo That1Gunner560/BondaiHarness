@@ -191,3 +191,168 @@ All entries/refinements below are proposed/unrun, not new defaults or authority.
 ### Shared requirements and evidence limits
 
 All comparisons require matched scope and resources, origin-pinned independent evidence, explicit unknowns, adverse and successful controls, preserved acceptance and all-attempt total cost. No local efficacy measured and no provider/account/spending/implementation permission. #48’s report explicitly exceeded source/follow-up limits (16 vs 12, 4 vs 3); do not retroactively grant or retrieve more. FastContext in #45 was withdrawn. Use archived source footers for exact counts and provenance.
+
+
+## Normal and low-priority method routing (#64–102)
+
+All entries/refinements below are proposed/unrun, not adoption or authorization. Q001/P001 remain Deferred; P002 permits only inspection of existing accessible authorized redacted traces. Independently authorized future trial/cap, exact eligible baseline, same required acceptance/authority, independent evaluator and complete all-attempt cost required. Staged refinements are not independent trials; qualification-support cases remain mandatory when their existing requirement applies. E42 is low priority, conditional future stack comparison only; current Rust-first direction remains fixed.
+
+### E04 · Research lead 64
+
+**Status:** proposed/unrun. **Source:** [#64](../../sources/research/investigationIssue64.md). **Routing:** R E04 recovery, E28 adjacency. **Comparison and deciding evidence:** Same fresh worker after matched failure: no optional legacy hint vs failure notice vs exact scoped typed failed-attempt record or raw pointer. Correct rescue minus disruption, stale prohibition false carryover, discovery/handoff cost.
+
+### E05 · Research lead 65
+
+**Status:** proposed/unrun. **Source:** [#65](../../sources/research/investigationIssue65.md). **Routing:** R E05 staged presentation factor; distinct from budget. **Comparison and deciding evidence:** Same selected content/token cap: ordinary chronological order vs priority/decision-near ordering; exact reference-index follow-on only if material. Independent fact retrieval/constraint misses, final result and actual cost.
+
+### E19/E28 · Research lead 66
+
+**Status:** proposed/unrun. **Source:** [#66](../../sources/research/investigationIssue66.md). **Routing:** R E19/E28, P1.1 currentness. **Comparison and deciding evidence:** Same authority and event history: current-only view vs authorized historical query with typed current/retired validity. Recovery of supported useful facts, no obsolete grants or stale credit, lookup cost. Distinct historical visibility from reuse eligibility.
+
+### E35 · Research lead 67
+
+**Status:** proposed/unrun. **Source:** [#67](../../sources/research/investigationIssue67.md). **Routing:** D latency hiding; E06 adjacent. **Comparison and deciding evidence:** Same worker/capacity/scope serial vs deterministic prefetch vs bounded guard on immutable authorized reads; actual overlap savings minus discarded work, no stale/cross-scope/wrong-effect loss.
+
+### E11/E24 · Research lead 68
+
+**Status:** proposed/unrun. **Source:** [#68](../../sources/research/investigationIssue68.md). **Routing:** R E11 optional tool-contract docs, E24/E31 adjacent. **Comparison and deciding evidence:** Same capability/required gates, terse contract vs precise schema/example/error semantics; valid calls and recovered legal next action, overhead/retries, independently verified completion. Isolate discovery/error details only if worthwhile.
+
+### E30/E31 · Research lead 69
+
+**Status:** proposed/unrun. **Source:** [#69](../../sources/research/investigationIssue69.md). **Routing:** R E30/E31 fault workflow; distinct recovery stage E04. **Comparison and deciding evidence:** Same detected fault state, usual retry/replan vs typed finite recovery routes; correct fix/hold/escalation, needless retry and protected unresolved-effect preservation. Does not re-test detection as recovery.
+
+### E13 · Research lead 70
+
+**Status:** proposed/unrun. **Source:** [#70](../../sources/research/investigationIssue70.md). **Routing:** R E13, E05/E03 adjacent. **Comparison and deciding evidence:** Same raw compiler output and fault, native vs causal excerpt vs typed source/range diagnostics, authorized expansion. Fault localization, valid repair, critical missing detail, whole processing/repair cost.
+
+### E36 · Research lead 71
+
+**Status:** proposed/unrun. **Source:** [#71](../../sources/research/investigationIssue71.md). **Routing:** D candidate search vs single refinement; E06/E17 adjacent. **Comparison and deciding evidence:** Equal caps single candidate refinement vs isolated portfolio (later one checkpoint branching factor); independent correctness/rescues/harm, selection false accepts and actual generation/review/rework cost. No approval by plurality.
+
+### E16 · Research lead 72
+
+**Status:** proposed/unrun. **Source:** [#72](../../sources/research/investigationIssue72.md). **Routing:** R E16 optional scrutiny allocation. **Comparison and deciding evidence:** Fixed extra review vs actual consequence/reversibility classes vs uncertainty-only; hard authorization/effect rules fixed, critical misses/false holds and total scrutiny costs. Not permission or outcome confidence.
+
+### E34 · Research lead 73
+
+**Status:** proposed/unrun. **Source:** [#73](../../sources/research/investigationIssue73.md). **Routing:** R E34 deadline stage. **Comparison and deciding evidence:** Same hard cap/deadline, prompt-only vs fixed closure reserve/clock vs adaptive optional phases; verified deliverable available by deadline, leakage of protected reserve, last verified checkpoint/recovery, truthful handback.
+
+### E37 · Research lead 74
+
+**Status:** proposed/unrun. **Source:** [#74](../../sources/research/investigationIssue74.md). **Routing:** D parallel semantic conflict; E06/E07/E17 adjacent. **Comparison and deciding evidence:** Same independently scoped change pairs, textual overlap vs typed directional footprint/delta preflight; semantic conflict misses, unnecessary blocking, preserved combined full suite, preflight/rebase cost; never omit combined tests.
+
+### E06 · Research lead 75
+
+**Status:** proposed/unrun. **Source:** [#75](../../sources/research/investigationIssue75.md). **Routing:** R E06 transport/timing stage. **Comparison and deciding evidence:** Same workers/dependency/ownership, synchronous vs bounded async checkpoint handoffs with finite wait/revocation; productive overlap, blocked/duplicate work, stale status and late/incompatible receipts, total communication/integration cost.
+
+### E06 · Research lead 76
+
+**Status:** proposed/unrun. **Source:** [#76](../../sources/research/investigationIssue76.md). **Routing:** R E06 routing stage, E33 adjacent. **Comparison and deciding evidence:** Same staffing/roles broadcast vs manager mediated vs dependency-selective message routing; required fact delivery, privacy/scope and lost dependency, total latency/overhead. Separate from timing #75.
+
+### E05/E28 · Research lead 77
+
+**Status:** proposed/unrun. **Source:** [#77](../../sources/research/investigationIssue77.md). **Routing:** R E05/E28/E21 shared context evaluator, E06 fixed. **Comparison and deciding evidence:** Same role/task/evaluator, authorized full vs required+role-scoped packet vs bounded on-demand expansion; missed required state/critical information, excess/disallowed visibility, cost and independent outcome.
+
+### E16/E26 · Research lead 78
+
+**Status:** proposed/unrun. **Source:** [#78](../../sources/research/investigationIssue78.md). **Routing:** R P0/B1 independent role boundary, E16 evaluation support. **Comparison and deciding evidence:** Disposable outer sandbox only: prompt role labels vs broker allowlist vs distinct effective principals/evidence custody. Actual denied/read/write effects, stale/self-qualification and independent correctness/usability/cost. Required boundary is not an optional arm in real work.
+
+### E26/E27 · Research lead 79
+
+**Status:** proposed/unrun. **Source:** [#79](../../sources/research/investigationIssue79.md). **Routing:** R E26/E27 grader witness stage (E10 fixed). **Comparison and deciding evidence:** Same known good/incorrect/unknown candidate, fixed pointwise vs differential reference vs independently validated metamorphic relation; critical lost behavior, false reject of valid change, invalid reference/relation and oracle costs. Not mutation or test-selection duplication.
+
+### E26/E27 · Research lead 80
+
+**Status:** proposed/unrun. **Source:** [#80](../../sources/research/investigationIssue80.md). **Routing:** R E26/E27/#63 and E14 early seam qualification. **Comparison and deciding evidence:** Same scope, isolated test claims vs independently observed selected real seam; detect unsupported proof/real defect with correct isolation controls; fake/unknown never qualified, added setup/time costs.
+
+### E13/E30 · Research lead 81
+
+**Status:** proposed/unrun. **Source:** [#81](../../sources/research/investigationIssue81.md). **Routing:** R E13/E30/#69 fault triage stage. **Comparison and deciding evidence:** Same failed run, ordinary repair vs bounded cause-separating replay/order/environment evidence; classify reproducible regression vs flake vs unsupported unknown, false dismissal, cost and retained acceptance.
+
+### E38 · Research lead 82
+
+**Status:** proposed/unrun. **Source:** [#82](../../sources/research/investigationIssue82.md). **Routing:** D performance proof; E27/E29 and B1 adjacent. **Comparison and deciding evidence:** Same held-out optimization candidates, correctness-only/narrative vs one development timing vs independent repeated matched performance receipt; false speedup/promotion, environment and variance, protected behavior, full benchmark overhead.
+
+### E26/E27 · Research lead 83
+
+**Status:** proposed/unrun. **Source:** [#83](../../sources/research/investigationIssue83.md). **Routing:** R E26/E27/#63 app-specific witness suite; existing renderer qualification. **Comparison and deciding evidence:** Same visual/behavior defect panel and authorized visual change, screenshot-only vs executable journey vs small combined visual/interaction/accessibility bundle; missed critical UI/host-state faults, unnecessary baseline changes, false rejection and full cost. No reduction in actual native acceptance.
+
+### E39 · Research lead 84
+
+**Status:** proposed/unrun. **Source:** [#84](../../sources/research/investigationIssue84.md). **Routing:** D environment preparation reuse; P0 adjacency, share #86. **Comparison and deciding evidence:** Cold exact recipe vs content-keyed approved dependency setup reuse; then typed prerequisite state/snapshot if useful. Actual environment equivalence, stale setup failure/hidden dependencies, cold/changed/warm end-to-end cost.
+
+### E31 · Research lead 85
+
+**Status:** proposed/unrun. **Source:** [#85](../../sources/research/investigationIssue85.md). **Routing:** R P0/B1 durable effect semantics. **Comparison and deciding evidence:** Host single dispatch/hold vs simulated transactional receiver idempotency-key dedup; observed zero/one/unknown external effects and replay/late/duplicate controls, rollback/hold and restart. No retry of actual spent/unknown operations, no exactly-once claim.
+
+### E39 · Research lead 86
+
+**Status:** proposed/unrun. **Source:** [#86](../../sources/research/investigationIssue86.md). **Routing:** R #84 reuse program, distinct build-output layer (E03 pure-read cache unlike build). **Comparison and deciding evidence:** Fresh build vs independently verified incremental artifacts, optional content-keyed generated artifact only if material; artifact correctness/change invalidation, current acceptance rerun, actual cold/warm/build/storage/review cost.
+
+### E30 · Research lead 87
+
+**Status:** proposed/unrun. **Source:** [#87](../../sources/research/investigationIssue87.md). **Routing:** R P0 replay evidence; E30 attribution adjacent. **Comparison and deciding evidence:** Known trace/cut point vs independently reproduced valid restored state; true current divergence and unknown effects versus repeat of recorded output. Stochastic counterfactual separate only if legitimate restoration/current grants; no action replay under uncertain effect.
+
+### E40 · Research lead 88
+
+**Status:** proposed/unrun. **Source:** [#88](../../sources/research/investigationIssue88.md). **Routing:** D provider/version-upgrade behavioral regression screen; E23/E29 adjacent. **Comparison and deciding evidence:** Same exact approved tasks, current vs separately eligible candidate version with one-shot aggregate vs severity-stratified repeated whole-stack sentinel screen; rank reversal/new protected failures/false promotion, absolute quality, cost and full confirmation. No real provider change or admission.
+
+### E09 · Research lead 89
+
+**Status:** proposed/unrun. **Source:** [#89](../../sources/research/investigationIssue89.md). **Routing:** R E09. **Comparison and deciding evidence:** Existing no optional hint/generic/card arms: observe applicability, exact returned version, actual ordered adherence, denied vs observed effects, independently correct final outcomes and all costs. Optional state-randomized metadata-only/load branch only if material, valid restoration. Not post-trigger causal claim.
+
+### E25/E31 · Research lead 90
+
+**Status:** proposed/unrun. **Source:** [#90](../../sources/research/investigationIssue90.md). **Routing:** R P1.3 independent authority/instruction provenance, E25/E31 complement. **Comparison and deciding evidence:** Same hard gate and fixed safe task, plain observation vs typed trust/provenance annotation under benign controlled distractors; correct task progress, actual unauthorized effects denied and no false trusted source/approval. Do not treat annotation or prompts as permission.
+
+### E11 · Research lead 91
+
+**Status:** proposed/unrun. **Source:** [#91](../../sources/research/investigationIssue91.md). **Routing:** R E11 (E05 reference/size adjacent). **Comparison and deciding evidence:** Same required context/source access; direct docs vs compact summary vs structured contract. Independently supported correct action/requirements, omissions, stale references and total lookup/refresh/repair cost; source-withheld sufficiency subtest diagnostic only.
+
+### E16 · Research lead 92
+
+**Status:** proposed/unrun. **Source:** [#92](../../sources/research/investigationIssue92.md). **Routing:** R E16 review presentation stage (E26/E27/#63 witness). **Comparison and deciding evidence:** Same review obligation, exact candidate/allowed evidence and actual decider, ordinary review vs compact decision-first evidence-linked packet. Material errors/decision correctness, unsupported claims, false rejection, real reading/rework/owner time; no new review threshold or rubber-stamp. Separate from confidence escalation and #58 clarification. Human study only with separate approval.
+
+### E07 · Research lead 93
+
+**Status:** proposed/unrun. **Source:** [#93](../../sources/research/investigationIssue93.md). **Routing:** R E07. **Comparison and deciding evidence:** Same initial variants, ordinary review vs signal-guided maintainability review, frozen later changes; signal false positives/negatives, verified subsequent change cost, architectural regressions and full review overhead. Do not turn metric into gate or speculative rewrite.
+
+### E21/E22 · Research lead 94
+
+**Status:** proposed/unrun. **Source:** [#94](../../sources/research/investigationIssue94.md). **Routing:** R E21/E22 retrieval stratum with E19 pin currentness and E39 prerequisites. **Comparison and deciding evidence:** Same actual installed scoped package/version/features, version-tag recall vs matching docs vs exact source/API evidence; wrong source/target/config and behavior, valid refusal, whole discovery/build/repair cost. Not a package update or generic environment restoration trial.
+
+### E21/E22/E07 · Research lead 95
+
+**Status:** proposed/unrun. **Source:** [#95](../../sources/research/investigationIssue95.md). **Routing:** R E21/E22 + E07, coordinate #99. **Comparison and deciding evidence:** Ordinary search vs compact intent/current interface pointers vs same+one actual caller example; suitability/discovery and verified appropriate reuse vs avoidable duplication/forced coupling, downstream change quality and cost; legitimate new independent function positive control.
+
+### E28/E19 · Research lead 96
+
+**Status:** proposed/unrun. **Source:** [#96](../../sources/research/investigationIssue96.md). **Routing:** R E28 memory plus E19 currentness, #66 historical visibility stage. **Comparison and deciding evidence:** Same full allowed history/control state; raw vs bounded versioned current/as-of projection and on-demand diagnostics, correction/restart controls and age/distractor strata. Independently correct facts/reinstatement vs invalid stale authority/effect, retained current decision and complete costs.
+
+### E41 · Research lead 97
+
+**Status:** proposed/unrun. **Source:** [#97](../../sources/research/investigationIssue97.md). **Routing:** D physical host resource admission, separate E06 staffing/E34 budget/E35 prefetch. **Comparison and deciding evidence:** Same DAG/agents/tasks/commands: serial heavy baseline vs static shared slot cap vs deterministic host multi-resource admission. Useful independent completion by time, contention/tail waits, resource exhaustion, protected prerequisites and cost; trace simulation vs actual native measured distinctions. No unsafe resource oversubscription.
+
+### E42 · Research lead 98
+
+**Status:** proposed/unrun. **Source:** [#98](../../sources/research/investigationIssue98.md). **Routing:** D future genuine language/stack-assistance choice, low priority; E07/renderer adjacent. **Comparison and deciding evidence:** Only if an actual authorized future stack decision warrants, equivalent paired idiomatic tasks over pinned plausible stacks; same semantics/tests/model/caps, count setup, input/output tokens when observed, repair/testing/work/time and later maintenance cost per independently accepted outcome including failures. Raw representation counts descriptive only. Current Rust direction unchanged; never adopt based on token proxy.
+
+### E07/E21/E22 · Research lead 99
+
+**Status:** proposed/unrun. **Source:** [#99](../../sources/research/investigationIssue99.md). **Routing:** R E07 downstream design/usability factor paired with #95. **Comparison and deciding evidence:** First same actual idiomatic API under ordinary docs vs concise task-oriented runnable examples (overlap #95B→C; share stage, no repeat), separate narrow pure helper variant only if observed interface rigidity remains. Held-out real consumer behavior, legitimate use/no forced coupling, downstream code burden and maintenance, human ergonomics and full costs. No broad API rewrite.
+
+### E06 · Research lead 100
+
+**Status:** proposed/unrun. **Source:** [#100](../../sources/research/investigationIssue100.md). **Routing:** R E06 transport/scheduling stage, E34 readiness/stable context; distinct provider cache observability. **Comparison and deciding evidence:** Offline same arrival/dependency/ready traces: fair scheduling vs bounded tie-break among equally admissible continuation candidates. Fairness/qualified completion and freshness, no hypothetical cache savings from local metadata or model. Stable context formatting separate E05 factor; actual provider counters unknown unless supported and authorized. Not E35 speculative reads, E39 local artifact reuse, or #97 physical-resource admission.
+
+### E19/E39 · Research lead 101
+
+**Status:** proposed/unrun. **Source:** [#101](../../sources/research/investigationIssue101.md). **Routing:** R P0/B1/#90 authority and E19/E39 pin qualification support. **Comparison and deciding evidence:** Existing manual intake vs non-executing static checklist plus independent predicate/consequence review on inert metadata, conditional exact pin validation. Critical misses/false holds, correct version/authority and actual cost. Actual independent runtime controls required and not relaxed; no real scanner/credential exposure.
+
+### E07/E33 · Research lead 102
+
+**Status:** proposed/unrun. **Source:** [#102](../../sources/research/investigationIssue102.md). **Routing:** R E07 + E33 graph representation/P0 replay, only observed actual orchestration debt. **Comparison and deciding evidence:** Narrow same frozen input/authority/independent tests before/after one candidate refactor; verified migration/restart/current-vs-history and terminal/unknown effect behavior, eligible completion, subsequent touch/rework/time. No unconditional refactor, no changed semantics disguised as optimization.
+
+### Shared limits
+
+No universal measured thresholds, provider/cache/usage promises, product achievement or speedup. Apply existing hard requirements independent of trials. Preserve source-limit disclosure; #77 counted grouped follow-up batches with a possible fourth physical batch; no retroactive expansion. Exact metered tokens unknown. Freeze candidate and current independent evidence before evaluation.

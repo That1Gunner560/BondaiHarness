@@ -1296,5 +1296,70 @@
       "Generation": "shared",
       "System": "research"
     }
+  },
+  {
+    "id": "C261226225900N01",
+    "date": "2026-12-27",
+    "summary": "Route reviewed external methods into 31 comparison refinements and eight distinct proposed/unrun comparisons; preserve Q001 and independent trial authorization; Q001/P001 Deferred; P002 existing-data-only.",
+    "decisions": [
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261226222100N04",
+      "S261226222100N05",
+      "S261226222100N06",
+      "S261226223000N01",
+      "S261226223000N02",
+      "S261226223000N03",
+      "S261226223000N04",
+      "S261226223000N05",
+      "S261226223000N06",
+      "S261226223300N01",
+      "S261226223300N02",
+      "S261226223300N03",
+      "S261226223300N04",
+      "S261226223300N05",
+      "S261226223300N06",
+      "S261226223500N01",
+      "S261226223500N02",
+      "S261226223500N03",
+      "S261226223500N04",
+      "S261226223500N05",
+      "S261226223500N06",
+      "S261226223801N01",
+      "S261226223801N02",
+      "S261226223801N03",
+      "S261226223801N04",
+      "S261226223801N05",
+      "S261226223801N06",
+      "S261226224200N01",
+      "S261226224200N02",
+      "S261226224200N03",
+      "S261226224200N04",
+      "S261226224200N05",
+      "S261226224200N06",
+      "S261226224400N01",
+      "S261226224400N02",
+      "S261226224400N03",
+      "S261226224400N04",
+      "S261226224400N05",
+      "S261226224400N06"
+    ],
+    "verification": "Exact base dae7851ad7d887d546ab5c48401fe0e62d917609 tree faf02449dd8211e36928a10c58b884e5436d823c, archived note IDs/paths/SHA-256, task prerequisite receipts and exact published claim bytes; original backlog prefix retained, 42 distinct E IDs, 39 linked notes, all comparisons proposed/unrun. Local baseline and candidate 65/65 regressions, seal/base/branch/submitter and staged diff/ledger checks. Q001/P001 Deferred; P002 existing-data-only. No new source or decisions, official trial, model request, allocation, production change, adoption or remote CI claim.",
+    "files": {
+      "docs/experiments/backlog.md": "14cbee96d5168d8c0ac4b5051104120580b78408a3b27129424461ef16300273",
+      "collaboration/tasks/task261226225900.json": "366671e51f8a811b915998a3c7af759d36d015a7e4e4c21e02ab04918e99bdc5"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "research"
+    }
   }
 ]
