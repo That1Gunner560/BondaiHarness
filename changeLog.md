@@ -8,6 +8,12 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2026-12-26 · C261226162839N01
+
+Proposed a concise research-notification inbox including promising completed findings and approved allocation updates, plus scoped periodic digest guidance. Help an inexpensive reader find actionable notifications without replaying entire research histories or inventing continuation budget requests.
+
+**Next step** — Review the proposal and issue #15 projection; preserve canonical reports and explicit owner/sender authorization. Nothing in this draft changes permissions or authorizes trials.
+
 ### 2026-12-26 · C609671560904N01
 
 Assign high, normal or low importance and a reason to every new research lead. Address the highest eligible priority first, then the lowest issue number within a tie. A newer or recently edited issue should not displace a more important eligible question.
@@ -63,6 +69,18 @@ A shared contributor guide and per-user update check are now available. Both age
 **Next step** — Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login.
 
 ## Work history
+
+### Change · 2026-12-26 · C261226162839N01
+
+Propose research notification inbox and authorized compact periodic digest without changing allocation or approval authority.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226162839.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **governance** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D860017756807N02, D860017756807N03, D360865548426N01
+
+Local exact main governance and regression tests, public inbox reference; draft pending owner review. No trials or automatic email capability added to repository. Local exact-base reconciliation on 3d85dbc0aa30594290750a8e1102e6551848ec05 without remote side effects; new main arrays preserved. Exact latest base and candidate declaration validated; 59 local regression tests passed; no remote CI or live trial.
 
 ### Change · 2026-12-26 · C609671560904N01
 
