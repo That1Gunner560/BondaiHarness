@@ -1,0 +1,24 @@
+{
+  "TaskId": "Task261226201250",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "3d85dbc0aa30594290750a8e1102e6551848ec05",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "Narrow method note for next eligible high lead #18 after #6/#16/#17 archival claims: stack trace versus spectrum-based localization on a reproducible failure, minimum observations, exact ties/abstention, evidence overhead and fallback. Topics faultLocalization, diagnosticEvidence, matchedCoverage. D243359284510N02–N03, D297162547456N01, D860017756807N02. Prior separately authorized synthetic development fixture only and previously inspected source locators; no new literature retrieval, official Bonsai trial, model calls, allocation, implementation, policy, adoption or change to E02–E04. Public-safe archival method and independently verified synthetic observations only; no private source or evaluator. Prior counters unknown; no additional allocation. Owner review, no merge.",
+  "Paths": [
+    "sources/research/investigationIssue18.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
