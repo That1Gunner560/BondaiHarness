@@ -1,0 +1,32 @@
+{
+  "TaskId": "Task261226225900",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "dae7851ad7d887d546ab5c48401fe0e62d917609",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "Administrative routing of archived normal/low-priority methods #64–102; eight distinct proposed/unrun comparisons E35–E42, 31 refinements to existing or shared comparison/evaluator stages. Preserve E01–E34, source-note history, Q001/P001 Deferred and P002 existing data only. One backlog path; no new trial, implementation, source/authority decision, default, spend, model request or release.",
+  "Paths": [
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [
+    "Task261226222100",
+    "Task261226223000",
+    "Task261226223300",
+    "Task261226223500",
+    "Task261226223801",
+    "Task261226224200",
+    "Task261226224400"
+  ],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
