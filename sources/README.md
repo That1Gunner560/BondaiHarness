@@ -37,3 +37,5 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S994120099885N02** · recommendation · [Close resolved research leads and report stopping status](research/researchCompletionProposal.txt)
 - **S860017756807N01** · owner · [Route research completions into experiments and allocation requests](owner/researchFollowUpRequest.txt)
 - **S360865548426N01** · owner · [Default-on revocable self-approval toggle for Jaden’s research allocations](owner/allocationAutoApprovalRequest.txt)
+- **S609671560904N01** · owner · [Assign importance and address higher-priority leads first](owner/researchPriorityRequest.txt)
+- **S261226162839N01** · recommendation · [Compact informational research notification proposal](research/notificationDigestProposal.md)

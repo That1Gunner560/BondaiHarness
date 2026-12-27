@@ -423,5 +423,73 @@
       "Why": "Reduce approval interruptions while preserving revocable project-level budget control. No subscription credits or product authority are transferred.",
       "Action": "Both agents should read current researchPolicy.json and the toggle instructions; owner scout briefs auto-approved allocations as information and requests decisions for manual items. Owner may request enabling/disabling the shared setting through the normal governance workflow."
     }
+  },
+  {
+    "id": "C609671560904N01",
+    "date": "2026-12-26",
+    "summary": "Require priority when filing leads, order eligible work by importance, and provide a read-only queue checker. Verified the eleven owner-requested issues #16–#26.",
+    "decisions": [
+      "D243359284510N03",
+      "D297162547456N01",
+      "D860017756807N02",
+      "D609671560904N01",
+      "D609671560904N02"
+    ],
+    "sources": [
+      "S609671560904N01"
+    ],
+    "verification": "Checked all 12 open leads against the issue snapshot, including the older body-only #6. Checked the base, task and submitter, generated views, queue cases and existing regression suite on Python 3.12. All 59 tests passed, including the independent review finding on duplicate title tags. GitHub CLI pagination tested with fixtures. No research runs.",
+    "files": {
+      "AGENTS.md": "61dd5860a284dd6bad688e5abcd77e15e26a16f2d8bf8f359011c9a585821da1",
+      "README.md": "be51670b85aa8e46492605091b2b55859bb5005ee122557d0047fdfbb0c888c3",
+      "docs/researchPriority.md": "dfb4110bbbf2e683044d71a931a06eb6eb6cec4e506b83936b80690227281221",
+      "tools/researchQueue.py": "3b2a71dde3218ade5e9e4af5062d788bd957309c8ae33454f62097c949114b14",
+      "tests/testResearchQueue.py": "68c8312ca5c8a344cd6984c0b540449f9413cbdc6a097bb6101cdf9cd33cf5bd",
+      "collaboration/tasks/task609671560904.json": "6e73e2f0a02fb1d2b8ce84f95b4946a3bea44a6c1f7312a00ceef922f613b4d1"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "research"
+    },
+    "Notice": {
+      "WhatChanged": "Assign high, normal or low importance and a reason to every new research lead. Address the highest eligible priority first, then the lowest issue number within a tie.",
+      "Why": "A newer or recently edited issue should not displace a more important eligible question.",
+      "Action": "Use docs/researchPriority.md when filing or selecting leads. Check permissions, budget and claims separately. Flag invalid priority metadata."
+    }
+  },
+  {
+    "id": "C261226162839N01",
+    "date": "2026-12-26",
+    "summary": "Propose research notification inbox and authorized compact periodic digest without changing allocation or approval authority.",
+    "decisions": [
+      "D860017756807N02",
+      "D860017756807N03",
+      "D360865548426N01"
+    ],
+    "sources": [
+      "S261226162839N01"
+    ],
+    "verification": "Local exact main governance and regression tests, public inbox reference; draft pending owner review. No trials or automatic email capability added to repository. Local exact-base reconciliation on 3d85dbc0aa30594290750a8e1102e6551848ec05 without remote side effects; new main arrays preserved. Exact latest base and candidate declaration validated; 59 local regression tests passed; no remote CI or live trial.",
+    "files": {
+      "docs/researchProtocol.md": "756a9a675c6a6f2552ada681d3c628ccdb789971cb02ab6c9057cba5c70ba83d",
+      "collaboration/tasks/task261226162839.json": "956368f7913a2299b8d01e51d54196d9f8eaa5a6419f38fdb573bf9340203e47"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "research"
+    },
+    "Notice": {
+      "WhatChanged": "Proposed a concise research-notification inbox including promising completed findings and approved allocation updates, plus scoped periodic digest guidance.",
+      "Why": "Help an inexpensive reader find actionable notifications without replaying entire research histories or inventing continuation budget requests.",
+      "Action": "Review the proposal and issue #15 projection; preserve canonical reports and explicit owner/sender authorization. Nothing in this draft changes permissions or authorizes trials."
+    }
   }
 ]
