@@ -35,3 +35,4 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S297162547456N01** · owner · [Request a dedicated area for experimental questions](owner/experimentBacklogRequest.txt)
 - **S994120099885N01** · owner · [Require research completion reporting and lead cleanup](owner/researchCompletionRequest.txt)
 - **S994120099885N02** · recommendation · [Close resolved research leads and report stopping status](research/researchCompletionProposal.txt)
+- **S860017756807N01** · owner · [Route research completions into experiments and allocation requests](owner/researchFollowUpRequest.txt)
