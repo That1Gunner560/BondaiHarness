@@ -358,5 +358,13 @@
     "path": "sources/research/investigationIssue25.md",
     "origin": "Previously separately authorized bounded primary method preparation; issue #25 claim receipt 8111878673; consolidated archival review only, no new retrieval or official trial.",
     "sha256": "78ba1fd7afa4cc5ee4457ca8a7e497b2a0fe4180234658e691bce055f652ea82"
+  },
+  {
+    "id": "S261226213500N01",
+    "kind": "owner",
+    "title": "Owner queue dispositions of Q001/Q002/P001/P002, 2026-12-27",
+    "path": "sources/owner/queueDisposition20261227.txt",
+    "origin": "Verified owner account 246554485, issue 12 comments 8112696794 and 8112706047; exact complete public bodies as returned by GitHub; first explicitly relayed by Codex; headers added; no private material or omissions.",
+    "sha256": "52ae890467a0c354772cd3ef5ab76bbbedd9064be7b0fac38efd9143c02b666e"
   }
 ]

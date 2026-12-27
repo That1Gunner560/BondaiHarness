@@ -5,7 +5,7 @@
   "Agent": "dot",
   "BaseCommit": "651bdc89550f40d66691391087c51b59ec6fa97b",
   "Updated": "2026-12-27",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Record owner-authorized Q002/P002 dispositions and Q001/P001 deferrals from verified issue 12 comments 8112696794 and 8112706047. Preserve historical evidence; topics queueDisposition, historicalAuthority, existingTraceMeasurement; no trace access or inspection in this task, no trials, spending, product/retrieval adoption, new approvals or PR29 implementation.",
   "Paths": [
     "governance/queue.md",
@@ -14,12 +14,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Recorded exact public owner comments and four queue dispositions, with separate Q002 and P002 authority records; no traces inspected or measured.",
+    "Rationale": "Make owner-authorized scope explicit without retroactive inferred approval or unauthorized trials.",
+    "Assumptions": "Existing authorized redacted trace availability unverified; P002 waits on data. Q001/P001 remain deferred.",
+    "Checks": "Local exact main 651bdc89550f40d66691391087c51b59ec6fa97b tree 0f30457c63a8e19a20c29c2e63773e5749aca369; baseline and initial candidate 59/59 regression tests each passed, governance base/branch/PR identity and staged diff checks passed. Verified exact public owner excerpts, source digest and four queue dispositions. No runtime/product tests apply; no trace inspection, trial, spend, remote CI or integration.",
+    "Risks": "Structural validation does not authenticate the speaker or establish availability, measurement results or authorization beyond recorded scope. Public comment authorship was checked through GitHub.",
+    "NextStep": "Historical evidence reconciliation may proceed as separate verified scope. Inspect P002 data only when accessible, authorized and redacted; retain unknown values. Do not start P001 or Q001 deferred scope or change retrieval defaults.",
+    "References": "Issue 12 owner comments 8112696794 and 8112706047; S261226213500N01, D261226213500N01, D261226213500N02; Q001/Q002/P001/P002. Existing task is separate from PR29."
   }
 }

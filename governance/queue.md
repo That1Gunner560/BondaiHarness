@@ -2,9 +2,11 @@
 
 Track local measurements and candidate comparisons in the [experiment backlog](../docs/experiments/backlog.md). Use the [research lead inbox](https://github.com/That1Gunner560/BondaiHarness/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+researchLead) for exploratory handoffs under the [research protocol](../docs/researchProtocol.md); proposals requiring decisions stay here. Entries here carry no implementation authority. Preserve resolved IDs with a disposition and a link to the decision or evidence. Record an explicit hold with its owner source, affected scope and release condition. Silence leaves it in place.
 
+Owner dispositions on 2026-12-27: [exact archived owner statements](../sources/owner/queueDisposition20261227.txt), [approval](https://github.com/That1Gunner560/BondaiHarness/issues/12#issuecomment-8112696794) and [recordkeeping direction](https://github.com/That1Gunner560/BondaiHarness/issues/12#issuecomment-8112706047). No historical approval, trial execution, product adoption or additional spending follows from recording these dispositions.
+
 | ID | Status | Question or proposal | Evidence / next step |
 | --- | --- | --- | --- |
-| Q001 | Open | Which G1 revision is the comparison baseline? | Obtain the actual source pin, test results and authorized scope. S016 is a proposal. |
-| Q002 | Open | Which historical design directions have explicit approval? | Reconcile exact owner text against S011 and any later owner records. |
-| P001 | Proposed | Evaluate the native Codex probe against an unchanged control. | S017. Record budget, retained behavior and failures before drawing conclusions. |
-| P002 | Proposed | Measure how much evidence each model call carries before changing retrieval. | S018–S019. Identify available G1 measurements first. |
+| Q001 | Deferred | Which G1 revision is the comparison baseline? | Owner deferred. Actual source pin, test results and authorized scope still needed; S016 is a proposal. Wait for explicit owner disposition before resuming the deferred scope. |
+| Q002 | Resolved (authority rule) | Which historical design directions have explicit approval? | Unconfirmed historical directions remain candidate proposals, not approved requirements. Reconcile exact owner text against S011 and later owner records as separate work; do not infer or retroactively manufacture approval. |
+| P001 | Deferred | Evaluate the native Codex probe against an unchanged control. | Owner deferred. S017 is a proposal; no trial or spending authorized. Wait for explicit owner authorization and record budget, retained behavior and failures before drawing conclusions. |
+| P002 | Authorized (existing data only); awaiting available traces | Measure how much evidence each model call carries before changing retrieval. | S018–S019. Inspect/measure existing accessible authorized redacted G1 traces only; quantify evidence carried per call and repeated work. If unavailable, wait on data and retain unknown measurements. No new paid runs, retrieval-default change or trial budget authorized. |
