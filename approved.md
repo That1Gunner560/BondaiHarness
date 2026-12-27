@@ -21,16 +21,17 @@ Owner decisions in ledger order. Approval alone does not establish delivery or r
 - **D575724158200N03 · Attribute and filter changes** — Identify the submitting GitHub account and declared agent. Support filtering history by contributor, agent, system and generation.
 - **D784848072419N01 · Use lowerCamelCase (LCC)** — Use lowerCamelCase for project filenames, directories and new shared names. Keep both agents’ guidance consistent and retain platform entry points, stable identifiers and existing schema contracts.
 - **D784848072419N02 · Maintain a contributor guide** — Give both humans a shared guide to AI setup, lowerCamelCase naming, current conventions and approval authority.
-- **D243359284510N01 · Publish work intent before substantial work** — Both agents publish a short work intent before substantial research, planning, design or implementation using the existing task claim, compare file and semantic overlap, pause affected scope and seek human permission and peer agreement before resuming; retain owner approval rules. Routine questions and brief triage are exempt.
 - **D243359284510N02 · Conserve owner research usage and delegate promising leads** — The owner agent uses bounded scouting and hands promising discoveries to the coworker agent with evidence, context and next steps. Apply configurable per-investigation limits, disclose metering limitations and respect personal overrides. Research is not implementation authority.
 - **D243359284510N03 · Check research intake on repository interactions** — The coworker agent can opt into deeper research under its own authenticated account and configurable per-investigation budget. Check shared research leads on each repository interaction, including after main advances, and avoid duplicate investigations. An idle session cannot be triggered by GitHub pushes without an explicitly authorized execution integration.
 - **D297162547456N01 · Separate experimental questions from external research** — Maintain a dedicated area for questions that require Bonsai experiments, including reasoning effort by decision type. Keep useful external research leads open and distinguish them from workload-specific measurements.
-- **D994120099885N01 · Retire resolved research leads with preserved history** — When scoped research is resolved, archive evidence and final report, verify supporting links on main, then close the lead rather than deleting its notes or history. Keep incomplete and budget-limited external questions open; preserve human-approved deferrals and route local-only remaining work to the experiment backlog without claiming a completed trial.
 - **D994120099885N02 · Require research outcome and budget stopping reports** — Require a final research status footer for deep investigations and compatible scout handoffs, reporting completion vs budget limitation, blocker or experiment needed; distinguish measured, estimated and unknown token usage, actual stop reason, cumulative source/round counters and remaining work. Report useful checkpoints or interruptions as feasible. Do not fabricate telemetry or silently reset an investigation budget.
-- **D860017756807N01 · Submit research-derived experiment proposals** — Jaden’s deep agent may document proposed local comparisons or refine existing proposals with source links, decision criteria, controls and blockers under a scoped task and reviewed PR. Report experiment proposal links or pending blockers in the research completion report. Keep trial, spending, implementation and merge authority unchanged.
 - **D860017756807N02 · Review completion-derived leads and ask owner before exploration** — Both agents inspect new and updated completion reports and research leads at each repository interaction. Record linked experiment proposals and distinct follow-up leads with target profile and priority. Owner scout notifies its user of actionable new exploration, seeks explicit scope/budget permission before pursuing it, and never treats notification/automatic deep intake as permission. Preserve existing routing, claims, unresolved budgets, and history.
 - **D360865548426N01 · Revocable delegated approval of Jaden’s additional research allocations** — After each research session queue bounded, prioritized additional allocation requests for worthwhile unresolved external leads, preserve prior use and link the report. Owner scout surfaces requests and decisions and may mirror explicit requests as attributed metadata, without inheriting deep research. The owner-controlled default-on deepAutoApproveAdditionalResearchRequests toggle delegates approval of Jaden’s own eligible deep requests to his verified account only; require separate logged disposition and current trusted policy, personal budget authorization, scope, claim and hold checks. False or unverifiable policy restores manual owner approval before further delegated research; preserve history and stop at safe checkpoints. No other authority, automatic subscription transfer or budget reset is granted.
 - **D609671560904N01 · Assign research importance at creation** — Give each new research lead a reasoned priority on creation. Use the existing high, normal and low levels. Preserve the research protocol, permission checks, task claims, budget limits and experiment routing.
+- **D821604731592N01 · Publish work intent and resolve overlapping work peer-first** — Both verified agents publish scoped work intent before substantial work, scan paths and semantics and protect claims. Routine questions/triage remain exempt. Independent in-scope changes self-verify and self-merge after current-base checks; actual concurrent overlap requires peer review/coordination first, split or sequence one writer. Parked drafts remain protected and need reconciliation; queue unresolved overlap and continue independent work. Board reports all overlaps and blocks a focused task only against an active competing writer; no blanket human review gate. Preserve ledgers, attribution, holds and tests.
+- **D821604731592N02 · Delegate low-impact choices and queue significant decisions** — Both verified project agents may choose minor, reversible, local, testable low-risk design/product details consistent with authorized objectives and approved behavior; record standing authority and rationale, not fictitious owner approval. Queue significant or uncertain proposals and blocked work with evidence, recommendation, decision maker and unblock condition. Conclude affected scope and continue eligible work; if no eligible work remains, end with a handoff rather than idle. Preserve owner authority over significant changes, releases, explicit holds, research budgets, experiment execution and governance; no general role or budget elevation.
+- **D821604731592N03 · Automatically archive and close completed research leads** — Archive useful and negative findings and limitations, source links and completion footer, using validated self-merged archival PRs; after verification on main close completed external leads without deleting history and publish concise research updates. Keep incomplete and budget-limited questions open with reason, continuation requests under existing budget rules, and route local-only remaining questions to experiment backlog or close with linked proposed comparison. Do not claim unrun trials passed. If archival truly blocked, preserve draft, queue blocker and move on.
+- **D821604731592N04 · Self-merge research-derived experiment proposals** — Jaden may document proposed local comparisons or refinements with sources, criteria, controls and blockers under a scoped claim and validated self-merged PR when conflict-free; record experiment ID or pending blocker in the completion footer. Keep trials, significant adoption and spending subject to existing authority.
 
 ### Product
 
@@ -130,7 +131,7 @@ Give both humans a shared guide to AI setup, lowerCamelCase naming, current conv
 
 ### D243359284510N01 · Publish work intent before substantial work
 
-2026-12-26 · active · implementation · [S243359284510N01](./sources/owner/researchCoordinationRequest.txt)
+2026-12-26 · superseded by D821604731592N01 · implementation · [S243359284510N01](./sources/owner/researchCoordinationRequest.txt)
 
 Both agents publish a short work intent before substantial research, planning, design or implementation using the existing task claim, compare file and semantic overlap, pause affected scope and seek human permission and peer agreement before resuming; retain owner approval rules. Routine questions and brief triage are exempt.
 
@@ -154,7 +155,7 @@ Maintain a dedicated area for questions that require Bonsai experiments, includi
 
 ### D994120099885N01 · Retire resolved research leads with preserved history
 
-2026-12-26 · active · implementation · [S994120099885N01](./sources/owner/researchCompletionRequest.txt), [S994120099885N02](./sources/research/researchCompletionProposal.txt), [S994120099885N01](./sources/owner/researchCompletionRequest.txt)
+2026-12-26 · superseded by D821604731592N03 · implementation · [S994120099885N01](./sources/owner/researchCompletionRequest.txt), [S994120099885N02](./sources/research/researchCompletionProposal.txt), [S994120099885N01](./sources/owner/researchCompletionRequest.txt)
 
 When scoped research is resolved, archive evidence and final report, verify supporting links on main, then close the lead rather than deleting its notes or history. Keep incomplete and budget-limited external questions open; preserve human-approved deferrals and route local-only remaining work to the experiment backlog without claiming a completed trial.
 
@@ -166,7 +167,7 @@ Require a final research status footer for deep investigations and compatible sc
 
 ### D860017756807N01 · Submit research-derived experiment proposals
 
-2026-12-26 · active · implementation · [S860017756807N01](./sources/owner/researchFollowUpRequest.txt)
+2026-12-26 · superseded by D821604731592N04 · implementation · [S860017756807N01](./sources/owner/researchFollowUpRequest.txt)
 
 Jaden’s deep agent may document proposed local comparisons or refine existing proposals with source links, decision criteria, controls and blockers under a scoped task and reviewed PR. Report experiment proposal links or pending blockers in the research completion report. Keep trial, spending, implementation and merge authority unchanged.
 
@@ -199,3 +200,27 @@ Give each new research lead a reasoned priority on creation. Use the existing hi
 2026-12-26 · active · implementation · [S609671560904N01](./sources/owner/researchPriorityRequest.txt)
 
 Address higher-priority eligible leads first. Implementation scope covers only the read-only research queue utility and its tests. No harness runtime, investigation, automatic assignment or spending is authorized.
+
+### D821604731592N01 · Publish work intent and resolve overlapping work peer-first
+
+2026-12-26 · active · implementation · [S821604731592N01](./sources/owner/autonomousProgressRequest.txt), [S821604731592N01](./sources/owner/autonomousProgressRequest.txt) · replace D243359284510N01
+
+Both verified agents publish scoped work intent before substantial work, scan paths and semantics and protect claims. Routine questions/triage remain exempt. Independent in-scope changes self-verify and self-merge after current-base checks; actual concurrent overlap requires peer review/coordination first, split or sequence one writer. Parked drafts remain protected and need reconciliation; queue unresolved overlap and continue independent work. Board reports all overlaps and blocks a focused task only against an active competing writer; no blanket human review gate. Preserve ledgers, attribution, holds and tests.
+
+### D821604731592N02 · Delegate low-impact choices and queue significant decisions
+
+2026-12-26 · active · implementation · [S821604731592N01](./sources/owner/autonomousProgressRequest.txt), [S821604731592N01](./sources/owner/autonomousProgressRequest.txt)
+
+Both verified project agents may choose minor, reversible, local, testable low-risk design/product details consistent with authorized objectives and approved behavior; record standing authority and rationale, not fictitious owner approval. Queue significant or uncertain proposals and blocked work with evidence, recommendation, decision maker and unblock condition. Conclude affected scope and continue eligible work; if no eligible work remains, end with a handoff rather than idle. Preserve owner authority over significant changes, releases, explicit holds, research budgets, experiment execution and governance; no general role or budget elevation.
+
+### D821604731592N03 · Automatically archive and close completed research leads
+
+2026-12-26 · active · implementation · [S821604731592N01](./sources/owner/autonomousProgressRequest.txt), [S821604731592N01](./sources/owner/autonomousProgressRequest.txt) · replace D994120099885N01
+
+Archive useful and negative findings and limitations, source links and completion footer, using validated self-merged archival PRs; after verification on main close completed external leads without deleting history and publish concise research updates. Keep incomplete and budget-limited questions open with reason, continuation requests under existing budget rules, and route local-only remaining questions to experiment backlog or close with linked proposed comparison. Do not claim unrun trials passed. If archival truly blocked, preserve draft, queue blocker and move on.
+
+### D821604731592N04 · Self-merge research-derived experiment proposals
+
+2026-12-26 · active · implementation · [S821604731592N01](./sources/owner/autonomousProgressRequest.txt), [S821604731592N01](./sources/owner/autonomousProgressRequest.txt) · replace D860017756807N01
+
+Jaden may document proposed local comparisons or refinements with sources, criteria, controls and blockers under a scoped claim and validated self-merged PR when conflict-free; record experiment ID or pending blocker in the completion footer. Keep trials, significant adoption and spending subject to existing authority.
