@@ -254,5 +254,13 @@
     "path": "sources/owner/researchPriorityRequest.txt",
     "origin": "Bonsai Harness owner message, 26 December 2026 (Pacific). Complete instruction with final newline added.",
     "sha256": "67903029561b2fede19f8998c6651c2d224ce98bf6a9f596d942c5eab42f6326"
+  },
+  {
+    "id": "S261226200021N01",
+    "kind": "recommendation",
+    "title": "E04 methods and within-issue intervention controls",
+    "path": "sources/research/investigationIssue6.md",
+    "origin": "Prior preliminary methods observation on issue #6 comment 8111150865; separately claimed read-only archival follow-up, no new source search.",
+    "sha256": "253dbf786da66eb7256a60abf9feb50503483843aa19cf51ac0f93086c1fddca"
   }
 ]

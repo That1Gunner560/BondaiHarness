@@ -5,7 +5,7 @@
   "Agent": "dot",
   "BaseCommit": "3d85dbc0aa30594290750a8e1102e6551848ec05",
   "Updated": "2026-12-27",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Archive the existing preliminary E04 methods observation in researchLead #6 (comment 8111150865), separate independent follow-up invited by scout Task768556642392 handoff; narrow prospective matched-control method question, not editing scout note or experiment backlog. Topics stallRecovery, withinIssueControls, checkpointMatching, outcomeMeasurement. D006, D243359284510N02–N03. No new source search, budget increment, official trial, provider/production, policy, or adoption. Prior read-only source triage: four distinct primary papers, exact total source/round/token counters unknown; additional work bounded to documentation, source pins, checks and review. No authority transfer or unreviewed merge. Scope through current preparation window.",
   "Paths": [
     "sources/research/investigationIssue6.md"
@@ -13,12 +13,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Archived already-posted E04 methods correction, hypothetical selection example, source locators, limitations and bounded local comparison proposal. No source retrieval, official trial, allocation, backlog change, or adoption.",
+    "Rationale": "Match identical intervention frequency within issue/checkpoint/residual-budget strata and compare with uninterrupted continuation, distinguishing selection by issue difficulty from attempt-level intervention.",
+    "Assumptions": "Exact main 3d85dbc0aa30594290750a8e1102e6551848ec05; Q001 unresolved. Four distinct primary papers inspected in prior read-only triage, cumulative counters unknown. No further literature work.",
+    "Checks": "Exact published claim blob 68c5b9e7da5854e3c12e9ca6b220bfb929db9218 at 78a29d98181411e90dac7cd7137d79c699b86cfb; main commit/tree pinned, base governance and 59 regressions passed. Candidate seal/base/branch/identity, staged diff/prefix verification and 59 regressions locally checked. No remote writes, remote CI, actual experiments or product tests. Review pending.",
+    "Risks": "Cold-restart replay may not transfer to later state-preserving intervention; observed external study effects are not local outcomes. Resource caps and measurements remain unassigned; abstain on protected behavior, unknown effects or inconclusive paired evidence.",
+    "NextStep": "researchStatus: experimentRequired; stopReason: control correction archived, efficacy needs local comparison; budgetUsed: four distinct prior primary papers, source/round/token counters and token-limit status unknown, no new retrieval; remainingWork: owner review and Q001 plus separately authorized E04 trial; experimentProposals: refine existing E04, unrun; followUpLeads: none; allocationRequests: none.",
+    "References": "S261226200021N01; issue #6 preliminary comment 8111150865 and claim receipt 8111379095; Task768556642392 follow-up direction; D006, D243359284510N02–N03; docs/experiments/backlog.md E04 and docs/experiments/trialTemplate.md at main 3d85dbc0."
   }
 }

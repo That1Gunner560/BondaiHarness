@@ -460,5 +460,30 @@
       "Why": "A newer or recently edited issue should not displace a more important eligible question.",
       "Action": "Use docs/researchPriority.md when filing or selecting leads. Check permissions, budget and claims separately. Flag invalid priority metadata."
     }
+  },
+  {
+    "id": "C261226200021N01",
+    "date": "2026-12-27",
+    "summary": "Archive E04 methods correction for issue #6: match random intervention frequency within issue/checkpoint/residual-budget strata; compare with continuation; preserve holdings and route actual effects to local trials.",
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D243359284510N03"
+    ],
+    "sources": [
+      "S261226200021N01"
+    ],
+    "verification": "Exact source and own published claim pins, preserved prior ledger prefixes; local baseline and candidate governance/base/branch/submitter checks, staged diff and 59 baseline/59 candidate governance regressions. No remote CI, local experiment, source retrieval or production execution.",
+    "files": {
+      "collaboration/tasks/task261226200021.json": "137ce4ce1ec5ee405ab4e92837780d687ee8b6907ff0c6660326882f0783829a"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "research"
+    }
   }
 ]

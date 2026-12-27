@@ -64,6 +64,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226200021N01
+
+Archive E04 methods correction for issue #6: match random intervention frequency within issue/checkpoint/residual-budget strata; compare with continuation; preserve holdings and route actual effects to local trials.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226200021.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D243359284510N03
+
+Exact source and own published claim pins, preserved prior ledger prefixes; local baseline and candidate governance/base/branch/submitter checks, staged diff and 59 baseline/59 candidate governance regressions. No remote CI, local experiment, source retrieval or production execution.
+
 ### Change · 2026-12-26 · C609671560904N01
 
 Require priority when filing leads, order eligible work by importance, and provide a read-only queue checker. Verified the eleven owner-requested issues #16–#26.
