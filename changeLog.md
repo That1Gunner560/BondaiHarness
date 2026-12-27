@@ -64,6 +64,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226202840N01
+
+Archive five distinct methods leads #21–25 in one bounded review package: safe intermediate regression selection, cross-repository procedure transfer, review escalation calibration, optional evidence break-even, dependency-closed failed-patch salvage. Preserve individual methods and required limitations; no trial or adoption.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226202840.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02
+
+Exact claim, five source receipts and preserved ledger prefixes; local baseline/candidate governance/base/branch/submitter, staged diff and 59/59 local governance regressions checked. No new literature retrieval, remote CI, official trial or product execution.
+
 ### Change · 2026-12-26 · C609671560904N01
 
 Require priority when filing leads, order eligible work by importance, and provide a read-only queue checker. Verified the eleven owner-requested issues #16–#26.

@@ -5,7 +5,7 @@
   "Agent": "dot",
   "BaseCommit": "3d85dbc0aa30594290750a8e1102e6551848ec05",
   "Updated": "2026-12-27",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Single bounded documentation-only archival package of five remaining normal leads #21, #22, #23, #24, #25, oldest order; all high leads have draft review. Topics regressionSelection/verificationScheduling (E10), procedureTransfer/crossProjectLearning (E09), uncertaintyCalibration/reviewEscalation (exclude stalled attempts and worker effort), valueOfInformation/explorationStopping (E08, does not change #9), partialSalvage/patchDependencies (exclude restart decision #6). Five separately authorized completed external methods preparation notes, each ≤4 selected primary sources and ≤1 follow-up, exact tokens unknown, no new retrieval or official local trial. D243359284510N02–N03, D297162547456N01, D860017756807N02 preserved. Consolidate distinct notes in one review package to reduce repeated shared ledger reconciliation; no existing notes/backlog changes, product/code adoption, allocation, approval, private data, concealed evaluator or main merge. No overlap with existing claim paths. Q001 remains open.",
   "Paths": [
     "sources/research/investigationIssue21.md",
@@ -17,12 +17,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Claimed archival scope for previously prepared independent methods notes; no new trial or literature loop.",
-    "Rationale": "Protect review capacity by one coherent current-base documentation package while preserving lead-specific methods and footers.",
-    "Assumptions": "Exact current main and individual unclaimed lead receipts; all five are methods only; independent owner review.",
-    "Checks": "No official experiment, no new retrieval or allocation.",
-    "Risks": "Workload benefit unmeasured; conceptual relatedness to previous methods does not grant permission to revise those notes.",
-    "NextStep": "Review notes, append scoped source/change records, verify exact tree and candidate, draft PR for independent owner review.",
-    "References": "Issues #21–25; D243359284510N02–N03, D297162547456N01, D860017756807N02."
+    "Completed": "Archived the five distinct previously authorized normal-priority methods notes #21–25 with individual issue/claim evidence and seven-field completion footers: E10 regression selection, E09 procedure transfer, review escalation calibration, E08 pre-read value gate and failed-patch bounded salvage. No new retrieval, trial, allocation, implementation or adoption.",
+    "Rationale": "One bounded documentation-only review package reduces repeated ledger reconciliation while preserving each lead-specific topic, method evidence, limitations, proposed comparison and independent owner review.",
+    "Assumptions": "Exact main 3d85dbc0aa30594290750a8e1102e6551848ec05; Q001 unresolved. Each prior separately authorized preparation used four selected primary sources and at most one bounded follow-up/review batch; prior token, backend-fetch and cumulative allowance telemetry unknown. Methods only.",
+    "Checks": "Verified published claim blob 8404a7fe6a76b9474975e02e6f086f9b84d26c2a at 15bb9c997fc1a0bfc2232da8950a61c8e796c3ad, five public issue receipt locators, curated prior notes without new retrieval. Local baseline/candidate governance, staged seal/base/branch/identity, diff/prefix checks and 59 local regressions checked. No remote CI or official trial.",
+    "Risks": "Targeted test selection may miss true impact; procedure advice may leak or fail to transfer; confidence/consensus may be miscalibrated; optional read forecasts may be hindsight-biased or expensive; individually passing patch pieces may fail jointly. All proposed comparisons need independent acceptance and measured cost/retention.",
+    "NextStep": "Each of the five notes has its own seven-field footer: experimentRequired; no new retrieval or allocation. Owner review, Q001 and separately authorized matched resource-capped local comparisons, preserving existing leads/backlog. No automatic adoption or issue closure.",
+    "References": "S261226202840N01–N05; issue #21 receipt 8111874360, #22 8111876178, #23 8111877006, #24 8111878041, #25 8111878673; D243359284510N02–N03, D297162547456N01, D860017756807N02; prior public primary locators and pinned backlog/trial template in each source note."
   }
 }

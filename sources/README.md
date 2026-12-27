@@ -38,3 +38,8 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S860017756807N01** · owner · [Route research completions into experiments and allocation requests](owner/researchFollowUpRequest.txt)
 - **S360865548426N01** · owner · [Default-on revocable self-approval toggle for Jaden’s research allocations](owner/allocationAutoApprovalRequest.txt)
 - **S609671560904N01** · owner · [Assign importance and address higher-priority leads first](owner/researchPriorityRequest.txt)
+- **S261226202840N01** · recommendation · [E10 methods — conservative intermediate regression-test selection](research/investigationIssue21.md)
+- **S261226202840N02** · recommendation · [E09 methods — reviewed procedure transfer across unrelated repositories](research/investigationIssue22.md)
+- **S261226202840N03** · recommendation · [Review methods — uncertainty calibration and evidence-based escalation](research/investigationIssue23.md)
+- **S261226202840N04** · recommendation · [E08 methods — observable pre-read break-even and stopping](research/investigationIssue24.md)
+- **S261226202840N05** · recommendation · [Failed patch recovery — dependency-closed bounded salvage](research/investigationIssue25.md)

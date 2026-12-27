@@ -254,5 +254,45 @@
     "path": "sources/owner/researchPriorityRequest.txt",
     "origin": "Bonsai Harness owner message, 26 December 2026 (Pacific). Complete instruction with final newline added.",
     "sha256": "67903029561b2fede19f8998c6651c2d224ce98bf6a9f596d942c5eab42f6326"
+  },
+  {
+    "id": "S261226202840N01",
+    "kind": "recommendation",
+    "title": "E10 methods — conservative intermediate regression-test selection",
+    "path": "sources/research/investigationIssue21.md",
+    "origin": "Previously separately authorized bounded primary method preparation; issue #21 claim receipt 8111874360; consolidated archival review only, no new retrieval or official trial.",
+    "sha256": "7b16fd7f7bddec91f626a0025aab735ad56180fbfbf0d9a0c338b28e07a5efad"
+  },
+  {
+    "id": "S261226202840N02",
+    "kind": "recommendation",
+    "title": "E09 methods — reviewed procedure transfer across unrelated repositories",
+    "path": "sources/research/investigationIssue22.md",
+    "origin": "Previously separately authorized bounded primary method preparation; issue #22 claim receipt 8111876178; consolidated archival review only, no new retrieval or official trial.",
+    "sha256": "995819a8f2167b8a27d45804ad5670e155daabfd6c92316910693ea61c55ec1d"
+  },
+  {
+    "id": "S261226202840N03",
+    "kind": "recommendation",
+    "title": "Review methods — uncertainty calibration and evidence-based escalation",
+    "path": "sources/research/investigationIssue23.md",
+    "origin": "Previously separately authorized bounded primary method preparation; issue #23 claim receipt 8111877006; consolidated archival review only, no new retrieval or official trial.",
+    "sha256": "6f409a6fdbe204b037afc2de5451d0317d8b557ee9800028077ad5f4a218359c"
+  },
+  {
+    "id": "S261226202840N04",
+    "kind": "recommendation",
+    "title": "E08 methods — observable pre-read break-even and stopping",
+    "path": "sources/research/investigationIssue24.md",
+    "origin": "Previously separately authorized bounded primary method preparation; issue #24 claim receipt 8111878041; consolidated archival review only, no new retrieval or official trial.",
+    "sha256": "91a36f44f58c2b35c6e01a8e49b0346ab06abe50b6be99f728c915104ef46f2f"
+  },
+  {
+    "id": "S261226202840N05",
+    "kind": "recommendation",
+    "title": "Failed patch recovery — dependency-closed bounded salvage",
+    "path": "sources/research/investigationIssue25.md",
+    "origin": "Previously separately authorized bounded primary method preparation; issue #25 claim receipt 8111878673; consolidated archival review only, no new retrieval or official trial.",
+    "sha256": "78ba1fd7afa4cc5ee4457ca8a7e497b2a0fe4180234658e691bce055f652ea82"
   }
 ]

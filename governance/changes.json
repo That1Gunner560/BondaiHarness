@@ -460,5 +460,35 @@
       "Why": "A newer or recently edited issue should not displace a more important eligible question.",
       "Action": "Use docs/researchPriority.md when filing or selecting leads. Check permissions, budget and claims separately. Flag invalid priority metadata."
     }
+  },
+  {
+    "id": "C261226202840N01",
+    "date": "2026-12-27",
+    "summary": "Archive five distinct methods leads #21–25 in one bounded review package: safe intermediate regression selection, cross-repository procedure transfer, review escalation calibration, optional evidence break-even, dependency-closed failed-patch salvage. Preserve individual methods and required limitations; no trial or adoption.",
+    "decisions": [
+      "D243359284510N02",
+      "D243359284510N03",
+      "D297162547456N01",
+      "D860017756807N02"
+    ],
+    "sources": [
+      "S261226202840N01",
+      "S261226202840N02",
+      "S261226202840N03",
+      "S261226202840N04",
+      "S261226202840N05"
+    ],
+    "verification": "Exact claim, five source receipts and preserved ledger prefixes; local baseline/candidate governance/base/branch/submitter, staged diff and 59/59 local governance regressions checked. No new literature retrieval, remote CI, official trial or product execution.",
+    "files": {
+      "collaboration/tasks/task261226202840.json": "3b36398f1669a1c5fb2f02dc50de5b8346b312a2fd336e5f706e375f5c565d88"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "research"
+    }
   }
 ]
