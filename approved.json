@@ -1116,7 +1116,25 @@
     "S261226222100N03": "sources/research/investigationIssue63.md",
     "S261226222100N04": "sources/research/investigationIssue64.md",
     "S261226222100N05": "sources/research/investigationIssue65.md",
-    "S261226222100N06": "sources/research/investigationIssue66.md"
+    "S261226222100N06": "sources/research/investigationIssue66.md",
+    "S261226223000N01": "sources/research/investigationIssue67.md",
+    "S261226223000N02": "sources/research/investigationIssue68.md",
+    "S261226223000N03": "sources/research/investigationIssue69.md",
+    "S261226223000N04": "sources/research/investigationIssue70.md",
+    "S261226223000N05": "sources/research/investigationIssue71.md",
+    "S261226223000N06": "sources/research/investigationIssue72.md",
+    "S261226223300N01": "sources/research/investigationIssue73.md",
+    "S261226223300N02": "sources/research/investigationIssue74.md",
+    "S261226223300N03": "sources/research/investigationIssue75.md",
+    "S261226223300N04": "sources/research/investigationIssue76.md",
+    "S261226223300N05": "sources/research/investigationIssue77.md",
+    "S261226223300N06": "sources/research/investigationIssue78.md",
+    "S261226223500N01": "sources/research/investigationIssue79.md",
+    "S261226223500N02": "sources/research/investigationIssue80.md",
+    "S261226223500N03": "sources/research/investigationIssue81.md",
+    "S261226223500N04": "sources/research/investigationIssue82.md",
+    "S261226223500N05": "sources/research/investigationIssue83.md",
+    "S261226223500N06": "sources/research/investigationIssue84.md"
   },
   "files": {
     ".gitattributes": [
@@ -1318,6 +1336,39 @@
       "D609671560904N02",
       "D821604731592N01",
       "D821604731592N03"
+    ],
+    "collaboration/tasks/task261226223000.json": [
+      "D297162547456N01",
+      "D243359284510N02",
+      "D243359284510N03",
+      "D609671560904N01",
+      "D609671560904N02",
+      "D821604731592N01",
+      "D821604731592N03"
+    ],
+    "collaboration/tasks/task261226223300.json": [
+      "D297162547456N01",
+      "D243359284510N02",
+      "D243359284510N03",
+      "D609671560904N01",
+      "D609671560904N02",
+      "D821604731592N01",
+      "D821604731592N03"
+    ],
+    "collaboration/tasks/task261226223500.json": [
+      "D297162547456N01",
+      "D243359284510N02",
+      "D243359284510N03",
+      "D609671560904N01",
+      "D609671560904N02",
+      "D821604731592N01",
+      "D821604731592N03"
+    ],
+    "collaboration/tasks/task261226223800.json": [
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N03",
+      "D821604731592N04"
     ],
     "collaboration/tasks/task297162547456.json": [
       "D297162547456N01",
