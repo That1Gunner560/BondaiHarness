@@ -5,7 +5,7 @@
   "Agent": "dot",
   "BaseCommit": "3d85dbc0aa30594290750a8e1102e6551848ec05",
   "Updated": "2026-12-27",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Narrow source-first requirements/acceptance coverage method note for high lead #20, following #18/#19 independent claims. Topics requirementTranslation,specificationCoverage,independentSourceReading,sharedOmission. D243359284510N02–N03, D297162547456N01, D860017756807N02. Archive previously inspected primary methods locators and independently rerun disclosed synthetic obligation alignment demonstration, including failure if independent reference also wrong. No new literature retrieval, official trial, product/code adoption, approval, allocation, original case/register changes or policy. Existing preparation fixture not actual model extraction evaluation. Public-safe source note only, no private requirement text or concealed evaluator. Prior counters unknown; no budget request. No main merge.",
   "Paths": [
     "sources/research/investigationIssue20.md"
@@ -13,12 +13,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Archived narrow source-first obligation reconciliation method, prior primary method pointers, disclosed synthetic data-contract results and blind spots, and one matched comparison recommendation. No new retrieval, official trial, allocation, implementation or adoption.",
+    "Rationale": "Planner and verifier can jointly omit or distort original requirements before constructing a traceable acceptance register. Independently interpret original approved source, adjudicate disagreement and false alarms, seek authorized clarification, then verify actual executable behavior separately.",
+    "Assumptions": "Exact main 3d85dbc0aa30594290750a8e1102e6551848ec05; Q001 unresolved. Prior source/round/token counters unknown. Fixture was authored and disclosed, not actual independent model or human extraction.",
+    "Checks": "Verified published claim blob 953692f908132f2ec917dc70d2d85b296439b271 at a661159116583ca0f8e93b297a9a57ce8b61b82e; existing independent offline fixture 20/20 including expected blind spots. Local baseline/candidate governance, staged seal/base/branch/identity, diff/prefix checks and 59 local regressions checked. No remote CI or new experiments.",
+    "Risks": "Shared erroneous reference still aligns; source segmentation and interpretation are not established by graph or keyword coverage; test declarations are not executable evidence; separate readers may share systematic errors and add review costs.",
+    "NextStep": "researchStatus: experimentRequired; stopReason: method and disclosed limitations archived, comparative efficacy needs local evidence; budgetUsed: prior source/round/token counters unknown, no new retrieval or trial; remainingWork: owner review, Q001 and separately authorized matched resource-capped comparison; experimentProposals: one candidate source-first method comparison proposed/unrun, no backlog mutation; followUpLeads: none; allocationRequests: none.",
+    "References": "S261226201445N01; issue #20 claim receipt 8111639512; D243359284510N02–N03, D297162547456N01, D860017756807N02; pinned primary locators, backlog and trial template in source note."
   }
 }

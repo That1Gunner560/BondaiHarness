@@ -254,5 +254,13 @@
     "path": "sources/owner/researchPriorityRequest.txt",
     "origin": "Bonsai Harness owner message, 26 December 2026 (Pacific). Complete instruction with final newline added.",
     "sha256": "67903029561b2fede19f8998c6651c2d224ce98bf6a9f596d942c5eab42f6326"
+  },
+  {
+    "id": "S261226201445N01",
+    "kind": "recommendation",
+    "title": "Requirements methods: independent source-first obligation reconciliation",
+    "path": "sources/research/investigationIssue20.md",
+    "origin": "Prior primary method locators and separately authorized disclosed synthetic obligation-alignment fixture; issue #20 claim receipt 8111639512; no new literature retrieval or official trial.",
+    "sha256": "857af7c838251e7209496d5f2925382df2c163bbb0794732f77485579358603a"
   }
 ]

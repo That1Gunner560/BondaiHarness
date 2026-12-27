@@ -64,6 +64,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226201445N01
+
+Archive issue #20 source-first requirements method: independent original wording interpretation, semantic reconciliation, targeted clarification, disclosed synthetic alignment limitations and matched comparison design. Existing fixture is feasibility only.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226201445.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02
+
+Exact claim and source locators, preserved ledger prefixes, local baseline and candidate governance/base/branch/submitter checks, staged diff and 59/59 local governance regressions. No new source retrieval, remote CI, local experiment or product execution.
+
 ### Change · 2026-12-26 · C609671560904N01
 
 Require priority when filing leads, order eligible work by importance, and provide a read-only queue checker. Verified the eleven owner-requested issues #16–#26.

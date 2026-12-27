@@ -460,5 +460,31 @@
       "Why": "A newer or recently edited issue should not displace a more important eligible question.",
       "Action": "Use docs/researchPriority.md when filing or selecting leads. Check permissions, budget and claims separately. Flag invalid priority metadata."
     }
+  },
+  {
+    "id": "C261226201445N01",
+    "date": "2026-12-27",
+    "summary": "Archive issue #20 source-first requirements method: independent original wording interpretation, semantic reconciliation, targeted clarification, disclosed synthetic alignment limitations and matched comparison design. Existing fixture is feasibility only.",
+    "decisions": [
+      "D243359284510N02",
+      "D243359284510N03",
+      "D297162547456N01",
+      "D860017756807N02"
+    ],
+    "sources": [
+      "S261226201445N01"
+    ],
+    "verification": "Exact claim and source locators, preserved ledger prefixes, local baseline and candidate governance/base/branch/submitter checks, staged diff and 59/59 local governance regressions. No new source retrieval, remote CI, local experiment or product execution.",
+    "files": {
+      "collaboration/tasks/task261226201445.json": "d9dc86a9ee98a917466fb5092f4be9ec9eb3ff9f93aabdda15386c7e673897bb"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "research"
+    }
   }
 ]
