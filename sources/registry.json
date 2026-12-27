@@ -254,5 +254,13 @@
     "path": "sources/owner/researchPriorityRequest.txt",
     "origin": "Bonsai Harness owner message, 26 December 2026 (Pacific). Complete instruction with final newline added.",
     "sha256": "67903029561b2fede19f8998c6651c2d224ce98bf6a9f596d942c5eab42f6326"
+  },
+  {
+    "id": "S261226200205N01",
+    "kind": "recommendation",
+    "title": "Issue 16 structured rename versus contextual edit methods and preparation evidence",
+    "path": "sources/research/investigationIssue16.md",
+    "origin": "Existing preparatory comparison and source-method pointers archived under issue #16 claim receipt 8111407129; independently verified synthetic observations, no new literature retrieval or trial.",
+    "sha256": "5a33a7d72314e23bb3ca0cd87c5fd081fd6691cfa23c511b1372e17078b29916"
   }
 ]

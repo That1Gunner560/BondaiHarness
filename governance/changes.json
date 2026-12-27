@@ -460,5 +460,31 @@
       "Why": "A newer or recently edited issue should not displace a more important eligible question.",
       "Action": "Use docs/researchPriority.md when filing or selecting leads. Check permissions, budget and claims separately. Flag invalid priority metadata."
     }
+  },
+  {
+    "id": "C261226200205N01",
+    "date": "2026-12-27",
+    "summary": "Archive issue #16 narrow structured rename versus contextual edits methods, corrected workspace-bound synthetic preparation and conservative recommendation; retain ordinary exact-context edits and prospective local comparison pending review.",
+    "decisions": [
+      "D243359284510N02",
+      "D243359284510N03",
+      "D297162547456N01",
+      "D860017756807N02"
+    ],
+    "sources": [
+      "S261226200205N01"
+    ],
+    "verification": "Exact published claim blob, main pin and source digest; preserve prior ledger prefixes and decisions; local base/branch/submitter checks, staged whitespace and 59 governance regressions. Existing synthetic v1/v1.1 observations archived (24/24 corrected tests independently rerun). No remote CI, new source retrieval, official trial, model request, allocation or production execution.",
+    "files": {
+      "collaboration/tasks/task261226200205.json": "b91e86c85a89a61681a6e546cb31c1a92d325213e9a63e2b777b4ff869b19e16"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "research"
+    }
   }
 ]

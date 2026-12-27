@@ -5,7 +5,7 @@
   "Agent": "dot",
   "BaseCommit": "3d85dbc0aa30594290750a8e1102e6551848ec05",
   "Updated": "2026-12-27",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Narrow archive of existing preparatory comparison relevant to issue #16 (next eligible after #6 archival claim Task261226200021): one version-bound structured symbol rename against ordinary contextual text patch, literature method evidence and clearly limited synthetic dev-support feasibility observations. Topics editInterfaces, structuredEdits, versionBoundEdits. D243359284510N02–N03, D297162547456N01, D860017756807N02. No source search expansion, official Bonsai trial, implementation, budget increment, provider, policy or adoption. Separate previously authorized local preparation fixture; no claim of model-level savings. Scope only document with public-safe source locators and independently verified synthetic facts; no private source, hidden oracle or account information. Prior study reads/usage exact total unknown; no additional allocation. No main merge.",
   "Paths": [
     "sources/research/investigationIssue16.md"
@@ -13,12 +13,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Archived existing narrow typed-versus-contextual rename feasibility evidence, independently found cross-workspace replay defect and v1.1 correction, external methods pointers, scope-limited recommendation and candidate future comparisons. No new literature retrieval, official trial, model request, allocation, implementation or adoption.",
+    "Rationale": "Start ordinary reviewed exact-context edits; optional trustworthy binding adapter compiles to same reviewer-visible version/identity-bound concrete edits through common governance; do not require a generic semantic engine.",
+    "Assumptions": "Exact main 3d85dbc0aa30594290750a8e1102e6551848ec05; Q001 open. Previous source/round/token totals unknown; existing separate synthetic prep not a Bonsai trial. No new retrieval.",
+    "Checks": "Exact published claim blob a4dd5fcf058fe4f86b1778c9de57a465a3862898 at 7ba22e6aca73f6cc35c447033d5f1d430d9b4d81; main pinned. Prior synthetic v1 suite 20/20 with independent cross-workspace defect; v1.1 24/24 independently rerun. Candidate seal/base/branch/identity/staged diff, append-only ledger and 59 governance regressions locally checked. No remote CI or new experiment. Review pending.",
+    "Risks": "Compact request bytes are not model usage, speed, correctness or repair cost advantage. Shared validator uses typed planner; independent expected-byte/runtime tests on narrow fixture. Logical workspace identity in trusted SQLite not OS identity/authentication, native multi-file atomicity or general language binding.",
+    "NextStep": "researchStatus: experimentRequired; stopReason: narrow recommendation and existing prep archived, efficacy needs local comparison; budgetUsed: exact prior source/round/token counters unknown, no new retrieval or trial; remainingWork: owner review and Q001 plus separately authorized resource-capped local comparison if pursued; experimentProposals: candidate typed vs ordinary contextual edit comparison, proposed/unrun, no backlog mutation; followUpLeads: none; allocationRequests: none.",
+    "References": "S261226200205N01; issue #16 claim receipt 8111407129; Task261226200205; D243359284510N02–N03, D297162547456N01, D860017756807N02; S010, S018; primary method locators and synthetic fixture observations in source note."
   }
 }
