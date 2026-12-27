@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task609671560904",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "Codex",
+  "BaseCommit": "60467e15ab042dab6c0fa98186e87bb3cd876106",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "Record eleven owner-requested questions as GitHub researchLead metadata and implement importance-first intake using the existing priority field. Topics leadPriority, intakeOrder, leadValidation. D243359284510N02–N03, D297162547456N01, D860017756807N02, D360865548426N01 and current owner request. Add agent instructions, separate intake guidance, a read-only sorter and tests. No research, trials, allocations, changes to peer claims, attribution, notifications policy or authority. Avoid reserved contributorGuide.md (Task261226161928) and docs/researchProtocol.md (Task261226162839). Coordinate guide integration before merge.",
+  "Paths": [
+    "AGENTS.md",
+    "README.md",
+    "docs/researchPriority.md",
+    "tools/researchQueue.py",
+    "tests/testResearchQueue.py",
+    "sources/owner/researchPriorityRequest.txt"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
