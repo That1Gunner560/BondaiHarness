@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261226224400",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "6890666c4476adf98f45d027c9b6887ec99e1a6b",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "#97 resourceAwareScheduling, contention, peakUtilization; distinct from E06 agent concurrency; #98 languageChoice, tokenEfficiency, readability; future stack decision; #99 agentFriendlyAPIs, affordances, libraryDocumentation; adjacent #17/code reuse; #100 cacheLocality, sessionScheduling, hostedProviderLimits; adjacent prefix notes; #101 harnessConfiguration, supplyChain, leastPrivilege; complements authority boundary; #102 harnessRefactoring, runtimeGraph, workflowDebt; distinct from E07 app design; independent deep external review only, 20k estimated tokens, max12 retrievals and 3 rounds per issue, no trial or extra allocation",
+  "Paths": [
+    "sources/research/investigationIssue97.md",
+    "sources/research/investigationIssue98.md",
+    "sources/research/investigationIssue99.md",
+    "sources/research/investigationIssue100.md",
+    "sources/research/investigationIssue101.md",
+    "sources/research/investigationIssue102.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
