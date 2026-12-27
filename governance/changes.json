@@ -1228,5 +1228,39 @@
       "Generation": "shared",
       "System": "research"
     }
+  },
+  {
+    "id": "C261226224200N01",
+    "date": "2026-12-27",
+    "summary": "Archive scoped external research methods for #91, #92, #93, #94, #95, #96, preserve individual completion limits and local comparison proposals.",
+    "decisions": [
+      "D297162547456N01",
+      "D243359284510N02",
+      "D243359284510N03",
+      "D609671560904N01",
+      "D609671560904N02",
+      "D821604731592N01",
+      "D821604731592N03"
+    ],
+    "sources": [
+      "S261226224200N01",
+      "S261226224200N02",
+      "S261226224200N03",
+      "S261226224200N04",
+      "S261226224200N05",
+      "S261226224200N06"
+    ],
+    "verification": "Exact current main 50e1d1ee72be828a33eb99e063ed8e42d38a9e9d, tree 3eec5746c150e35b42e8f8b544cee5fe576dfbdf; published claim head 108f8b76698f73055ec2fb01abac556c56e77330, tree d7a0f8329b4e65fc73cac3b9436f78b3cf2157bd, original claim base 35d5f2e210b19805b9a82a84c50176ee912e9600 preserved. Exact source paths/bytes/footers, unchanged historical ledger prefixes, seal, base, branch, contributor and staged whitespace; baseline/candidate 65/65 local regressions. No remote CI, provider trial or product tests.",
+    "files": {
+      "collaboration/tasks/task261226224200.json": "8532157dca8e7d715329c2137b36338ffca5aaddf08bcb601fe5465238c54b2a"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "research"
+    }
   }
 ]

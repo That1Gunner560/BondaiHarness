@@ -798,5 +798,53 @@
     "path": "sources/research/investigationIssue90.md",
     "origin": "External methods note for Task261226223801; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/90#issuecomment-8114028456. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
     "sha256": "761b3a0988c5579d6dcbd208363ab6643499dc2c7e0662d56cb98365cd466ce3"
+  },
+  {
+    "id": "S261226224200N01",
+    "kind": "recommendation",
+    "title": "91 — Compact documentation fidelity, not blanket instruction injection",
+    "path": "sources/research/investigationIssue91.md",
+    "origin": "External methods note for Task261226224200; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/91#issuecomment-8114086442. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "78023ea2aa1f2d31df9849fda915ea6612486ec5d8133829a9248d5377c8d4fc"
+  },
+  {
+    "id": "S261226224200N02",
+    "kind": "recommendation",
+    "title": "Issue 92 — high-value review evidence and bounded human decisions",
+    "path": "sources/research/investigationIssue92.md",
+    "origin": "External methods note for Task261226224200; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/92#issuecomment-8114087880. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "9d6dbb29be480c2c41be7dd233d2c5e42877dbe719fd9fb376d56e5abdd0ac1a"
+  },
+  {
+    "id": "S261226224200N03",
+    "kind": "recommendation",
+    "title": "Issue 93 — maintainability drift beyond passing tests",
+    "path": "sources/research/investigationIssue93.md",
+    "origin": "External methods note for Task261226224200; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/93#issuecomment-8114088675. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "a2ba8052e75781573733891e9937738c69b7d4cee42c0035165b5b0c49de652f"
+  },
+  {
+    "id": "S261226224200N04",
+    "kind": "recommendation",
+    "title": "Issue 94 — Version-aware dependency and API grounding",
+    "path": "sources/research/investigationIssue94.md",
+    "origin": "External methods note for Task261226224200; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/94#issuecomment-8114089823. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "e05fec2e3c90d66f115a3464bc414947a8c18a25f455ca7065e63f293874cd93"
+  },
+  {
+    "id": "S261226224200N05",
+    "kind": "recommendation",
+    "title": "Issue 95 — Search existing repository utilities by intent without forced reuse",
+    "path": "sources/research/investigationIssue95.md",
+    "origin": "External methods note for Task261226224200; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/95#issuecomment-8114090986. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "2fcafb81ed696777cfe25d353f730bcc1ebfcf4e3c1e630363ce63c53fa05584"
+  },
+  {
+    "id": "S261226224200N06",
+    "kind": "recommendation",
+    "title": "Issue 96 — Benchmark memory corrections across long agent sessions",
+    "path": "sources/research/investigationIssue96.md",
+    "origin": "External methods note for Task261226224200; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/96#issuecomment-8114092095. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "58bb863ef0000ad10099fac5c41179d662d5b3f0607d851d683648b8196805ac"
   }
 ]
