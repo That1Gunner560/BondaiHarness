@@ -1090,7 +1090,9 @@
     "S261226161928N01": "sources/research/requestProvenanceProposal.md",
     "S261226161928N02": "sources/owner/requestProvenanceApproval20261227.txt",
     "S261226152759N01": "sources/research/longHorizonEvaluation.md",
-    "S261226152759N02": "sources/research/activeObligationContextStudy.md"
+    "S261226152759N02": "sources/research/activeObligationContextStudy.md",
+    "S261226155318N01": "sources/research/reasoningEffortRouting.md",
+    "S261226155318N02": "sources/research/parallelWorkerAllocation.md"
   },
   "files": {
     ".gitattributes": [
@@ -1156,6 +1158,13 @@
       "D006",
       "D243359284510N02",
       "D243359284510N03",
+      "D821604731592N01",
+      "D821604731592N03"
+    ],
+    "collaboration/tasks/task261226155318.json": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
       "D821604731592N01",
       "D821604731592N03"
     ],

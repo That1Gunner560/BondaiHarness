@@ -398,5 +398,21 @@
     "path": "sources/research/activeObligationContextStudy.md",
     "origin": "Agent dot for contributor 58309536, 26 December 2026, Task261226152759. Complete original research note at sources/research/activeObligationContextStudy.md, with selected findings linked to primary sources. No private records included.",
     "sha256": "63f05160d11be33d702494aa3bbdc619a3609cf883304f2399da4acd705a29cd"
+  },
+  {
+    "id": "S261226155318N01",
+    "kind": "recommendation",
+    "title": "E01 reasoning effort methods",
+    "path": "sources/research/reasoningEffortRouting.md",
+    "origin": "Primary-source review and proposed matched local comparison; experiment backlog E01/E06",
+    "sha256": "bd8ade8e4176c117d0460eb0ea2a07a28884d2a53206a5e37f25965a62bd930a"
+  },
+  {
+    "id": "S261226155318N02",
+    "kind": "recommendation",
+    "title": "E06 parallel worker allocation methods",
+    "path": "sources/research/parallelWorkerAllocation.md",
+    "origin": "Primary-source review and proposed matched local comparison; experiment backlog E01/E06",
+    "sha256": "5d07580c954b906228c2d03f8ebc08b05f47b95740b5060862c953be6393a141"
   }
 ]

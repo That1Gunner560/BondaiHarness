@@ -82,6 +82,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-26 · C261226155318N01
+
+Archive primary-source methods and matched controls for E01 reasoning effort and E06 parallel worker allocation.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226155318.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D297162547456N01, D821604731592N01, D821604731592N03
+
+Exact source/ledger pins, governance checks and 50 local regressions; no actual experiments, resource use or product behavior established. Local exact-base reconciliation on 3d85dbc0aa30594290750a8e1102e6551848ec05 without remote side effects; new main arrays preserved. Exact latest base and candidate declaration validated; 59 local regression tests passed; no remote CI or live trial. Exact current main d79d61b7721f4c91aaaecbc779224fc46032761c, base/branch/submitter and historical prefixes verified, both local regression suites 65/65; prior source bytes unchanged, no requester inferred, Q001/P001 deferred and P002 redacted-data-only pending. No new retrieval, trial, remote CI or product execution.
+
 ### Change · 2026-12-26 · C261226152759N01
 
 Archive proposed checks for retained behavior, revised obligations and evidence handoffs across development checkpoints.

@@ -56,3 +56,5 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261226161928N02** · owner · [Owner approval of optional prospective requester provenance](owner/requestProvenanceApproval20261227.txt)
 - **S261226152759N01** · recommendation · [What still works after the next change?](research/longHorizonEvaluation.md)
 - **S261226152759N02** · recommendation · [Which evidence should survive a handoff?](research/activeObligationContextStudy.md)
+- **S261226155318N01** · recommendation · [E01 reasoning effort methods](research/reasoningEffortRouting.md)
+- **S261226155318N02** · recommendation · [E06 parallel worker allocation methods](research/parallelWorkerAllocation.md)
