@@ -1,0 +1,33 @@
+{
+  "TaskId": "Task360865548426",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "Codex",
+  "BaseCommit": "296e36708cd93dc19c830467506728d8be4d0a30",
+  "Updated": "2026-12-26",
+  "Status": "Claimed",
+  "Scope": "Owner explicitly requests default-on toggle allowing Jaden’s verified deep agent to approve its own additional research allocation requests. Implement narrow revocable project-budget delegation and validation, manual fallback, audit/notification and personal budget/hold constraints. Topics researchAllocation, revocableDelegation, autoApproval. D860017756807N03 affected; preserve scout permission, experiment proposals, no general role authority or actual research spend. Existing open research claims/PRs and issue status excluded.",
+  "Paths": [
+    "AGENTS.md",
+    "contributorGuide.md",
+    "collaboration/workflow.md",
+    "docs/researchProtocol.md",
+    "governance/researchPolicy.json",
+    "tools/govern.py",
+    "tests/testGovern.py",
+    "sources/owner/allocationAutoApprovalRequest.txt"
+  ],
+  "DependsOn": [
+    "Task860017756807"
+  ],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
