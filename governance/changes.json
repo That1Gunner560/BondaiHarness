@@ -438,14 +438,14 @@
     "sources": [
       "S609671560904N01"
     ],
-    "verification": "Checked all 12 open leads against the issue snapshot, including the older body-only #6. Checked the base, task and submitter, generated views, queue cases and existing regression suite on Python 3.12. GitHub CLI pagination tested with fixtures. No research runs.",
+    "verification": "Checked all 12 open leads against the issue snapshot, including the older body-only #6. Checked the base, task and submitter, generated views, queue cases and existing regression suite on Python 3.12. All 59 tests passed, including the independent review finding on duplicate title tags. GitHub CLI pagination tested with fixtures. No research runs.",
     "files": {
       "AGENTS.md": "61dd5860a284dd6bad688e5abcd77e15e26a16f2d8bf8f359011c9a585821da1",
       "README.md": "be51670b85aa8e46492605091b2b55859bb5005ee122557d0047fdfbb0c888c3",
       "docs/researchPriority.md": "dfb4110bbbf2e683044d71a931a06eb6eb6cec4e506b83936b80690227281221",
-      "tools/researchQueue.py": "56edb3a02a7400a14c3b6cb5eb7956df447bf42bca491021c1b720d305e1aaff",
-      "tests/testResearchQueue.py": "0a333950bcb420bb3df708103122f755777ae4d0471e344042db084828544fdf",
-      "collaboration/tasks/task609671560904.json": "5c23445f401789dedf2571a73e9a15ea0fab5cd16e64dbf9828835e6efd4f897"
+      "tools/researchQueue.py": "3b2a71dde3218ade5e9e4af5062d788bd957309c8ae33454f62097c949114b14",
+      "tests/testResearchQueue.py": "68c8312ca5c8a344cd6984c0b540449f9413cbdc6a097bb6101cdf9cd33cf5bd",
+      "collaboration/tasks/task609671560904.json": "6e73e2f0a02fb1d2b8ce84f95b4946a3bea44a6c1f7312a00ceef922f613b4d1"
     },
     "Attribution": {
       "ContributorId": "246554485",

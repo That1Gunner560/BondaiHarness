@@ -74,7 +74,7 @@ Type **governance** · Generation **shared** · System **research** · [Scope au
 
 Scope — D243359284510N03, D297162547456N01, D860017756807N02, D609671560904N01, D609671560904N02
 
-Checked all 12 open leads against the issue snapshot, including the older body-only #6. Checked the base, task and submitter, generated views, queue cases and existing regression suite on Python 3.12. GitHub CLI pagination tested with fixtures. No research runs.
+Checked all 12 open leads against the issue snapshot, including the older body-only #6. Checked the base, task and submitter, generated views, queue cases and existing regression suite on Python 3.12. All 59 tests passed, including the independent review finding on duplicate title tags. GitHub CLI pagination tested with fixtures. No research runs.
 
 ### Change · 2026-12-26 · C360865548426N01
 

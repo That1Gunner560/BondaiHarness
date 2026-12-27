@@ -34,6 +34,16 @@ class ResearchQueueTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'disagree'):
             queue.priority(dict(lead(7, 'low'), title=lead(7, 'high')['title']), draft=True)
 
+    def test_duplicate_priority_tags_never_count_as_the_question(self):
+        for second in ['high', 'low', 'NORMAL']:
+            row = dict(lead(9, 'high'), title=f'[researchLead] [high] [{second}] Which control?')
+            with self.subTest(second=second):
+                with self.assertRaisesRegex(ValueError, 'only one priority tag'):
+                    queue.priority(row, draft=True)
+                ordered, errors = queue.ranked([row])
+                self.assertEqual(ordered, [])
+                self.assertIn('#9 needs triage', errors[0])
+
     def test_invalid_entries_flagged_without_dropping_valid_leads(self):
         for body in [None, 'priority: high', '- **priority** — urgent — time sensitive',
                      'priority: high — first\npriority: low — second',

@@ -26,7 +26,10 @@ def priority(issue, *, draft=False):
     tag = re.match(r'^\[([^\]]*)\]\s*', rest)
     if draft and not tag:
         raise ValueError('include the priority tag in the title')
-    if not rest[tag.end() if tag else 0:].strip():
+    question = rest[tag.end():].strip() if tag else rest
+    if re.match(r'^\[(high|normal|low)\]', question, re.I):
+        raise ValueError('use only one priority tag in the title')
+    if not question:
         raise ValueError('missing question')
     fields = [m[1] for line in (issue.get('body') or '').splitlines()
               if (m := FIELD.match(line))]
