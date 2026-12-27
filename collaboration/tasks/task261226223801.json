@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261226223801",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "47dcc69283290e8c354e03cfc2a6037dfb52d1e9",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "#85 exactlyOnce, idempotency, sideEffects; implements P0 principle; #86 buildArtifactCache, hermeticInputs, artifactProvenance; distinct from tool-value caching and E10; #87 cutPointReplay, traceSimulation, harnessRegression; extends P0 replay; #88 modelDrift, compatibility, upgradeAcceptance; provider adapter adjacent; #89 skillInvocation, skillAdherence, procedureEvaluation; extends E09 transfer; #90 instructionAuthority, informationFlow, promptInjection; complements P1.3; independent deep external review only, 20k estimated tokens, max12 retrievals and 3 rounds per issue, no trial or extra allocation",
+  "Paths": [
+    "sources/research/investigationIssue85.md",
+    "sources/research/investigationIssue86.md",
+    "sources/research/investigationIssue87.md",
+    "sources/research/investigationIssue88.md",
+    "sources/research/investigationIssue89.md",
+    "sources/research/investigationIssue90.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
