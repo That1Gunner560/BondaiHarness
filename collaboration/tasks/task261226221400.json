@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261226221400",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "c544d3a265017eba2ac9e9be35c176998e2216e5",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "External methods and evidence-only archive for next eligible high-priority #49–54 in issue-number order: #49 toolMenu, schemaBudget, toolDiscovery; #50 instructionFreshness, contextRot, crossToolConflict; #51 testOracleIndependence, alignedErrors, testBeforeCode; #52 testAdequacy, mutationTesting, propertyTesting; #53 traceCompilation, workflowCompiler, deterministicMacros; #54 memoryConsolidation, episodicMemory, tieredMemory. Independent research scope, not implementation; #49 tool-menu recall differs from #46 observation output filtering; #54 consolidation differs from #43 validity, #51 independent oracle differs from #52 adequacy. Deep per-lead 20,000 estimated ceiling, 12 meaningful source reads including repeats, 3 follow-up rounds, exact token telemetry unknown; stop once method supported, separate local effect measurements proposed/unrun. Preserve Q001/P001 deferred, P002 existing authorized redacted data only, active claims and earlier evidence. No actual trial, new spend, product/model request, account, policy/default adoption or other branch edits. D297162547456N01, D609671560904N01/N02, D821604731592N01/N03.",
+  "Paths": [
+    "sources/research/investigationIssue49.md",
+    "sources/research/investigationIssue50.md",
+    "sources/research/investigationIssue51.md",
+    "sources/research/investigationIssue52.md",
+    "sources/research/investigationIssue53.md",
+    "sources/research/investigationIssue54.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
