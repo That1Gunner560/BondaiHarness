@@ -275,5 +275,216 @@
       "Why": "Prevent duplicate or conflicting effort and preserve the owner’s usage while handing promising investigations to the coworker.",
       "Action": "Sync main, update your AI instructions from contributorGuide.md, select your own research profile and budget, and check researchLead issues at each repo interaction."
     }
+  },
+  {
+    "id": "C297162547456N01",
+    "date": "2026-12-26",
+    "summary": "Create the experiment backlog and trial template. Separate questions for Bonsai trials from external research leads.",
+    "decisions": [
+      "D297162547456N01",
+      "D243359284510N02",
+      "D243359284510N03"
+    ],
+    "sources": [
+      "S297162547456N01"
+    ],
+    "verification": "Checked the base, task scope, attribution, local links, backlog entries and governance regressions on a connector snapshot. Documentation only. No model trials.",
+    "files": {
+      "AGENTS.md": "846d8615222ef3e605553f2c47d56c6ddfd62ff0619e211ff86f06c9e2f861f5",
+      "README.md": "d30cee25d6bfb4e0a4d463fff243e5e9a419d1cf9ddbe5bbab618a9a76ee3a56",
+      "contributorGuide.md": "c76fb762e3a383dcf044f59d651103d368616cb03af33af53d7b34eb8799ed4b",
+      "docs/researchProtocol.md": "5af24d47c445a79e2a8e936801a3cf85623793bbfa59ded8efb6e098b91c590f",
+      "docs/experiments/backlog.md": "1d276c14d57f9bc9acf42203b0c1f0af8bd6b30c6558d231b9940f83118a4768",
+      "docs/experiments/trialTemplate.md": "2e46865b12cddcfd8e45d25f4d183ca87073484431696cbaf11436cdc63642bd",
+      "governance/queue.md": "b472b12f5bb708f8ff9a02c9bba9d0a0c7b5c33b6bef275d65354ffae5f81d08",
+      "collaboration/tasks/task297162547456.json": "efda61d219ac324582bf96cd3b210921e40023990583b488eb4c9345fba95561"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "research"
+    },
+    "Notice": {
+      "WhatChanged": "Bonsai now tracks local comparisons in docs/experiments/backlog.md. The research inbox covers external questions that could change a decision.",
+      "Why": "The right settings depend on Bonsai workloads and need local measurements.",
+      "Action": "Both agents should check the backlog before starting a literature search. Link mixed questions and keep local trials out of automatic research intake."
+    }
+  },
+  {
+    "id": "C994120099885N01",
+    "date": "2026-12-26",
+    "summary": "Require research completion and budget-status footers; archive and close resolved leads without deleting their notes, preserving experimental routing and unresolved work.",
+    "decisions": [
+      "D243359284510N02",
+      "D243359284510N03",
+      "D297162547456N01",
+      "D994120099885N01",
+      "D994120099885N02"
+    ],
+    "sources": [
+      "S994120099885N01",
+      "S994120099885N02"
+    ],
+    "verification": "Verified base, PR identity, task scope, historical ledgers, changed-document links and all 47 governance regression tests against the integrated experiment backlog snapshot. No runtime or actual research tests apply; procedure is agent-enforced.",
+    "files": {
+      "AGENTS.md": "928f72274ead37ae96d94229d48435ac4e98728cc3532b789f8f51d76f312214",
+      "contributorGuide.md": "df9545c5f44d87e05e0ef424176151695479f98681ad21e512a8570a76a12485",
+      "docs/researchProtocol.md": "e242cfbdf75803c111c9443b9149b835a20f752bbb4b7a9fab3c4076efe90211",
+      "collaboration/tasks/task994120099885.json": "cab1de557c540ef5ddb669c5b554b73357a65ae84744c621429b1d545dc29ebb"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "research"
+    },
+    "Notice": {
+      "WhatChanged": "Research results now require a completion footer stating the outcome, stop reason, token/other budget usage and remaining work. Resolved leads close after verified evidence archival, without permanently deleting notes.",
+      "Why": "Avoid repeating finished research and distinguish a concluded investigation from one interrupted by a limit or missing evidence.",
+      "Action": "Both agents should refresh contributorGuide.md and docs/researchProtocol.md; Jaden’s deep agent must add the footer to each result and leave unfinished leads open or route experiment-only work appropriately."
+    }
+  },
+  {
+    "id": "C860017756807N01",
+    "date": "2026-12-26",
+    "summary": "Route completion reports into proposed experiments and follow-up leads, queue bounded additional deep-research allocations for owner decisions, and forbid automatic scout exploration or budget resets.",
+    "decisions": [
+      "D243359284510N02",
+      "D243359284510N03",
+      "D297162547456N01",
+      "D994120099885N01",
+      "D994120099885N02",
+      "D860017756807N01",
+      "D860017756807N02",
+      "D860017756807N03"
+    ],
+    "sources": [
+      "S860017756807N01"
+    ],
+    "verification": "Verified exact owner excerpts, preserved prior ledgers, base/branch/attribution and task scope, changed-document links and all 47 governance regressions on the main snapshot. Documentation only; no research or trials initiated.",
+    "files": {
+      "AGENTS.md": "9f45e4724096a1a764fc6acba170723aff057d0edb60d30bdb465218ea4b24d8",
+      "contributorGuide.md": "f84314c1ef0e085f1d1a406603595d95cb7ee9264985ac6a869be82640581b9b",
+      "docs/researchProtocol.md": "2b6a370ea024f41dc64d4a37f4b9679275fb0b0f83e98c7e0aac3f1e09b97e50",
+      "docs/experiments/backlog.md": "29b14bd54a1e02fb7d721c9d08f1ab724bb2f857fc079e847900db62433334df",
+      "collaboration/tasks/task860017756807.json": "20f0a830cfbcf4fe29a2b2f78b76b83d719602f82323381749302250c537d2ac"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "research"
+    },
+    "Notice": {
+      "WhatChanged": "Completion reports now link experiment proposals, new research leads, and additional token allocation requests for worthwhile unresolved leads. Jaden proposes experiments via reviewed PRs and queues a bounded allocation request at session end instead of automatically continuing.",
+      "Why": "Preserve promising work while preventing duplicate research, unapproved token use, and automatic transfers to the owner scout.",
+      "Action": "Both agents should refresh the research protocol and contributor guide. Owner scout briefs the owner on pending requests for approve/adjust/defer/decline decisions; Jaden resumes only with specific scope and personal budget authorization."
+    }
+  },
+  {
+    "id": "C360865548426N01",
+    "date": "2026-12-26",
+    "summary": "Add a default-on owner-controlled toggle for Jaden’s narrow self-approval of additional research allocations; retain audited request/decision records, notification, personal authorization, and manual fallback.",
+    "decisions": [
+      "D860017756807N02",
+      "D360865548426N01"
+    ],
+    "sources": [
+      "S360865548426N01"
+    ],
+    "verification": "Verified exact owner evidence, prior ledger prefixes, base/branch identity, task scope, changed-document links and governance regressions including both toggle states, malformed values and delegate identity. No live requests or runtime trials.",
+    "files": {
+      "AGENTS.md": "07d4d1cd3d308687ed50297f6d36ef50955d1d18ccca8184622afd3f0d310416",
+      "contributorGuide.md": "7a947f6140ff139a1c947531e099bf5901493602d58c48c4e3566116e95a9366",
+      "collaboration/workflow.md": "70b3e57d0e1dda7c368de53e32af40ac9b02c034ac9516e435cda42076ab5c84",
+      "docs/researchProtocol.md": "7cfd8ff6c9d733f646e7a3e752eec015f2f2b76362b68fb4dc6d7e329aad9722",
+      "governance/researchPolicy.json": "7e069f5e26d06d0feb60652ade684c15166cc55f25e5bfbf750b9e394f8ddbe7",
+      "tools/govern.py": "528c2765f26809a0d5084d2bf2bb6cb436e199e176ba06da85e0f37c3730ae6e",
+      "tests/testGovern.py": "a4e95c59718a22effa241e1b14c4a96b9cb69047c5dac51dbf1dc90b7e8e4638",
+      "collaboration/tasks/task360865548426.json": "03d99ca2d038fc3bb0f2e29cd877ea53c91f966c46f1c53f00d463a271d9ce8c"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "research"
+    },
+    "Notice": {
+      "WhatChanged": "The owner-controlled deepAutoApproveAdditionalResearchRequests toggle defaults to true; Jaden’s verified deep agent may self-approve eligible additional research allocations with logged disposition and personal/claim/budget checks. False restores manual approval and pauses unused delegated research at the next safe checkpoint.",
+      "Why": "Reduce approval interruptions while preserving revocable project-level budget control. No subscription credits or product authority are transferred.",
+      "Action": "Both agents should read current researchPolicy.json and the toggle instructions; owner scout briefs auto-approved allocations as information and requests decisions for manual items. Owner may request enabling/disabling the shared setting through the normal governance workflow."
+    }
+  },
+  {
+    "id": "C609671560904N01",
+    "date": "2026-12-26",
+    "summary": "Require priority when filing leads, order eligible work by importance, and provide a read-only queue checker. Verified the eleven owner-requested issues #16–#26.",
+    "decisions": [
+      "D243359284510N03",
+      "D297162547456N01",
+      "D860017756807N02",
+      "D609671560904N01",
+      "D609671560904N02"
+    ],
+    "sources": [
+      "S609671560904N01"
+    ],
+    "verification": "Checked all 12 open leads against the issue snapshot, including the older body-only #6. Checked the base, task and submitter, generated views, queue cases and existing regression suite on Python 3.12. All 59 tests passed, including the independent review finding on duplicate title tags. GitHub CLI pagination tested with fixtures. No research runs.",
+    "files": {
+      "AGENTS.md": "61dd5860a284dd6bad688e5abcd77e15e26a16f2d8bf8f359011c9a585821da1",
+      "README.md": "be51670b85aa8e46492605091b2b55859bb5005ee122557d0047fdfbb0c888c3",
+      "docs/researchPriority.md": "dfb4110bbbf2e683044d71a931a06eb6eb6cec4e506b83936b80690227281221",
+      "tools/researchQueue.py": "3b2a71dde3218ade5e9e4af5062d788bd957309c8ae33454f62097c949114b14",
+      "tests/testResearchQueue.py": "68c8312ca5c8a344cd6984c0b540449f9413cbdc6a097bb6101cdf9cd33cf5bd",
+      "collaboration/tasks/task609671560904.json": "6e73e2f0a02fb1d2b8ce84f95b4946a3bea44a6c1f7312a00ceef922f613b4d1"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "research"
+    },
+    "Notice": {
+      "WhatChanged": "Assign high, normal or low importance and a reason to every new research lead. Address the highest eligible priority first, then the lowest issue number within a tie.",
+      "Why": "A newer or recently edited issue should not displace a more important eligible question.",
+      "Action": "Use docs/researchPriority.md when filing or selecting leads. Check permissions, budget and claims separately. Flag invalid priority metadata."
+    }
+  },
+  {
+    "id": "C261226155318N01",
+    "date": "2026-12-26",
+    "summary": "Archive primary-source methods and matched controls for E01 reasoning effort and E06 parallel worker allocation.",
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01"
+    ],
+    "sources": [
+      "S261226155318N01",
+      "S261226155318N02"
+    ],
+    "verification": "Exact source/ledger pins, governance checks and 50 local regressions; no actual experiments, resource use or product behavior established. Local exact-base reconciliation on 3d85dbc0aa30594290750a8e1102e6551848ec05 without remote side effects; new main arrays preserved. Exact latest base and candidate declaration validated; 59 local regression tests passed; no remote CI or live trial.",
+    "files": {
+      "collaboration/tasks/task261226155318.json": "64f1511e3a457487dcef12e9207ec554726cd20aec73fae01fc72c185b104bdb"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "research"
+    }
   }
 ]

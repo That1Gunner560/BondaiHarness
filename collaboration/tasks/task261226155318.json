@@ -5,7 +5,7 @@
   "Agent": "dot",
   "BaseCommit": "00e751f32702006c4729dac6535944b9f2048542",
   "Updated": "2026-12-26",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Research methods only, two distinct proposals E01 reasoning effort by decision type and E06 parallel workers, from proposed experiment backlog at 2a80bc9fc3c5545ae36ff43325ece1f817e65a20. Topics reasoningEffort, workerAllocation, resourceMatching, outcomeMeasurement. D006, D243359284510N02-N03. Archive primary-study evidence, limitations and matched comparison controls for these two proposals. No edits to backlog, issue #5–#7, scout PR #8, previous retention work, actual trials, product, usage permissions, authority, queue statuses or approvals. Owner authorized preparatory review through 21:50 PST; actual research consumption unknown. Keep contributions as reviewable evidence only; further methods require separate scope.",
   "Paths": [
     "sources/research/reasoningEffortRouting.md",
@@ -14,12 +14,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Published short reserve; no source edits yet.",
-    "Rationale": "Separate resource allocation and concurrent execution from the active scout and backlog-administration scopes.",
-    "Assumptions": "Q001 open; unsupported controls remain untested. Backlog is proposed, pinned branch snapshot only.",
-    "Checks": "Read all available Task branch claims and main; no file overlap for these two notes. Recheck after claim.",
-    "Risks": "Research results may not transfer to Bonsai. No actual token counters.",
-    "NextStep": "Confirm no semantic or file overlap, then prepare local draft and check seal.",
-    "References": "Pinned backlog 2a80bc9fc3c5545ae36ff43325ece1f817e65a20; existing PR #8 and #9 scopes excluded."
+    "Completed": "Archived narrow primary-source methodology notes on existing E01/E06; no backlog or actual trial changes.",
+    "Rationale": "Avoid automatic allocation of high effort or more agents; compare one decision under matched resources and retained behavior.",
+    "Assumptions": "Prior shared research source counts and token usage unavailable; external work does not establish local benefit.",
+    "Checks": "Exact latest main snapshot, verified prior ledger prefixes, scoped source digests, seal, base and branch/identity checks; 50 governance regression tests. No live inference or product tests. Local reconciliation 2026-12-27 UTC: verified all 14 main delta blobs, exact signed main commit 3d85dbc0aa30594290750a8e1102e6551848ec05 and tree 3d7558ae6751d02174f7a875315b860105cf1fbe; baseline 59 tests passed. Existing main history and priority rule preserved. No published branch change, remote CI, or live trial in this local reconciliation. Passed local seal, base, declared branch and submitting contributor ID/login validation; staged diff whitespace check and 59 regression tests. Fresh connector branch listing contained five unmerged tasks; no exclusive path overlaps, and the four staged branch heads remained unchanged. Existing related G2 scout scope is not claimed or changed. This is an offline draft, not remote CI or mergeability evidence.",
+    "Risks": "Agentic single-rollout and native-scaffold studies do not establish causal within-decision or reader-specific improvement; model quota unavailable.",
+    "NextStep": "researchStatus: experimentRequired; stopReason: specific local measurements necessary; budgetUsed: deep prior timeboxed review, exact token/source/round counters unknown, no claim of budget compliance; remainingWork: Q001 plus authorized matched E01/E06 trial; experimentProposals: existing E01/E06 unrun; followUpLeads: none; allocationRequests: none.",
+    "References": "E01/E06 in docs/experiments/backlog.md; S261226155318N01/N02; prior claim base 00e751f3, current reconciliation 60467e15. Reconciled on exact current main 3d85dbc0aa30594290750a8e1102e6551848ec05; original claim BaseCommit unchanged."
   }
 }

@@ -1,6 +1,6 @@
 # Pending work and open questions
 
-Use the [research lead inbox](https://github.com/That1Gunner560/BondaiHarness/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+researchLead) for exploratory handoffs under the [research protocol](../docs/researchProtocol.md); proposals requiring decisions stay here. Entries here carry no implementation authority. Preserve resolved IDs with a disposition and a link to the decision or evidence. Record an explicit hold with its owner source, affected scope and release condition. Silence leaves it in place.
+Track local measurements and candidate comparisons in the [experiment backlog](../docs/experiments/backlog.md). Use the [research lead inbox](https://github.com/That1Gunner560/BondaiHarness/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+researchLead) for exploratory handoffs under the [research protocol](../docs/researchProtocol.md); proposals requiring decisions stay here. Entries here carry no implementation authority. Preserve resolved IDs with a disposition and a link to the decision or evidence. Record an explicit hold with its owner source, affected scope and release condition. Silence leaves it in place.
 
 | ID | Status | Question or proposal | Evidence / next step |
 | --- | --- | --- | --- |
