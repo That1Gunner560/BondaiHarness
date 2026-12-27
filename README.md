@@ -2,7 +2,7 @@
 
 Bonsai investigates how to keep AI coding sessions productive while preserving previously verified behavior. This repository holds research, decisions and the tools two contributors and their agents use to coordinate.
 
-**Joining the project?** Open the [contributor guide](contributorGuide.md) for a copyable AI instruction, approval rules and naming examples. Returning contributors can jump to [team updates](changeLog.md#team-updates).
+**Joining the project?** Open the [contributor guide](contributorGuide.md) for a copyable AI instruction, approval rules and naming examples. Returning contributors can jump to [team updates](changeLog.md#team-updates). See [autonomous progress](docs/autonomousProgress.md) for self-merge, conflict and decision gates.
 
 ## Start here, especially for a new AI
 

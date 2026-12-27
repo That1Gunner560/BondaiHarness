@@ -713,5 +713,132 @@
         "quote": "Also implement a new rule where when leads are created they are assigned an importance, and more important leads are addressed first"
       }
     ]
+  },
+  {
+    "id": "D821604731592N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "replace",
+    "title": "Publish work intent and resolve overlapping work peer-first",
+    "requirement": "Both verified agents publish scoped work intent before substantial work, scan paths and semantics and protect claims. Routine questions/triage remain exempt. Independent in-scope changes self-verify and self-merge after current-base checks; actual concurrent overlap requires peer review/coordination first, split or sequence one writer. Parked drafts remain protected and need reconciliation; queue unresolved overlap and continue independent work. Board reports all overlaps and blocks a focused task only against an active competing writer; no blanket human review gate. Preserve ledgers, attribution, holds and tests.",
+    "evidence": [
+      {
+        "source": "S821604731592N01",
+        "quote": "Shared repo changes should only require review if both AIs are trying to edit the same thing concurrently"
+      },
+      {
+        "source": "S821604731592N01",
+        "quote": "they should try to resolve it amongst themselves before requesting permission"
+      }
+    ],
+    "replaces": [
+      "D243359284510N01"
+    ],
+    "required_files": [
+      "AGENTS.md",
+      "collaboration/workflow.md",
+      "collaboration/taskRegister.md",
+      "contributorGuide.md",
+      "docs/autonomousProgress.md",
+      "tools/coordinate.py"
+    ],
+    "checks": [
+      "tests/testGovern.py",
+      "tests/testCoordinate.py"
+    ]
+  },
+  {
+    "id": "D821604731592N02",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Delegate low-impact choices and queue significant decisions",
+    "requirement": "Both verified project agents may choose minor, reversible, local, testable low-risk design/product details consistent with authorized objectives and approved behavior; record standing authority and rationale, not fictitious owner approval. Queue significant or uncertain proposals and blocked work with evidence, recommendation, decision maker and unblock condition. Conclude affected scope and continue eligible work; if no eligible work remains, end with a handoff rather than idle. Preserve owner authority over significant changes, releases, explicit holds, research budgets, experiment execution and governance; no general role or budget elevation.",
+    "evidence": [
+      {
+        "source": "S821604731592N01",
+        "quote": "design and product proposals should be queued if they are too significant to be accepted by the ai itself"
+      },
+      {
+        "source": "S821604731592N01",
+        "quote": "the ai should conclude, queue a review, and move on"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "AGENTS.md",
+      "docs/autonomousProgress.md",
+      "docs/protocol.md",
+      "collaboration/workflow.md",
+      "contributorGuide.md",
+      "docs/teamUpdates.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
+  },
+  {
+    "id": "D821604731592N03",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "replace",
+    "title": "Automatically archive and close completed research leads",
+    "requirement": "Archive useful and negative findings and limitations, source links and completion footer, using validated self-merged archival PRs; after verification on main close completed external leads without deleting history and publish concise research updates. Keep incomplete and budget-limited questions open with reason, continuation requests under existing budget rules, and route local-only remaining questions to experiment backlog or close with linked proposed comparison. Do not claim unrun trials passed. If archival truly blocked, preserve draft, queue blocker and move on.",
+    "evidence": [
+      {
+        "source": "S821604731592N01",
+        "quote": "research leads should automatically close when they are complete, they should just also be pushed to updates like we already have"
+      },
+      {
+        "source": "S821604731592N01",
+        "quote": "If research is beneficial there should be no reason for it to be excluded."
+      }
+    ],
+    "replaces": [
+      "D994120099885N01"
+    ],
+    "required_files": [
+      "docs/researchProtocol.md",
+      "AGENTS.md",
+      "contributorGuide.md",
+      "docs/autonomousProgress.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
+  },
+  {
+    "id": "D821604731592N04",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "replace",
+    "title": "Self-merge research-derived experiment proposals",
+    "requirement": "Jaden may document proposed local comparisons or refinements with sources, criteria, controls and blockers under a scoped claim and validated self-merged PR when conflict-free; record experiment ID or pending blocker in the completion footer. Keep trials, significant adoption and spending subject to existing authority.",
+    "evidence": [
+      {
+        "source": "S821604731592N01",
+        "quote": "Shared repo changes should only require review if both AIs are trying to edit the same thing concurrently"
+      },
+      {
+        "source": "S821604731592N01",
+        "quote": "If research is beneficial there should be no reason for it to be excluded."
+      }
+    ],
+    "replaces": [
+      "D860017756807N01"
+    ],
+    "required_files": [
+      "docs/researchProtocol.md",
+      "docs/experiments/backlog.md",
+      "AGENTS.md",
+      "contributorGuide.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
   }
 ]
