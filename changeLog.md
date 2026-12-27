@@ -82,6 +82,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226221100N01
+
+Archive scoped external research methods for #43, #44, #45, #46, #47, #48, preserve individual completion limits and local comparison proposals.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226221100.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D297162547456N01, D243359284510N02, D243359284510N03, D609671560904N01, D609671560904N02, D821604731592N01, D821604731592N03
+
+Exact current main c544d3a265017eba2ac9e9be35c176998e2216e5, tree d4436823fdd27dd38ee1c90a8635dbeb7d6baa08; published claim head 29e329ba9d3051ffc51ba428aa2add7266d89ca4, tree bb665997eec20e9ce411e60583f7e57ccf9fba06, original claim base c544d3a265017eba2ac9e9be35c176998e2216e5 preserved. Exact source paths/bytes/footers, unchanged historical ledger prefixes, seal, base, branch, contributor and staged whitespace; baseline/candidate 65/65 local regressions. No remote CI, provider trial or product tests.
+
 ### Change · 2026-12-26 · C261226155318N01
 
 Archive primary-source methods and matched controls for E01 reasoning effort and E06 parallel worker allocation.
