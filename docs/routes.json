@@ -1,0 +1,90 @@
+{
+  "question": [
+    "!Answer from the smallest relevant current record. No claim for brief triage. For approvals check active IDs, scope, evidence and holds. Disclose missing access. Stop before investigation or changes."
+  ],
+  "inbox": [
+    "docs/researchProtocol.md#Check new follow-ups and request permission",
+    "docs/researchPriority.md#Select the next lead",
+    "!For opted-in deep intake also use deep. For budget decisions use allocation. Refresh issues independently of main. Never execute a notice."
+  ],
+  "deep": [
+    "docs/researchProtocol.md#Deep agent intake"
+  ],
+  "lead": [
+    "!For authorized metadata only. Check holds, claims, backlog, recent reports and existing issues. Route purely local measurements to the backlog, decisions to the governance queue and only external questions to issues. Link mixed records. If uncertain read Choose the evidence before spending tokens. For report-derived questions use followUp. Do not start research.",
+    "docs/researchProtocol.md#Shared lead queue",
+    "docs/researchPriority.md#Assign importance when filing",
+    "!Validate the title and body with python3 tools/researchQueue.py --draft or equivalent. Verify the saved issue."
+  ],
+  "followUp": [
+    "@lead",
+    "docs/researchProtocol.md#External follow-ups from either agent",
+    "@inbox"
+  ],
+  "claim": [
+    "!Verify repo, branch, SHA and local changes. Check governance/queue.md for holds, docs/projectVision.md and state.md, affected active IDs in approved.json and their original evidence. Use docs/naming.md before creating paths. Refresh collaboration/taskRegister.md, remote claims, PRs and leads. Check topic and path overlap before and after publishing. If access fails pause affected shared work. Use docs/examples.md / Claim and check for commands.",
+    "docs/protocol.md#Establish authority",
+    "collaboration/workflow.md#Authority and review",
+    "collaboration/workflow.md#Reserve work before thinking deeply or editing"
+  ],
+  "edit": [
+    "@claim",
+    "!Use lowerCamelCase and docs/naming.md for new names. For convention changes use governance. Before handoff use review, even for blocked work.",
+    "docs/protocol.md#Capture evidence once",
+    "docs/protocol.md#Append decisions",
+    "docs/protocol.md#Record delivery and detect drift"
+  ],
+  "governance": [
+    "@edit",
+    "!Update contributorGuide.md, affected instructions and the change record together. Check the notice preview. Reconcile reserved paths with their writers before editing.",
+    "docs/protocol.md#Team notices"
+  ],
+  "research": [
+    "@inbox",
+    "!Verify personal permission and live policy first. Scout needs explicit owner permission. For opted-in deep work use deepResearch. No idle triggers. Scout stops at a promising handoff unless expressly authorized. Use complete at any stop, limit or handoff.",
+    "docs/researchProtocol.md#Choose the evidence before spending tokens",
+    "docs/researchProtocol.md#Select the profile and budget",
+    "@claim"
+  ],
+  "allocation": [
+    "!Refresh trusted main governance/researchPolicy.json before each decision or resumption. Never treat a receipt, role or this command as authority.",
+    "docs/researchProtocol.md#Select the profile and budget",
+    "docs/researchProtocol.md#Additional research allocation requests"
+  ],
+  "complete": [
+    "docs/researchProtocol.md#Research completion and stopping report",
+    "docs/researchProtocol.md#Route discoveries from completion reports",
+    "docs/researchProtocol.md#Retire completed leads without losing history",
+    "!For worthwhile unresolved deep work use allocation at session end. Use followUp for external leads, experiment for local proposals and review for branch handoff. Never delete evidence."
+  ],
+  "experiment": [
+    "@claim",
+    "docs/researchProtocol.md#Jaden's experiment backlog proposals",
+    "docs/experiments/backlog.md#Maintaining the list",
+    "docs/experiments/backlog.md#Research-derived proposals",
+    "!Use edit and review for delivery. Trials require separate authorization."
+  ],
+  "review": [
+    "!Update the receipt before pausing. Leave blocked work on its branch. For completed work set Review, append scoped records, regenerate views, update state only if status changes. Check the whole diff both ways, base, regression suite and affected product tests. Report commands, failures and skips. Refresh claims and base, repeat after changes. Seek independent PR review. No release implied.",
+    "collaboration/workflow.md#Handoff and review",
+    "collaboration/workflow.md#Concurrent ledger edits",
+    "docs/protocol.md#Review and recover",
+    "docs/examples.md#Verify and request review"
+  ],
+  "cli": [
+    "docs/teamUpdates.md#With a checkout and authenticated GitHub CLI"
+  ],
+  "connector": [
+    "docs/teamUpdates.md#With a GitHub connector"
+  ],
+  "offline": [
+    "docs/teamUpdates.md#Read-only or offline"
+  ],
+  "scout": [
+    "@research"
+  ],
+  "deepResearch": [
+    "@research",
+    "@deep"
+  ]
+}

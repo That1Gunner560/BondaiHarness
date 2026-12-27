@@ -8,6 +8,12 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2026-12-26 · C181027694846N01
+
+AGENTS.md now routes each task to selected sections. The read-only helper combines routes and can omit unchanged instructions still visible. Reduce repeated reading while preserving permission and collaboration checks.
+
+**Next step** — Check trusted main AGENTS.md and use docs/contextRouting.md. Refresh live notices, research updates, permissions and conflicts even when reusing instructions.
+
 ### 2026-12-26 · C609671560904N01
 
 Assign high, normal or low importance and a reason to every new research lead. Address the highest eligible priority first, then the lowest issue number within a tie. A newer or recently edited issue should not displace a more important eligible question.
@@ -63,6 +69,18 @@ A shared contributor guide and per-user update check are now available. Both age
 **Next step** — Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login.
 
 ## Work history
+
+### Change · 2026-12-26 · C181027694846N01
+
+Route repository tasks through a short entry and reusable instruction sections. Include a read-only selector and a GitHub-only procedure.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task181027694846.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **governance** · Generation **shared** · System **governance** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D181027694846N01, D181027694846N02
+
+Python 3.12 on the candidate files mapped below. Checked trusted base, branch, submitter, live claim snapshot, routing fixtures, generated views, full unittest suite and whitespace. Compared static UTF-8 bytes only. No subscription measurement or independent approval.
 
 ### Change · 2026-12-26 · C609671560904N01
 

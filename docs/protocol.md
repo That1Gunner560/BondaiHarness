@@ -1,5 +1,7 @@
 # Governance protocol
 
+**Agents:** Start with [AGENTS.md](../AGENTS.md). Choose the current task and read only its required sections. For example, use `python3 tools/context.py lead` to file an existing question. [Routing guide](../docs/contextRouting.md) includes the GitHub-only path. Stop here for routine tasks.
+
 This is Bonsai's operating procedure for implementing the [infrastructure request](../sources/owner/infrastructureRequest20261226.txt). The initial outcomes and [collaboration request](../sources/owner/collaborationRequest.txt) come from the owner. File names, checks and workflow are engineering choices. DQ's [documentation protocol](https://github.com/That1Gunner560/dqBetterContact/blob/ee69a8aa69b29cf2f9bb2f241436c943f33d2e9a/docs/governance/documentationProtocol.md) and related references S002–S006 supplied the model. DQ decisions, release pins and product rules do not apply here.
 
 ## Establish authority

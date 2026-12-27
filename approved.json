@@ -25,7 +25,9 @@
     "D860017756807N02",
     "D360865548426N01",
     "D609671560904N01",
-    "D609671560904N02"
+    "D609671560904N02",
+    "D181027694846N01",
+    "D181027694846N02"
   ],
   "superseded_by": {
     "D008": "D784848072419N01",
@@ -747,6 +749,70 @@
           "quote": "Also implement a new rule where when leads are created they are assigned an importance, and more important leads are addressed first"
         }
       ]
+    },
+    {
+      "id": "D181027694846N01",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Route agents to the applicable governance sections",
+      "requirement": "Begin with concise entry instructions and specialize by operation while retaining existing safeguards, live checks and escalation. This is a navigation change only.",
+      "evidence": [
+        {
+          "source": "S181027694846N01",
+          "quote": "The governance protocol/readme should begin with a very simplistic set of instructions that tells the reader exactly what context to consume."
+        },
+        {
+          "source": "S181027694846N02",
+          "quote": "Provide task-specific instructions without unrelated governance overhead."
+        },
+        {
+          "source": "S181027694846N01",
+          "quote": "Ok, go ahead and do it."
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "AGENTS.md",
+        "README.md",
+        "docs/protocol.md",
+        "docs/contextRouting.md"
+      ],
+      "checks": [
+        "tests/testContext.py"
+      ]
+    },
+    {
+      "id": "D181027694846N02",
+      "date": "2026-12-26",
+      "area": "product",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Assemble scoped repository instructions",
+      "requirement": "Implement the repository-only context selector, registry, reusable section identifiers and verification. No harness runtime, autonomous writes, research spending or deployment.",
+      "evidence": [
+        {
+          "source": "S181027694846N01",
+          "quote": "We should have an intelligent system that decides exactly what part of context should be consume."
+        },
+        {
+          "source": "S181027694846N02",
+          "quote": "Track dependencies, versions, conditional requirements and reusable information."
+        },
+        {
+          "source": "S181027694846N01",
+          "quote": "Ok, go ahead and do it."
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "docs/routes.json",
+        "tools/context.py"
+      ],
+      "checks": [
+        "tests/testContext.py"
+      ]
     }
   ],
   "source_register": "sources/registry.json",
@@ -852,7 +918,9 @@
     "S994120099885N02": "sources/research/researchCompletionProposal.txt",
     "S860017756807N01": "sources/owner/researchFollowUpRequest.txt",
     "S360865548426N01": "sources/owner/allocationAutoApprovalRequest.txt",
-    "S609671560904N01": "sources/owner/researchPriorityRequest.txt"
+    "S609671560904N01": "sources/owner/researchPriorityRequest.txt",
+    "S181027694846N01": "sources/owner/contextRoutingRequest.txt",
+    "S181027694846N02": "sources/owner/contextRoutingRecommendation.txt"
   },
   "files": {
     ".gitattributes": [
@@ -891,24 +959,22 @@
       "D006"
     ],
     "AGENTS.md": [
-      "D243359284510N03",
-      "D297162547456N01",
-      "D860017756807N02",
-      "D609671560904N01",
-      "D609671560904N02"
+      "D181027694846N01",
+      "D181027694846N02"
     ],
     "README.md": [
-      "D243359284510N03",
-      "D297162547456N01",
-      "D860017756807N02",
-      "D609671560904N01",
-      "D609671560904N02"
+      "D181027694846N01",
+      "D181027694846N02"
     ],
     "collaboration/taskRegister.md": [
       "D007",
       "D243359284510N01",
       "D243359284510N02",
       "D243359284510N03"
+    ],
+    "collaboration/tasks/task181027694846.json": [
+      "D181027694846N01",
+      "D181027694846N02"
     ],
     "collaboration/tasks/task243359284510.json": [
       "D007",
@@ -983,6 +1049,10 @@
       "D860017756807N02",
       "D360865548426N01"
     ],
+    "docs/contextRouting.md": [
+      "D181027694846N01",
+      "D181027694846N02"
+    ],
     "docs/examples.md": [
       "D001",
       "D004",
@@ -1026,13 +1096,8 @@
       "D784848072419N02"
     ],
     "docs/protocol.md": [
-      "D001",
-      "D004",
-      "D005",
-      "D006",
-      "D007",
-      "D784848072419N01",
-      "D784848072419N02"
+      "D181027694846N01",
+      "D181027694846N02"
     ],
     "docs/researchPriority.md": [
       "D243359284510N03",
@@ -1044,6 +1109,10 @@
     "docs/researchProtocol.md": [
       "D860017756807N02",
       "D360865548426N01"
+    ],
+    "docs/routes.json": [
+      "D181027694846N01",
+      "D181027694846N02"
     ],
     "docs/teamUpdates.md": [
       "D001",
@@ -1081,6 +1150,10 @@
       "D784848072419N01",
       "D784848072419N02"
     ],
+    "tests/testContext.py": [
+      "D181027694846N01",
+      "D181027694846N02"
+    ],
     "tests/testCoordinate.py": [
       "D001",
       "D004",
@@ -1109,6 +1182,10 @@
       "D007",
       "D784848072419N01",
       "D784848072419N02"
+    ],
+    "tools/context.py": [
+      "D181027694846N01",
+      "D181027694846N02"
     ],
     "tools/coordinate.py": [
       "D001",

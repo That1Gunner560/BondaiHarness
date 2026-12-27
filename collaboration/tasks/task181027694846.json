@@ -1,0 +1,32 @@
+{
+  "TaskId": "Task181027694846",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "Codex",
+  "BaseCommit": "3d85dbc0aa30594290750a8e1102e6551848ec05",
+  "Updated": "2026-12-27",
+  "Status": "Review",
+  "Scope": "Implement owner-requested low-overhead GitHub governance navigation. Topics governanceRouting, instructionSelection, routeValidation. Add entry instructions, role-specific views, deterministic lookup, freshness and coverage checks and a byte comparison. Preserve approval, claims, research priorities and all notification obligations. No edits to reserved guide, research protocol, attribution or notification policy, no harness research or live trials. D609671560904N01–N02, D860017756807N02, D360865548426N01. Verify governance, routing, regressions and diff.",
+  "Paths": [
+    "AGENTS.md",
+    "README.md",
+    "docs/protocol.md",
+    "docs/contextRouting.md",
+    "docs/routes.json",
+    "tools/context.py",
+    "tests/testContext.py",
+    "sources/owner/contextRoutingRequest.txt",
+    "sources/owner/contextRoutingRecommendation.txt"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Added a short shared entry, task routes, bounded read-only section resolver and contributor supplement. Checked the lead, live intake and handoff paths.",
+    "Rationale": "Keep current checks mandatory, read only applicable instructions and reuse only still-visible blocks. Retain canonical rules by reference.",
+    "Assumptions": "User authorized governance redesign. CLI, catalog format, tests and byte threshold are implementation choices. No permission, budget, product runtime or notification policy change.",
+    "Checks": "Verified main tree via GitHub snapshot. Checked current remote claims through claim-only mirrors. Ran coordinate.py Check, govern.py --base origin/main with branch and submitter, context.py --stats, unittest discovery and git diff --check. No live trial or quota meter.",
+    "Risks": "Contributor guide reserved by #29 and research protocol by #30. Linked supplement instead. Existing copied prompts can still request full reads. Section names or scope can drift. Recheck both drafts on integration.",
+    "NextStep": "Independent review of scope, live gates and extracted sections. Reconcile any parallel ledger changes and check current main before merge.",
+    "References": "Claim 04a03317c904f0b25e15dcd552eaae0139c718f4, S181027694846N01–N02, D181027694846N01–N02, #8, #9, #29 and #30."
+  }
+}

@@ -1,0 +1,5 @@
+We should have an intelligent system that decides exactly what part of context should be consume. The governance protocol/readme should begin with a very simplistic set of instructions that tells the reader exactly what context to consume. We should also split the instructions such that agents can “specialize” into a task and only consume context that’s relevant for that task.
+
+Ok perfect, do you think you have enough information to redesign the governance protocol?
+
+Ok, go ahead and do it.

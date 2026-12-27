@@ -713,5 +713,69 @@
         "quote": "Also implement a new rule where when leads are created they are assigned an importance, and more important leads are addressed first"
       }
     ]
+  },
+  {
+    "id": "D181027694846N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Route agents to the applicable governance sections",
+    "requirement": "Begin with concise entry instructions and specialize by operation while retaining existing safeguards, live checks and escalation. This is a navigation change only.",
+    "evidence": [
+      {
+        "source": "S181027694846N01",
+        "quote": "The governance protocol/readme should begin with a very simplistic set of instructions that tells the reader exactly what context to consume."
+      },
+      {
+        "source": "S181027694846N02",
+        "quote": "Provide task-specific instructions without unrelated governance overhead."
+      },
+      {
+        "source": "S181027694846N01",
+        "quote": "Ok, go ahead and do it."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "AGENTS.md",
+      "README.md",
+      "docs/protocol.md",
+      "docs/contextRouting.md"
+    ],
+    "checks": [
+      "tests/testContext.py"
+    ]
+  },
+  {
+    "id": "D181027694846N02",
+    "date": "2026-12-26",
+    "area": "product",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Assemble scoped repository instructions",
+    "requirement": "Implement the repository-only context selector, registry, reusable section identifiers and verification. No harness runtime, autonomous writes, research spending or deployment.",
+    "evidence": [
+      {
+        "source": "S181027694846N01",
+        "quote": "We should have an intelligent system that decides exactly what part of context should be consume."
+      },
+      {
+        "source": "S181027694846N02",
+        "quote": "Track dependencies, versions, conditional requirements and reusable information."
+      },
+      {
+        "source": "S181027694846N01",
+        "quote": "Ok, go ahead and do it."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "docs/routes.json",
+      "tools/context.py"
+    ],
+    "checks": [
+      "tests/testContext.py"
+    ]
   }
 ]
