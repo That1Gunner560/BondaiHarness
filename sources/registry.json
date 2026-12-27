@@ -702,5 +702,53 @@
     "path": "sources/research/investigationIssue78.md",
     "origin": "External methods note for Task261226223300; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/78#issuecomment-8113938698. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
     "sha256": "538d1dc3bc7d50139c8b75af9dafc36600c22bc2e4a08c714cef172078734096"
+  },
+  {
+    "id": "S261226223500N01",
+    "kind": "recommendation",
+    "title": "Issue 79 — Differential and metamorphic behavior-preservation checks",
+    "path": "sources/research/investigationIssue79.md",
+    "origin": "External methods note for Task261226223500; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/79#issuecomment-8113970376. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "36ae6a49e1d70f2dca115e1f1bae25c2d3b7993e4144e1bc1745c285bb8d3f61"
+  },
+  {
+    "id": "S261226223500N02",
+    "kind": "recommendation",
+    "title": "Issue 80 — detect over-mocking without banning legitimate isolation",
+    "path": "sources/research/investigationIssue80.md",
+    "origin": "External methods note for Task261226223500; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/80#issuecomment-8113971149. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "9e7606277bf44418c8be07be1d83fc39cea3d1b275b467253ff062fd66a2d7a5"
+  },
+  {
+    "id": "S261226223500N03",
+    "kind": "recommendation",
+    "title": "Issue 81 — conservative flaky-test triage before inference-heavy regression repair",
+    "path": "sources/research/investigationIssue81.md",
+    "origin": "External methods note for Task261226223500; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/81#issuecomment-8113971952. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "987ec53d130788d30ba1bc356271eb7791783fe5f846bb50fba4a5949cb8252c"
+  },
+  {
+    "id": "S261226223500N04",
+    "kind": "recommendation",
+    "title": "Issue 82 — Minimum verification evidence for optimization patches",
+    "path": "sources/research/investigationIssue82.md",
+    "origin": "External methods note for Task261226223500; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/82#issuecomment-8113973180. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "bcfa53256ca1d9411dfa0f94225fd4aea835ad415a88b6a5f9dd58f5c85ced74"
+  },
+  {
+    "id": "S261226223500N05",
+    "kind": "recommendation",
+    "title": "Issue 83 — visual and executable interaction verification",
+    "path": "sources/research/investigationIssue83.md",
+    "origin": "External methods note for Task261226223500; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/83#issuecomment-8113973863. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "7d843d33da2cc0f7b7703b130be00cc073dbf7c1bdc6ddf23aab546634782591"
+  },
+  {
+    "id": "S261226223500N06",
+    "kind": "recommendation",
+    "title": "Issue 84 — Reuse environment preparations without stale or misleading verification",
+    "path": "sources/research/investigationIssue84.md",
+    "origin": "External methods note for Task261226223500; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/84#issuecomment-8113974445. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "57f4e1e1fafe9419396274e72c4396d0231571528c4ec7654abdad5a14f332d9"
   }
 ]
