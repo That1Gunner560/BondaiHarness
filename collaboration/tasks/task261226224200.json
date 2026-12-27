@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261226224200",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "35d5f2e210b19805b9a82a84c50176ee912e9600",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "#91 documentationFidelity, contextRepresentation, roundtripEval; adjacent E11; #92 humanReview, evidencePresentation, reviewCost; distinct from #23 escalation; #93 maintainability, technicalDebt, structuralDrift; extends #17; #94 libraryVersion, APIContracts, dependencyHallucination; distinct from environment setup; #95 codeReuse, duplicateImplementation, affordanceSearch; E07 adjacent; #96 memoryEvaluation, longitudinalRetention, correction; distinct from localization benchmark; independent deep external review only, 20k estimated tokens, max12 retrievals and 3 rounds per issue, no trial or extra allocation",
+  "Paths": [
+    "sources/research/investigationIssue91.md",
+    "sources/research/investigationIssue92.md",
+    "sources/research/investigationIssue93.md",
+    "sources/research/investigationIssue94.md",
+    "sources/research/investigationIssue95.md",
+    "sources/research/investigationIssue96.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
