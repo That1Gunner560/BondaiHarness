@@ -23,7 +23,9 @@
     "D994120099885N02",
     "D860017756807N01",
     "D860017756807N02",
-    "D360865548426N01"
+    "D360865548426N01",
+    "D609671560904N01",
+    "D609671560904N02"
   ],
   "superseded_by": {
     "D008": "D784848072419N01",
@@ -699,6 +701,52 @@
       "checks": [
         "tests/testGovern.py"
       ]
+    },
+    {
+      "id": "D609671560904N01",
+      "area": "governance",
+      "title": "Assign research importance at creation",
+      "requirement": "Give each new research lead a reasoned priority on creation. Use the existing high, normal and low levels. Preserve the research protocol, permission checks, task claims, budget limits and experiment routing.",
+      "required_files": [
+        "AGENTS.md",
+        "README.md",
+        "docs/researchPriority.md"
+      ],
+      "checks": [
+        "tests/testResearchQueue.py"
+      ],
+      "date": "2026-12-26",
+      "permission": "implementation",
+      "action": "adopt",
+      "replaces": [],
+      "evidence": [
+        {
+          "source": "S609671560904N01",
+          "quote": "Also implement a new rule where when leads are created they are assigned an importance, and more important leads are addressed first"
+        }
+      ]
+    },
+    {
+      "id": "D609671560904N02",
+      "area": "product",
+      "title": "Order the research inbox by importance",
+      "requirement": "Address higher-priority eligible leads first. Implementation scope covers only the read-only research queue utility and its tests. No harness runtime, investigation, automatic assignment or spending is authorized.",
+      "required_files": [
+        "tools/researchQueue.py"
+      ],
+      "checks": [
+        "tests/testResearchQueue.py"
+      ],
+      "date": "2026-12-26",
+      "permission": "implementation",
+      "action": "adopt",
+      "replaces": [],
+      "evidence": [
+        {
+          "source": "S609671560904N01",
+          "quote": "Also implement a new rule where when leads are created they are assigned an importance, and more important leads are addressed first"
+        }
+      ]
     }
   ],
   "source_register": "sources/registry.json",
@@ -803,7 +851,8 @@
     "S994120099885N01": "sources/owner/researchCompletionRequest.txt",
     "S994120099885N02": "sources/research/researchCompletionProposal.txt",
     "S860017756807N01": "sources/owner/researchFollowUpRequest.txt",
-    "S360865548426N01": "sources/owner/allocationAutoApprovalRequest.txt"
+    "S360865548426N01": "sources/owner/allocationAutoApprovalRequest.txt",
+    "S609671560904N01": "sources/owner/researchPriorityRequest.txt"
   },
   "files": {
     ".gitattributes": [
@@ -842,13 +891,18 @@
       "D006"
     ],
     "AGENTS.md": [
+      "D243359284510N03",
+      "D297162547456N01",
       "D860017756807N02",
-      "D360865548426N01"
+      "D609671560904N01",
+      "D609671560904N02"
     ],
     "README.md": [
+      "D243359284510N03",
       "D297162547456N01",
-      "D243359284510N02",
-      "D243359284510N03"
+      "D860017756807N02",
+      "D609671560904N01",
+      "D609671560904N02"
     ],
     "collaboration/taskRegister.md": [
       "D007",
@@ -879,6 +933,13 @@
       "D575724158200N01",
       "D575724158200N02",
       "D575724158200N03"
+    ],
+    "collaboration/tasks/task609671560904.json": [
+      "D243359284510N03",
+      "D297162547456N01",
+      "D860017756807N02",
+      "D609671560904N01",
+      "D609671560904N02"
     ],
     "collaboration/tasks/task645092098413.json": [
       "D001",
@@ -973,6 +1034,13 @@
       "D784848072419N01",
       "D784848072419N02"
     ],
+    "docs/researchPriority.md": [
+      "D243359284510N03",
+      "D297162547456N01",
+      "D860017756807N02",
+      "D609671560904N01",
+      "D609671560904N02"
+    ],
     "docs/researchProtocol.md": [
       "D860017756807N02",
       "D360865548426N01"
@@ -1026,6 +1094,13 @@
       "D860017756807N02",
       "D360865548426N01"
     ],
+    "tests/testResearchQueue.py": [
+      "D243359284510N03",
+      "D297162547456N01",
+      "D860017756807N02",
+      "D609671560904N01",
+      "D609671560904N02"
+    ],
     "tests/testTeam.py": [
       "D001",
       "D004",
@@ -1047,6 +1122,13 @@
     "tools/govern.py": [
       "D860017756807N02",
       "D360865548426N01"
+    ],
+    "tools/researchQueue.py": [
+      "D243359284510N03",
+      "D297162547456N01",
+      "D860017756807N02",
+      "D609671560904N01",
+      "D609671560904N02"
     ],
     "tools/team.py": [
       "D001",

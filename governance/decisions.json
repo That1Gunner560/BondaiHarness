@@ -667,5 +667,51 @@
     "checks": [
       "tests/testGovern.py"
     ]
+  },
+  {
+    "id": "D609671560904N01",
+    "area": "governance",
+    "title": "Assign research importance at creation",
+    "requirement": "Give each new research lead a reasoned priority on creation. Use the existing high, normal and low levels. Preserve the research protocol, permission checks, task claims, budget limits and experiment routing.",
+    "required_files": [
+      "AGENTS.md",
+      "README.md",
+      "docs/researchPriority.md"
+    ],
+    "checks": [
+      "tests/testResearchQueue.py"
+    ],
+    "date": "2026-12-26",
+    "permission": "implementation",
+    "action": "adopt",
+    "replaces": [],
+    "evidence": [
+      {
+        "source": "S609671560904N01",
+        "quote": "Also implement a new rule where when leads are created they are assigned an importance, and more important leads are addressed first"
+      }
+    ]
+  },
+  {
+    "id": "D609671560904N02",
+    "area": "product",
+    "title": "Order the research inbox by importance",
+    "requirement": "Address higher-priority eligible leads first. Implementation scope covers only the read-only research queue utility and its tests. No harness runtime, investigation, automatic assignment or spending is authorized.",
+    "required_files": [
+      "tools/researchQueue.py"
+    ],
+    "checks": [
+      "tests/testResearchQueue.py"
+    ],
+    "date": "2026-12-26",
+    "permission": "implementation",
+    "action": "adopt",
+    "replaces": [],
+    "evidence": [
+      {
+        "source": "S609671560904N01",
+        "quote": "Also implement a new rule where when leads are created they are assigned an importance, and more important leads are addressed first"
+      }
+    ]
   }
 ]

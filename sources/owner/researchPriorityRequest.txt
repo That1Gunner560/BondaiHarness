@@ -1,0 +1,1 @@
+Ok. Make leads for all of those in the repo, don’t do any research yourself at this moment just create leads for all of those. Also implement a new rule where when leads are created they are assigned an importance, and more important leads are addressed first
