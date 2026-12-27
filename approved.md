@@ -30,11 +30,11 @@ Owner decisions in ledger order. Approval alone does not establish delivery or r
 - **D860017756807N01 · Submit research-derived experiment proposals** — Jaden’s deep agent may document proposed local comparisons or refine existing proposals with source links, decision criteria, controls and blockers under a scoped task and reviewed PR. Report experiment proposal links or pending blockers in the research completion report. Keep trial, spending, implementation and merge authority unchanged.
 - **D860017756807N02 · Review completion-derived leads and ask owner before exploration** — Both agents inspect new and updated completion reports and research leads at each repository interaction. Record linked experiment proposals and distinct follow-up leads with target profile and priority. Owner scout notifies its user of actionable new exploration, seeks explicit scope/budget permission before pursuing it, and never treats notification/automatic deep intake as permission. Preserve existing routing, claims, unresolved budgets, and history.
 - **D360865548426N01 · Revocable delegated approval of Jaden’s additional research allocations** — After each research session queue bounded, prioritized additional allocation requests for worthwhile unresolved external leads, preserve prior use and link the report. Owner scout surfaces requests and decisions and may mirror explicit requests as attributed metadata, without inheriting deep research. The owner-controlled default-on deepAutoApproveAdditionalResearchRequests toggle delegates approval of Jaden’s own eligible deep requests to his verified account only; require separate logged disposition and current trusted policy, personal budget authorization, scope, claim and hold checks. False or unverifiable policy restores manual owner approval before further delegated research; preserve history and stop at safe checkpoints. No other authority, automatic subscription transfer or budget reset is granted.
+- **D609671560904N01 · Assign research importance at creation** — Give each new research lead a reasoned priority on creation. Use the existing high, normal and low levels. Preserve the research protocol, permission checks, task claims, budget limits and experiment routing.
 
 ### Product
 
-No active approvals recorded.
-
+- **D609671560904N02 · Order the research inbox by importance** — Address higher-priority eligible leads first. Implementation scope covers only the read-only research queue utility and its tests. No harness runtime, investigation, automatic assignment or spending is authorized.
 
 ## Full approval history
 
@@ -187,3 +187,15 @@ After each research session Jaden’s deep agent must queue a prioritized, bound
 2026-12-26 · active · implementation · [S860017756807N01](./sources/owner/researchFollowUpRequest.txt), [S860017756807N01](./sources/owner/researchFollowUpRequest.txt), [S360865548426N01](./sources/owner/allocationAutoApprovalRequest.txt) · replace D860017756807N03
 
 After each research session queue bounded, prioritized additional allocation requests for worthwhile unresolved external leads, preserve prior use and link the report. Owner scout surfaces requests and decisions and may mirror explicit requests as attributed metadata, without inheriting deep research. The owner-controlled default-on deepAutoApproveAdditionalResearchRequests toggle delegates approval of Jaden’s own eligible deep requests to his verified account only; require separate logged disposition and current trusted policy, personal budget authorization, scope, claim and hold checks. False or unverifiable policy restores manual owner approval before further delegated research; preserve history and stop at safe checkpoints. No other authority, automatic subscription transfer or budget reset is granted.
+
+### D609671560904N01 · Assign research importance at creation
+
+2026-12-26 · active · implementation · [S609671560904N01](./sources/owner/researchPriorityRequest.txt)
+
+Give each new research lead a reasoned priority on creation. Use the existing high, normal and low levels. Preserve the research protocol, permission checks, task claims, budget limits and experiment routing.
+
+### D609671560904N02 · Order the research inbox by importance
+
+2026-12-26 · active · implementation · [S609671560904N01](./sources/owner/researchPriorityRequest.txt)
+
+Address higher-priority eligible leads first. Implementation scope covers only the read-only research queue utility and its tests. No harness runtime, investigation, automatic assignment or spending is authorized.

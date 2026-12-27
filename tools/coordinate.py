@@ -120,6 +120,13 @@ def validate(record, ready=False):
     if isinstance(record, dict) and 'ContributorId' in record:
         fields.add('ContributorId')
         check(re.fullmatch('[1-9][0-9]*',record['ContributorId']), 'invalid contributor ID')
+    if isinstance(record, dict) and 'requestProvenance' in record:
+        fields.add('requestProvenance')
+        if __package__:
+            from . import team
+        else:
+            import team
+        team.request_provenance(record)
     check(isinstance(record, dict) and set(record) == fields, 'invalid task fields')
     key = record['TaskId']
     check(re.fullmatch(TASK, key), 'bad task ID')
@@ -254,6 +261,21 @@ def deliveries(files, changes, catalog, rulings, root, parse):
                   (row['ContributorId'], row['Contributor'], row['Agent']) ==
                   (a.get('ContributorId'), a.get('Username'), a.get('Agent')),
                   'attribution must match task ID, login and agent')
+        if 'requestProvenance' in row or 'requestProvenance' in entry:
+            if __package__:
+                from . import team
+            else:
+                import team
+            request = team.request_provenance(row)
+            check(request is not None and request == team.request_provenance(entry),
+                  'task and change request provenance must match')
+            source_id = request['evidenceSource']
+            check(source_id.startswith('S'+serial+'N') and source_id in entry['sources']
+                  and source_id in catalog, 'request evidence must be scoped to the task and change')
+            evidence = team.request_evidence(catalog[source_id])
+            check(evidence is not None and evidence['requesterId'] == request['requesterId']
+                  and evidence['requesterUsername'].casefold() == request['requesterUsername'].casefold(),
+                  'request evidence identity differs from request provenance')
         finished.add(name)
     check(len(receipts) == len(finished), 'orphan task receipt')
     for records, prefix, limit, field in ((catalog,'S',21,'sources'), (rulings,'D',8,'decisions')):

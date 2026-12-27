@@ -276,3 +276,46 @@ class GovernanceTests(unittest.TestCase):
             self.assertNotRegex(row['requirement'], r'(?i)uppercamelcase|\bUCC\b')
             for name in row['checks'] + row['required_files']:
                 self.assertTrue((self.root/name).is_file(), name)
+
+
+    def test_source_request_evidence_shape_rejects_unpinned_origin(self):
+        # A typed reference remains subject to the existing exact source hash validation.
+        path='sources/research/requestReference.md'
+        p=self.root/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text('synthetic request evidence')
+        url='https://github.com/That1Gunner560/BondaiHarness/issues/12#issuecomment-12345'
+        row=dict(id='S123456789012N01',kind='reference',title='Example request',path=path,
+                 origin=url,sha256=g.file_hash(path),requestEvidence=dict(
+                     requesterId='246554485',requesterUsername='That1Gunner560',origin=url))
+        self.assertEqual(g.sources({row['id']:row},{path}),{path})
+        p.write_text('tampered')
+        with self.assertRaisesRegex(ValueError,'digest mismatch'):
+            g.sources({row['id']:row},{path})
+
+
+    def test_request_provenance_end_to_end(self):
+        # Synthetic source locator; no actual GitHub comment or identity authority is asserted.
+        path='sources/research/requestReference.md'
+        p=self.root/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text('synthetic request')
+        url='https://github.com/That1Gunner560/BondaiHarness/issues/12#issuecomment-12345'
+        source_id='S123456789012N01'
+        request=dict(requesterId='246554485',requesterUsername='That1Gunner560',evidenceSource=source_id)
+        source=dict(id=source_id,kind='reference',title='Synthetic reference',path=path,
+                    origin=url,sha256=g.file_hash(path),requestEvidence=dict(
+                        requesterId=request['requesterId'],requesterUsername=request['requesterUsername'],origin=url))
+        self.edit(g.LEDGERS[0],lambda rows:rows.append(source))
+        self.new_change(['D007'],{'state.md':g.file_hash('state.md')})
+        task=g.coordinate.task_path('Task123456789012')
+        def claim_update(row):
+            row['requestProvenance']=request;row['Paths'].append(path)
+        self.edit(task,claim_update)
+        def change_update(rows):
+            rows[-1]['requestProvenance']=request;rows[-1]['sources']=[source_id]
+        self.edit(g.LEDGERS[2],change_update)
+        g.run('HEAD',seal='C123456789012N01')
+        g.run('HEAD',branch='Task123456789012',pr_user='12345',pr_login='Reviewer')
+        log=(self.root/'changeLog.md').read_text()
+        self.assertIn('**Requester (recorded)** That1Gunner560 (GitHub ID 246554485)',log)
+        self.assertEqual(log.count('**Requester (recorded)**'), g.git('show','HEAD:changeLog.md').decode().count('**Requester (recorded)**')+1)
+        self.edit(g.LEDGERS[0],lambda rows:rows[-1]['requestEvidence'].update(requesterId='58309536'))
+        with self.assertRaisesRegex(ValueError,'identity differs'):
+            g.run('HEAD',seal='C123456789012N01')

@@ -246,5 +246,21 @@
     "path": "sources/owner/allocationAutoApprovalRequest.txt",
     "origin": "Owner message in Bonsai Harness, 26 December 2026; full text with final newline added.",
     "sha256": "cb5cbf020053489d8e65f935281e9ff16f22ac83cb6342cb375954ebae5266ea"
+  },
+  {
+    "id": "S609671560904N01",
+    "kind": "owner",
+    "title": "Assign importance and address higher-priority leads first",
+    "path": "sources/owner/researchPriorityRequest.txt",
+    "origin": "Bonsai Harness owner message, 26 December 2026 (Pacific). Complete instruction with final newline added.",
+    "sha256": "67903029561b2fede19f8998c6651c2d224ce98bf6a9f596d942c5eab42f6326"
+  },
+  {
+    "id": "S261226161928N01",
+    "kind": "recommendation",
+    "title": "Optional request provenance proposal",
+    "path": "sources/research/requestProvenanceProposal.md",
+    "origin": "Project request-provenance design review; no private message or claimed public owner evidence",
+    "sha256": "13b1e871837ec468e941f04756ac313ad8e25b1afaa48cf060da98e1e4240693"
   }
 ]

@@ -8,6 +8,18 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2026-12-26 · C261226161928N01
+
+Proposed optional verified-request reference distinct from existing attribution fields. Avoid conflating the person who requested work with the account that submitted the change.
+
+**Next step** — Review proposal, verify request source identity independently, retain old records and do not adopt until owner review.
+
+### 2026-12-26 · C609671560904N01
+
+Assign high, normal or low importance and a reason to every new research lead. Address the highest eligible priority first, then the lowest issue number within a tie. A newer or recently edited issue should not displace a more important eligible question.
+
+**Next step** — Use docs/researchPriority.md when filing or selecting leads. Check permissions, budget and claims separately. Flag invalid priority metadata.
+
 ### 2026-12-26 · C360865548426N01
 
 The owner-controlled deepAutoApproveAdditionalResearchRequests toggle defaults to true; Jaden’s verified deep agent may self-approve eligible additional research allocations with logged disposition and personal/claim/budget checks. False restores manual approval and pauses unused delegated research at the next safe checkpoint. Reduce approval interruptions while preserving revocable project-level budget control. No subscription credits or product authority are transferred.
@@ -57,6 +69,30 @@ A shared contributor guide and per-user update check are now available. Both age
 **Next step** — Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login.
 
 ## Work history
+
+### Change · 2026-12-26 · C261226161928N01
+
+Propose optional requester provenance independently from submitting contributor and approval authority; preserve immutable prior records.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226161928.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **governance** · Generation **shared** · System **attribution** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D007, D575724158200N03, D001, D004, D005, D006, D784848072419N01, D784848072419N02, D860017756807N02, D360865548426N01
+
+Exact main snapshot, governance seal/base/branch/identity and 56 regression checks including requester/submitter separation, malformed and mismatched receipts, pinned source digest and full synthetic change/history. Draft only; no owner authority or runtime effect. Local exact-base reconciliation on 3d85dbc0aa30594290750a8e1102e6551848ec05 without remote side effects; new main arrays preserved. Exact latest base and candidate declaration validated; 65 local regression tests passed; no remote CI or live trial. Public-safe invalid-ID fixture sanitized; semantics unchanged.
+
+### Change · 2026-12-26 · C609671560904N01
+
+Require priority when filing leads, order eligible work by importance, and provide a read-only queue checker. Verified the eleven owner-requested issues #16–#26.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task609671560904.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **governance** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N03, D297162547456N01, D860017756807N02, D609671560904N01, D609671560904N02
+
+Checked all 12 open leads against the issue snapshot, including the older body-only #6. Checked the base, task and submitter, generated views, queue cases and existing regression suite on Python 3.12. All 59 tests passed, including the independent review finding on duplicate title tags. GitHub CLI pagination tested with fixtures. No research runs.
 
 ### Change · 2026-12-26 · C360865548426N01
 
