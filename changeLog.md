@@ -70,6 +70,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226200021N01
+
+Archive E04 methods correction for issue #6: match random intervention frequency within issue/checkpoint/residual-budget strata; compare with continuation; preserve holdings and route actual effects to local trials.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226200021.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D243359284510N03, D821604731592N01, D821604731592N03
+
+Preserved published source note byte-for-byte at prior PR #31 head. Reconciled exact current main 200a48f, historical ledger prefixes and existing source pins; local baseline/candidate 59 regressions, seal/base/branch/submitter and staged diff checks. New archive policy applies; source methods only and E04 remains proposed/unrun. No new retrieval, remote CI, official trial or product execution.
+
 ### Change · 2026-12-26 · C821604731592N01
 
 Replace blanket review with bounded autonomous progress, peer-first conflict resolution, queued significant decisions, automatic research archival/closure and updates; make live board overlap checks task-local.

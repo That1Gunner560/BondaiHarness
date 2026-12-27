@@ -984,7 +984,8 @@
     "S860017756807N01": "sources/owner/researchFollowUpRequest.txt",
     "S360865548426N01": "sources/owner/allocationAutoApprovalRequest.txt",
     "S609671560904N01": "sources/owner/researchPriorityRequest.txt",
-    "S821604731592N01": "sources/owner/autonomousProgressRequest.txt"
+    "S821604731592N01": "sources/owner/autonomousProgressRequest.txt",
+    "S261226200021N01": "sources/research/investigationIssue6.md"
   },
   "files": {
     ".gitattributes": [
@@ -1045,6 +1046,13 @@
       "D243359284510N01",
       "D243359284510N02",
       "D243359284510N03"
+    ],
+    "collaboration/tasks/task261226200021.json": [
+      "D006",
+      "D243359284510N02",
+      "D243359284510N03",
+      "D821604731592N01",
+      "D821604731592N03"
     ],
     "collaboration/tasks/task297162547456.json": [
       "D297162547456N01",

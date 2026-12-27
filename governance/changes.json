@@ -504,5 +504,32 @@
       "Why": "Remove blanket approval bottlenecks without allowing unapproved significant adoption, releases or spending.",
       "Action": "Read docs/autonomousProgress.md; refresh contributor instructions, reconcile parked drafts on latest main, self-merge verified archival findings and close completed leads with updates. Do not duplicate research or bypass actual conflicts, held scope or budgets."
     }
+  },
+  {
+    "id": "C261226200021N01",
+    "date": "2026-12-27",
+    "summary": "Archive E04 methods correction for issue #6: match random intervention frequency within issue/checkpoint/residual-budget strata; compare with continuation; preserve holdings and route actual effects to local trials.",
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D243359284510N03",
+      "D821604731592N01",
+      "D821604731592N03"
+    ],
+    "sources": [
+      "S261226200021N01"
+    ],
+    "verification": "Preserved published source note byte-for-byte at prior PR #31 head. Reconciled exact current main 200a48f, historical ledger prefixes and existing source pins; local baseline/candidate 59 regressions, seal/base/branch/submitter and staged diff checks. New archive policy applies; source methods only and E04 remains proposed/unrun. No new retrieval, remote CI, official trial or product execution.",
+    "files": {
+      "collaboration/tasks/task261226200021.json": "f3e6837983ad136d4a1948dc2971d3dfc119fecb9c70afea08e6636ec7192b21"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "research"
+    }
   }
 ]
