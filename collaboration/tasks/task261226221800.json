@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261226221800",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "c544d3a265017eba2ac9e9be35c176998e2216e5",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "External methods and evidence-only archive next eligible high #55–60: #55 benchmarkReduction, subsetSelection, evaluationBudget; #56 causalTrace, harnessFaultAttribution, telemetry; #57 silentToolFailure, resultValidation, toolTrust; #58 clarification, ambiguity, informationGain; #59 retrievalBenchmark, retrievalAbstention, distractors; #60 planRepresentation, graphDelta, executablePlanning. Distinct from prior #26 interaction, #18 code localization, #6 reasoning stalls, #20 obligation reconstruction, E02/E08 and #19 respectively. Scope only six new research notes, no code or other branch edits. Deep per lead estimated 20k, max 12 meaningful reads incl repeats/3 followup rounds, exact token unknown; stop at actionable method, separate unrun local comparisons; no actual trial, product/model requests, account changes/spend/default adoption. Preserve deferred Q001/P001 and authorized-existing-only P002, independent authority and active claims. D297162547456N01, D609671560904N01/N02, D821604731592N01/N03.",
+  "Paths": [
+    "sources/research/investigationIssue55.md",
+    "sources/research/investigationIssue56.md",
+    "sources/research/investigationIssue57.md",
+    "sources/research/investigationIssue58.md",
+    "sources/research/investigationIssue59.md",
+    "sources/research/investigationIssue60.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
