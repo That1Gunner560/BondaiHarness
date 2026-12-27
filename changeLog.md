@@ -8,6 +8,12 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2026-12-26 · C994120099885N01
+
+Research results now require a completion footer stating the outcome, stop reason, token/other budget usage and remaining work. Resolved leads close after verified evidence archival, without permanently deleting notes. Avoid repeating finished research and distinguish a concluded investigation from one interrupted by a limit or missing evidence.
+
+**Next step** — Both agents should refresh contributorGuide.md and docs/researchProtocol.md; Jaden’s deep agent must add the footer to each result and leave unfinished leads open or route experiment-only work appropriately.
+
 ### 2026-12-26 · C297162547456N01
 
 Bonsai now tracks local comparisons in docs/experiments/backlog.md. The research inbox covers external questions that could change a decision. The right settings depend on Bonsai workloads and need local measurements.
@@ -39,6 +45,18 @@ A shared contributor guide and per-user update check are now available. Both age
 **Next step** — Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login.
 
 ## Work history
+
+### Change · 2026-12-26 · C994120099885N01
+
+Require research completion and budget-status footers; archive and close resolved leads without deleting their notes, preserving experimental routing and unresolved work.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task994120099885.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **governance** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D994120099885N01, D994120099885N02
+
+Verified base, PR identity, task scope, historical ledgers, changed-document links and all 47 governance regression tests against the integrated experiment backlog snapshot. No runtime or actual research tests apply; procedure is agent-enforced.
 
 ### Change · 2026-12-26 · C297162547456N01
 

@@ -18,7 +18,9 @@
     "D243359284510N01",
     "D243359284510N02",
     "D243359284510N03",
-    "D297162547456N01"
+    "D297162547456N01",
+    "D994120099885N01",
+    "D994120099885N02"
   ],
   "superseded_by": {
     "D008": "D784848072419N01",
@@ -515,6 +517,70 @@
       "checks": [
         "tests/testGovern.py"
       ]
+    },
+    {
+      "id": "D994120099885N01",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Retire resolved research leads with preserved history",
+      "requirement": "When scoped research is resolved, archive evidence and final report, verify supporting links on main, then close the lead rather than deleting its notes or history. Keep incomplete and budget-limited external questions open; preserve human-approved deferrals and route local-only remaining work to the experiment backlog without claiming a completed trial.",
+      "evidence": [
+        {
+          "source": "S994120099885N01",
+          "quote": "Are there instructions for Jaden’s ai to delete research lead notes once it has sufficiently explored them?"
+        },
+        {
+          "source": "S994120099885N02",
+          "quote": "Closing it removes it from the active research queue, but preserves its history and helps prevent either agent from accidentally investigating the same question again."
+        },
+        {
+          "source": "S994120099885N01",
+          "quote": "I agree. Merge that change and add these completion rules including a status report when you see fit"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "docs/researchProtocol.md",
+        "AGENTS.md",
+        "contributorGuide.md"
+      ],
+      "checks": [
+        "tests/testGovern.py"
+      ]
+    },
+    {
+      "id": "D994120099885N02",
+      "date": "2026-12-26",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Require research outcome and budget stopping reports",
+      "requirement": "Require a final research status footer for deep investigations and compatible scout handoffs, reporting completion vs budget limitation, blocker or experiment needed; distinguish measured, estimated and unknown token usage, actual stop reason, cumulative source/round counters and remaining work. Report useful checkpoints or interruptions as feasible. Do not fabricate telemetry or silently reset an investigation budget.",
+      "evidence": [
+        {
+          "source": "S994120099885N01",
+          "quote": "Also it has a certain token budget for deep research, can you have it add a clause to the end of its research that says whether it finished researching or exhausted its tokens?"
+        },
+        {
+          "source": "S994120099885N02",
+          "quote": "Every report should end with its status, budget usage (measured, estimated or unknown), and any remaining questions."
+        },
+        {
+          "source": "S994120099885N01",
+          "quote": "I agree. Merge that change and add these completion rules including a status report when you see fit"
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "docs/researchProtocol.md",
+        "AGENTS.md",
+        "contributorGuide.md"
+      ],
+      "checks": [
+        "tests/testGovern.py"
+      ]
     }
   ],
   "source_register": "sources/registry.json",
@@ -615,7 +681,9 @@
     "S575724158200N02": "sources/research/sharedIdentityProposal.txt",
     "S784848072419N01": "sources/owner/namingChange.txt",
     "S243359284510N01": "sources/owner/researchCoordinationRequest.txt",
-    "S297162547456N01": "sources/owner/experimentBacklogRequest.txt"
+    "S297162547456N01": "sources/owner/experimentBacklogRequest.txt",
+    "S994120099885N01": "sources/owner/researchCompletionRequest.txt",
+    "S994120099885N02": "sources/research/researchCompletionProposal.txt"
   },
   "files": {
     ".gitattributes": [
@@ -654,9 +722,11 @@
       "D006"
     ],
     "AGENTS.md": [
-      "D297162547456N01",
       "D243359284510N02",
-      "D243359284510N03"
+      "D243359284510N03",
+      "D297162547456N01",
+      "D994120099885N01",
+      "D994120099885N02"
     ],
     "README.md": [
       "D297162547456N01",
@@ -706,6 +776,13 @@
       "D784848072419N01",
       "D784848072419N02"
     ],
+    "collaboration/tasks/task994120099885.json": [
+      "D243359284510N02",
+      "D243359284510N03",
+      "D297162547456N01",
+      "D994120099885N01",
+      "D994120099885N02"
+    ],
     "collaboration/workflow.md": [
       "D007",
       "D243359284510N01",
@@ -713,9 +790,11 @@
       "D243359284510N03"
     ],
     "contributorGuide.md": [
-      "D297162547456N01",
       "D243359284510N02",
-      "D243359284510N03"
+      "D243359284510N03",
+      "D297162547456N01",
+      "D994120099885N01",
+      "D994120099885N02"
     ],
     "docs/examples.md": [
       "D001",
@@ -764,9 +843,11 @@
       "D784848072419N02"
     ],
     "docs/researchProtocol.md": [
-      "D297162547456N01",
       "D243359284510N02",
-      "D243359284510N03"
+      "D243359284510N03",
+      "D297162547456N01",
+      "D994120099885N01",
+      "D994120099885N02"
     ],
     "docs/teamUpdates.md": [
       "D001",

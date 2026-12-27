@@ -312,5 +312,41 @@
       "Why": "The right settings depend on Bonsai workloads and need local measurements.",
       "Action": "Both agents should check the backlog before starting a literature search. Link mixed questions and keep local trials out of automatic research intake."
     }
+  },
+  {
+    "id": "C994120099885N01",
+    "date": "2026-12-26",
+    "summary": "Require research completion and budget-status footers; archive and close resolved leads without deleting their notes, preserving experimental routing and unresolved work.",
+    "decisions": [
+      "D243359284510N02",
+      "D243359284510N03",
+      "D297162547456N01",
+      "D994120099885N01",
+      "D994120099885N02"
+    ],
+    "sources": [
+      "S994120099885N01",
+      "S994120099885N02"
+    ],
+    "verification": "Verified base, PR identity, task scope, historical ledgers, changed-document links and all 47 governance regression tests against the integrated experiment backlog snapshot. No runtime or actual research tests apply; procedure is agent-enforced.",
+    "files": {
+      "AGENTS.md": "928f72274ead37ae96d94229d48435ac4e98728cc3532b789f8f51d76f312214",
+      "contributorGuide.md": "df9545c5f44d87e05e0ef424176151695479f98681ad21e512a8570a76a12485",
+      "docs/researchProtocol.md": "e242cfbdf75803c111c9443b9149b835a20f752bbb4b7a9fab3c4076efe90211",
+      "collaboration/tasks/task994120099885.json": "cab1de557c540ef5ddb669c5b554b73357a65ae84744c621429b1d545dc29ebb"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "research"
+    },
+    "Notice": {
+      "WhatChanged": "Research results now require a completion footer stating the outcome, stop reason, token/other budget usage and remaining work. Resolved leads close after verified evidence archival, without permanently deleting notes.",
+      "Why": "Avoid repeating finished research and distinguish a concluded investigation from one interrupted by a limit or missing evidence.",
+      "Action": "Both agents should refresh contributorGuide.md and docs/researchProtocol.md; Jaden’s deep agent must add the footer to each result and leave unfinished leads open or route experiment-only work appropriately."
+    }
   }
 ]

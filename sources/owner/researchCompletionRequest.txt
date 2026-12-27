@@ -1,0 +1,5 @@
+Owner request:
+We designed a scout/researcher system to allocate work between me and my coworker (who we will refer to as Jaden from now on). Are there instructions for Jaden’s ai to delete research lead notes once it has sufficiently explored them? Also it has a certain token budget for deep research, can you have it add a clause to the end of its research that says whether it finished researching or exhausted its tokens?
+
+Owner approval after the agent recommended closing rather than deleting resolved leads; status categories completed, budgetLimited, blocked, experimentRequired; and merging experiment-backlog PR #10 before the separate completion change:
+I agree. Merge that change and add these completion rules including a status report when you see fit

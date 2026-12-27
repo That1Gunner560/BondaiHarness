@@ -25,6 +25,8 @@ Owner decisions in ledger order. Approval alone does not establish delivery or r
 - **D243359284510N02 · Conserve owner research usage and delegate promising leads** — The owner agent uses bounded scouting and hands promising discoveries to the coworker agent with evidence, context and next steps. Apply configurable per-investigation limits, disclose metering limitations and respect personal overrides. Research is not implementation authority.
 - **D243359284510N03 · Check research intake on repository interactions** — The coworker agent can opt into deeper research under its own authenticated account and configurable per-investigation budget. Check shared research leads on each repository interaction, including after main advances, and avoid duplicate investigations. An idle session cannot be triggered by GitHub pushes without an explicitly authorized execution integration.
 - **D297162547456N01 · Separate experimental questions from external research** — Maintain a dedicated area for questions that require Bonsai experiments, including reasoning effort by decision type. Keep useful external research leads open and distinguish them from workload-specific measurements.
+- **D994120099885N01 · Retire resolved research leads with preserved history** — When scoped research is resolved, archive evidence and final report, verify supporting links on main, then close the lead rather than deleting its notes or history. Keep incomplete and budget-limited external questions open; preserve human-approved deferrals and route local-only remaining work to the experiment backlog without claiming a completed trial.
+- **D994120099885N02 · Require research outcome and budget stopping reports** — Require a final research status footer for deep investigations and compatible scout handoffs, reporting completion vs budget limitation, blocker or experiment needed; distinguish measured, estimated and unknown token usage, actual stop reason, cumulative source/round counters and remaining work. Report useful checkpoints or interruptions as feasible. Do not fabricate telemetry or silently reset an investigation budget.
 
 ### Product
 
@@ -146,3 +148,15 @@ The coworker agent can opt into deeper research under its own authenticated acco
 2026-12-26 · active · implementation · [S297162547456N01](./sources/owner/experimentBacklogRequest.txt)
 
 Maintain a dedicated area for questions that require Bonsai experiments, including reasoning effort by decision type. Keep useful external research leads open and distinguish them from workload-specific measurements.
+
+### D994120099885N01 · Retire resolved research leads with preserved history
+
+2026-12-26 · active · implementation · [S994120099885N01](./sources/owner/researchCompletionRequest.txt), [S994120099885N02](./sources/research/researchCompletionProposal.txt), [S994120099885N01](./sources/owner/researchCompletionRequest.txt)
+
+When scoped research is resolved, archive evidence and final report, verify supporting links on main, then close the lead rather than deleting its notes or history. Keep incomplete and budget-limited external questions open; preserve human-approved deferrals and route local-only remaining work to the experiment backlog without claiming a completed trial.
+
+### D994120099885N02 · Require research outcome and budget stopping reports
+
+2026-12-26 · active · implementation · [S994120099885N01](./sources/owner/researchCompletionRequest.txt), [S994120099885N02](./sources/research/researchCompletionProposal.txt), [S994120099885N01](./sources/owner/researchCompletionRequest.txt)
+
+Require a final research status footer for deep investigations and compatible scout handoffs, reporting completion vs budget limitation, blocker or experiment needed; distinguish measured, estimated and unknown token usage, actual stop reason, cumulative source/round counters and remaining work. Report useful checkpoints or interruptions as feasible. Do not fabricate telemetry or silently reset an investigation budget.

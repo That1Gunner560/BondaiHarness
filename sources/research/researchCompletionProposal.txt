@@ -1,0 +1,14 @@
+Yes. The existing protocol already tells Jaden's AI to **close a research lead once its question has been resolved**, while preserving the findings and supporting sources.
+
+I'd keep that approach rather than permanently delete the lead. Closing it removes it from the active research queue, but preserves its history and helps prevent either agent from accidentally investigating the same question again.
+
+I'd also make the research completion report mandatory, with these statuses:
+
+| Status | Meaning |
+|---|---|
+| `completed` | The research question was sufficiently answered. |
+| `budgetLimited` | The investigation reached its token, source or iteration limit before completion. |
+| `blocked` | Missing information or access prevented further progress. |
+| `experimentRequired` | Further literature research is unlikely to help; experimental validation is needed. |
+
+Every report should end with its status, budget usage (measured, estimated or unknown), and any remaining questions. Only resolved leads should leave the active research queue.

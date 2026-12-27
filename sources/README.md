@@ -33,3 +33,5 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S784848072419N01** · owner · [Switch the project to lowerCamelCase](owner/namingChange.txt)
 - **S243359284510N01** · owner · [Coordinate concurrent work and delegate deeper research](owner/researchCoordinationRequest.txt)
 - **S297162547456N01** · owner · [Request a dedicated area for experimental questions](owner/experimentBacklogRequest.txt)
+- **S994120099885N01** · owner · [Require research completion reporting and lead cleanup](owner/researchCompletionRequest.txt)
+- **S994120099885N02** · recommendation · [Close resolved research leads and report stopping status](research/researchCompletionProposal.txt)

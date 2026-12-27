@@ -214,5 +214,21 @@
     "path": "sources/owner/experimentBacklogRequest.txt",
     "origin": "Owner request, Bonsai Harness, 26 December 2026. Exact final two sentences with a trailing newline.",
     "sha256": "a962ec47241311eccea276800e47b2457ed07d388df05f49834765cf5b0b45b4"
+  },
+  {
+    "id": "S994120099885N01",
+    "kind": "owner",
+    "title": "Require research completion reporting and lead cleanup",
+    "path": "sources/owner/researchCompletionRequest.txt",
+    "origin": "Owner messages in Bonsai Harness, 26 December 2026; exact request and approval with labels and newline added.",
+    "sha256": "2b4b66ca0b249111f3a89bdefac24a629bcf7f59f2b30d79ff612da601945d09"
+  },
+  {
+    "id": "S994120099885N02",
+    "kind": "recommendation",
+    "title": "Close resolved research leads and report stopping status",
+    "path": "sources/research/researchCompletionProposal.txt",
+    "origin": "Codex prior user-facing recommendation, 26 December 2026; exact substantive excerpt, final newline added.",
+    "sha256": "72df40c33de396f45e992096bae368586f6374cbd12fb9fe55f38181ee13f3c0"
   }
 ]
