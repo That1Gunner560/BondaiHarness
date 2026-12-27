@@ -256,6 +256,62 @@
     "sha256": "67903029561b2fede19f8998c6651c2d224ce98bf6a9f596d942c5eab42f6326"
   },
   {
+    "id": "S821604731592N01",
+    "kind": "owner",
+    "title": "Owner requests autonomous progress, peer coordination and automatic research closure",
+    "path": "sources/owner/autonomousProgressRequest.txt",
+    "origin": "Owner message in Bonsai Harness, 26 December 2026; exact full text with trailing newline.",
+    "sha256": "98c683b87b69aaa6cc1af92c7e9d4604180ed83a0ee471840497ef594d0d8e15"
+  },
+  {
+    "id": "S261226200021N01",
+    "kind": "recommendation",
+    "title": "E04 methods and within-issue intervention controls",
+    "path": "sources/research/investigationIssue6.md",
+    "origin": "Prior preliminary methods observation on issue #6 comment 8111150865; separately claimed read-only archival follow-up, no new source search.",
+    "sha256": "253dbf786da66eb7256a60abf9feb50503483843aa19cf51ac0f93086c1fddca"
+  },
+  {
+    "id": "S261226200205N01",
+    "kind": "recommendation",
+    "title": "Issue 16 structured rename versus contextual edit methods and preparation evidence",
+    "path": "sources/research/investigationIssue16.md",
+    "origin": "Existing preparatory comparison and source-method pointers archived under issue #16 claim receipt 8111407129; independently verified synthetic observations, no new literature retrieval or trial.",
+    "sha256": "5a33a7d72314e23bb3ca0cd87c5fd081fd6691cfa23c511b1372e17078b29916"
+  },
+  {
+    "id": "S261226200530N01",
+    "kind": "recommendation",
+    "title": "E07 methods: responsibility fan-out for a cross-cutting invariant",
+    "path": "sources/research/investigationIssue17.md",
+    "origin": "Prior abstract-level primary locators and separately authorized static Cargo topology fixture; issue #17 claim receipt 8111462137; no new literature retrieval or trial.",
+    "sha256": "c9933a684e3964e05d8b7ae6eaf95ceb5260e2797896437b2c33b2408881884f"
+  },
+  {
+    "id": "S261226201250N01",
+    "kind": "recommendation",
+    "title": "Issue 18 trace-first conditional differential coverage localization methods and synthetic calibration",
+    "path": "sources/research/investigationIssue18.md",
+    "origin": "Existing prior preparation and primary method pointers archived under issue #18 claim receipt 8111603460; independently rerun synthetic observations; no new literature or official trial.",
+    "sha256": "6951ee6e254d156ba5516475ef70c0900fd07bf4feba9a2a13134af04fa68d4d"
+  },
+  {
+    "id": "S261226201330N01",
+    "kind": "recommendation",
+    "title": "Milestone ordering methods: prove the high-risk seam early",
+    "path": "sources/research/investigationIssue19.md",
+    "origin": "Prior primary locators and separately authorized integrated synthetic Rust walking proof; issue #19 claim receipt 8111624638; no new literature retrieval or official trial.",
+    "sha256": "7ae6df34790cd8941fe07e3b32f614195b6f0bf5c2ccace05a840775ace4cb9d"
+  },
+  {
+    "id": "S261226201445N01",
+    "kind": "recommendation",
+    "title": "Requirements methods: independent source-first obligation reconciliation",
+    "path": "sources/research/investigationIssue20.md",
+    "origin": "Prior primary method locators and separately authorized disclosed synthetic obligation-alignment fixture; issue #20 claim receipt 8111639512; no new literature retrieval or official trial.",
+    "sha256": "857af7c838251e7209496d5f2925382df2c163bbb0794732f77485579358603a"
+  },
+  {
     "id": "S261226202330N01",
     "kind": "recommendation",
     "title": "Optimization interactions: bounded factorial screening and confirmation",
