@@ -462,5 +462,53 @@
     "path": "sources/research/investigationIssue48.md",
     "origin": "External methods note for Task261226221100; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/48#issuecomment-8113605904. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
     "sha256": "8d92b8b6bbf49c6b6ec23fbe13f6a2e33d81bc44881d39dd1dba7c5f09dc0e4a"
+  },
+  {
+    "id": "S261226221400N01",
+    "kind": "recommendation",
+    "title": "Issue #49 — Tool menus that preserve the route to completion",
+    "path": "sources/research/investigationIssue49.md",
+    "origin": "External methods note for Task261226221400; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/49#issuecomment-8113644936. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "201176aef24eb17e172178d98a177fcc463b1120466ca14c70099f24acf46150"
+  },
+  {
+    "id": "S261226221400N02",
+    "kind": "recommendation",
+    "title": "Investigation 50 — inexpensive instruction freshness and compatibility audit",
+    "path": "sources/research/investigationIssue50.md",
+    "origin": "External methods note for Task261226221400; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/50#issuecomment-8113645582. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "4b7f8ec1b3cd6bb63cd7150dbf6f5bea1f65f0232ded0de3fe72a4e28fb35ff8"
+  },
+  {
+    "id": "S261226221400N03",
+    "kind": "recommendation",
+    "title": "Issue #51 — Freeze the independent behavioral oracle before showing code",
+    "path": "sources/research/investigationIssue51.md",
+    "origin": "External methods note for Task261226221400; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/51#issuecomment-8113647129. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "62058cd83429f23b5c43039ee9f8ad217c05067ce92fbcf43df2354f2b1181c4"
+  },
+  {
+    "id": "S261226221400N04",
+    "kind": "recommendation",
+    "title": "Targeted mutation and property checks for generated test strength — #52",
+    "path": "sources/research/investigationIssue52.md",
+    "origin": "External methods note for Task261226221400; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/52#issuecomment-8113648414. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "6a2dae16cea4988168d87e3b4ffba613ec1d6efea90b75ce5bfe5d8622f62075"
+  },
+  {
+    "id": "S261226221400N05",
+    "kind": "recommendation",
+    "title": "Investigation #53 — recurring traces into validated typed workflows",
+    "path": "sources/research/investigationIssue53.md",
+    "origin": "External methods note for Task261226221400; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/53#issuecomment-8113649184. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "ddbb9e3dc00a79479a0630ef01b50eec0ec984d8625d43f56f21b06615d6bf0f"
+  },
+  {
+    "id": "S261226221400N06",
+    "kind": "recommendation",
+    "title": "Issue 54 — Consolidating episodic context into typed memory",
+    "path": "sources/research/investigationIssue54.md",
+    "origin": "External methods note for Task261226221400; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/54#issuecomment-8113650490. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "747f5fe00160191c88695521e33586b865ac0a19e6de4aba71a2de8bfad2a875"
   }
 ]
