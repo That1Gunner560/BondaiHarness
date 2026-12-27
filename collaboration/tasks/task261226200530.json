@@ -1,0 +1,24 @@
+{
+  "TaskId": "Task261226200530",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "3d85dbc0aa30594290750a8e1102e6551848ec05",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "Narrow methodological note for high issue #17 (next eligible after #6 and #16 archival claims): recommend a falsifiable first boundary property for E07, use previously reviewed source findings and separately authorized Cargo topology fixture, distinguish behavior preservation from code graph correlations. Topics agentArchitecture, coupling, maintenanceCost, invariantResponsibility. D243359284510N02–N03, D297162547456N01, D860017756807N02. No deep study expansion, official Bonsai trial, product implementation, adoption, allocation increase or authority. Preserve E07 backlog and peer research; only one new source file and normal append ledgers/derived views. Exact usage unknown; no new budget requested. Public-safe methods and scope only, no private files or oracle. Owner review and no main merge.",
+  "Paths": [
+    "sources/research/investigationIssue17.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
