@@ -846,5 +846,53 @@
     "path": "sources/research/investigationIssue96.md",
     "origin": "External methods note for Task261226224200; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/96#issuecomment-8114092095. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
     "sha256": "58bb863ef0000ad10099fac5c41179d662d5b3f0607d851d683648b8196805ac"
+  },
+  {
+    "id": "S261226224400N01",
+    "kind": "recommendation",
+    "title": "97 — Physical host resource admission for concurrent local builds/tools",
+    "path": "sources/research/investigationIssue97.md",
+    "origin": "External methods note for Task261226224400; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/97#issuecomment-8114143185. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "ec66331dfddba3b6e0dc0f75a9f70be8a058fbf4b30c7f20b1974db0b96f4b73"
+  },
+  {
+    "id": "S261226224400N02",
+    "kind": "recommendation",
+    "title": "Investigation #98 — Programming-language choice and agent token consumption",
+    "path": "sources/research/investigationIssue98.md",
+    "origin": "External methods note for Task261226224400; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/98#issuecomment-8114144659. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "141318d8d4a6d42699940d4a8dfc27a0a19a7ea2a00372b4c0ffbc77518cc0e2"
+  },
+  {
+    "id": "S261226224400N03",
+    "kind": "recommendation",
+    "title": "Issue 99 — agent-friendly library/API conventions without sacrificing human ergonomics",
+    "path": "sources/research/investigationIssue99.md",
+    "origin": "External methods note for Task261226224400; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/99#issuecomment-8114145352. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "392e0f793b9a7d335680783266ffec32f175891011650f00036f671c63a49eba"
+  },
+  {
+    "id": "S261226224400N04",
+    "kind": "recommendation",
+    "title": "Issue 100 — Host-side scheduling and hosted cache locality",
+    "path": "sources/research/investigationIssue100.md",
+    "origin": "External methods note for Task261226224400; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/100#issuecomment-8114147270. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "7564b4d80cee80d00111a42aef5a5a5c9cc0ad1028271e7868c1d9f1bbcbfc46"
+  },
+  {
+    "id": "S261226224400N05",
+    "kind": "recommendation",
+    "title": "Issue 101 — minimal defensive supply-chain/configuration preflight",
+    "path": "sources/research/investigationIssue101.md",
+    "origin": "External methods note for Task261226224400; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/101#issuecomment-8114148518. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "77f01e2afb6fde9662c3913bb224845837cbe5cea1eff806d1d8717cd2b760bf"
+  },
+  {
+    "id": "S261226224400N06",
+    "kind": "recommendation",
+    "title": "Issue 102 — Refactor patterns for orchestration graph, state and termination debt",
+    "path": "sources/research/investigationIssue102.md",
+    "origin": "External methods note for Task261226224400; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/102#issuecomment-8114149304. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "9614ca00c09e19aab5c4ed74070a4143d6ffa3af3513cef86b206e603f0fda50"
   }
 ]
