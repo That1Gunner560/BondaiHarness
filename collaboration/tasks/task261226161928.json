@@ -4,9 +4,9 @@
   "ContributorId": "58309536",
   "Agent": "dot",
   "BaseCommit": "60467e15ab042dab6c0fa98186e87bb3cd876106",
-  "Updated": "2026-12-26",
-  "Status": "Review",
-  "Scope": "Prepare a reviewable, backward-compatible human request-provenance addition to the collaboration/AI attribution system: distinguish who requested a change (verified owner or Jaden) from submitting GitHub contributor/agent, approval authority, and collaborator identity. Topics requestProvenance, changeAttribution, auditDisplay. Existing immutable ledgers/receipts remain byte-exact; no retroactive inferred requester. Preserve concurrent already-open Task claims and existing contributor/authority semantics. Scope includes validation, history/summary display, documentation, focused tests and an implementation proposal. No account changes, live trials, broad permission changes, independent merge, or new approval delegation. Current owner request received through authenticated private project channel; public confirmation requested in issue #12 before final authority/adoption record. Draft only.",
+  "Updated": "2026-12-27",
+  "Status": "Active",
+  "Scope": "Implement owner-approved optional prospective requester provenance, distinguish requester from submitting account, agent and approval authority; topics requestProvenance, changeAttribution, auditDisplay. Preserve original immutable records, existing open claims, current autonomous progress and all overlap rules. Exact verified public owner approval and prior proposal pinned. No inferred or retrospective provenance, permission or product changes, private transcript publication, trials or spending.",
   "Paths": [
     "tools/coordinate.py",
     "tools/team.py",
@@ -18,19 +18,20 @@
     "docs/examples.md",
     "collaboration/workflow.md",
     "contributorGuide.md",
-    "sources/research/requestProvenanceProposal.md"
+    "sources/research/requestProvenanceProposal.md",
+    "sources/owner/requestProvenanceApproval20261227.txt"
   ],
   "DependsOn": [
     "Task360865548426"
   ],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Staged optional request provenance in task/change records, pinned source metadata and separate history filter/display; focused and integrated synthetic tests.",
+    "Completed": "Prior draft retained. Claim expanded only to reserve exact public owner approval source after PR29 approval.",
     "Rationale": "Distinguish human requester from submitting contributor, agent and approval authority without retroactively inferring provenance.",
-    "Assumptions": "Actual public request confirmation not yet observed; provenance omitted for this draft. Existing history and in-flight claims remain valid.",
-    "Checks": "Exact main snapshot, governance seal/base/branch/PR identity, staged diff, synthetic end-to-end receipt/change/source observed with separate requester filter; full regression suite executed locally. No live provider, no product scope. Local reconciliation 2026-12-27 UTC: verified all 14 main delta blobs, exact signed main commit 3d85dbc0aa30594290750a8e1102e6551848ec05 and tree 3d7558ae6751d02174f7a875315b860105cf1fbe; baseline 59 tests passed. Existing main history and priority rule preserved. No published branch change, remote CI, or live trial in this local reconciliation. Passed local seal, base, declared branch and submitting contributor ID/login validation; staged diff whitespace check and 65 regression tests. Fresh connector branch listing contained five unmerged tasks; no exclusive path overlaps, and the four staged branch heads remained unchanged. Existing related G2 scout scope is not claimed or changed. This is an offline draft, not remote CI or mergeability evidence. Public-safe review changed an invalid-ID test input to an explicitly synthetic value; no functional or scope change.",
+    "Assumptions": "No retrospective requester metadata; owner approval is separate authority evidence. Current main reconciliation not yet completed.",
+    "Checks": "Claim amendment only; substantive checks pending fresh main reconciliation, live overlap rescan and final packet.",
     "Risks": "Offline validator checks format and consistency, not actual remote comment authorship or authority; an independent reviewer must validate public evidence.",
-    "NextStep": "Owner review the optional proposal and confirm public request evidence; no mandatory cutover or adoption before review.",
-    "References": "Issue #12; existing D007 and D575724158200N03; proposal S261226161928N01; no private conversation included. Reconciled on exact current main 3d85dbc0aa30594290750a8e1102e6551848ec05; original claim BaseCommit unchanged."
+    "NextStep": "Rescan all live claims and PRs, reconcile against exact current main, verify and merge if eligible.",
+    "References": "PR29 public owner comment 8112696634; original BaseCommit retained."
   }
 }
