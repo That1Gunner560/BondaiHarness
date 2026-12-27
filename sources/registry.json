@@ -278,5 +278,13 @@
     "path": "sources/research/investigationIssue16.md",
     "origin": "Existing preparatory comparison and source-method pointers archived under issue #16 claim receipt 8111407129; independently verified synthetic observations, no new literature retrieval or trial.",
     "sha256": "5a33a7d72314e23bb3ca0cd87c5fd081fd6691cfa23c511b1372e17078b29916"
+  },
+  {
+    "id": "S261226200530N01",
+    "kind": "recommendation",
+    "title": "E07 methods: responsibility fan-out for a cross-cutting invariant",
+    "path": "sources/research/investigationIssue17.md",
+    "origin": "Prior abstract-level primary locators and separately authorized static Cargo topology fixture; issue #17 claim receipt 8111462137; no new literature retrieval or trial.",
+    "sha256": "c9933a684e3964e05d8b7ae6eaf95ceb5260e2797896437b2c33b2408881884f"
   }
 ]

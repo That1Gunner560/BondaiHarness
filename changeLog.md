@@ -70,6 +70,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226200530N01
+
+Archive E07 methods for issue #17: one semantic responsibility fan-out property, equivalent green starting revisions, matched later change and retained-behavior cost/refutation criteria. Distinguish static Cargo graph calibration from local maintenance evidence.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226200530.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02, D821604731592N01, D821604731592N03
+
+Exact published claim and pinned source locators, preserved ledger prefixes, local baseline and candidate governance/base/branch/submitter checks, staged diff and 59/59 local governance regressions. Claim-only intermediate not a sealed candidate. No source retrieval, remote CI, local experiment or product execution. Reconciled exact current base 2277bec0638f0fde080824535d4e5584cac3dbe5; source bytes unchanged from prior draft, historical ledger prefixes verified; current base/branch/submitter and 59/59 local regression checks. Existing review language historical; current delegated archive policy applies, no official trial or adoption.
+
 ### Change · 2026-12-27 · C261226200205N01
 
 Archive issue #16 narrow structured rename versus contextual edits methods, corrected workspace-bound synthetic preparation and conservative recommendation; retain ordinary exact-context edits and prospective local comparison pending review.
