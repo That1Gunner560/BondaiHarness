@@ -46,3 +46,8 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261226201330N01** · recommendation · [Milestone ordering methods: prove the high-risk seam early](research/investigationIssue19.md)
 - **S261226201445N01** · recommendation · [Requirements methods: independent source-first obligation reconciliation](research/investigationIssue20.md)
 - **S261226202330N01** · recommendation · [Optimization interactions: bounded factorial screening and confirmation](research/investigationIssue26.md)
+- **S261226202840N01** · recommendation · [E10 methods — conservative intermediate regression-test selection](research/investigationIssue21.md)
+- **S261226202840N02** · recommendation · [E09 methods — reviewed procedure transfer across unrelated repositories](research/investigationIssue22.md)
+- **S261226202840N03** · recommendation · [Review methods — uncertainty calibration and evidence-based escalation](research/investigationIssue23.md)
+- **S261226202840N04** · recommendation · [E08 methods — observable pre-read break-even and stopping](research/investigationIssue24.md)
+- **S261226202840N05** · recommendation · [Failed patch recovery — dependency-closed bounded salvage](research/investigationIssue25.md)
