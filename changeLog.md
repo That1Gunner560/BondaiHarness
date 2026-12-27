@@ -82,6 +82,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226223800N01
+
+Route reviewed external methods into five comparison refinements and sixteen distinct proposed/unrun comparisons; preserve Q001 and independent trial authorization; Q001/P001 Deferred; P002 existing-data-only.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226223800.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D297162547456N01, D821604731592N01, D821604731592N03, D821604731592N04
+
+Exact base 47dcc69283290e8c354e03cfc2a6037dfb52d1e9 tree 1f725e1cce7175f8526520b6d028dbb8e57c61f8, archived note IDs/paths/SHA-256, task prerequisite receipts and exact published claim bytes; original backlog prefix retained, 34 distinct E IDs, 21 linked notes, all comparisons proposed/unrun. Local baseline and candidate 65/65 regressions, seal/base/branch/submitter and staged diff/ledger checks. Q001/P001 Deferred; P002 existing-data-only. No new source or decisions, official trial, model request, allocation, production change, adoption or remote CI claim.
+
 ### Change · 2026-12-27 · C261226223000N01
 
 Archive scoped external research methods for #67, #68, #69, #70, #71, #72, preserve individual completion limits and local comparison proposals.
