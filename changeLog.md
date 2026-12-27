@@ -70,6 +70,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226201250N01
+
+Archive issue #18 trace-first and conditional differential-coverage method with synthetic fault-localization calibration, explicit ties, abstention and local comparison limits; preserve E02–E04.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226201250.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02, D821604731592N01, D821604731592N03
+
+Exact published claim, main source pin and source digest; prior ledger prefixes and decisions preserved; local base/branch/submitter checks, staged whitespace and 59 governance regressions. Existing 11/11 synthetic fixture tests independently rerun; no new retrieval, model call, official trial, allocation, remote CI or production change. Reconciled exact current base 92668584eb8eb96755db1821d714332bfcc51606; source bytes unchanged from prior draft, historical ledger prefixes verified; current base/branch/submitter and 59/59 local regression checks. Existing review language historical; current delegated archive policy applies, no official trial or adoption.
+
 ### Change · 2026-12-27 · C261226200530N01
 
 Archive E07 methods for issue #17: one semantic responsibility fan-out property, equivalent green starting revisions, matched later change and retained-behavior cost/refutation criteria. Distinguish static Cargo graph calibration from local maintenance evidence.
