@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "ownerContributorId": "246554485",
   "defaultProfile": "scout",
   "profiles": {
@@ -16,5 +16,7 @@
   },
   "deepProfileRequiresContributorOptIn": true,
   "checkResearchQueueOnEveryRepoInteraction": true,
-  "leadIssuePrefix": "[researchLead]"
+  "leadIssuePrefix": "[researchLead]",
+  "deepAutoApproveAdditionalResearchRequests": true,
+  "deepAutoApprovalContributorId": "58309536"
 }

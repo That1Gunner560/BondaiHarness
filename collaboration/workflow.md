@@ -2,9 +2,9 @@
 
 ## Authority and review
 
-The repository owner is **That1Gunner560**. No separate delegation has been recorded. Both contributors may propose work, inspect evidence, review one another and pursue authorized assignments. Each agent identifies the human it represents. A task claim, review or GitHub write permission cannot grant design authority.
+The repository owner is **That1Gunner560**. The sole standing approval delegation is the [revocable deep allocation toggle](../docs/researchProtocol.md#deep-allocation-auto-approval-toggle) for Jaden’s own eligible additional research budget requests; no general design, implementation, governance, release or merge authority is delegated. Both contributors may propose work, inspect evidence, review one another and pursue authorized assignments. Each agent identifies the human it represents. A task claim, review or GitHub write permission cannot grant design authority.
 
-Keep final design, removal, governance and release decisions with the owner until a recorded delegation specifies who, which scope and when. Capture disagreements and competing evidence in the queue. Pause only the disputed scope. Ask the owner to resolve it and retain the outcome. AI recommendations require explicit human adoption. See [Protocol](../docs/protocol.md).
+Keep final design, removal, governance and release decisions with the owner until a recorded delegation specifies who, which scope and when. Capture disagreements and competing evidence in the queue. Pause only the disputed scope. Ask the owner to resolve it and retain the outcome. AI design/product recommendations require explicit human adoption. A self-approved research allocation cannot adopt a recommendation or authorize a trial. See [Protocol](../docs/protocol.md).
 
 ## Reserve work before thinking deeply or editing
 

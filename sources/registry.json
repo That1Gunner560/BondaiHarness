@@ -238,5 +238,13 @@
     "path": "sources/owner/researchFollowUpRequest.txt",
     "origin": "Owner request and subsequent revision in Bonsai Harness, 26 December 2026; full text with label and final newline added.",
     "sha256": "b4b1af8bc66d01e8d310a4c2677befe532b740322e1ee5acf4aa3877fb2e6738"
+  },
+  {
+    "id": "S360865548426N01",
+    "kind": "owner",
+    "title": "Default-on revocable self-approval toggle for Jaden’s research allocations",
+    "path": "sources/owner/allocationAutoApprovalRequest.txt",
+    "origin": "Owner message in Bonsai Harness, 26 December 2026; full text with final newline added.",
+    "sha256": "cb5cbf020053489d8e65f935281e9ff16f22ac83cb6342cb375954ebae5266ea"
   }
 ]

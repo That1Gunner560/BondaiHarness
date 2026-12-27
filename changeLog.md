@@ -8,6 +8,12 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2026-12-26 · C360865548426N01
+
+The owner-controlled deepAutoApproveAdditionalResearchRequests toggle defaults to true; Jaden’s verified deep agent may self-approve eligible additional research allocations with logged disposition and personal/claim/budget checks. False restores manual approval and pauses unused delegated research at the next safe checkpoint. Reduce approval interruptions while preserving revocable project-level budget control. No subscription credits or product authority are transferred.
+
+**Next step** — Both agents should read current researchPolicy.json and the toggle instructions; owner scout briefs auto-approved allocations as information and requests decisions for manual items. Owner may request enabling/disabling the shared setting through the normal governance workflow.
+
 ### 2026-12-26 · C860017756807N01
 
 Completion reports now link experiment proposals, new research leads, and additional token allocation requests for worthwhile unresolved leads. Jaden proposes experiments via reviewed PRs and queues a bounded allocation request at session end instead of automatically continuing. Preserve promising work while preventing duplicate research, unapproved token use, and automatic transfers to the owner scout.
@@ -51,6 +57,18 @@ A shared contributor guide and per-user update check are now available. Both age
 **Next step** — Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login.
 
 ## Work history
+
+### Change · 2026-12-26 · C360865548426N01
+
+Add a default-on owner-controlled toggle for Jaden’s narrow self-approval of additional research allocations; retain audited request/decision records, notification, personal authorization, and manual fallback.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task360865548426.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **governance** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D860017756807N02, D360865548426N01
+
+Verified exact owner evidence, prior ledger prefixes, base/branch identity, task scope, changed-document links and governance regressions including both toggle states, malformed values and delegate identity. No live requests or runtime trials.
 
 ### Change · 2026-12-26 · C860017756807N01
 

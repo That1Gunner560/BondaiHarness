@@ -36,3 +36,4 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S994120099885N01** · owner · [Require research completion reporting and lead cleanup](owner/researchCompletionRequest.txt)
 - **S994120099885N02** · recommendation · [Close resolved research leads and report stopping status](research/researchCompletionProposal.txt)
 - **S860017756807N01** · owner · [Route research completions into experiments and allocation requests](owner/researchFollowUpRequest.txt)
+- **S360865548426N01** · owner · [Default-on revocable self-approval toggle for Jaden’s research allocations](owner/allocationAutoApprovalRequest.txt)
