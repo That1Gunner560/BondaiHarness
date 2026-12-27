@@ -70,6 +70,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226200205N01
+
+Archive issue #16 narrow structured rename versus contextual edits methods, corrected workspace-bound synthetic preparation and conservative recommendation; retain ordinary exact-context edits and prospective local comparison pending review.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226200205.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02, D821604731592N01, D821604731592N03
+
+Exact published claim blob, main pin and source digest; preserve prior ledger prefixes and decisions; local base/branch/submitter checks, staged whitespace and 59 governance regressions. Existing synthetic v1/v1.1 observations archived (24/24 corrected tests independently rerun). No remote CI, new source retrieval, official trial, model request, allocation or production execution. Reconciled exact current base 32b8a52c99493da2638d8266450b24e9418c7ca3; source bytes unchanged from prior draft, historical ledger prefixes verified; current base/branch/submitter and 59/59 local regression checks. Existing review language historical; current delegated archive policy applies, no official trial or adoption.
+
 ### Change · 2026-12-27 · C261226200021N01
 
 Archive E04 methods correction for issue #6: match random intervention frequency within issue/checkpoint/residual-budget strata; compare with continuation; preserve holdings and route actual effects to local trials.

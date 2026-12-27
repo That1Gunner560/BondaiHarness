@@ -270,5 +270,13 @@
     "path": "sources/research/investigationIssue6.md",
     "origin": "Prior preliminary methods observation on issue #6 comment 8111150865; separately claimed read-only archival follow-up, no new source search.",
     "sha256": "253dbf786da66eb7256a60abf9feb50503483843aa19cf51ac0f93086c1fddca"
+  },
+  {
+    "id": "S261226200205N01",
+    "kind": "recommendation",
+    "title": "Issue 16 structured rename versus contextual edit methods and preparation evidence",
+    "path": "sources/research/investigationIssue16.md",
+    "origin": "Existing preparatory comparison and source-method pointers archived under issue #16 claim receipt 8111407129; independently verified synthetic observations, no new literature retrieval or trial.",
+    "sha256": "5a33a7d72314e23bb3ca0cd87c5fd081fd6691cfa23c511b1372e17078b29916"
   }
 ]
