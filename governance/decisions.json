@@ -840,5 +840,57 @@
     "checks": [
       "tests/testGovern.py"
     ]
+  },
+  {
+    "id": "D261226213500N01",
+    "date": "2026-12-27",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Resolve Q002 historical design authority rule",
+    "requirement": "Treat unconfirmed historical design directions as candidate proposals, not approved requirements. Reconcile exact owner evidence and retain uncertainty; do not infer or retroactively manufacture approval. Resolves the authority rule only; historical reconciliation remains work.",
+    "evidence": [
+      {
+        "source": "S261226213500N01",
+        "quote": "Q002: use unconfirmed historical design directions as candidate proposals, not approved requirements; reconcile exact evidence without inferring or retroactively manufacturing approval."
+      },
+      {
+        "source": "S261226213500N01",
+        "quote": "Q002 resolved as an authority rule (unconfirmed proposals remain candidates; historical reconciliation still work)"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "governance/queue.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
+  },
+  {
+    "id": "D261226213500N02",
+    "date": "2026-12-27",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Authorize P002 existing accessible redacted trace inspection only",
+    "requirement": "Authorize inspection and measurement of existing accessible authorized redacted G1 traces to quantify evidence carried per call and repeated work. If no such data is available, wait on data and retain unknown measurements. No new paid runs, retrieval-default change or trial budget; no access expansion or permission inference.",
+    "evidence": [
+      {
+        "source": "S261226213500N01",
+        "quote": "P002: authorize inspection/measurement of existing authorized redacted G1 traces, when available, to quantify evidence carried per call and repeated work; no new paid runs, retrieval-default change or trial budget implied."
+      },
+      {
+        "source": "S261226213500N01",
+        "quote": "P002 authorized for existing accessible authorized traces only, waiting on data if unavailable."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "governance/queue.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
   }
 ]

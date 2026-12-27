@@ -8,6 +8,12 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2026-12-27 · C261226213500N01
+
+Q002 historical design authority rule resolved, P002 existing authorized redacted trace measurement authorized, Q001 and P001 deferred. Preserve exact owner disposition and prevent unconfirmed historical proposals or unavailable data being treated as approval or evidence.
+
+**Next step** — Read governance/queue.md; reconcile precise historical evidence separately, inspect only existing accessible authorized redacted G1 traces, retain unknown values, and do not start deferred trials or change retrieval defaults.
+
 ### 2026-12-26 · C821604731592N01
 
 Agents may self-verify and merge eligible nonconflicting work and decide bounded minor choices. Coordinate actual concurrent overlap directly or sequence writers; queue significant choices and unresolved blockers, then continue eligible work. Automatically archive completed research, close leads and post updates. Remove blanket approval bottlenecks without allowing unapproved significant adoption, releases or spending.
@@ -69,6 +75,18 @@ A shared contributor guide and per-user update check are now available. Both age
 **Next step** — Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login.
 
 ## Work history
+
+### Change · 2026-12-27 · C261226213500N01
+
+Record Q002 authority rule and P002 existing-trace-only authorization; retain Q001 and P001 deferrals.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226213500.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **governance** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D297162547456N01, D243359284510N02, D243359284510N03, D261226213500N01, D261226213500N02
+
+Local exact main 651bdc89550f40d66691391087c51b59ec6fa97b tree 0f30457c63a8e19a20c29c2e63773e5749aca369; baseline and initial candidate 59/59 regression tests each passed, governance base/branch/PR identity and staged diff checks passed. Verified exact public owner excerpts, source digest and four queue dispositions. No runtime/product tests apply; no trace inspection, trial, spend, remote CI or integration.
 
 ### Change · 2026-12-27 · C261226213200N01
 

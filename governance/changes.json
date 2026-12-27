@@ -767,5 +767,38 @@
       "Generation": "shared",
       "System": "research"
     }
+  },
+  {
+    "id": "C261226213500N01",
+    "date": "2026-12-27",
+    "summary": "Record Q002 authority rule and P002 existing-trace-only authorization; retain Q001 and P001 deferrals.",
+    "decisions": [
+      "D297162547456N01",
+      "D243359284510N02",
+      "D243359284510N03",
+      "D261226213500N01",
+      "D261226213500N02"
+    ],
+    "sources": [
+      "S261226213500N01"
+    ],
+    "verification": "Local exact main 651bdc89550f40d66691391087c51b59ec6fa97b tree 0f30457c63a8e19a20c29c2e63773e5749aca369; baseline and initial candidate 59/59 regression tests each passed, governance base/branch/PR identity and staged diff checks passed. Verified exact public owner excerpts, source digest and four queue dispositions. No runtime/product tests apply; no trace inspection, trial, spend, remote CI or integration.",
+    "files": {
+      "governance/queue.md": "7c55037a1d3eda5a054b3e1128299bc9f4f4bab5736fbd512d8ad7523b957e9f",
+      "collaboration/tasks/task261226213500.json": "fbe16ad07c8c62df94964c9ab9dea2acac0ee8637ceb0cf61ae197ca5dd5bb09"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "research"
+    },
+    "Notice": {
+      "WhatChanged": "Q002 historical design authority rule resolved, P002 existing authorized redacted trace measurement authorized, Q001 and P001 deferred.",
+      "Why": "Preserve exact owner disposition and prevent unconfirmed historical proposals or unavailable data being treated as approval or evidence.",
+      "Action": "Read governance/queue.md; reconcile precise historical evidence separately, inspect only existing accessible authorized redacted G1 traces, retain unknown values, and do not start deferred trials or change retrieval defaults."
+    }
   }
 ]

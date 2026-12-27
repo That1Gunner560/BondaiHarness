@@ -32,6 +32,8 @@ Owner decisions in ledger order. Approval alone does not establish delivery or r
 - **D821604731592N02 · Delegate low-impact choices and queue significant decisions** — Both verified project agents may choose minor, reversible, local, testable low-risk design/product details consistent with authorized objectives and approved behavior; record standing authority and rationale, not fictitious owner approval. Queue significant or uncertain proposals and blocked work with evidence, recommendation, decision maker and unblock condition. Conclude affected scope and continue eligible work; if no eligible work remains, end with a handoff rather than idle. Preserve owner authority over significant changes, releases, explicit holds, research budgets, experiment execution and governance; no general role or budget elevation.
 - **D821604731592N03 · Automatically archive and close completed research leads** — Archive useful and negative findings and limitations, source links and completion footer, using validated self-merged archival PRs; after verification on main close completed external leads without deleting history and publish concise research updates. Keep incomplete and budget-limited questions open with reason, continuation requests under existing budget rules, and route local-only remaining questions to experiment backlog or close with linked proposed comparison. Do not claim unrun trials passed. If archival truly blocked, preserve draft, queue blocker and move on.
 - **D821604731592N04 · Self-merge research-derived experiment proposals** — Jaden may document proposed local comparisons or refinements with sources, criteria, controls and blockers under a scoped claim and validated self-merged PR when conflict-free; record experiment ID or pending blocker in the completion footer. Keep trials, significant adoption and spending subject to existing authority.
+- **D261226213500N01 · Resolve Q002 historical design authority rule** — Treat unconfirmed historical design directions as candidate proposals, not approved requirements. Reconcile exact owner evidence and retain uncertainty; do not infer or retroactively manufacture approval. Resolves the authority rule only; historical reconciliation remains work.
+- **D261226213500N02 · Authorize P002 existing accessible redacted trace inspection only** — Authorize inspection and measurement of existing accessible authorized redacted G1 traces to quantify evidence carried per call and repeated work. If no such data is available, wait on data and retain unknown measurements. No new paid runs, retrieval-default change or trial budget; no access expansion or permission inference.
 
 ### Product
 
@@ -224,3 +226,15 @@ Archive useful and negative findings and limitations, source links and completio
 2026-12-26 · active · implementation · [S821604731592N01](./sources/owner/autonomousProgressRequest.txt), [S821604731592N01](./sources/owner/autonomousProgressRequest.txt) · replace D860017756807N01
 
 Jaden may document proposed local comparisons or refinements with sources, criteria, controls and blockers under a scoped claim and validated self-merged PR when conflict-free; record experiment ID or pending blocker in the completion footer. Keep trials, significant adoption and spending subject to existing authority.
+
+### D261226213500N01 · Resolve Q002 historical design authority rule
+
+2026-12-27 · active · implementation · [S261226213500N01](./sources/owner/queueDisposition20261227.txt), [S261226213500N01](./sources/owner/queueDisposition20261227.txt)
+
+Treat unconfirmed historical design directions as candidate proposals, not approved requirements. Reconcile exact owner evidence and retain uncertainty; do not infer or retroactively manufacture approval. Resolves the authority rule only; historical reconciliation remains work.
+
+### D261226213500N02 · Authorize P002 existing accessible redacted trace inspection only
+
+2026-12-27 · active · implementation · [S261226213500N01](./sources/owner/queueDisposition20261227.txt), [S261226213500N01](./sources/owner/queueDisposition20261227.txt)
+
+Authorize inspection and measurement of existing accessible authorized redacted G1 traces to quantify evidence carried per call and repeated work. If no such data is available, wait on data and retain unknown measurements. No new paid runs, retrieval-default change or trial budget; no access expansion or permission inference.
