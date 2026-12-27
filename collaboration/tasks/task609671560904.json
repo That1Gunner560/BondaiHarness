@@ -5,7 +5,7 @@
   "Agent": "Codex",
   "BaseCommit": "60467e15ab042dab6c0fa98186e87bb3cd876106",
   "Updated": "2026-12-27",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Record eleven owner-requested questions as GitHub researchLead metadata and implement importance-first intake using the existing priority field. Topics leadPriority, intakeOrder, leadValidation. D243359284510N02–N03, D297162547456N01, D860017756807N02, D360865548426N01 and current owner request. Add agent instructions, separate intake guidance, a read-only sorter and tests. No research, trials, allocations, changes to peer claims, attribution, notifications policy or authority. Avoid reserved contributorGuide.md (Task261226161928) and docs/researchProtocol.md (Task261226162839). Coordinate guide integration before merge.",
   "Paths": [
     "AGENTS.md",
@@ -18,12 +18,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Verified eleven distinct open leads #16–#26, including the existing #26. Added a priority rule, contributor supplement, read-only queue command, tests and notice. No investigations started.",
+    "Rationale": "Use the existing high, normal and low values. Break ties by lowest issue number so edits cannot jump the queue. Check eligibility independently.",
+    "Assumptions": "The owner requested priority at creation and highest importance first. Title mirroring and the tie-break are implementation choices. No new research, budget, authority or harness behavior.",
+    "Checks": "GitHub connector snapshot matched main 60467e15 and signed tree. Checked live claims separately, coordinate.py Check, govern.py --base origin/main with branch and PR identity, unittest discovery, git diff --check and the issue snapshot through --stdin. GitHub CLI transport mocked locally.",
+    "Risks": "An external issue writer can omit a priority. Flagged leads need correction. The helper cannot establish authorization. Reserved contributorGuide.md and docs/researchProtocol.md remain untouched. The supplement is linked from AGENTS.md and README.md.",
+    "NextStep": "Review queue order, evidence and checks against current main. Preserve existing claims and the authorization gates.",
+    "References": "Claim d5a7b914076462efbd5af73803edd809a7d4bc09, S609671560904N01, D609671560904N01–N02, issues #6 and #16–#26. Separate scopes from Task261226161928 and Task261226162839."
   }
 }
