@@ -1,0 +1,33 @@
+{
+  "TaskId": "Task261226213200",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "b1a1b4964ee4d623818e3a6f48cb5653366bd046",
+  "Updated": "2026-12-27",
+  "Status": "Review",
+  "Scope": "Administrative routing of already-completed external method notes #6, #16–26 into five existing E04/E07/E08/E09/E10 refinements and seven distinct proposed/unrun comparisons for #16/#18/#19/#20/#23/#25/#26. Topics experimentBacklog, researchRouting, matchedComparisons, experimentDedupe. Preserve E01–E11 original questions/status; append source-linked controls and new unrun IDs after dedupe; preserve Q001, independent evaluation, protected checks and all current authorization. D297162547456N01, D821604731592N01/N03/N04. Exact archived sources and task receipts prerequisite. No source-note edits, new research/allocation, trial, inference spend, product/runtime, adoption/default changes, policy, release, other branches or new authority.",
+  "Paths": [
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [
+    "Task261226200021",
+    "Task261226200205",
+    "Task261226200530",
+    "Task261226201250",
+    "Task261226201330",
+    "Task261226201445",
+    "Task261226202330",
+    "Task261226202840"
+  ],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Append five existing evidence-linked comparison refinements and seven distinct proposed/unrun E12–E18 entries; preserve original E01–E11 and statuses.",
+    "Rationale": "Retire external method questions into durable matched local comparisons without duplicating decisions or requesting more literature.",
+    "Assumptions": "Exact verified main b1a1b4964ee4d623818e3a6f48cb5653366bd046, tree d48ac4b1e88721aa8af10c73d444c800d1d00bfa; all twelve registered archival notes and eight prerequisite task receipts present. Q001 recorded Open at base; owner deferred Q001/P001 trial, canonical queue record pending separately (comment 8112696794). Implementation, official trials, adoption and spending separate.",
+    "Checks": "Exact source digests, new/old IDs and prospective method checks. Local baseline and candidate 59/59 governance regressions, current base/branch/submitter validation and staged scope/prefix checks. No actual trial, runtime or remote CI result.",
+    "Risks": "Local benefit/thresholds unmeasured; no new entitlement or scope. Preserve earlier notes/uncertainty and require independent trial admission.",
+    "NextStep": "After eligible merge and exact main readback, link/retire resolved external leads only; local E01–E18 remain proposed/unrun.",
+    "References": "Published claim 682573ecb5bc2cae73920f511198415e0db7865d; D297162547456N01, D821604731592N01, D821604731592N03, D821604731592N04, S261226200021N01, S261226200205N01, S261226200530N01, S261226201250N01, S261226201330N01, S261226201445N01, S261226202840N01, S261226202840N02, S261226202840N03, S261226202840N04, S261226202840N05, S261226202330N01; docs/experiments/backlog.md; Q001 recorded Open at base, owner deferred: https://github.com/That1Gunner560/BondaiHarness/issues/12#issuecomment-8112696794; #12, #15."
+  }
+}
