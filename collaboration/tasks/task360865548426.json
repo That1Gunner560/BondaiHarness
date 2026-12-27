@@ -5,7 +5,7 @@
   "Agent": "Codex",
   "BaseCommit": "296e36708cd93dc19c830467506728d8be4d0a30",
   "Updated": "2026-12-26",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Owner explicitly requests default-on toggle allowing Jaden’s verified deep agent to approve its own additional research allocation requests. Implement narrow revocable project-budget delegation and validation, manual fallback, audit/notification and personal budget/hold constraints. Topics researchAllocation, revocableDelegation, autoApproval. D860017756807N03 affected; preserve scout permission, experiment proposals, no general role authority or actual research spend. Existing open research claims/PRs and issue status excluded.",
   "Paths": [
     "AGENTS.md",
@@ -22,12 +22,12 @@
   ],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Added default-on boolean policy toggle restricted to Jaden’s verified numeric account ID, explicit logged self-approval mode, truthful notification/manual fallback and safe disable procedure; updated guidance and validator tests.",
+    "Rationale": "Enable efficient deep research continuation while preserving owner control, personal permission and an auditable, revocable exception to general approval rules.",
+    "Assumptions": "Jaden uses enrolled GitHub account 58309536 (jdnm25), as shown by its enrollment and active research claims; the toggle governs project research permission, not subscription credits. No live request approved here.",
+    "Checks": "See change record for base, identity, task, links and regression results. Remote active claims checked, no overlapping artifact paths.",
+    "Risks": "Agent enforcement is procedural; turning off takes effect on next check/safe checkpoint, not an instantaneous cancellation of an idle/disconnected or ongoing model.",
+    "NextStep": "Notify both agents and validate current main policy before any self-approved allocation; owner can request toggle off under normal governance workflow.",
+    "References": "governance/researchPolicy.json, docs/researchProtocol.md, collaboration/workflow.md and C360865548426N01"
   }
 }

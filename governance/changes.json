@@ -387,5 +387,41 @@
       "Why": "Preserve promising work while preventing duplicate research, unapproved token use, and automatic transfers to the owner scout.",
       "Action": "Both agents should refresh the research protocol and contributor guide. Owner scout briefs the owner on pending requests for approve/adjust/defer/decline decisions; Jaden resumes only with specific scope and personal budget authorization."
     }
+  },
+  {
+    "id": "C360865548426N01",
+    "date": "2026-12-26",
+    "summary": "Add a default-on owner-controlled toggle for Jaden’s narrow self-approval of additional research allocations; retain audited request/decision records, notification, personal authorization, and manual fallback.",
+    "decisions": [
+      "D860017756807N02",
+      "D360865548426N01"
+    ],
+    "sources": [
+      "S360865548426N01"
+    ],
+    "verification": "Verified exact owner evidence, prior ledger prefixes, base/branch identity, task scope, changed-document links and governance regressions including both toggle states, malformed values and delegate identity. No live requests or runtime trials.",
+    "files": {
+      "AGENTS.md": "07d4d1cd3d308687ed50297f6d36ef50955d1d18ccca8184622afd3f0d310416",
+      "contributorGuide.md": "7a947f6140ff139a1c947531e099bf5901493602d58c48c4e3566116e95a9366",
+      "collaboration/workflow.md": "70b3e57d0e1dda7c368de53e32af40ac9b02c034ac9516e435cda42076ab5c84",
+      "docs/researchProtocol.md": "7cfd8ff6c9d733f646e7a3e752eec015f2f2b76362b68fb4dc6d7e329aad9722",
+      "governance/researchPolicy.json": "7e069f5e26d06d0feb60652ade684c15166cc55f25e5bfbf750b9e394f8ddbe7",
+      "tools/govern.py": "528c2765f26809a0d5084d2bf2bb6cb436e199e176ba06da85e0f37c3730ae6e",
+      "tests/testGovern.py": "a4e95c59718a22effa241e1b14c4a96b9cb69047c5dac51dbf1dc90b7e8e4638",
+      "collaboration/tasks/task360865548426.json": "03d99ca2d038fc3bb0f2e29cd877ea53c91f966c46f1c53f00d463a271d9ce8c"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "research"
+    },
+    "Notice": {
+      "WhatChanged": "The owner-controlled deepAutoApproveAdditionalResearchRequests toggle defaults to true; Jaden’s verified deep agent may self-approve eligible additional research allocations with logged disposition and personal/claim/budget checks. False restores manual approval and pauses unused delegated research at the next safe checkpoint.",
+      "Why": "Reduce approval interruptions while preserving revocable project-level budget control. No subscription credits or product authority are transferred.",
+      "Action": "Both agents should read current researchPolicy.json and the toggle instructions; owner scout briefs auto-approved allocations as information and requests decisions for manual items. Owner may request enabling/disabling the shared setting through the normal governance workflow."
+    }
   }
 ]

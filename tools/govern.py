@@ -261,14 +261,21 @@ def compare(base, records):
 def validate_research_policy(policy, registry):
     """Verify the shared configuration; individual session limits require human instructions."""
     fieldset(policy, 'schemaVersion ownerContributorId defaultProfile profiles '
-                     'deepProfileRequiresContributorOptIn checkResearchQueueOnEveryRepoInteraction leadIssuePrefix')
+                     'deepProfileRequiresContributorOptIn checkResearchQueueOnEveryRepoInteraction leadIssuePrefix '
+                     'deepAutoApproveAdditionalResearchRequests deepAutoApprovalContributorId')
     owners = [m['ContributorId'] for m in registry['Members'] if m['Role'] == 'Owner']
-    require(type(policy['schemaVersion']) is int and policy['schemaVersion'] == 1
+    require(type(policy['schemaVersion']) is int and policy['schemaVersion'] == 2
             and policy['ownerContributorId'] in owners and policy['defaultProfile'] == 'scout',
             'invalid research policy identity or default')
     require(policy['deepProfileRequiresContributorOptIn'] is True
             and policy['checkResearchQueueOnEveryRepoInteraction'] is True
             and policy['leadIssuePrefix'] == '[researchLead]', 'invalid research intake policy')
+    delegate = policy['deepAutoApprovalContributorId']
+    require(type(policy['deepAutoApproveAdditionalResearchRequests']) is bool,
+            'additional research auto-approval must be a boolean')
+    require(isinstance(delegate, str) and re.fullmatch('[1-9][0-9]*', delegate)
+            and delegate not in owners, 'invalid deep allocation delegate identity')
+
     fieldset(policy['profiles'], 'scout deep')
     for limits in policy['profiles'].values():
         fieldset(limits, 'researchBudgetTokens maxSourceReads maxFollowUpRounds')

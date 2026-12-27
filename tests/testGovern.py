@@ -55,6 +55,29 @@ class GovernanceTests(unittest.TestCase):
         self.assertLess(policy['profiles']['scout']['researchBudgetTokens'],
                         policy['profiles']['deep']['researchBudgetTokens'])
 
+    def test_deep_auto_allocation_toggle_accepts_both_states(self):
+        registry = json.loads((self.root/'governance/contributors.json').read_bytes())
+        policy = json.loads((self.root/'governance/researchPolicy.json').read_bytes())
+        for enabled in (True, False):
+            policy['deepAutoApproveAdditionalResearchRequests'] = enabled
+            g.validate_research_policy(policy, registry)
+
+    def test_deep_auto_allocation_rejects_non_boolean(self):
+        registry = json.loads((self.root/'governance/contributors.json').read_bytes())
+        policy = json.loads((self.root/'governance/researchPolicy.json').read_bytes())
+        for invalid in ('true', 1, None, [], {}):
+            policy['deepAutoApproveAdditionalResearchRequests'] = invalid
+            with self.subTest(invalid=invalid), self.assertRaisesRegex(ValueError, 'must be a boolean'):
+                g.validate_research_policy(policy, registry)
+
+    def test_deep_auto_allocation_rejects_owner_or_invalid_delegate(self):
+        registry = json.loads((self.root/'governance/contributors.json').read_bytes())
+        policy = json.loads((self.root/'governance/researchPolicy.json').read_bytes())
+        for invalid in ('246554485', '', 'jdnm25', 58309536, '0'):
+            policy['deepAutoApprovalContributorId'] = invalid
+            with self.subTest(invalid=invalid), self.assertRaisesRegex(ValueError, 'invalid deep allocation delegate'):
+                g.validate_research_policy(policy, registry)
+
     def test_research_budget_rejects_invalid_values(self):
         registry = json.loads((self.root/'governance/contributors.json').read_bytes())
         for invalid in (0, -1, True, 2.5, '4000'):

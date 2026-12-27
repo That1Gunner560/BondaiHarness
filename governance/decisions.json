@@ -630,5 +630,42 @@
     "checks": [
       "tests/testGovern.py"
     ]
+  },
+  {
+    "id": "D360865548426N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "replace",
+    "title": "Revocable delegated approval of Jaden’s additional research allocations",
+    "requirement": "After each research session queue bounded, prioritized additional allocation requests for worthwhile unresolved external leads, preserve prior use and link the report. Owner scout surfaces requests and decisions and may mirror explicit requests as attributed metadata, without inheriting deep research. The owner-controlled default-on deepAutoApproveAdditionalResearchRequests toggle delegates approval of Jaden’s own eligible deep requests to his verified account only; require separate logged disposition and current trusted policy, personal budget authorization, scope, claim and hold checks. False or unverifiable policy restores manual owner approval before further delegated research; preserve history and stop at safe checkpoints. No other authority, automatic subscription transfer or budget reset is granted.",
+    "evidence": [
+      {
+        "source": "S860017756807N01",
+        "quote": "Jaden’s ai should Que requests for further token allocation when there’s still un-closed leads at the end of a research session that it things it should explore."
+      },
+      {
+        "source": "S860017756807N01",
+        "quote": "You can add those requests to the repo and notify me about them."
+      },
+      {
+        "source": "S360865548426N01",
+        "quote": "Can you add a toggle setting that allows Jaden’s ai to approve its own additional research credit budget requests? It should be on by default but we will be able to turn it off as a safeguard."
+      }
+    ],
+    "replaces": [
+      "D860017756807N03"
+    ],
+    "required_files": [
+      "docs/researchProtocol.md",
+      "AGENTS.md",
+      "contributorGuide.md",
+      "collaboration/workflow.md",
+      "governance/researchPolicy.json",
+      "tools/govern.py"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
   }
 ]
