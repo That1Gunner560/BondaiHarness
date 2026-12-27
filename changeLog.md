@@ -8,6 +8,12 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2026-12-26 · C821604731592N01
+
+Agents may self-verify and merge eligible nonconflicting work and decide bounded minor choices. Coordinate actual concurrent overlap directly or sequence writers; queue significant choices and unresolved blockers, then continue eligible work. Automatically archive completed research, close leads and post updates. Remove blanket approval bottlenecks without allowing unapproved significant adoption, releases or spending.
+
+**Next step** — Read docs/autonomousProgress.md; refresh contributor instructions, reconcile parked drafts on latest main, self-merge verified archival findings and close completed leads with updates. Do not duplicate research or bypass actual conflicts, held scope or budgets.
+
 ### 2026-12-26 · C609671560904N01
 
 Assign high, normal or low importance and a reason to every new research lead. Address the highest eligible priority first, then the lowest issue number within a tie. A newer or recently edited issue should not displace a more important eligible question.
@@ -72,9 +78,21 @@ Archive E04 methods correction for issue #6: match random intervention frequency
 
 Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
 
-Scope — D006, D243359284510N02, D243359284510N03
+Scope — D006, D243359284510N02, D243359284510N03, D821604731592N01, D821604731592N03
 
-Exact source and own published claim pins, preserved prior ledger prefixes; local baseline and candidate governance/base/branch/submitter checks, staged diff and 59 baseline/59 candidate governance regressions. No remote CI, local experiment, source retrieval or production execution.
+Preserved published source note byte-for-byte at prior PR #31 head. Reconciled exact current main 200a48f, historical ledger prefixes and existing source pins; local baseline/candidate 59 regressions, seal/base/branch/submitter and staged diff checks. New archive policy applies; source methods only and E04 remains proposed/unrun. No new retrieval, remote CI, official trial or product execution.
+
+### Change · 2026-12-26 · C821604731592N01
+
+Replace blanket review with bounded autonomous progress, peer-first conflict resolution, queued significant decisions, automatic research archival/closure and updates; make live board overlap checks task-local.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task821604731592.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **governance** · Generation **shared** · System **collaboration** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D821604731592N01, D821604731592N02, D821604731592N03, D821604731592N04
+
+Exact-base governance seal, base/branch/PR actor validation, 59 regression tests, live focused board check and diff whitespace checks passed. Board flags parked overlap and rejects an active competing writer for focused work; unrelated tasks remain eligible. No product tests or trials apply.
 
 ### Change · 2026-12-26 · C609671560904N01
 

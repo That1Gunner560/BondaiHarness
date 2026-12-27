@@ -256,6 +256,14 @@
     "sha256": "67903029561b2fede19f8998c6651c2d224ce98bf6a9f596d942c5eab42f6326"
   },
   {
+    "id": "S821604731592N01",
+    "kind": "owner",
+    "title": "Owner requests autonomous progress, peer coordination and automatic research closure",
+    "path": "sources/owner/autonomousProgressRequest.txt",
+    "origin": "Owner message in Bonsai Harness, 26 December 2026; exact full text with trailing newline.",
+    "sha256": "98c683b87b69aaa6cc1af92c7e9d4604180ed83a0ee471840497ef594d0d8e15"
+  },
+  {
     "id": "S261226200021N01",
     "kind": "recommendation",
     "title": "E04 methods and within-issue intervention controls",

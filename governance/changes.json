@@ -462,20 +462,66 @@
     }
   },
   {
+    "id": "C821604731592N01",
+    "date": "2026-12-26",
+    "summary": "Replace blanket review with bounded autonomous progress, peer-first conflict resolution, queued significant decisions, automatic research archival/closure and updates; make live board overlap checks task-local.",
+    "decisions": [
+      "D821604731592N01",
+      "D821604731592N02",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S821604731592N01"
+    ],
+    "verification": "Exact-base governance seal, base/branch/PR actor validation, 59 regression tests, live focused board check and diff whitespace checks passed. Board flags parked overlap and rejects an active competing writer for focused work; unrelated tasks remain eligible. No product tests or trials apply.",
+    "files": {
+      "AGENTS.md": "2b66ff1e516024fb6329cb3d59748a01542a6a40178dab99274d168328d077c2",
+      "README.md": "6a7deba9d9f099caabefb86b9d6b18a2128948fee6dad043210be53ac02962fe",
+      "contributorGuide.md": "24c179bb0476d0c6f936f0897f88d1c4116c870d6200f27ddbab271fcb18c482",
+      "collaboration/workflow.md": "8915328a31a39342f119b8f41f555e9d5de72c3f2a66fa1ed5606faa1ba7556e",
+      "collaboration/taskRegister.md": "39b40723e0dac0678ead7eabf6c12fc48e8f3fa7b76de3419672cf550595a21a",
+      "docs/protocol.md": "b8917953f28ce834a5490cfc52118dfa599ffadb2e6a9aa406c199a7755aef6e",
+      "docs/researchProtocol.md": "7522a7774b9f6d361cef3a97ce3d3dacaff72e4c0531899b61b58bb975525264",
+      "docs/teamUpdates.md": "408d73dde032b917a795e0562795b28aabce332b0078a7b3d6b566c22ae85d1b",
+      "docs/experiments/backlog.md": "473e8b0ab5fd12fa9e8b34a7b52a90cc2413a405186a30e4bdadf8fe73082ee1",
+      "docs/examples.md": "afab550a696eaf99d4c8cd3f30e2f90b4d54ad7fb19ec0dfeb7c96cf32eaf275",
+      "docs/autonomousProgress.md": "2c2b5f5afbe69010d1d18bb106969b400896d22ae032978f8e7199b5cc036dc1",
+      "tools/coordinate.py": "a447b045e965d49be877f78f588f68859d6791131a171090d7f255ca67656eb1",
+      "tests/testCoordinate.py": "5bb27068a3893da6747695b4ae75135e5c59428bb391919c2f81f8fab7478318",
+      "collaboration/tasks/task821604731592.json": "6f3c295599c00f0940ecf6f72c7b391e69ec2ede440ce0b98117b84d6443d763"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "collaboration"
+    },
+    "Notice": {
+      "WhatChanged": "Agents may self-verify and merge eligible nonconflicting work and decide bounded minor choices. Coordinate actual concurrent overlap directly or sequence writers; queue significant choices and unresolved blockers, then continue eligible work. Automatically archive completed research, close leads and post updates.",
+      "Why": "Remove blanket approval bottlenecks without allowing unapproved significant adoption, releases or spending.",
+      "Action": "Read docs/autonomousProgress.md; refresh contributor instructions, reconcile parked drafts on latest main, self-merge verified archival findings and close completed leads with updates. Do not duplicate research or bypass actual conflicts, held scope or budgets."
+    }
+  },
+  {
     "id": "C261226200021N01",
     "date": "2026-12-27",
     "summary": "Archive E04 methods correction for issue #6: match random intervention frequency within issue/checkpoint/residual-budget strata; compare with continuation; preserve holdings and route actual effects to local trials.",
     "decisions": [
       "D006",
       "D243359284510N02",
-      "D243359284510N03"
+      "D243359284510N03",
+      "D821604731592N01",
+      "D821604731592N03"
     ],
     "sources": [
       "S261226200021N01"
     ],
-    "verification": "Exact source and own published claim pins, preserved prior ledger prefixes; local baseline and candidate governance/base/branch/submitter checks, staged diff and 59 baseline/59 candidate governance regressions. No remote CI, local experiment, source retrieval or production execution.",
+    "verification": "Preserved published source note byte-for-byte at prior PR #31 head. Reconciled exact current main 200a48f, historical ledger prefixes and existing source pins; local baseline/candidate 59 regressions, seal/base/branch/submitter and staged diff checks. New archive policy applies; source methods only and E04 remains proposed/unrun. No new retrieval, remote CI, official trial or product execution.",
     "files": {
-      "collaboration/tasks/task261226200021.json": "137ce4ce1ec5ee405ab4e92837780d687ee8b6907ff0c6660326882f0783829a"
+      "collaboration/tasks/task261226200021.json": "f3e6837983ad136d4a1948dc2971d3dfc119fecb9c70afea08e6636ec7192b21"
     },
     "Attribution": {
       "ContributorId": "58309536",
