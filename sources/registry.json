@@ -254,5 +254,13 @@
     "path": "sources/owner/researchPriorityRequest.txt",
     "origin": "Bonsai Harness owner message, 26 December 2026 (Pacific). Complete instruction with final newline added.",
     "sha256": "67903029561b2fede19f8998c6651c2d224ce98bf6a9f596d942c5eab42f6326"
+  },
+  {
+    "id": "S261226201330N01",
+    "kind": "recommendation",
+    "title": "Milestone ordering methods: prove the high-risk seam early",
+    "path": "sources/research/investigationIssue19.md",
+    "origin": "Prior primary locators and separately authorized integrated synthetic Rust walking proof; issue #19 claim receipt 8111624638; no new literature retrieval or official trial.",
+    "sha256": "7ae6df34790cd8941fe07e3b32f614195b6f0bf5c2ccace05a840775ace4cb9d"
   }
 ]

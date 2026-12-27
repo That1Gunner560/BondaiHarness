@@ -460,5 +460,31 @@
       "Why": "A newer or recently edited issue should not displace a more important eligible question.",
       "Action": "Use docs/researchPriority.md when filing or selecting leads. Check permissions, budget and claims separately. Flag invalid priority metadata."
     }
+  },
+  {
+    "id": "C261226201330N01",
+    "date": "2026-12-27",
+    "summary": "Archive issue #19 milestone ordering methods: stable testable task boundaries, early proof of high-risk essential seam, cost-sensitive counterexample, and matched retained-work comparison. Existing walking proof is feasibility only.",
+    "decisions": [
+      "D243359284510N02",
+      "D243359284510N03",
+      "D297162547456N01",
+      "D860017756807N02"
+    ],
+    "sources": [
+      "S261226201330N01"
+    ],
+    "verification": "Exact claim and source locators, preserved ledger prefixes, local baseline and candidate governance/base/branch/submitter checks, staged diff and 59/59 local governance regressions. No new source retrieval, remote CI, local experiment or product execution.",
+    "files": {
+      "collaboration/tasks/task261226201330.json": "005414233d5075e1623b99c1fcf39220f1e43ea5e38be72e50bad6e415534504"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "research"
+    }
   }
 ]
