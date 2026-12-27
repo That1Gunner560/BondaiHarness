@@ -1,0 +1,25 @@
+{
+  "TaskId": "Task261226213500",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "651bdc89550f40d66691391087c51b59ec6fa97b",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "Record owner-authorized Q002/P002 dispositions and Q001/P001 deferrals from verified issue 12 comments 8112696794 and 8112706047. Preserve historical evidence; topics queueDisposition, historicalAuthority, existingTraceMeasurement; no trace access or inspection in this task, no trials, spending, product/retrieval adoption, new approvals or PR29 implementation.",
+  "Paths": [
+    "governance/queue.md",
+    "sources/owner/queueDisposition20261227.txt"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
