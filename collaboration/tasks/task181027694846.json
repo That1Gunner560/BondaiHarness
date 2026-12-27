@@ -1,0 +1,32 @@
+{
+  "TaskId": "Task181027694846",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "Codex",
+  "BaseCommit": "3d85dbc0aa30594290750a8e1102e6551848ec05",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "Implement owner-requested low-overhead GitHub governance navigation. Topics governanceRouting, instructionSelection, routeValidation. Add entry instructions, role-specific views, deterministic lookup, freshness and coverage checks and a byte comparison. Preserve approval, claims, research priorities and all notification obligations. No edits to reserved guide, research protocol, attribution or notification policy, no harness research or live trials. D609671560904N01–N02, D860017756807N02, D360865548426N01. Verify governance, routing, regressions and diff.",
+  "Paths": [
+    "AGENTS.md",
+    "README.md",
+    "docs/protocol.md",
+    "docs/contextRouting.md",
+    "docs/routes.json",
+    "tools/context.py",
+    "tests/testContext.py",
+    "sources/owner/contextRoutingRequest.txt",
+    "sources/owner/contextRoutingRecommendation.txt"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Checked trusted main, active claims and scope. Separate paths from #8, #9, #28, #29 and #30.",
+    "Rationale": "Reduce repeated instructions while preserving the rules.",
+    "Assumptions": "Repository workflow only. No product or release change.",
+    "Checks": "Triage only. Tests pending.",
+    "Risks": "Guide and research policy edits are reserved. Recheck dependencies on integration.",
+    "NextStep": "Refresh claims, implement the router and run checks.",
+    "References": "Owner request in this session and base 3d85dbc0aa30594290750a8e1102e6551848ec05"
+  }
+}
