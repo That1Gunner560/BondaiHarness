@@ -1088,7 +1088,9 @@
     "S261226202840N05": "sources/research/investigationIssue25.md",
     "S261226213500N01": "sources/owner/queueDisposition20261227.txt",
     "S261226161928N01": "sources/research/requestProvenanceProposal.md",
-    "S261226161928N02": "sources/owner/requestProvenanceApproval20261227.txt"
+    "S261226161928N02": "sources/owner/requestProvenanceApproval20261227.txt",
+    "S261226152759N01": "sources/research/longHorizonEvaluation.md",
+    "S261226152759N02": "sources/research/activeObligationContextStudy.md"
   },
   "files": {
     ".gitattributes": [
@@ -1149,6 +1151,13 @@
       "D243359284510N01",
       "D243359284510N02",
       "D243359284510N03"
+    ],
+    "collaboration/tasks/task261226152759.json": [
+      "D006",
+      "D243359284510N02",
+      "D243359284510N03",
+      "D821604731592N01",
+      "D821604731592N03"
     ],
     "collaboration/tasks/task261226161928.json": [
       "D007",

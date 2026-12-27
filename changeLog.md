@@ -82,6 +82,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-26 · C261226152759N01
+
+Archive proposed checks for retained behavior, revised obligations and evidence handoffs across development checkpoints.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226152759.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **evaluation** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D243359284510N03, D821604731592N01, D821604731592N03
+
+Windows, Python 3.13.3, pinned main 00e751f3. Local seal, base, branch, declared PR identity and claim checks passed with 47 regression tests. S017 figures come from prior static review. No benchmark reproduction, product test or live trial. Local exact-base reconciliation on 3d85dbc0aa30594290750a8e1102e6551848ec05 without remote side effects; new main arrays preserved. Exact latest base and candidate declaration validated; 59 local regression tests passed; no remote CI or live trial. Exact current main 4f0502dc4452c40ad5dab8363cc55bcfd0fcb18e, base/branch/submitter and historical prefixes verified, both local regression suites 65/65; prior source bytes unchanged, no requester inferred, Q001/P001 deferred and P002 redacted-data-only pending. No new retrieval, trial, remote CI or product execution.
+
 ### Change · 2026-12-27 · C261226161928N01
 
 Adopt owner-approved optional prospective requester provenance independently from submitting contributor and authority; preserve immutable records and current autonomous progress.

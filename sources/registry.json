@@ -382,5 +382,21 @@
     "path": "sources/owner/requestProvenanceApproval20261227.txt",
     "origin": "Verified owner account 246554485; GitHub PR 29 comment 8112696634; exact full public body, relayed by Codex; headers added; no private transcript.",
     "sha256": "efc8416684a81848b9a9c94ee99a60132726e44c2ee2cf99d89cb66f2ed0902b"
+  },
+  {
+    "id": "S261226152759N01",
+    "kind": "recommendation",
+    "title": "What still works after the next change?",
+    "path": "sources/research/longHorizonEvaluation.md",
+    "origin": "Agent dot for contributor 58309536, 26 December 2026, Task261226152759. Complete original research note at sources/research/longHorizonEvaluation.md, with selected findings linked to primary sources. No private records included.",
+    "sha256": "57965962e2e83e9859411301e018438b9cef5c1c6a72cc162c82f6fb2143ed16"
+  },
+  {
+    "id": "S261226152759N02",
+    "kind": "recommendation",
+    "title": "Which evidence should survive a handoff?",
+    "path": "sources/research/activeObligationContextStudy.md",
+    "origin": "Agent dot for contributor 58309536, 26 December 2026, Task261226152759. Complete original research note at sources/research/activeObligationContextStudy.md, with selected findings linked to primary sources. No private records included.",
+    "sha256": "63f05160d11be33d702494aa3bbdc619a3609cf883304f2399da4acd705a29cd"
   }
 ]
