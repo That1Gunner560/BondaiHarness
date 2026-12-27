@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261226223500",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "9fd41510f1759b62b528f9f01a97be3c8c0cdef9",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "#79 differentialTesting, metamorphicRelations, refactorEquivalence; distinct from E10/mutation; #80 overMocking, seamVerification, testRealism; #19 adjacent; #81 flakyTests, nondeterminism, testHistory; distinct from E10; #82 performanceVerification, profiling, workloadValidity; distinct from harness token benchmarking; #83 visualVerification, screenshotOracle, interactionTests; application-specific; #84 environmentConstruction, dependencyGraph, reproducibleEnvironments; P0 adjacent; independent deep external review only, 20k estimated tokens, max12 retrievals and 3 rounds per issue, no trial or extra allocation",
+  "Paths": [
+    "sources/research/investigationIssue79.md",
+    "sources/research/investigationIssue80.md",
+    "sources/research/investigationIssue81.md",
+    "sources/research/investigationIssue82.md",
+    "sources/research/investigationIssue83.md",
+    "sources/research/investigationIssue84.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
