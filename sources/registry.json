@@ -230,5 +230,13 @@
     "path": "sources/research/researchCompletionProposal.txt",
     "origin": "Codex prior user-facing recommendation, 26 December 2026; exact substantive excerpt, final newline added.",
     "sha256": "72df40c33de396f45e992096bae368586f6374cbd12fb9fe55f38181ee13f3c0"
+  },
+  {
+    "id": "S860017756807N01",
+    "kind": "owner",
+    "title": "Route research completions into experiments and allocation requests",
+    "path": "sources/owner/researchFollowUpRequest.txt",
+    "origin": "Owner request and subsequent revision in Bonsai Harness, 26 December 2026; full text with label and final newline added.",
+    "sha256": "b4b1af8bc66d01e8d310a4c2677befe532b740322e1ee5acf4aa3877fb2e6738"
   }
 ]

@@ -53,3 +53,12 @@ Search for an existing decision before adding a stable E number. Keep the questi
 Move individual entries from proposed to ready when inputs and a [trial plan](trialTemplate.md) exist. For an authorized run, link its claim and mark it running. On completion record supported, rejected or inconclusive with the tested conditions, evidence link and next decision. For a blocked entry, name what would unblock it. Retain negative results and IDs. Replace the initial “all proposed” summary when the first status changes.
 
 Use the [shared workflow](../../collaboration/workflow.md) for claims and review. Register durable evidence under [Sources](../../sources/README.md). Put any resulting adoption proposal in the [decision queue](../../governance/queue.md).
+
+
+## Research-derived proposals
+
+Jaden's deep agent (and either contributor under the [shared workflow](../../collaboration/workflow.md)) may propose a new comparison or refine an existing proposed comparison when research identifies a decision requiring local evidence. See [report routing](../researchProtocol.md#route-discoveries-from-completion-reports). No proposal constitutes authorization to run a test, spend budget, choose a new default or implement a feature.
+
+- Dedupe by decision and comparison before assigning the next available stable E ID: refresh main, inspect active backlog claims and open PRs, never reuse or renumber a published ID. If the backlog is already claimed, include the proposed entry and blocker in the research report instead of creating another list.
+- Include the **proposed/unrun status**, short decision, linked origin report/issue and evidence or source IDs, hypothesis, smallest useful matched control/variant, primary deciding measure and protected behavior, disconfirming result/stop condition, dependencies or data gaps, and the task/PR link. Link any external follow-up separately. For an existing entry, preserve its outcome and record the refinement and evidence separately.
+- Publish through the usual scoped claim and reviewed PR; owner or delegated integrator controls merge. Report the ID or pending PR in the completion footer's `experimentProposals` and verify the main link when merged. Do not start a trial unless separately authorized with the [trial template](trialTemplate.md).

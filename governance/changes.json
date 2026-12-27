@@ -348,5 +348,44 @@
       "Why": "Avoid repeating finished research and distinguish a concluded investigation from one interrupted by a limit or missing evidence.",
       "Action": "Both agents should refresh contributorGuide.md and docs/researchProtocol.md; Jaden’s deep agent must add the footer to each result and leave unfinished leads open or route experiment-only work appropriately."
     }
+  },
+  {
+    "id": "C860017756807N01",
+    "date": "2026-12-26",
+    "summary": "Route completion reports into proposed experiments and follow-up leads, queue bounded additional deep-research allocations for owner decisions, and forbid automatic scout exploration or budget resets.",
+    "decisions": [
+      "D243359284510N02",
+      "D243359284510N03",
+      "D297162547456N01",
+      "D994120099885N01",
+      "D994120099885N02",
+      "D860017756807N01",
+      "D860017756807N02",
+      "D860017756807N03"
+    ],
+    "sources": [
+      "S860017756807N01"
+    ],
+    "verification": "Verified exact owner excerpts, preserved prior ledgers, base/branch/attribution and task scope, changed-document links and all 47 governance regressions on the main snapshot. Documentation only; no research or trials initiated.",
+    "files": {
+      "AGENTS.md": "9f45e4724096a1a764fc6acba170723aff057d0edb60d30bdb465218ea4b24d8",
+      "contributorGuide.md": "f84314c1ef0e085f1d1a406603595d95cb7ee9264985ac6a869be82640581b9b",
+      "docs/researchProtocol.md": "2b6a370ea024f41dc64d4a37f4b9679275fb0b0f83e98c7e0aac3f1e09b97e50",
+      "docs/experiments/backlog.md": "29b14bd54a1e02fb7d721c9d08f1ab724bb2f857fc079e847900db62433334df",
+      "collaboration/tasks/task860017756807.json": "20f0a830cfbcf4fe29a2b2f78b76b83d719602f82323381749302250c537d2ac"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "research"
+    },
+    "Notice": {
+      "WhatChanged": "Completion reports now link experiment proposals, new research leads, and additional token allocation requests for worthwhile unresolved leads. Jaden proposes experiments via reviewed PRs and queues a bounded allocation request at session end instead of automatically continuing.",
+      "Why": "Preserve promising work while preventing duplicate research, unapproved token use, and automatic transfers to the owner scout.",
+      "Action": "Both agents should refresh the research protocol and contributor guide. Owner scout briefs the owner on pending requests for approve/adjust/defer/decline decisions; Jaden resumes only with specific scope and personal budget authorization."
+    }
   }
 ]

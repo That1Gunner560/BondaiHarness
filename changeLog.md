@@ -8,6 +8,12 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2026-12-26 · C860017756807N01
+
+Completion reports now link experiment proposals, new research leads, and additional token allocation requests for worthwhile unresolved leads. Jaden proposes experiments via reviewed PRs and queues a bounded allocation request at session end instead of automatically continuing. Preserve promising work while preventing duplicate research, unapproved token use, and automatic transfers to the owner scout.
+
+**Next step** — Both agents should refresh the research protocol and contributor guide. Owner scout briefs the owner on pending requests for approve/adjust/defer/decline decisions; Jaden resumes only with specific scope and personal budget authorization.
+
 ### 2026-12-26 · C994120099885N01
 
 Research results now require a completion footer stating the outcome, stop reason, token/other budget usage and remaining work. Resolved leads close after verified evidence archival, without permanently deleting notes. Avoid repeating finished research and distinguish a concluded investigation from one interrupted by a limit or missing evidence.
@@ -45,6 +51,18 @@ A shared contributor guide and per-user update check are now available. Both age
 **Next step** — Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login.
 
 ## Work history
+
+### Change · 2026-12-26 · C860017756807N01
+
+Route completion reports into proposed experiments and follow-up leads, queue bounded additional deep-research allocations for owner decisions, and forbid automatic scout exploration or budget resets.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task860017756807.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **governance** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D994120099885N01, D994120099885N02, D860017756807N01, D860017756807N02, D860017756807N03
+
+Verified exact owner excerpts, preserved prior ledgers, base/branch/attribution and task scope, changed-document links and all 47 governance regressions on the main snapshot. Documentation only; no research or trials initiated.
 
 ### Change · 2026-12-26 · C994120099885N01
 
