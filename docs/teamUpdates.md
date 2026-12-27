@@ -45,7 +45,7 @@ When shared writes are unavailable or declined, compare remote receipts with pri
 
 ## Registry and visibility
 
-[contributors.json](../governance/contributors.json) on main holds the owner and role policy. The [live directory](https://github.com/That1Gunner560/BondaiHarness/tree/Notifications/contributors) is the enrollment part of the registry. Unlisted IDs receive the Contributor role. They may propose and review work. They have no standing implementation, approval or release grant. Explicitly authorized assignments still apply. Changes to the role policy require the owner, evidence and a reviewed change to main. GitHub repository access is managed separately.
+[contributors.json](../governance/contributors.json) on main holds the owner and role policy. The [live directory](https://github.com/That1Gunner560/BondaiHarness/tree/Notifications/contributors) is the enrollment part of the registry. Unlisted IDs receive the Contributor role. They may propose and review work. Verified project agents additionally have the limited standing delegation in [autonomous progress](autonomousProgress.md); role flags still confer no general implementation, approval or release grant. Explicit assignments remain valid. Changes to role policy require owner authority and a verified change to main. GitHub repository access is managed separately.
 
 Repository readers can see registered IDs, usernames, notice IDs and recording times. Only store those fields. Writers could edit another account's file. Treat receipts as coordination records, never as trusted evidence of consent. Inspect Git history if a receipt looks wrong. Never merge Notifications into main or put receipts in the task queue. Concurrent sessions can both show a notice before either write completes. Conflict handling preserves the records.
 
@@ -61,9 +61,9 @@ python3 tools/team.py History --System governance --ChangeType governance
 
 Every new change includes an Attribution object matching its task. The pull request check compares ContributorId and Username with GitHub's PR opener, even when someone else reruns CI. Agent and classification are declared by the contributor. Use Git and PR history for coauthors, reviewers and the actual merger. List collaborators in the handoff. The scope authority identifies who approved the linked requirements, not a claim that the owner personally reviewed every commit. Historical account attribution is linked to the original GitHub commits. Agent names without recorded evidence are left unrecorded.
 
-### Requested by (proposal for review)
+### Requested by (prospective recording)
 
-For a new task with a verified, publicly reviewable request, optionally record `requestProvenance` in both the task receipt and change row; the two objects must match. The numeric `requesterId`, login at the time of request, and scope-owned `evidenceSource` describe who asked for the work, independently of the contributor who submitted it, the agent, and scope approval. The source register must pin the local reference file and include its matching `requestEvidence` identity and precise public GitHub issue/PR comment URL. A reviewer must verify the actual comment author and content using GitHub; local validation checks only structure, matching fields and source digest, not remote authorship or authority. Do not upload private chat transcripts or invent a link. Missing provenance is unrecorded, including historical and already open task receipts; never infer from the submitting account or retroactively rewrite them.
+For a new task with a verified, publicly reviewable request, optionally record `requestProvenance` in both the task receipt and change row; the two objects must match. The numeric `requesterId`, login at the time of request, and scope-owned `evidenceSource` describe who asked for the work, independently of the contributor who submitted it, the agent, and scope approval. The source register must pin the local reference file and include its matching `requestEvidence` identity and precise public GitHub issue/PR comment URL. The verifying agent must check the actual comment author and content using GitHub; local validation checks only structure, matching fields and source digest, not remote authorship or authority. Do not upload private chat transcripts or invent a link. Missing provenance is unrecorded, including historical and already open task receipts; never infer from the submitting account or retroactively rewrite them.
 
 History emits a nullable `requestProvenance` object and accepts an independent requester filter:
 
@@ -72,4 +72,4 @@ python3 tools/team.py History --requesterId 246554485
 python3 tools/team.py History --ContributorId 58309536 --requesterId 246554485
 ```
 
-A matching requester never overrides PR-opener identity or permits a change. New changeLog lines appear only for recorded request provenance. This is a proposed recording mechanism pending review, not a new standing authority.
+A matching requester never overrides PR-opener identity or permits a change. New changeLog lines appear only for recorded request provenance. This mechanism is approved for optional prospective recording only, not a new standing authority.
