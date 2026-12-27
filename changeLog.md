@@ -70,6 +70,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226202330N01
+
+Archive issue #26 optimization interaction methods: OFAT limitation, resolution-IV aliasing, complementary and targeted confirmation, blocking and matched-resource selection. Existing synthetic arithmetic is not local efficacy evidence.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226202330.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D297162547456N01, D860017756807N02, D821604731592N01, D821604731592N03
+
+Exact claim and previous primary method locators, preserved ledger prefixes, local baseline and candidate governance/base/branch/submitter checks, staged diff and 59/59 local governance regressions. No new retrieval, remote CI, official trial or product execution. Reconciled exact current base 1be66d267017ad7ffcf77ce5e0cbbf1d86d90526; source bytes unchanged from prior draft, historical ledger prefixes verified; current base/branch/submitter and 59/59 local regression checks. Existing review language historical; current delegated archive policy applies, no official trial or adoption.
+
 ### Change · 2026-12-27 · C261226201445N01
 
 Archive issue #20 source-first requirements method: independent original wording interpretation, semantic reconciliation, targeted clarification, disclosed synthetic alignment limitations and matched comparison design. Existing fixture is feasibility only.

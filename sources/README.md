@@ -45,3 +45,4 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261226201250N01** · recommendation · [Issue 18 trace-first conditional differential coverage localization methods and synthetic calibration](research/investigationIssue18.md)
 - **S261226201330N01** · recommendation · [Milestone ordering methods: prove the high-risk seam early](research/investigationIssue19.md)
 - **S261226201445N01** · recommendation · [Requirements methods: independent source-first obligation reconciliation](research/investigationIssue20.md)
+- **S261226202330N01** · recommendation · [Optimization interactions: bounded factorial screening and confirmation](research/investigationIssue26.md)
