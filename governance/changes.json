@@ -460,5 +460,42 @@
       "Why": "A newer or recently edited issue should not displace a more important eligible question.",
       "Action": "Use docs/researchPriority.md when filing or selecting leads. Check permissions, budget and claims separately. Flag invalid priority metadata."
     }
+  },
+  {
+    "id": "C181027694846N01",
+    "date": "2026-12-26",
+    "summary": "Route repository tasks through a short entry and reusable instruction sections. Include a read-only selector and a GitHub-only procedure.",
+    "decisions": [
+      "D181027694846N01",
+      "D181027694846N02"
+    ],
+    "sources": [
+      "S181027694846N01",
+      "S181027694846N02"
+    ],
+    "verification": "Python 3.12 on the candidate files mapped below. Checked trusted base, branch, submitter, live claim snapshot, routing fixtures, generated views, full unittest suite and whitespace. Compared static UTF-8 bytes only. No subscription measurement or independent approval.",
+    "files": {
+      "AGENTS.md": "252e67816aa874cc7c10c44588a68068bc7a419af0d2c2b680a64677b4054e02",
+      "README.md": "7e531a5db320493b8ddacf4634a49fcd8e61c3e4be25216f22abcecac064974a",
+      "docs/protocol.md": "643fdfd401825ae4235378032c110abe4a068f133d1b8c403d63873d29d348a3",
+      "docs/contextRouting.md": "c692f3e1677265b65ebee168359b8846de3275507276cc620db9bfdbd141513f",
+      "docs/routes.json": "7ca9e462ed1bd80ae69f8a682e1752cd8d346cf1eceff394f6a43256ad2c6fcf",
+      "tools/context.py": "3b03f39b7cc35223fb1cd2dac789a5eff7d0d2f8a7a56af62dc65ac5c01607a5",
+      "tests/testContext.py": "b31e73a20e8fa7c555aa00b1b18032aad154d13880a313ee2f44007e2321a96c",
+      "collaboration/tasks/task181027694846.json": "b60db6502e99ff34fe3571b9d1d8edf7679f3ac5abfdb3c05e7dabab34cbcbb9"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Codex",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "governance"
+    },
+    "Notice": {
+      "WhatChanged": "AGENTS.md now routes each task to selected sections. The read-only helper combines routes and can omit unchanged instructions still visible.",
+      "Why": "Reduce repeated reading while preserving permission and collaboration checks.",
+      "Action": "Check trusted main AGENTS.md and use docs/contextRouting.md. Refresh live notices, research updates, permissions and conflicts even when reusing instructions."
+    }
   }
 ]

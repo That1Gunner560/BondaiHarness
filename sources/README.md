@@ -38,3 +38,5 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S860017756807N01** · owner · [Route research completions into experiments and allocation requests](owner/researchFollowUpRequest.txt)
 - **S360865548426N01** · owner · [Default-on revocable self-approval toggle for Jaden’s research allocations](owner/allocationAutoApprovalRequest.txt)
 - **S609671560904N01** · owner · [Assign importance and address higher-priority leads first](owner/researchPriorityRequest.txt)
+- **S181027694846N01** · owner · [Task-specific instructions and approval to proceed](owner/contextRoutingRequest.txt)
+- **S181027694846N02** · recommendation · [Proposed governance architecture and safeguards](owner/contextRoutingRecommendation.txt)

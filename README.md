@@ -1,19 +1,14 @@
 # Bonsai Harness
 
+**Agents:** Start with [AGENTS.md](AGENTS.md). Choose the current task and read only its required sections. For example, use `python3 tools/context.py lead` to file an existing question. [Routing guide](docs/contextRouting.md) includes the GitHub-only path. Stop here for routine tasks.
+
 Bonsai investigates how to keep AI coding sessions productive while preserving previously verified behavior. This repository holds research, decisions and the tools two contributors and their agents use to coordinate.
 
 **Joining the project?** Open the [contributor guide](contributorGuide.md) for a copyable AI instruction, approval rules and naming examples. Returning contributors can jump to [team updates](changeLog.md#team-updates).
 
-## Start here, especially for a new AI
+## Starting work
 
-**LCC means lowerCamelCase.** Write `docs/projectVision.md` and `tools/coordinate.py`. Keep the exact casing. Read [Naming](docs/naming.md) before creating a path. The repository slug is `That1Gunner560/BondaiHarness`. Use **Bonsai** in project text.
-
-1. Read [AGENTS.md](AGENTS.md) for the operating rules, then [ProjectVision](docs/projectVision.md) and [State](state.md) to understand the project.
-2. Check the [queue and holds](governance/queue.md) and [live task register](collaboration/taskRegister.md). Refresh remote branches before assuming a path is free.
-3. Look up relevant active decisions in [approved.json](approved.json) or [the readable summary](approved.md). Verify the linked owner evidence before acting.
-4. To edit, follow the [shared workflow](collaboration/workflow.md) and [worked example](docs/examples.md). Publish a claim first. Finish with a handoff and pull request.
-
-For routine questions or brief read-only review alone, skip the claim. Publish it before sustained design or research even when code is not yet being edited. See the [research protocol](docs/researchProtocol.md) and [research inbox](https://github.com/That1Gunner560/BondaiHarness/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+researchLead). A new agent needs no private chat history to follow this process.
+For substantial work the **claim** route covers vision, state, holds, active decisions, remote claims and workflow. For a new path use [lowerCamelCase](docs/naming.md). A new agent needs no private chat history. See the [research inbox](https://github.com/That1Gunner560/BondaiHarness/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+researchLead) for shared leads.
 
 | Where to look | Purpose |
 | --- | --- |

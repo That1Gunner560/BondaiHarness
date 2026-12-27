@@ -1,0 +1,19 @@
+I'd propose five core systems:
+
+| System | Purpose |
+|---|---|
+| **Bootstrap** | Identify the task with minimal initial context. |
+| **Context router** | Determine which instructions and information are required. |
+| **Specialization modules** | Provide task-specific instructions without unrelated governance overhead. |
+| **Context registry** | Track dependencies, versions, conditional requirements and reusable information. |
+| **Deterministic operations** | Automate repetitive administrative tasks wherever possible. |
+
+I'd also establish several design principles:
+
+- Every instruction must justify its context cost.
+- Store each rule once and reference it wherever needed.
+- Retrieve additional context only when its expected benefit warrants it.
+- Preserve previously consumed context whenever available and valid.
+- Escalate ambiguous situations to more comprehensive governance instructions.
+- Optimize total operation cost, including reasoning, retrieval and verification.
+- Preserve existing governance authority and safeguards.

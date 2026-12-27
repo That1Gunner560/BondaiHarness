@@ -31,10 +31,12 @@ Owner decisions in ledger order. Approval alone does not establish delivery or r
 - **D860017756807N02 · Review completion-derived leads and ask owner before exploration** — Both agents inspect new and updated completion reports and research leads at each repository interaction. Record linked experiment proposals and distinct follow-up leads with target profile and priority. Owner scout notifies its user of actionable new exploration, seeks explicit scope/budget permission before pursuing it, and never treats notification/automatic deep intake as permission. Preserve existing routing, claims, unresolved budgets, and history.
 - **D360865548426N01 · Revocable delegated approval of Jaden’s additional research allocations** — After each research session queue bounded, prioritized additional allocation requests for worthwhile unresolved external leads, preserve prior use and link the report. Owner scout surfaces requests and decisions and may mirror explicit requests as attributed metadata, without inheriting deep research. The owner-controlled default-on deepAutoApproveAdditionalResearchRequests toggle delegates approval of Jaden’s own eligible deep requests to his verified account only; require separate logged disposition and current trusted policy, personal budget authorization, scope, claim and hold checks. False or unverifiable policy restores manual owner approval before further delegated research; preserve history and stop at safe checkpoints. No other authority, automatic subscription transfer or budget reset is granted.
 - **D609671560904N01 · Assign research importance at creation** — Give each new research lead a reasoned priority on creation. Use the existing high, normal and low levels. Preserve the research protocol, permission checks, task claims, budget limits and experiment routing.
+- **D181027694846N01 · Route agents to the applicable governance sections** — Begin with concise entry instructions and specialize by operation while retaining existing safeguards, live checks and escalation. This is a navigation change only.
 
 ### Product
 
 - **D609671560904N02 · Order the research inbox by importance** — Address higher-priority eligible leads first. Implementation scope covers only the read-only research queue utility and its tests. No harness runtime, investigation, automatic assignment or spending is authorized.
+- **D181027694846N02 · Assemble scoped repository instructions** — Implement the repository-only context selector, registry, reusable section identifiers and verification. No harness runtime, autonomous writes, research spending or deployment.
 
 ## Full approval history
 
@@ -199,3 +201,15 @@ Give each new research lead a reasoned priority on creation. Use the existing hi
 2026-12-26 · active · implementation · [S609671560904N01](./sources/owner/researchPriorityRequest.txt)
 
 Address higher-priority eligible leads first. Implementation scope covers only the read-only research queue utility and its tests. No harness runtime, investigation, automatic assignment or spending is authorized.
+
+### D181027694846N01 · Route agents to the applicable governance sections
+
+2026-12-26 · active · implementation · [S181027694846N01](./sources/owner/contextRoutingRequest.txt), [S181027694846N02](./sources/owner/contextRoutingRecommendation.txt), [S181027694846N01](./sources/owner/contextRoutingRequest.txt)
+
+Begin with concise entry instructions and specialize by operation while retaining existing safeguards, live checks and escalation. This is a navigation change only.
+
+### D181027694846N02 · Assemble scoped repository instructions
+
+2026-12-26 · active · implementation · [S181027694846N01](./sources/owner/contextRoutingRequest.txt), [S181027694846N02](./sources/owner/contextRoutingRecommendation.txt), [S181027694846N01](./sources/owner/contextRoutingRequest.txt)
+
+Implement the repository-only context selector, registry, reusable section identifiers and verification. No harness runtime, autonomous writes, research spending or deployment.

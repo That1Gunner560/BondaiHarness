@@ -254,5 +254,21 @@
     "path": "sources/owner/researchPriorityRequest.txt",
     "origin": "Bonsai Harness owner message, 26 December 2026 (Pacific). Complete instruction with final newline added.",
     "sha256": "67903029561b2fede19f8998c6651c2d224ce98bf6a9f596d942c5eab42f6326"
+  },
+  {
+    "id": "S181027694846N01",
+    "kind": "owner",
+    "title": "Task-specific instructions and approval to proceed",
+    "path": "sources/owner/contextRoutingRequest.txt",
+    "origin": "Owner, Bonsai Harness chat, Dec 26 2026 Pacific. Exact scope excerpt and subsequent question and authorization, separated by blank lines. Earlier scan-only instructions applied before implementation was requested. Other chat omitted.",
+    "sha256": "e5f239e1436d2b3e3755e82ed37faf99f31ac698974de066d6a8216c49bc24ea"
+  },
+  {
+    "id": "S181027694846N02",
+    "kind": "recommendation",
+    "title": "Proposed governance architecture and safeguards",
+    "path": "sources/owner/contextRoutingRecommendation.txt",
+    "origin": "Assistant, Bonsai Harness chat, Dec 26 2026 Pacific. Exact architecture and principles excerpt immediately preceding owner authorization. Intro and discussion omitted.",
+    "sha256": "83a6e7e5c54c72986981d63fc809dd4b319918d3b2db15ae85fa9a49754d1bff"
   }
 ]
