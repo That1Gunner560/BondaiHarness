@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261226223800",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "47dcc69283290e8c354e03cfc2a6037dfb52d1e9",
+  "Updated": "2026-12-27",
+  "Status": "Review",
+  "Scope": "Administrative routing of archived high-priority methods #43–63; 16 distinct proposed/unrun comparisons E19–E34, five refinements to existing or shared comparison/evaluator stages. Preserve E01–E18, source-note history, Q001/P001 Deferred and P002 existing data only. One backlog path; no new trial, implementation, source/authority decision, default, spend, model request or release.",
+  "Paths": [
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [
+    "Task261226221100",
+    "Task261226221400",
+    "Task261226221800",
+    "Task261226222100"
+  ],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Append five evidence-linked comparison refinements and sixteen distinct proposed/unrun E19–E34 entries; preserve original E01–E18 and statuses.",
+    "Rationale": "Retire external method questions into durable matched local comparisons without duplicating decisions or requesting more literature.",
+    "Assumptions": "Exact verified main 47dcc69283290e8c354e03cfc2a6037dfb52d1e9, tree 1f725e1cce7175f8526520b6d028dbb8e57c61f8; all 21 registered archival notes and four prerequisite task receipts present. Q001/P001 recorded Deferred; P002 existing-data-only. Implementation, official trials, adoption and spending separate.",
+    "Checks": "Exact source digests, new/old IDs and prospective method checks. Local baseline and candidate 65/65 governance regressions, current base/branch/submitter validation and staged scope/prefix checks. No actual trial, runtime or remote CI result.",
+    "Risks": "Local benefit/thresholds unmeasured; no new entitlement or scope. Preserve earlier notes/uncertainty and require independent trial admission.",
+    "NextStep": "After eligible merge and exact main readback, link/retire resolved external leads only; local E01–E34 remain proposed/unrun.",
+    "References": "Published claim 8bd22d3db57cebc07125d433d3333864435262a7; D297162547456N01, D821604731592N01, D821604731592N03, D821604731592N04, S261226221100N01, S261226221100N02, S261226221100N03, S261226221100N04, S261226221100N05, S261226221100N06, S261226221400N01, S261226221400N02, S261226221400N03, S261226221400N04, S261226221400N05, S261226221400N06, S261226221800N01, S261226221800N02, S261226221800N03, S261226221800N04, S261226221800N05, S261226221800N06, S261226222100N01, S261226222100N02, S261226222100N03; docs/experiments/backlog.md; Q001/P001 Deferred: https://github.com/That1Gunner560/BondaiHarness/issues/12#issuecomment-8112696794; #12, #15."
+  }
+}
