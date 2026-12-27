@@ -82,6 +82,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226233100N01
+
+Archive owner-requested ranked inference synthesis for #12; existing methods interactions, falsification and uncertainty, no trial or adoption.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226233100.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D297162547456N01, D243359284510N02, D243359284510N03, D609671560904N01, D609671560904N02, D821604731592N01, D821604731592N03
+
+Exact current main d8ec0b775bb4042311a42f1ed394f0adbf883e48, tree 54c6e2a5bc675af1df0e72419aca5657ad148b02; published claim head e9404d2a31984a7e73f86fc7ddcb031b34cf2daa, tree ed60642f11293b0de96e9c0ff18617defb1a68f9, original claim base d8ec0b775bb4042311a42f1ed394f0adbf883e48 preserved. Exact source paths/bytes/footers, unchanged historical ledger prefixes, seal, base, branch, contributor and staged whitespace; baseline/candidate 65/65 local regressions. No remote CI, provider trial or product tests.
+
 ### Change · 2026-12-27 · C261226225900N01
 
 Route reviewed external methods into 31 comparison refinements and eight distinct proposed/unrun comparisons; preserve Q001 and independent trial authorization; Q001/P001 Deferred; P002 existing-data-only.
