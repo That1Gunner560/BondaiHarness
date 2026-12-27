@@ -82,6 +82,30 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226223000N01
+
+Archive scoped external research methods for #67, #68, #69, #70, #71, #72, preserve individual completion limits and local comparison proposals.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226223000.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D297162547456N01, D243359284510N02, D243359284510N03, D609671560904N01, D609671560904N02, D821604731592N01, D821604731592N03
+
+Exact current main 9fd41510f1759b62b528f9f01a97be3c8c0cdef9, tree 9c99928283b8c284be9262b3fcdf48ec03130ee1; published claim head 4d960a779f6f9b404045c701243c1d124f1fe43c, tree e1983678476a817e4da6ca5c1e8ab70384463c62, original claim base 4042a25a3c54bdccf4ea69194fa36ebc553adcf8 preserved. Exact source paths/bytes/footers, unchanged historical ledger prefixes, seal, base, branch, contributor and staged whitespace; baseline/candidate 65/65 local regressions. No remote CI, provider trial or product tests.
+
+### Change · 2026-12-27 · C261226222100N01
+
+Archive scoped external research methods for #61, #62, #63, #64, #65, #66, preserve individual completion limits and local comparison proposals.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226222100.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D297162547456N01, D243359284510N02, D243359284510N03, D609671560904N01, D609671560904N02, D821604731592N01, D821604731592N03
+
+Exact current main 4042a25a3c54bdccf4ea69194fa36ebc553adcf8, tree 32f19238e8419f524a82c441282cfb4c2c4c7d65; published claim head a0fac8c542e3c9609c987acc5c57bf944ad5db01, tree dfafb7488b4aabcf66eb286e24937f1fade73e37, original claim base 91dd85c09046746a123bef53279d5f64c10fe76b preserved. Exact source paths/bytes/footers, unchanged historical ledger prefixes, seal, base, branch, contributor and staged whitespace; baseline/candidate 65/65 local regressions. No remote CI, provider trial or product tests.
+
 ### Change · 2026-12-27 · C261226221800N01
 
 Archive scoped external research methods for #55, #56, #57, #58, #59, #60, preserve individual completion limits and local comparison proposals.
