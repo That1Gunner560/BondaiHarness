@@ -892,5 +892,39 @@
     "checks": [
       "tests/testGovern.py"
     ]
+  },
+  {
+    "id": "D261226161928N01",
+    "date": "2026-12-27",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Record optional prospective verified requester provenance",
+    "requirement": "Record optional matching task/change requester identity and task-scoped reference evidence only after verifying actual public source and account. Preserve immutable prior records and open claims; absence is unrecorded, never inferred. Keep contributor, agent, approval authority and PR-opener checks unchanged; no permission change, mandatory cutover, private transcript publication or retrospective rewrite. Preserve autonomous progress and current overlap rules.",
+    "evidence": [
+      {
+        "source": "S261226161928N02",
+        "quote": "PR #29 is approved for adoption and implementation of the optional prospective requester-provenance mechanism described in the proposal (distinguish requester from submitter, agent and authority; no inference or retrospective rewrite; no permission change or private transcript publication)."
+      },
+      {
+        "source": "S261226161928N01",
+        "quote": "Existing immutable records and open task claims stay valid. Absence means unrecorded, never inferred."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "tools/coordinate.py",
+      "tools/team.py",
+      "tools/govern.py",
+      "docs/teamUpdates.md",
+      "docs/examples.md",
+      "collaboration/workflow.md",
+      "contributorGuide.md"
+    ],
+    "checks": [
+      "tests/testCoordinate.py",
+      "tests/testTeam.py",
+      "tests/testGovern.py"
+    ]
   }
 ]

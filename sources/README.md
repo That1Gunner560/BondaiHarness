@@ -52,3 +52,5 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261226202840N04** · recommendation · [E08 methods — observable pre-read break-even and stopping](research/investigationIssue24.md)
 - **S261226202840N05** · recommendation · [Failed patch recovery — dependency-closed bounded salvage](research/investigationIssue25.md)
 - **S261226213500N01** · owner · [Owner queue dispositions of Q001/Q002/P001/P002, 2026-12-27](owner/queueDisposition20261227.txt)
+- **S261226161928N01** · recommendation · [Optional request provenance proposal](research/requestProvenanceProposal.md)
+- **S261226161928N02** · owner · [Owner approval of optional prospective requester provenance](owner/requestProvenanceApproval20261227.txt)

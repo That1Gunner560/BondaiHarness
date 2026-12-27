@@ -1,0 +1,37 @@
+{
+  "TaskId": "Task261226161928",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "60467e15ab042dab6c0fa98186e87bb3cd876106",
+  "Updated": "2026-12-27",
+  "Status": "Review",
+  "Scope": "Implement owner-approved optional prospective requester provenance, distinguish requester from submitting account, agent and approval authority; topics requestProvenance, changeAttribution, auditDisplay. Preserve original immutable records, existing open claims, current autonomous progress and all overlap rules. Exact verified public owner approval and prior proposal pinned. No inferred or retrospective provenance, permission or product changes, private transcript publication, trials or spending.",
+  "Paths": [
+    "tools/coordinate.py",
+    "tools/team.py",
+    "tools/govern.py",
+    "tests/testCoordinate.py",
+    "tests/testTeam.py",
+    "tests/testGovern.py",
+    "docs/teamUpdates.md",
+    "docs/examples.md",
+    "collaboration/workflow.md",
+    "contributorGuide.md",
+    "sources/research/requestProvenanceProposal.md",
+    "sources/owner/requestProvenanceApproval20261227.txt"
+  ],
+  "DependsOn": [
+    "Task360865548426"
+  ],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Reconciled prospective requester provenance with the current exact main; prior claims and records preserved.",
+    "Rationale": "Distinguish human requester from submitting contributor, agent and approval authority without retroactively inferring provenance.",
+    "Assumptions": "No retrospective requester metadata; owner approval is separate authority evidence. Current main reconciliation not yet completed.",
+    "Checks": "Local candidate built on exact main a0b388072484c063faaf839bffdfa30b21b906e7 tree 547dbe4224fd6dbbc2388651d91676600334478f; baseline 59/59 and initial candidate 65/65 regression tests passed. Governance seal, base and branch/submitter identity checks and staged whitespace passed; exact source pins, scope and prior history preserved. Remote owner identity, live overlap, CI and mergeability remain separate; no trial, spend or product changes.",
+    "Risks": "Local validators check format, source pinning and binding, not remote authorship/authority. Independent public comment and live overlap verification remains required; no retrospective edits.",
+    "NextStep": "Before authorized integration, verify actual amended claim, current main, live overlap and remote CI/mergeability.",
+    "References": "PR29 comment 8112696634; S261226161928N01/N02, D261226161928N01; actual current main a0b388072484c063faaf839bffdfa30b21b906e7; original BaseCommit retained."
+  }
+}

@@ -49,3 +49,5 @@ When a convention changes, update this guide and the relevant instructions in th
 Your AI checks on your next repository interaction. Each person needs their own GitHub account. [Shared receipts](docs/teamUpdates.md) follow that account across devices. Repository readers can see your GitHub ID, username, delivered and acknowledged notice IDs and recording times. You may request read-only mode. Private fallback can repeat notices across devices. There is no background messenger.
 
 Find a person's work in [changeLog.md](changeLog.md) or use the [history filters](docs/teamUpdates.md#who-changed-what). GitHub identifies the submitting account. Agent names are reported separately.
+
+The [optional requester-provenance mechanism](docs/teamUpdates.md#requested-by-prospective-recording) distinguishes a verified human request from contributor identity and scope authority. Owner approved prospective recording only; older or unknown requester information must remain unrecorded.

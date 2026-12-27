@@ -28,7 +28,8 @@
     "D821604731592N03",
     "D821604731592N04",
     "D261226213500N01",
-    "D261226213500N02"
+    "D261226213500N02",
+    "D261226161928N01"
   ],
   "superseded_by": {
     "D008": "D784848072419N01",
@@ -932,6 +933,40 @@
       "checks": [
         "tests/testGovern.py"
       ]
+    },
+    {
+      "id": "D261226161928N01",
+      "date": "2026-12-27",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "adopt",
+      "title": "Record optional prospective verified requester provenance",
+      "requirement": "Record optional matching task/change requester identity and task-scoped reference evidence only after verifying actual public source and account. Preserve immutable prior records and open claims; absence is unrecorded, never inferred. Keep contributor, agent, approval authority and PR-opener checks unchanged; no permission change, mandatory cutover, private transcript publication or retrospective rewrite. Preserve autonomous progress and current overlap rules.",
+      "evidence": [
+        {
+          "source": "S261226161928N02",
+          "quote": "PR #29 is approved for adoption and implementation of the optional prospective requester-provenance mechanism described in the proposal (distinguish requester from submitter, agent and authority; no inference or retrospective rewrite; no permission change or private transcript publication)."
+        },
+        {
+          "source": "S261226161928N01",
+          "quote": "Existing immutable records and open task claims stay valid. Absence means unrecorded, never inferred."
+        }
+      ],
+      "replaces": [],
+      "required_files": [
+        "tools/coordinate.py",
+        "tools/team.py",
+        "tools/govern.py",
+        "docs/teamUpdates.md",
+        "docs/examples.md",
+        "collaboration/workflow.md",
+        "contributorGuide.md"
+      ],
+      "checks": [
+        "tests/testCoordinate.py",
+        "tests/testTeam.py",
+        "tests/testGovern.py"
+      ]
     }
   ],
   "source_register": "sources/registry.json",
@@ -1051,7 +1086,9 @@
     "S261226202840N03": "sources/research/investigationIssue23.md",
     "S261226202840N04": "sources/research/investigationIssue24.md",
     "S261226202840N05": "sources/research/investigationIssue25.md",
-    "S261226213500N01": "sources/owner/queueDisposition20261227.txt"
+    "S261226213500N01": "sources/owner/queueDisposition20261227.txt",
+    "S261226161928N01": "sources/research/requestProvenanceProposal.md",
+    "S261226161928N02": "sources/owner/requestProvenanceApproval20261227.txt"
   },
   "files": {
     ".gitattributes": [
@@ -1112,6 +1149,23 @@
       "D243359284510N01",
       "D243359284510N02",
       "D243359284510N03"
+    ],
+    "collaboration/tasks/task261226161928.json": [
+      "D007",
+      "D575724158200N03",
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D784848072419N01",
+      "D784848072419N02",
+      "D860017756807N02",
+      "D360865548426N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D821604731592N03",
+      "D821604731592N04",
+      "D261226161928N01"
     ],
     "collaboration/tasks/task261226200021.json": [
       "D006",
@@ -1253,16 +1307,38 @@
       "D994120099885N02"
     ],
     "collaboration/workflow.md": [
+      "D007",
+      "D575724158200N03",
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D784848072419N01",
+      "D784848072419N02",
+      "D860017756807N02",
+      "D360865548426N01",
       "D821604731592N01",
       "D821604731592N02",
       "D821604731592N03",
-      "D821604731592N04"
+      "D821604731592N04",
+      "D261226161928N01"
     ],
     "contributorGuide.md": [
+      "D007",
+      "D575724158200N03",
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D784848072419N01",
+      "D784848072419N02",
+      "D860017756807N02",
+      "D360865548426N01",
       "D821604731592N01",
       "D821604731592N02",
       "D821604731592N03",
-      "D821604731592N04"
+      "D821604731592N04",
+      "D261226161928N01"
     ],
     "docs/autonomousProgress.md": [
       "D821604731592N01",
@@ -1271,10 +1347,21 @@
       "D821604731592N04"
     ],
     "docs/examples.md": [
+      "D007",
+      "D575724158200N03",
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D784848072419N01",
+      "D784848072419N02",
+      "D860017756807N02",
+      "D360865548426N01",
       "D821604731592N01",
       "D821604731592N02",
       "D821604731592N03",
-      "D821604731592N04"
+      "D821604731592N04",
+      "D261226161928N01"
     ],
     "docs/experiments/backlog.md": [
       "D297162547456N01",
@@ -1325,10 +1412,21 @@
       "D821604731592N04"
     ],
     "docs/teamUpdates.md": [
+      "D007",
+      "D575724158200N03",
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D784848072419N01",
+      "D784848072419N02",
+      "D860017756807N02",
+      "D360865548426N01",
       "D821604731592N01",
       "D821604731592N02",
       "D821604731592N03",
-      "D821604731592N04"
+      "D821604731592N04",
+      "D261226161928N01"
     ],
     "governance/contributors.json": [
       "D001",
@@ -1360,14 +1458,38 @@
       "D784848072419N02"
     ],
     "tests/testCoordinate.py": [
+      "D007",
+      "D575724158200N03",
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D784848072419N01",
+      "D784848072419N02",
+      "D860017756807N02",
+      "D360865548426N01",
       "D821604731592N01",
       "D821604731592N02",
       "D821604731592N03",
-      "D821604731592N04"
+      "D821604731592N04",
+      "D261226161928N01"
     ],
     "tests/testGovern.py": [
+      "D007",
+      "D575724158200N03",
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D784848072419N01",
+      "D784848072419N02",
       "D860017756807N02",
-      "D360865548426N01"
+      "D360865548426N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D821604731592N03",
+      "D821604731592N04",
+      "D261226161928N01"
     ],
     "tests/testResearchQueue.py": [
       "D243359284510N03",
@@ -1377,23 +1499,55 @@
       "D609671560904N02"
     ],
     "tests/testTeam.py": [
+      "D007",
+      "D575724158200N03",
       "D001",
       "D004",
       "D005",
       "D006",
-      "D007",
       "D784848072419N01",
-      "D784848072419N02"
-    ],
-    "tools/coordinate.py": [
+      "D784848072419N02",
+      "D860017756807N02",
+      "D360865548426N01",
       "D821604731592N01",
       "D821604731592N02",
       "D821604731592N03",
-      "D821604731592N04"
+      "D821604731592N04",
+      "D261226161928N01"
+    ],
+    "tools/coordinate.py": [
+      "D007",
+      "D575724158200N03",
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D784848072419N01",
+      "D784848072419N02",
+      "D860017756807N02",
+      "D360865548426N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D821604731592N03",
+      "D821604731592N04",
+      "D261226161928N01"
     ],
     "tools/govern.py": [
+      "D007",
+      "D575724158200N03",
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D784848072419N01",
+      "D784848072419N02",
       "D860017756807N02",
-      "D360865548426N01"
+      "D360865548426N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D821604731592N03",
+      "D821604731592N04",
+      "D261226161928N01"
     ],
     "tools/researchQueue.py": [
       "D243359284510N03",
@@ -1403,13 +1557,21 @@
       "D609671560904N02"
     ],
     "tools/team.py": [
+      "D007",
+      "D575724158200N03",
       "D001",
       "D004",
       "D005",
       "D006",
-      "D007",
       "D784848072419N01",
-      "D784848072419N02"
+      "D784848072419N02",
+      "D860017756807N02",
+      "D360865548426N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D821604731592N03",
+      "D821604731592N04",
+      "D261226161928N01"
     ]
   }
 }

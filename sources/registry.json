@@ -366,5 +366,21 @@
     "path": "sources/owner/queueDisposition20261227.txt",
     "origin": "Verified owner account 246554485, issue 12 comments 8112696794 and 8112706047; exact complete public bodies as returned by GitHub; first explicitly relayed by Codex; headers added; no private material or omissions.",
     "sha256": "52ae890467a0c354772cd3ef5ab76bbbedd9064be7b0fac38efd9143c02b666e"
+  },
+  {
+    "id": "S261226161928N01",
+    "kind": "recommendation",
+    "title": "Optional request provenance proposal",
+    "path": "sources/research/requestProvenanceProposal.md",
+    "origin": "Project request-provenance design review; no private message or claimed public owner evidence",
+    "sha256": "13b1e871837ec468e941f04756ac313ad8e25b1afaa48cf060da98e1e4240693"
+  },
+  {
+    "id": "S261226161928N02",
+    "kind": "owner",
+    "title": "Owner approval of optional prospective requester provenance",
+    "path": "sources/owner/requestProvenanceApproval20261227.txt",
+    "origin": "Verified owner account 246554485; GitHub PR 29 comment 8112696634; exact full public body, relayed by Codex; headers added; no private transcript.",
+    "sha256": "efc8416684a81848b9a9c94ee99a60132726e44c2ee2cf99d89cb66f2ed0902b"
   }
 ]

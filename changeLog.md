@@ -8,6 +8,12 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2026-12-27 · C261226161928N01
+
+Optional verified requester provenance is approved for prospective recording, separate from contributor, agent and scope authority. Prevent conflation of requester with submitting identity while preserving existing attribution and immutable history.
+
+**Next step** — Verify public comment author and content before optional recording; leave older or ambiguous requester fields unrecorded, never infer approval, and retain current autonomous progress and overlap rules.
+
 ### 2026-12-27 · C261226213500N01
 
 Q002 historical design authority rule resolved, P002 existing authorized redacted trace measurement authorized, Q001 and P001 deferred. Preserve exact owner disposition and prevent unconfirmed historical proposals or unavailable data being treated as approval or evidence.
@@ -75,6 +81,18 @@ A shared contributor guide and per-user update check are now available. Both age
 **Next step** — Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login.
 
 ## Work history
+
+### Change · 2026-12-27 · C261226161928N01
+
+Adopt owner-approved optional prospective requester provenance independently from submitting contributor and authority; preserve immutable records and current autonomous progress.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226161928.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **governance** · Generation **shared** · System **attribution** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D007, D575724158200N03, D001, D004, D005, D006, D784848072419N01, D784848072419N02, D860017756807N02, D360865548426N01, D821604731592N01, D821604731592N02, D821604731592N03, D821604731592N04, D261226161928N01
+
+Local candidate built on exact main a0b388072484c063faaf839bffdfa30b21b906e7 tree 547dbe4224fd6dbbc2388651d91676600334478f; baseline 59/59 and initial candidate 65/65 regression tests passed. Governance seal, base and branch/submitter identity checks and staged whitespace passed; exact source pins, scope and prior history preserved. Remote owner identity, live overlap, CI and mergeability remain separate; no trial, spend or product changes.
 
 ### Change · 2026-12-27 · C261226213500N01
 

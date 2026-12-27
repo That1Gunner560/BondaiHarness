@@ -800,5 +800,58 @@
       "Why": "Preserve exact owner disposition and prevent unconfirmed historical proposals or unavailable data being treated as approval or evidence.",
       "Action": "Read governance/queue.md; reconcile precise historical evidence separately, inspect only existing accessible authorized redacted G1 traces, retain unknown values, and do not start deferred trials or change retrieval defaults."
     }
+  },
+  {
+    "id": "C261226161928N01",
+    "date": "2026-12-27",
+    "summary": "Adopt owner-approved optional prospective requester provenance independently from submitting contributor and authority; preserve immutable records and current autonomous progress.",
+    "decisions": [
+      "D007",
+      "D575724158200N03",
+      "D001",
+      "D004",
+      "D005",
+      "D006",
+      "D784848072419N01",
+      "D784848072419N02",
+      "D860017756807N02",
+      "D360865548426N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D821604731592N03",
+      "D821604731592N04",
+      "D261226161928N01"
+    ],
+    "sources": [
+      "S261226161928N01",
+      "S261226161928N02"
+    ],
+    "verification": "Local candidate built on exact main a0b388072484c063faaf839bffdfa30b21b906e7 tree 547dbe4224fd6dbbc2388651d91676600334478f; baseline 59/59 and initial candidate 65/65 regression tests passed. Governance seal, base and branch/submitter identity checks and staged whitespace passed; exact source pins, scope and prior history preserved. Remote owner identity, live overlap, CI and mergeability remain separate; no trial, spend or product changes.",
+    "files": {
+      "tools/coordinate.py": "572b4b8783a13f07eb5b30ee4338d604eeb01374c38b3c1dcd3090bbe695516a",
+      "tools/team.py": "8222c293dc0eebf904f4d5209c2641414fe52a5e789524425e69b95e4ce20ff9",
+      "tools/govern.py": "b70e8e88cfd126a5c6e239cf5553ff3d2bb8edea6b9228482e22e565efc4d80f",
+      "tests/testCoordinate.py": "dc5a65442d8a1773e07866007c6291f80a6b0443c77694cc3fb290a6869d7913",
+      "tests/testTeam.py": "6a0a87631fee311cc9e936be1e1517e30b1af950892a040992e17442e4343d83",
+      "tests/testGovern.py": "2436aee6ebf6894433051b2c7cbd539328e6533d9d52771571d163ff9cc1155a",
+      "docs/teamUpdates.md": "7278860d2475051563facbdfeb8f88d7966c1a0b160129eb166e843724c8523a",
+      "docs/examples.md": "60bfc908c9cde6f7c794574c34479a82136ae309de6c808034f433d9e92a2402",
+      "collaboration/workflow.md": "b642f20491d0564591c0a8731cec685f527080a393a6d71a771bd3b5b8acdf3f",
+      "collaboration/tasks/task261226161928.json": "35066b82863b051812aaafe238a6ab9a6950b72dcea573abe3d084f23c38dc87",
+      "contributorGuide.md": "4e262ab4d0d06371dd85def63bb80e7171120e1f7f0eddf88a651cae2d82e57f"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "attribution"
+    },
+    "Notice": {
+      "WhatChanged": "Optional verified requester provenance is approved for prospective recording, separate from contributor, agent and scope authority.",
+      "Why": "Prevent conflation of requester with submitting identity while preserving existing attribution and immutable history.",
+      "Action": "Verify public comment author and content before optional recording; leave older or ambiguous requester fields unrecorded, never infer approval, and retain current autonomous progress and overlap rules."
+    }
   }
 ]

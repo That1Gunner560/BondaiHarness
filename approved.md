@@ -34,6 +34,7 @@ Owner decisions in ledger order. Approval alone does not establish delivery or r
 - **D821604731592N04 · Self-merge research-derived experiment proposals** — Jaden may document proposed local comparisons or refinements with sources, criteria, controls and blockers under a scoped claim and validated self-merged PR when conflict-free; record experiment ID or pending blocker in the completion footer. Keep trials, significant adoption and spending subject to existing authority.
 - **D261226213500N01 · Resolve Q002 historical design authority rule** — Treat unconfirmed historical design directions as candidate proposals, not approved requirements. Reconcile exact owner evidence and retain uncertainty; do not infer or retroactively manufacture approval. Resolves the authority rule only; historical reconciliation remains work.
 - **D261226213500N02 · Authorize P002 existing accessible redacted trace inspection only** — Authorize inspection and measurement of existing accessible authorized redacted G1 traces to quantify evidence carried per call and repeated work. If no such data is available, wait on data and retain unknown measurements. No new paid runs, retrieval-default change or trial budget; no access expansion or permission inference.
+- **D261226161928N01 · Record optional prospective verified requester provenance** — Record optional matching task/change requester identity and task-scoped reference evidence only after verifying actual public source and account. Preserve immutable prior records and open claims; absence is unrecorded, never inferred. Keep contributor, agent, approval authority and PR-opener checks unchanged; no permission change, mandatory cutover, private transcript publication or retrospective rewrite. Preserve autonomous progress and current overlap rules.
 
 ### Product
 
@@ -238,3 +239,9 @@ Treat unconfirmed historical design directions as candidate proposals, not appro
 2026-12-27 · active · implementation · [S261226213500N01](./sources/owner/queueDisposition20261227.txt), [S261226213500N01](./sources/owner/queueDisposition20261227.txt)
 
 Authorize inspection and measurement of existing accessible authorized redacted G1 traces to quantify evidence carried per call and repeated work. If no such data is available, wait on data and retain unknown measurements. No new paid runs, retrieval-default change or trial budget; no access expansion or permission inference.
+
+### D261226161928N01 · Record optional prospective verified requester provenance
+
+2026-12-27 · active · implementation · [S261226161928N02](./sources/owner/requestProvenanceApproval20261227.txt), [S261226161928N01](./sources/research/requestProvenanceProposal.md)
+
+Record optional matching task/change requester identity and task-scoped reference evidence only after verifying actual public source and account. Preserve immutable prior records and open claims; absence is unrecorded, never inferred. Keep contributor, agent, approval authority and PR-opener checks unchanged; no permission change, mandatory cutover, private transcript publication or retrospective rewrite. Preserve autonomous progress and current overlap rules.

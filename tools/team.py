@@ -30,6 +30,37 @@ def identity(uid, login):
     return uid, login
 
 
+def request_provenance(row):
+    """Optional request metadata. Missing is unrecorded; never infer from attribution."""
+    if 'requestProvenance' not in row:
+        return None
+    value = row['requestProvenance']
+    check(isinstance(value, dict) and set(value) ==
+          {'requesterId', 'requesterUsername', 'evidenceSource'},
+          'invalid request provenance')
+    identity(value['requesterId'], value['requesterUsername'])
+    check(isinstance(value['evidenceSource'], str) and
+          re.fullmatch(r'S[0-9]{12}N[0-9]{2,}', value['evidenceSource']),
+          'request provenance needs a scoped evidence source')
+    return value
+
+
+def request_evidence(row):
+    """Validate the declared identity and public evidence locator, not its remote author."""
+    if 'requestEvidence' not in row:
+        return None
+    value = row['requestEvidence']
+    check(isinstance(value, dict) and set(value) ==
+          {'requesterId', 'requesterUsername', 'origin'},
+          'invalid request evidence')
+    identity(value['requesterId'], value['requesterUsername'])
+    check(row.get('kind') == 'reference' and isinstance(value['origin'], str)
+          and value['origin'] == row.get('origin') and
+          re.fullmatch(r'https://github\.com/That1Gunner560/BondaiHarness/(?:issues|pull)/[1-9][0-9]*#issuecomment-[1-9][0-9]*', value['origin']),
+          'request evidence needs a pinned public issue/PR comment reference')
+    return value
+
+
 def validate_registry(config):
     check(config['RepositoryId'] == REPOSITORY_ID and config['EnrollmentBranch'] == BRANCH
           and config['DefaultRole'] == 'Contributor', 'wrong registry or default role')
@@ -79,9 +110,14 @@ def history(rows, config, filters):
     result = []
     for row in reversed(rows):
         a = attribution(row, config)
-        if all(not v or a[k].casefold() == v.casefold() for k,v in filters.items()):
+        request = request_provenance(row)
+        requester = filters.get('requesterId')
+        matches_request = not requester or (request is not None and request['requesterId'] == requester)
+        if matches_request and all(not v or a[k].casefold() == v.casefold()
+                                   for k,v in filters.items() if k != 'requesterId'):
             result.append(dict(ChangeId=row['id'], Date=row['date'], **a, Summary=row['summary'],
-                               AuthorityId=OWNER, Decisions=row['decisions'], Verification=row['verification']))
+                               AuthorityId=OWNER, Decisions=row['decisions'], Verification=row['verification'],
+                               requestProvenance=request))
     return result
 
 
@@ -243,12 +279,13 @@ if __name__ == '__main__':
     hist = cmd.add_parser('History')
     for key in ATTR_FIELDS:
         hist.add_argument('--'+key)
+    hist.add_argument('--requesterId')
     args = cli.parse_args()
     try:
         if args.command == 'History':
             result = history(json.loads((ROOT/'governance/changes.json').read_bytes()),
                              json.loads((ROOT/'governance/contributors.json').read_bytes()),
-                             {k:getattr(args,k) for k in ATTR_FIELDS})
+                             {k:getattr(args,k) for k in (*ATTR_FIELDS, 'requesterId')})
         else:
             result = remote(args)
         print(json.dumps(result,indent=2,ensure_ascii=False))
