@@ -254,5 +254,13 @@
     "path": "sources/owner/researchPriorityRequest.txt",
     "origin": "Bonsai Harness owner message, 26 December 2026 (Pacific). Complete instruction with final newline added.",
     "sha256": "67903029561b2fede19f8998c6651c2d224ce98bf6a9f596d942c5eab42f6326"
+  },
+  {
+    "id": "S261226202330N01",
+    "kind": "recommendation",
+    "title": "Optimization interactions: bounded factorial screening and confirmation",
+    "path": "sources/research/investigationIssue26.md",
+    "origin": "Prior NIST primary method locators and separately authorized disclosed synthetic factorial arithmetic fixture; issue #26 claim receipt 8111772490; no new literature retrieval or official trial.",
+    "sha256": "54dea2ee66e12297a4d1e71bdffff37d6621967625a007e7c50dcd66fdac66e2"
   }
 ]

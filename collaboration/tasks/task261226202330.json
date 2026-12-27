@@ -5,7 +5,7 @@
   "Agent": "dot",
   "BaseCommit": "3d85dbc0aa30594290750a8e1102e6551848ec05",
   "Updated": "2026-12-27",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Narrow archival methods note for high lead #26. Compare OFAT, full and fractional factorial designs and targeted confirmation; previously checked NIST method sources and disclosed arithmetic-only synthetic demonstration. Topics optimizationInteractions, experimentalDesign, factorialScreening, benchmarkEfficiency. Overlaps E01–E11 conceptually (no changes to their files). D297162547456N01, D860017756807N02. No new retrieval, official trial, product adoption, approval, allocation, backlog change, private data or concealed evaluator; prior source/round/token totals unknown; no budget request. Q001 remains open.",
   "Paths": [
     "sources/research/investigationIssue26.md"
@@ -13,12 +13,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Claimed narrow archival scope only.",
-    "Rationale": "Isolated gains may not combine; aliasing can hide the source of a measured interaction.",
-    "Assumptions": "Exact current main; existing synthetic arithmetic only.",
-    "Checks": "No new trial, no official inference.",
-    "Risks": "No local experimental effect sizes; screening can confound interactions.",
-    "NextStep": "Archive bounded methods and illustrative test matrix for independent owner review.",
-    "References": "Issue #26; D297162547456N01, D860017756807N02."
+    "Completed": "Archived narrow OFAT/full/fractional factorial method, resolution-IV aliases, complementary and targeted confirmation, blocked arithmetic limitations, and one bounded local comparison design. No new retrieval, official trial, allocation, implementation or adoption.",
+    "Rationale": "Isolated gains may not combine; a half fraction can efficiently screen under stated assumptions but confounds two-factor interactions. Choose confirmation that resolves the decision-changing alias; account for entire comparative resource cost and preserved quality.",
+    "Assumptions": "Exact main 3d85dbc0aa30594290750a8e1102e6551848ec05; Q001 unresolved. Prior source/round/token counters unknown. Synthetic disclosed deterministic arithmetic only; no local efficacy.",
+    "Checks": "Verified published claim blob 7ff2e4f6f5078a709ad530ff9a2f98bdd5796d84 at 33904c215a3f3995738de2dea3cd994103decdfa; independent existing arithmetic fixture 16/16, ZIP SHA-256 2a148a025181c241facd63ac648d234628fd6aec0d42efad46e76ee3c9b263b2. Local baseline/candidate governance, seal/base/branch/identity, staged diff/prefix checks and 59 local regressions checked. No remote CI or new experiments.",
+    "Risks": "Screening aliases can hide interaction source; same-fraction repetition does not remove aliasing; targeted confirmation depends on fixed levels; arithmetic is not noisy workload evidence. Unsafe or missing combinations invalidate a claimed balanced design; compare total resource and retained behavior.",
+    "NextStep": "researchStatus: experimentRequired; stopReason: bounded screening method and limitations archived, comparative efficacy needs local evidence; budgetUsed: prior source/round/token counters unknown, no new retrieval or trial; remainingWork: owner review, Q001 and separately authorized matched resource-capped screening and confirmation; experimentProposals: one candidate factorial screening and confirmation comparison proposed/unrun, no backlog mutation; followUpLeads: none; allocationRequests: none.",
+    "References": "S261226202330N01; issue #26 claim receipt 8111772490; D297162547456N01, D860017756807N02; prior NIST method locators, backlog and trial template pinned in source note."
   }
 }

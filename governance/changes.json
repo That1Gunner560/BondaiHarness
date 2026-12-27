@@ -460,5 +460,29 @@
       "Why": "A newer or recently edited issue should not displace a more important eligible question.",
       "Action": "Use docs/researchPriority.md when filing or selecting leads. Check permissions, budget and claims separately. Flag invalid priority metadata."
     }
+  },
+  {
+    "id": "C261226202330N01",
+    "date": "2026-12-27",
+    "summary": "Archive issue #26 optimization interaction methods: OFAT limitation, resolution-IV aliasing, complementary and targeted confirmation, blocking and matched-resource selection. Existing synthetic arithmetic is not local efficacy evidence.",
+    "decisions": [
+      "D297162547456N01",
+      "D860017756807N02"
+    ],
+    "sources": [
+      "S261226202330N01"
+    ],
+    "verification": "Exact claim and previous primary method locators, preserved ledger prefixes, local baseline and candidate governance/base/branch/submitter checks, staged diff and 59/59 local governance regressions. No new retrieval, remote CI, official trial or product execution.",
+    "files": {
+      "collaboration/tasks/task261226202330.json": "618730ed2eac2fc0dfb280cca7a3225d99cd1c2b928ed44d81fb04b7d543688b"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "research"
+    }
   }
 ]
