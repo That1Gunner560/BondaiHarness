@@ -17,6 +17,7 @@ For routine questions or brief read-only review alone, skip the claim. Publish i
 
 | Where to look | Purpose |
 | --- | --- |
+| [Experiment backlog](docs/experiments/backlog.md) · [trial template](docs/experiments/trialTemplate.md) | Questions that require Bonsai measurements, comparisons and results |
 | [Protocol](docs/protocol.md) | Approval, evidence, preservation and release rules |
 | [Decision ledger](governance/decisions.json) | Original approvals and their exact supporting excerpts |
 | [ChangeLog](changeLog.md) · [file history](governance/changes.json) | What changed, what was tested and what remains unverified |

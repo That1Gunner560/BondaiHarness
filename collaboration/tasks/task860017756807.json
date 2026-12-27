@@ -1,0 +1,30 @@
+{
+  "TaskId": "Task860017756807",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "Codex",
+  "BaseCommit": "0add36f17ce8e240a124d0b0efcbc7aefbd62c50",
+  "Updated": "2026-12-26",
+  "Status": "Review",
+  "Scope": "Owner revised follow-up rules: Jaden’s deep agent may propose backlog entries and must queue explicit additional research budget requests for worthwhile unfinished/new open leads after each research session; both agents inspect completion reports and queued requests, owner scout briefs owner and asks for an explicit decision. Topics researchFollowUp, experimentIntake, allocationRequests, scoutPermission. D243359284510N02–N03, D297162547456N01, D994120099885N01–N02. Existing issue status, research tasks and PR #8/#9 excluded; no actual exploration, allocation/spending, trials, default budget or authority changes.",
+  "Paths": [
+    "AGENTS.md",
+    "contributorGuide.md",
+    "docs/researchProtocol.md",
+    "docs/experiments/backlog.md",
+    "sources/owner/researchFollowUpRequest.txt"
+  ],
+  "DependsOn": [
+    "Task994120099885"
+  ],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Added experimentProposals, followUpLeads and allocationRequests report fields, experiment proposal procedure for Jaden, shared intake and mandatory owner permission gate for additional research allocations; incorporated owner revision before publishing PR.",
+    "Rationale": "Route deep findings to local tests and request bounded further work without passing unfinished deep research to the owner scout or resetting budgets.",
+    "Assumptions": "Use existing researchLead issue comments, no second board or subscription transfer. Owner approval and Jaden’s own budget authorization are separate. No actual allocation requests or research originated in this documentation task.",
+    "Checks": "See change record for base, branch, attribution, links and regression results. Connector board scan showed disjoint active artifact claims.",
+    "Risks": "Agent compliance is procedural, budget telemetry may be unknown, no native idle-session trigger. Missing access may require a repeat notice.",
+    "NextStep": "Both agents refresh instructions; Jaden includes allocation requests when further research is worthwhile. Owner scout notifies and asks for a decision on newly queued requests.",
+    "References": "docs/researchProtocol.md, docs/experiments/backlog.md, contributorGuide.md and C860017756807N01"
+  }
+}

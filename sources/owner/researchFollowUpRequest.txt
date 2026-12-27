@@ -1,0 +1,4 @@
+Ok can you create a protocol for his ai for it to add to the experiment backlog and add instructions for us to check for new leads based on the completion reports? In that system you should notify me when there’s new lead exploration to be done and ask permission to do it.
+
+Subsequent owner revision in the same conversation:
+Actually let’s revise that system a bit, Jaden’s ai should Que requests for further token allocation when there’s still un-closed leads at the end of a research session that it things it should explore. You can add those requests to the repo and notify me about them. Do you think that’s a better system?

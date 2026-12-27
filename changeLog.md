@@ -8,6 +8,30 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2026-12-26 · C360865548426N01
+
+The owner-controlled deepAutoApproveAdditionalResearchRequests toggle defaults to true; Jaden’s verified deep agent may self-approve eligible additional research allocations with logged disposition and personal/claim/budget checks. False restores manual approval and pauses unused delegated research at the next safe checkpoint. Reduce approval interruptions while preserving revocable project-level budget control. No subscription credits or product authority are transferred.
+
+**Next step** — Both agents should read current researchPolicy.json and the toggle instructions; owner scout briefs auto-approved allocations as information and requests decisions for manual items. Owner may request enabling/disabling the shared setting through the normal governance workflow.
+
+### 2026-12-26 · C860017756807N01
+
+Completion reports now link experiment proposals, new research leads, and additional token allocation requests for worthwhile unresolved leads. Jaden proposes experiments via reviewed PRs and queues a bounded allocation request at session end instead of automatically continuing. Preserve promising work while preventing duplicate research, unapproved token use, and automatic transfers to the owner scout.
+
+**Next step** — Both agents should refresh the research protocol and contributor guide. Owner scout briefs the owner on pending requests for approve/adjust/defer/decline decisions; Jaden resumes only with specific scope and personal budget authorization.
+
+### 2026-12-26 · C994120099885N01
+
+Research results now require a completion footer stating the outcome, stop reason, token/other budget usage and remaining work. Resolved leads close after verified evidence archival, without permanently deleting notes. Avoid repeating finished research and distinguish a concluded investigation from one interrupted by a limit or missing evidence.
+
+**Next step** — Both agents should refresh contributorGuide.md and docs/researchProtocol.md; Jaden’s deep agent must add the footer to each result and leave unfinished leads open or route experiment-only work appropriately.
+
+### 2026-12-26 · C297162547456N01
+
+Bonsai now tracks local comparisons in docs/experiments/backlog.md. The research inbox covers external questions that could change a decision. The right settings depend on Bonsai workloads and need local measurements.
+
+**Next step** — Both agents should check the backlog before starting a literature search. Link mixed questions and keep local trials out of automatic research intake.
+
 ### 2026-12-26 · C243359284510N01
 
 Publish work intent before substantive thinking or editing, escalate potential semantic or path conflicts, and use the new account-specific scout/deep research profiles and research lead inbox. Prevent duplicate or conflicting effort and preserve the owner’s usage while handing promising investigations to the coworker.
@@ -45,6 +69,54 @@ Type **research** · Generation **shared** · System **evaluation** · [Scope au
 Scope — D006, D243359284510N02, D243359284510N03
 
 Windows, Python 3.13.3, pinned main 00e751f3. Local seal, base, branch, declared PR identity and claim checks passed with 47 regression tests. S017 figures come from prior static review. No benchmark reproduction, product test or live trial.
+
+### Change · 2026-12-26 · C360865548426N01
+
+Add a default-on owner-controlled toggle for Jaden’s narrow self-approval of additional research allocations; retain audited request/decision records, notification, personal authorization, and manual fallback.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task360865548426.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **governance** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D860017756807N02, D360865548426N01
+
+Verified exact owner evidence, prior ledger prefixes, base/branch identity, task scope, changed-document links and governance regressions including both toggle states, malformed values and delegate identity. No live requests or runtime trials.
+
+### Change · 2026-12-26 · C860017756807N01
+
+Route completion reports into proposed experiments and follow-up leads, queue bounded additional deep-research allocations for owner decisions, and forbid automatic scout exploration or budget resets.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task860017756807.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **governance** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D994120099885N01, D994120099885N02, D860017756807N01, D860017756807N02, D860017756807N03
+
+Verified exact owner excerpts, preserved prior ledgers, base/branch/attribution and task scope, changed-document links and all 47 governance regressions on the main snapshot. Documentation only; no research or trials initiated.
+
+### Change · 2026-12-26 · C994120099885N01
+
+Require research completion and budget-status footers; archive and close resolved leads without deleting their notes, preserving experimental routing and unresolved work.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task994120099885.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **governance** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D994120099885N01, D994120099885N02
+
+Verified base, PR identity, task scope, historical ledgers, changed-document links and all 47 governance regression tests against the integrated experiment backlog snapshot. No runtime or actual research tests apply; procedure is agent-enforced.
+
+### Change · 2026-12-26 · C297162547456N01
+
+Create the experiment backlog and trial template. Separate questions for Bonsai trials from external research leads.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task297162547456.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **governance** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D297162547456N01, D243359284510N02, D243359284510N03
+
+Checked the base, task scope, attribution, local links, backlog entries and governance regressions on a connector snapshot. Documentation only. No model trials.
 
 ### Change · 2026-12-26 · C243359284510N01
 

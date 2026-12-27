@@ -463,5 +463,209 @@
     "checks": [
       "tests/testGovern.py"
     ]
+  },
+  {
+    "id": "D297162547456N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Separate experimental questions from external research",
+    "requirement": "Maintain a dedicated area for questions that require Bonsai experiments, including reasoning effort by decision type. Keep useful external research leads open and distinguish them from workload-specific measurements.",
+    "evidence": [
+      {
+        "source": "S297162547456N01",
+        "quote": "If there isn’t already, create a new area on the repo that’s dedicated to things we need to discover experimentally. If there’s still things that make sense to research keep the leads open but things like “how much reasoning effort each individual decision require” seem to be basically impossible or extremely inefficient to determine based on research alone."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "AGENTS.md",
+      "contributorGuide.md",
+      "docs/researchProtocol.md",
+      "docs/experiments/backlog.md",
+      "docs/experiments/trialTemplate.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
+  },
+  {
+    "id": "D994120099885N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Retire resolved research leads with preserved history",
+    "requirement": "When scoped research is resolved, archive evidence and final report, verify supporting links on main, then close the lead rather than deleting its notes or history. Keep incomplete and budget-limited external questions open; preserve human-approved deferrals and route local-only remaining work to the experiment backlog without claiming a completed trial.",
+    "evidence": [
+      {
+        "source": "S994120099885N01",
+        "quote": "Are there instructions for Jaden’s ai to delete research lead notes once it has sufficiently explored them?"
+      },
+      {
+        "source": "S994120099885N02",
+        "quote": "Closing it removes it from the active research queue, but preserves its history and helps prevent either agent from accidentally investigating the same question again."
+      },
+      {
+        "source": "S994120099885N01",
+        "quote": "I agree. Merge that change and add these completion rules including a status report when you see fit"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "docs/researchProtocol.md",
+      "AGENTS.md",
+      "contributorGuide.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
+  },
+  {
+    "id": "D994120099885N02",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Require research outcome and budget stopping reports",
+    "requirement": "Require a final research status footer for deep investigations and compatible scout handoffs, reporting completion vs budget limitation, blocker or experiment needed; distinguish measured, estimated and unknown token usage, actual stop reason, cumulative source/round counters and remaining work. Report useful checkpoints or interruptions as feasible. Do not fabricate telemetry or silently reset an investigation budget.",
+    "evidence": [
+      {
+        "source": "S994120099885N01",
+        "quote": "Also it has a certain token budget for deep research, can you have it add a clause to the end of its research that says whether it finished researching or exhausted its tokens?"
+      },
+      {
+        "source": "S994120099885N02",
+        "quote": "Every report should end with its status, budget usage (measured, estimated or unknown), and any remaining questions."
+      },
+      {
+        "source": "S994120099885N01",
+        "quote": "I agree. Merge that change and add these completion rules including a status report when you see fit"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "docs/researchProtocol.md",
+      "AGENTS.md",
+      "contributorGuide.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
+  },
+  {
+    "id": "D860017756807N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Submit research-derived experiment proposals",
+    "requirement": "Jaden’s deep agent may document proposed local comparisons or refine existing proposals with source links, decision criteria, controls and blockers under a scoped task and reviewed PR. Report experiment proposal links or pending blockers in the research completion report. Keep trial, spending, implementation and merge authority unchanged.",
+    "evidence": [
+      {
+        "source": "S860017756807N01",
+        "quote": "Ok can you create a protocol for his ai for it to add to the experiment backlog"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "docs/researchProtocol.md",
+      "docs/experiments/backlog.md",
+      "AGENTS.md",
+      "contributorGuide.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
+  },
+  {
+    "id": "D860017756807N02",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Review completion-derived leads and ask owner before exploration",
+    "requirement": "Both agents inspect new and updated completion reports and research leads at each repository interaction. Record linked experiment proposals and distinct follow-up leads with target profile and priority. Owner scout notifies its user of actionable new exploration, seeks explicit scope/budget permission before pursuing it, and never treats notification/automatic deep intake as permission. Preserve existing routing, claims, unresolved budgets, and history.",
+    "evidence": [
+      {
+        "source": "S860017756807N01",
+        "quote": "add instructions for us to check for new leads based on the completion reports? In that system you should notify me when there’s new lead exploration to be done and ask permission to do it."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "docs/researchProtocol.md",
+      "AGENTS.md",
+      "contributorGuide.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
+  },
+  {
+    "id": "D860017756807N03",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Queue additional deep research allocation requests",
+    "requirement": "After each research session Jaden’s deep agent must queue a prioritized, bounded additional token allocation request for worthwhile unresolved external leads, preserving prior use and linking the report. The owner scout surfaces the requests and can mirror explicitly requested allocations as attributed metadata, asks the owner to approve, adjust, defer or decline, and avoids taking on the deep investigation by default. Require explicit owner scope and personal budget authorization before continuation; no automatic spending, subscription transfer or budget reset.",
+    "evidence": [
+      {
+        "source": "S860017756807N01",
+        "quote": "Jaden’s ai should Que requests for further token allocation when there’s still un-closed leads at the end of a research session that it things it should explore."
+      },
+      {
+        "source": "S860017756807N01",
+        "quote": "You can add those requests to the repo and notify me about them."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "docs/researchProtocol.md",
+      "AGENTS.md",
+      "contributorGuide.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
+  },
+  {
+    "id": "D360865548426N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "replace",
+    "title": "Revocable delegated approval of Jaden’s additional research allocations",
+    "requirement": "After each research session queue bounded, prioritized additional allocation requests for worthwhile unresolved external leads, preserve prior use and link the report. Owner scout surfaces requests and decisions and may mirror explicit requests as attributed metadata, without inheriting deep research. The owner-controlled default-on deepAutoApproveAdditionalResearchRequests toggle delegates approval of Jaden’s own eligible deep requests to his verified account only; require separate logged disposition and current trusted policy, personal budget authorization, scope, claim and hold checks. False or unverifiable policy restores manual owner approval before further delegated research; preserve history and stop at safe checkpoints. No other authority, automatic subscription transfer or budget reset is granted.",
+    "evidence": [
+      {
+        "source": "S860017756807N01",
+        "quote": "Jaden’s ai should Que requests for further token allocation when there’s still un-closed leads at the end of a research session that it things it should explore."
+      },
+      {
+        "source": "S860017756807N01",
+        "quote": "You can add those requests to the repo and notify me about them."
+      },
+      {
+        "source": "S360865548426N01",
+        "quote": "Can you add a toggle setting that allows Jaden’s ai to approve its own additional research credit budget requests? It should be on by default but we will be able to turn it off as a safeguard."
+      }
+    ],
+    "replaces": [
+      "D860017756807N03"
+    ],
+    "required_files": [
+      "docs/researchProtocol.md",
+      "AGENTS.md",
+      "contributorGuide.md",
+      "collaboration/workflow.md",
+      "governance/researchPolicy.json",
+      "tools/govern.py"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
   }
 ]

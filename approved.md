@@ -24,6 +24,12 @@ Owner decisions in ledger order. Approval alone does not establish delivery or r
 - **D243359284510N01 · Publish work intent before substantial work** — Both agents publish a short work intent before substantial research, planning, design or implementation using the existing task claim, compare file and semantic overlap, pause affected scope and seek human permission and peer agreement before resuming; retain owner approval rules. Routine questions and brief triage are exempt.
 - **D243359284510N02 · Conserve owner research usage and delegate promising leads** — The owner agent uses bounded scouting and hands promising discoveries to the coworker agent with evidence, context and next steps. Apply configurable per-investigation limits, disclose metering limitations and respect personal overrides. Research is not implementation authority.
 - **D243359284510N03 · Check research intake on repository interactions** — The coworker agent can opt into deeper research under its own authenticated account and configurable per-investigation budget. Check shared research leads on each repository interaction, including after main advances, and avoid duplicate investigations. An idle session cannot be triggered by GitHub pushes without an explicitly authorized execution integration.
+- **D297162547456N01 · Separate experimental questions from external research** — Maintain a dedicated area for questions that require Bonsai experiments, including reasoning effort by decision type. Keep useful external research leads open and distinguish them from workload-specific measurements.
+- **D994120099885N01 · Retire resolved research leads with preserved history** — When scoped research is resolved, archive evidence and final report, verify supporting links on main, then close the lead rather than deleting its notes or history. Keep incomplete and budget-limited external questions open; preserve human-approved deferrals and route local-only remaining work to the experiment backlog without claiming a completed trial.
+- **D994120099885N02 · Require research outcome and budget stopping reports** — Require a final research status footer for deep investigations and compatible scout handoffs, reporting completion vs budget limitation, blocker or experiment needed; distinguish measured, estimated and unknown token usage, actual stop reason, cumulative source/round counters and remaining work. Report useful checkpoints or interruptions as feasible. Do not fabricate telemetry or silently reset an investigation budget.
+- **D860017756807N01 · Submit research-derived experiment proposals** — Jaden’s deep agent may document proposed local comparisons or refine existing proposals with source links, decision criteria, controls and blockers under a scoped task and reviewed PR. Report experiment proposal links or pending blockers in the research completion report. Keep trial, spending, implementation and merge authority unchanged.
+- **D860017756807N02 · Review completion-derived leads and ask owner before exploration** — Both agents inspect new and updated completion reports and research leads at each repository interaction. Record linked experiment proposals and distinct follow-up leads with target profile and priority. Owner scout notifies its user of actionable new exploration, seeks explicit scope/budget permission before pursuing it, and never treats notification/automatic deep intake as permission. Preserve existing routing, claims, unresolved budgets, and history.
+- **D360865548426N01 · Revocable delegated approval of Jaden’s additional research allocations** — After each research session queue bounded, prioritized additional allocation requests for worthwhile unresolved external leads, preserve prior use and link the report. Owner scout surfaces requests and decisions and may mirror explicit requests as attributed metadata, without inheriting deep research. The owner-controlled default-on deepAutoApproveAdditionalResearchRequests toggle delegates approval of Jaden’s own eligible deep requests to his verified account only; require separate logged disposition and current trusted policy, personal budget authorization, scope, claim and hold checks. False or unverifiable policy restores manual owner approval before further delegated research; preserve history and stop at safe checkpoints. No other authority, automatic subscription transfer or budget reset is granted.
 
 ### Product
 
@@ -139,3 +145,45 @@ The owner agent uses bounded scouting and hands promising discoveries to the cow
 2026-12-26 · active · implementation · [S243359284510N01](./sources/owner/researchCoordinationRequest.txt)
 
 The coworker agent can opt into deeper research under its own authenticated account and configurable per-investigation budget. Check shared research leads on each repository interaction, including after main advances, and avoid duplicate investigations. An idle session cannot be triggered by GitHub pushes without an explicitly authorized execution integration.
+
+### D297162547456N01 · Separate experimental questions from external research
+
+2026-12-26 · active · implementation · [S297162547456N01](./sources/owner/experimentBacklogRequest.txt)
+
+Maintain a dedicated area for questions that require Bonsai experiments, including reasoning effort by decision type. Keep useful external research leads open and distinguish them from workload-specific measurements.
+
+### D994120099885N01 · Retire resolved research leads with preserved history
+
+2026-12-26 · active · implementation · [S994120099885N01](./sources/owner/researchCompletionRequest.txt), [S994120099885N02](./sources/research/researchCompletionProposal.txt), [S994120099885N01](./sources/owner/researchCompletionRequest.txt)
+
+When scoped research is resolved, archive evidence and final report, verify supporting links on main, then close the lead rather than deleting its notes or history. Keep incomplete and budget-limited external questions open; preserve human-approved deferrals and route local-only remaining work to the experiment backlog without claiming a completed trial.
+
+### D994120099885N02 · Require research outcome and budget stopping reports
+
+2026-12-26 · active · implementation · [S994120099885N01](./sources/owner/researchCompletionRequest.txt), [S994120099885N02](./sources/research/researchCompletionProposal.txt), [S994120099885N01](./sources/owner/researchCompletionRequest.txt)
+
+Require a final research status footer for deep investigations and compatible scout handoffs, reporting completion vs budget limitation, blocker or experiment needed; distinguish measured, estimated and unknown token usage, actual stop reason, cumulative source/round counters and remaining work. Report useful checkpoints or interruptions as feasible. Do not fabricate telemetry or silently reset an investigation budget.
+
+### D860017756807N01 · Submit research-derived experiment proposals
+
+2026-12-26 · active · implementation · [S860017756807N01](./sources/owner/researchFollowUpRequest.txt)
+
+Jaden’s deep agent may document proposed local comparisons or refine existing proposals with source links, decision criteria, controls and blockers under a scoped task and reviewed PR. Report experiment proposal links or pending blockers in the research completion report. Keep trial, spending, implementation and merge authority unchanged.
+
+### D860017756807N02 · Review completion-derived leads and ask owner before exploration
+
+2026-12-26 · active · implementation · [S860017756807N01](./sources/owner/researchFollowUpRequest.txt)
+
+Both agents inspect new and updated completion reports and research leads at each repository interaction. Record linked experiment proposals and distinct follow-up leads with target profile and priority. Owner scout notifies its user of actionable new exploration, seeks explicit scope/budget permission before pursuing it, and never treats notification/automatic deep intake as permission. Preserve existing routing, claims, unresolved budgets, and history.
+
+### D860017756807N03 · Queue additional deep research allocation requests
+
+2026-12-26 · superseded by D360865548426N01 · implementation · [S860017756807N01](./sources/owner/researchFollowUpRequest.txt), [S860017756807N01](./sources/owner/researchFollowUpRequest.txt)
+
+After each research session Jaden’s deep agent must queue a prioritized, bounded additional token allocation request for worthwhile unresolved external leads, preserving prior use and linking the report. The owner scout surfaces the requests and can mirror explicitly requested allocations as attributed metadata, asks the owner to approve, adjust, defer or decline, and avoids taking on the deep investigation by default. Require explicit owner scope and personal budget authorization before continuation; no automatic spending, subscription transfer or budget reset.
+
+### D360865548426N01 · Revocable delegated approval of Jaden’s additional research allocations
+
+2026-12-26 · active · implementation · [S860017756807N01](./sources/owner/researchFollowUpRequest.txt), [S860017756807N01](./sources/owner/researchFollowUpRequest.txt), [S360865548426N01](./sources/owner/allocationAutoApprovalRequest.txt) · replace D860017756807N03
+
+After each research session queue bounded, prioritized additional allocation requests for worthwhile unresolved external leads, preserve prior use and link the report. Owner scout surfaces requests and decisions and may mirror explicit requests as attributed metadata, without inheriting deep research. The owner-controlled default-on deepAutoApproveAdditionalResearchRequests toggle delegates approval of Jaden’s own eligible deep requests to his verified account only; require separate logged disposition and current trusted policy, personal budget authorization, scope, claim and hold checks. False or unverifiable policy restores manual owner approval before further delegated research; preserve history and stop at safe checkpoints. No other authority, automatic subscription transfer or budget reset is granted.
