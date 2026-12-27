@@ -558,5 +558,53 @@
     "path": "sources/research/investigationIssue60.md",
     "origin": "External methods note for Task261226221800; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/60#issuecomment-8113731884. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
     "sha256": "40e3dc268c85ec6e1d1fe1c91150c2dcb61818308a333a95053c9ab3fc303e2d"
+  },
+  {
+    "id": "S261226222100N01",
+    "kind": "recommendation",
+    "title": "Issue 61 — Joint model-token and tool-call budgets",
+    "path": "sources/research/investigationIssue61.md",
+    "origin": "External methods note for Task261226222100; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/61#issuecomment-8113816706. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "a9ea079b85feb4d2813e71e54ec8f93739e4fd33ce7ee0a5645c07368661d8d6"
+  },
+  {
+    "id": "S261226222100N02",
+    "kind": "recommendation",
+    "title": "Read-only tool-value caching across compatible snapshots — #62",
+    "path": "sources/research/investigationIssue62.md",
+    "origin": "External methods note for Task261226222100; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/62#issuecomment-8113817458. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "84f38b8dffacd606aa97402bbbfccc3b953f6cc3733d8a57270106d2e2a6cd67"
+  },
+  {
+    "id": "S261226222100N03",
+    "kind": "recommendation",
+    "title": "Issue 63 — audit the benchmark evaluator, not merely its test count",
+    "path": "sources/research/investigationIssue63.md",
+    "origin": "External methods note for Task261226222100; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/63#issuecomment-8113818887. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "7a576ec6bd610ff43777887bc2755e4ed6b44acc46fd54d05cba83357479a023"
+  },
+  {
+    "id": "S261226222100N04",
+    "kind": "recommendation",
+    "title": "Issue 64 — Useful failed attempts without stale prohibitions",
+    "path": "sources/research/investigationIssue64.md",
+    "origin": "External methods note for Task261226222100; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/64#issuecomment-8113821124. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "c8c77495aa30024f026afb8f0956422251d2700fc22a8248ad6211a5fa81b2e8"
+  },
+  {
+    "id": "S261226222100N05",
+    "kind": "recommendation",
+    "title": "Issue 65 — evidence ordering in long prompts",
+    "path": "sources/research/investigationIssue65.md",
+    "origin": "External methods note for Task261226222100; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/65#issuecomment-8113821901. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "59ccb731144e154dacf47a3001a7a072c7ce9c47d7219f50ed037c15f3e62faf"
+  },
+  {
+    "id": "S261226222100N06",
+    "kind": "recommendation",
+    "title": "Issue 66 — versioned memory visibility without restoring obsolete authority",
+    "path": "sources/research/investigationIssue66.md",
+    "origin": "External methods note for Task261226222100; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/66#issuecomment-8113823154. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "4ee2b07ceb556333251b7a3bf2215ffa75208bffdcf5f550f14b5c007a853ca4"
   }
 ]

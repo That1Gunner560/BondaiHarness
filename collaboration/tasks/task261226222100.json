@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261226222100",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "91dd85c09046746a123bef53279d5f64c10fe76b",
+  "Updated": "2026-12-27",
+  "Status": "Review",
+  "Scope": "External method research and evidence-only notes for remaining high #61–63 first then normal #64–66 in ascending order (no normal dispatch before eligible high assignment): #61 jointBudget, anytimeProgress, testTimeScaling; #62 toolValueCache, memoization, stateIdentity; #63 evaluatorAudit, rewardHacking, independentGrader; #64 failureMemory, negativeExperience, evidenceScope; #65 contextOrdering, positionalBias, promptLayout; #66 memoryRollback, reversibleForgetting, branchScope. Source note scope only. Distinct from E01 effort, #43 context validity/E10 verification, #51/#52 test artifacts and strength, E04 failure intervention, E05 amount and PR9/P1.1 respectively. Deep per lead 20k estimated cap, 12 meaningful reads incl repeats, 3 followups; count actual telemetry unknown, stop before cap and once sufficient, local comparison proposed/unrun. Preserve all holds, Q001/P001 deferred, P002 existing authorized redacted data only, no local official trial or actual product/provider/spend/default adoption. D297162547456N01, D609671560904N01/N02, D821604731592N01/N03.",
+  "Paths": [
+    "sources/research/investigationIssue61.md",
+    "sources/research/investigationIssue62.md",
+    "sources/research/investigationIssue63.md",
+    "sources/research/investigationIssue64.md",
+    "sources/research/investigationIssue65.md",
+    "sources/research/investigationIssue66.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Archived independently prepared source notes for #61, #62, #63, #64, #65, #66; evidence only.",
+    "Rationale": "Separate external methods from local performance; preserve contrary evidence and limitations.",
+    "Assumptions": "Per-note conclusions/counters preserved verbatim; no new authority or retroactive budget inference. Q001/P001 deferred; P002 existing authorized accessible redacted data only, awaiting suitable inputs. No product adoption.",
+    "Checks": "Exact current main 4042a25a3c54bdccf4ea69194fa36ebc553adcf8, tree 32f19238e8419f524a82c441282cfb4c2c4c7d65; published claim head a0fac8c542e3c9609c987acc5c57bf944ad5db01, tree dfafb7488b4aabcf66eb286e24937f1fade73e37, original claim base 91dd85c09046746a123bef53279d5f64c10fe76b preserved. Exact source paths/bytes/footers, unchanged historical ledger prefixes, seal, base, branch, contributor and staged whitespace; baseline/candidate 65/65 local regressions. No remote CI, provider trial or product tests.",
+    "Risks": "External methods do not establish local benefit, actual provider compatibility or safety; any held or incomplete lead remains open until separately dispositioned.",
+    "NextStep": "Use each source note’s seven-field footer for status, stopping reason and actual counters; where experimentRequired, durable proposed/unrun local backlog entry is needed before closure/reroute. No trial or new allocation by archival. Root verifies exact published result and issues separately.",
+    "References": "https://github.com/That1Gunner560/BondaiHarness/issues/61#issuecomment-8113816706; https://github.com/That1Gunner560/BondaiHarness/issues/62#issuecomment-8113817458; https://github.com/That1Gunner560/BondaiHarness/issues/63#issuecomment-8113818887; https://github.com/That1Gunner560/BondaiHarness/issues/64#issuecomment-8113821124; https://github.com/That1Gunner560/BondaiHarness/issues/65#issuecomment-8113821901; https://github.com/That1Gunner560/BondaiHarness/issues/66#issuecomment-8113823154; source IDs S261226222100N01, S261226222100N02, S261226222100N03, S261226222100N04, S261226222100N05, S261226222100N06; current authority D297162547456N01, D243359284510N02, D243359284510N03, D609671560904N01, D609671560904N02, D821604731592N01, D821604731592N03"
+  }
+}
