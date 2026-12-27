@@ -1,0 +1,33 @@
+{
+  "TaskId": "Task261226213200",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "b1a1b4964ee4d623818e3a6f48cb5653366bd046",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "Administrative routing of already-completed external method notes #6, #16–26 into five existing E04/E07/E08/E09/E10 refinements and seven distinct proposed/unrun comparisons for #16/#18/#19/#20/#23/#25/#26. Topics experimentBacklog, researchRouting, matchedComparisons, experimentDedupe. Preserve E01–E11 original questions/status; append source-linked controls and new unrun IDs after dedupe; preserve Q001, independent evaluation, protected checks and all current authorization. D297162547456N01, D821604731592N01/N03/N04. Exact archived sources and task receipts prerequisite. No source-note edits, new research/allocation, trial, inference spend, product/runtime, adoption/default changes, policy, release, other branches or new authority.",
+  "Paths": [
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [
+    "Task261226200021",
+    "Task261226200205",
+    "Task261226200530",
+    "Task261226201250",
+    "Task261226201330",
+    "Task261226201445",
+    "Task261226202330",
+    "Task261226202840"
+  ],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
