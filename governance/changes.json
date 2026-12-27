@@ -460,5 +460,31 @@
       "Why": "A newer or recently edited issue should not displace a more important eligible question.",
       "Action": "Use docs/researchPriority.md when filing or selecting leads. Check permissions, budget and claims separately. Flag invalid priority metadata."
     }
+  },
+  {
+    "id": "C261226200530N01",
+    "date": "2026-12-27",
+    "summary": "Archive E07 methods for issue #17: one semantic responsibility fan-out property, equivalent green starting revisions, matched later change and retained-behavior cost/refutation criteria. Distinguish static Cargo graph calibration from local maintenance evidence.",
+    "decisions": [
+      "D243359284510N02",
+      "D243359284510N03",
+      "D297162547456N01",
+      "D860017756807N02"
+    ],
+    "sources": [
+      "S261226200530N01"
+    ],
+    "verification": "Exact published claim and pinned source locators, preserved ledger prefixes, local baseline and candidate governance/base/branch/submitter checks, staged diff and 59/59 local governance regressions. Claim-only intermediate not a sealed candidate. No source retrieval, remote CI, local experiment or product execution.",
+    "files": {
+      "collaboration/tasks/task261226200530.json": "9e0d582c03ca93b17f51ee83039881ee100f56cb31d40ed0037bf043ff732649"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "research"
+    }
   }
 ]

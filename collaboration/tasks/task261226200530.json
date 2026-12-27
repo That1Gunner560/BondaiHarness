@@ -5,7 +5,7 @@
   "Agent": "dot",
   "BaseCommit": "3d85dbc0aa30594290750a8e1102e6551848ec05",
   "Updated": "2026-12-27",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Narrow methodological note for high issue #17 (next eligible after #6 and #16 archival claims): recommend a falsifiable first boundary property for E07, use previously reviewed source findings and separately authorized Cargo topology fixture, distinguish behavior preservation from code graph correlations. Topics agentArchitecture, coupling, maintenanceCost, invariantResponsibility. D243359284510N02–N03, D297162547456N01, D860017756807N02. No deep study expansion, official Bonsai trial, product implementation, adoption, allocation increase or authority. Preserve E07 backlog and peer research; only one new source file and normal append ledgers/derived views. Exact usage unknown; no new budget requested. Public-safe methods and scope only, no private files or oracle. Owner review and no main merge.",
   "Paths": [
     "sources/research/investigationIssue17.md"
@@ -13,12 +13,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Archived one falsifiable E07 boundary-property recommendation, prior abstract-level locators, bounded matched comparison and static topology calibration limitations. No new literature retrieval, model request, official trial, allocation, implementation or adoption.",
+    "Rationale": "Count independent semantic enforcement sites for one invariant; compare shared authoritative transition against equivalent distributed decisions, measuring total later change and retained behavior rather than graph correlation.",
+    "Assumptions": "Exact main 3d85dbc0aa30594290750a8e1102e6551848ec05; Q001 unresolved. Prior source/round/token totals unknown. Existing separate synthetic Cargo preparation, not a Bonsai trial.",
+    "Checks": "Exact published claim blob f71e14caee88db70755d49290f88af17283c2f76 at f003a20038349a4993f2355594f7c0da18a5de4a. Prior static fixture 14/14 independent methods, 9 metadata runs, 12 parser-only malformed emulations, one author marker cargo check, 8 crates/13 edges. Local main baseline and candidate seal/base/identity/branch/staged diff, append-only prefix and 59 governance regressions checked; unsealed claim-only intermediate correctly not accepted by governance, sealed candidate required. No remote CI or new trial.",
+    "Risks": "Static graph cannot establish runtime reachability, semantic invariant responsibility, security, or actual maintenance savings. Comparability requires both green starts, genuinely unsolved later task, independent evaluation and accounted construction/maintenance cost.",
+    "NextStep": "researchStatus: experimentRequired; stopReason: narrow methodology archived, efficacy needs comparison; budgetUsed: prior source/round/token totals unknown, no new retrieval or trial; remainingWork: owner review, Q001 and separately authorized matched resource-capped E07 trial; experimentProposals: refine E07, proposed/unrun; followUpLeads: none; allocationRequests: none.",
+    "References": "S261226200530N01; issue #17 claim receipt 8111462137; D243359284510N02–N03, D297162547456N01, D860017756807N02; E07 backlog and trial template pinned in source note."
   }
 }

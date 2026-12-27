@@ -64,6 +64,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226200530N01
+
+Archive E07 methods for issue #17: one semantic responsibility fan-out property, equivalent green starting revisions, matched later change and retained-behavior cost/refutation criteria. Distinguish static Cargo graph calibration from local maintenance evidence.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226200530.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02
+
+Exact published claim and pinned source locators, preserved ledger prefixes, local baseline and candidate governance/base/branch/submitter checks, staged diff and 59/59 local governance regressions. Claim-only intermediate not a sealed candidate. No source retrieval, remote CI, local experiment or product execution.
+
 ### Change · 2026-12-26 · C609671560904N01
 
 Require priority when filing leads, order eligible work by importance, and provide a read-only queue checker. Verified the eleven owner-requested issues #16–#26.
