@@ -38,4 +38,7 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S860017756807N01** · owner · [Route research completions into experiments and allocation requests](owner/researchFollowUpRequest.txt)
 - **S360865548426N01** · owner · [Default-on revocable self-approval toggle for Jaden’s research allocations](owner/allocationAutoApprovalRequest.txt)
 - **S609671560904N01** · owner · [Assign importance and address higher-priority leads first](owner/researchPriorityRequest.txt)
+- **S821604731592N01** · owner · [Owner requests autonomous progress, peer coordination and automatic research closure](owner/autonomousProgressRequest.txt)
+- **S261226200021N01** · recommendation · [E04 methods and within-issue intervention controls](research/investigationIssue6.md)
+- **S261226200205N01** · recommendation · [Issue 16 structured rename versus contextual edit methods and preparation evidence](research/investigationIssue16.md)
 - **S261226200530N01** · recommendation · [E07 methods: responsibility fan-out for a cross-cutting invariant](research/investigationIssue17.md)
