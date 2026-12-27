@@ -86,8 +86,15 @@ class CollaborationTests(unittest.TestCase):
                 publish(self.claim('223456789012','docs/other.md'))
                 self.assertEqual(len(c.board()), 2)
                 publish(self.claim('223456789012'))
-                with self.assertRaisesRegex(ValueError,'overlap'):
-                    c.board()
+                self.assertEqual(len(c.board()), 2)  # parked overlap is advisory
+                c.board(self.claim())
+                active = self.claim('223456789012')
+                active['Status'] = 'Active'
+                publish(active)
+                self.assertEqual(len(c.board()), 2)  # board does not stall unrelated work
+                with self.assertRaisesRegex(ValueError, 'overlap'):
+                    c.board(self.claim())
+                c.board(self.claim('323456789012', 'docs/independent.md'))
                 c.git('update-ref','refs/remotes/origin/main','HEAD')
                 self.assertEqual([r['TaskId'] for r in c.board()], ['Task123456789012'])
 
@@ -103,3 +110,28 @@ class CollaborationTests(unittest.TestCase):
                      'docs/RetryPolicy.md','tests/TestGovern.py','sources/archive/Old-Name.zip'):
             with self.subTest(path=path), self.assertRaisesRegex(ValueError,'lowerCamelCase'):
                 c.names([path])
+
+
+    def test_provenance_matches_receipt_change_and_pinned_reference(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp); path=c.task_path('Task123456789012'); (root/path).parent.mkdir(parents=True)
+            request=dict(requesterId='246554485',requesterUsername='That1Gunner560',evidenceSource='S123456789012N01')
+            source_path='sources/research/requestReference.md'
+            row=self.claim();row['Paths'].append(source_path);row['ContributorId']='58309536';row['requestProvenance']=request
+            (root/path).write_text(json.dumps(row))
+            url='https://github.com/That1Gunner560/BondaiHarness/issues/12#issuecomment-12345'
+            catalog={request['evidenceSource']:dict(kind='reference',path=source_path,origin=url,
+                     requestEvidence=dict(requesterId='246554485',requesterUsername='That1Gunner560',origin=url))}
+            entry=dict(files={path:'a'*64},sources=[request['evidenceSource']],requestProvenance=request,
+                       Attribution=dict(ContributorId='58309536',Username=row['Contributor'],Agent=row['Agent']), decisions=[])
+            changes={'C123456789012N01':entry}
+            c.validate(row,ready=True)
+            c.deliveries({path},changes,catalog,{},root,json.loads)
+            del entry['requestProvenance']
+            with self.assertRaisesRegex(ValueError,'must match'):c.deliveries({path},changes,catalog,{},root,json.loads)
+            entry['requestProvenance']=request
+            catalog[request['evidenceSource']]['requestEvidence']['requesterId']='58309536'
+            with self.assertRaisesRegex(ValueError,'identity differs'):c.deliveries({path},changes,catalog,{},root,json.loads)
+            catalog[request['evidenceSource']]['requestEvidence']['requesterId']='246554485'
+            entry['sources']=[]
+            with self.assertRaisesRegex(ValueError,'scoped'):c.deliveries({path},changes,catalog,{},root,json.loads)

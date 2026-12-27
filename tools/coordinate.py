@@ -120,6 +120,13 @@ def validate(record, ready=False):
     if isinstance(record, dict) and 'ContributorId' in record:
         fields.add('ContributorId')
         check(re.fullmatch('[1-9][0-9]*',record['ContributorId']), 'invalid contributor ID')
+    if isinstance(record, dict) and 'requestProvenance' in record:
+        fields.add('requestProvenance')
+        if __package__:
+            from . import team
+        else:
+            import team
+        team.request_provenance(record)
     check(isinstance(record, dict) and set(record) == fields, 'invalid task fields')
     key = record['TaskId']
     check(re.fullmatch(TASK, key), 'bad task ID')
@@ -153,6 +160,31 @@ def collisions(rows):
             check(old == row['TaskId'], f'overlap on {p} between {old} and {row["TaskId"]}')
 
 
+
+def check_live_overlaps(rows, focus=None):
+    """Report every overlap; block only a focused task against an active writer.
+
+    Parked claims still require explicit coordination before editing or merging.
+    Board inspection itself never blocks independent work.
+    """
+    for row in rows:
+        validate(row)
+    if focus is not None:
+        validate(focus)
+        for peer in rows:
+            if peer['TaskId'] == focus['TaskId']:
+                continue
+            if not {p.casefold() for p in focus['Paths']} & {p.casefold() for p in peer['Paths']}:
+                continue
+            print(f"Coordinate overlap: {focus['TaskId']} / {peer['TaskId']} ({peer['Status']})")
+            if peer['Status'] in ('Claimed', 'Active'):
+                collisions([focus, peer])
+        return
+    for index, row in enumerate(rows):
+        for peer in rows[index+1:]:
+            if {p.casefold() for p in row['Paths']} & {p.casefold() for p in peer['Paths']}:
+                print(f"Coordinate overlap: {row['TaskId']} ({row['Status']}) / {peer['TaskId']} ({peer['Status']})")
+
 def git(*args):
     return subprocess.check_output(['git', *args], cwd=ROOT, text=True).strip()
 
@@ -177,13 +209,7 @@ def board(focus=None):
               row['Scope'], *row['Paths'], 'Dependencies', row['DependsOn'], 'Blockers', row['Blockers'])
     if not rows:
         print('No open Task branches in fetched origin refs.')
-    if focus is None:
-        collisions(rows)
-    else:
-        validate(focus)
-        for row in rows:
-            if row['TaskId'] != focus['TaskId']:
-                collisions([focus, row])
+    check_live_overlaps(rows, focus)
     return rows
 
 
@@ -204,7 +230,7 @@ def start(args):
                  Updated=str(datetime.datetime.now(datetime.timezone.utc).date()), Status='Claimed',
                  Scope=args.scope, Paths=args.paths, DependsOn=args.depends, Blockers=[],
                  Handoff=dict.fromkeys(DETAILS, ''))
-    collisions(rows + [claim])
+    check_live_overlaps(rows, claim)
     path = ROOT/(task_path(key))
     check(not path.exists() and key not in {r['TaskId'] for r in rows}, 'retry with fresh ID')
     git('switch','-c',key)
@@ -254,6 +280,21 @@ def deliveries(files, changes, catalog, rulings, root, parse):
                   (row['ContributorId'], row['Contributor'], row['Agent']) ==
                   (a.get('ContributorId'), a.get('Username'), a.get('Agent')),
                   'attribution must match task ID, login and agent')
+        if 'requestProvenance' in row or 'requestProvenance' in entry:
+            if __package__:
+                from . import team
+            else:
+                import team
+            request = team.request_provenance(row)
+            check(request is not None and request == team.request_provenance(entry),
+                  'task and change request provenance must match')
+            source_id = request['evidenceSource']
+            check(source_id.startswith('S'+serial+'N') and source_id in entry['sources']
+                  and source_id in catalog, 'request evidence must be scoped to the task and change')
+            evidence = team.request_evidence(catalog[source_id])
+            check(evidence is not None and evidence['requesterId'] == request['requesterId']
+                  and evidence['requesterUsername'].casefold() == request['requesterUsername'].casefold(),
+                  'request evidence identity differs from request provenance')
         finished.add(name)
     check(len(receipts) == len(finished), 'orphan task receipt')
     for records, prefix, limit, field in ((catalog,'S',21,'sources'), (rulings,'D',8,'decisions')):
