@@ -118,3 +118,4 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261226224400N04** · recommendation · [Issue 100 — Host-side scheduling and hosted cache locality](research/investigationIssue100.md)
 - **S261226224400N05** · recommendation · [Issue 101 — minimal defensive supply-chain/configuration preflight](research/investigationIssue101.md)
 - **S261226224400N06** · recommendation · [Issue 102 — Refactor patterns for orchestration graph, state and termination debt](research/investigationIssue102.md)
+- **S261226233100N01** · recommendation · [Bonsai optimization synthesis — eight falsifiable cross-topic hypotheses](research/optimizationSynthesis20261227.md)

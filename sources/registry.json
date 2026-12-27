@@ -894,5 +894,13 @@
     "path": "sources/research/investigationIssue102.md",
     "origin": "External methods note for Task261226224400; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/102#issuecomment-8114149304. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
     "sha256": "9614ca00c09e19aab5c4ed74070a4143d6ffa3af3513cef86b206e603f0fda50"
+  },
+  {
+    "id": "S261226233100N01",
+    "kind": "recommendation",
+    "title": "Bonsai optimization synthesis — eight falsifiable cross-topic hypotheses",
+    "path": "sources/research/optimizationSynthesis20261227.md",
+    "origin": "Original cross-topic inference synthesis for Task261226233100; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/12#issuecomment-8114926341. Existing archived research only, explicit contrary evidence, ranked hypotheses, falsifiers and limits; no trial, private data or adoption.",
+    "sha256": "43bf316c17621e23379aba590af83003ecbd4afdbbecab9b71a3daa812822413"
   }
 ]

@@ -1152,7 +1152,8 @@
     "S261226224400N03": "sources/research/investigationIssue99.md",
     "S261226224400N04": "sources/research/investigationIssue100.md",
     "S261226224400N05": "sources/research/investigationIssue101.md",
-    "S261226224400N06": "sources/research/investigationIssue102.md"
+    "S261226224400N06": "sources/research/investigationIssue102.md",
+    "S261226233100N01": "sources/research/optimizationSynthesis20261227.md"
   },
   "files": {
     ".gitattributes": [
@@ -1420,6 +1421,15 @@
       "D821604731592N01",
       "D821604731592N03",
       "D821604731592N04"
+    ],
+    "collaboration/tasks/task261226233100.json": [
+      "D297162547456N01",
+      "D243359284510N02",
+      "D243359284510N03",
+      "D609671560904N01",
+      "D609671560904N02",
+      "D821604731592N01",
+      "D821604731592N03"
     ],
     "collaboration/tasks/task297162547456.json": [
       "D297162547456N01",
