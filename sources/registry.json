@@ -606,5 +606,53 @@
     "path": "sources/research/investigationIssue66.md",
     "origin": "External methods note for Task261226222100; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/66#issuecomment-8113823154. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
     "sha256": "4ee2b07ceb556333251b7a3bf2215ffa75208bffdcf5f550f14b5c007a853ca4"
+  },
+  {
+    "id": "S261226223000N01",
+    "kind": "recommendation",
+    "title": "Issue 67 — Speculative read-only work during otherwise idle waits",
+    "path": "sources/research/investigationIssue67.md",
+    "origin": "External methods note for Task261226223000; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/67#issuecomment-8113898754. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "587775bac7fe9dc171920d39d86ec26bd450c1af5dca52aeb91bcd93a6aa7467"
+  },
+  {
+    "id": "S261226223000N02",
+    "kind": "recommendation",
+    "title": "Issue 68 — precise tool contracts and recoverable errors",
+    "path": "sources/research/investigationIssue68.md",
+    "origin": "External methods note for Task261226223000; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/68#issuecomment-8113900132. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "d1a8ce449fd8769fc599ea781592b8f8c133f955701f57dee2cc35794adce342"
+  },
+  {
+    "id": "S261226223000N03",
+    "kind": "recommendation",
+    "title": "Issue 69 — typed tool-failure routing and finite replanning",
+    "path": "sources/research/investigationIssue69.md",
+    "origin": "External methods note for Task261226223000; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/69#issuecomment-8113900752. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "300c917cd10a6eb6813e2c2de4c51bf94fa8b546cf41a4623c4715e669d19240"
+  },
+  {
+    "id": "S261226223000N04",
+    "kind": "recommendation",
+    "title": "Issue 70 — Compiler diagnostics that support useful agent repairs",
+    "path": "sources/research/investigationIssue70.md",
+    "origin": "External methods note for Task261226223000; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/70#issuecomment-8113901642. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "c99dd8fa5baf95014156266c9373a792610979077ea2f4212833e07962edb3b3"
+  },
+  {
+    "id": "S261226223000N05",
+    "kind": "recommendation",
+    "title": "Investigation 71 — candidate portfolios vs single refinement with imperfect verification",
+    "path": "sources/research/investigationIssue71.md",
+    "origin": "External methods note for Task261226223000; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/71#issuecomment-8113905221. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "9b6378c5d85d9ca89bb0ff9336c6b7244fa6acd0a1f806414d67349af1dda4ec"
+  },
+  {
+    "id": "S261226223000N06",
+    "kind": "recommendation",
+    "title": "Issue #72 — Consequence- and reversibility-aware scrutiny before actions",
+    "path": "sources/research/investigationIssue72.md",
+    "origin": "External methods note for Task261226223000; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/72#issuecomment-8113905768. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "2551854ed5239191892d2bac24425d450f7b22b9305b466cd4ccaf15fed54256"
   }
 ]
