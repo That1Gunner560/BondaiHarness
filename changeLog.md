@@ -70,6 +70,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226201330N01
+
+Archive issue #19 milestone ordering methods: stable testable task boundaries, early proof of high-risk essential seam, cost-sensitive counterexample, and matched retained-work comparison. Existing walking proof is feasibility only.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226201330.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02, D821604731592N01, D821604731592N03
+
+Exact claim and source locators, preserved ledger prefixes, local baseline and candidate governance/base/branch/submitter checks, staged diff and 59/59 local governance regressions. No new source retrieval, remote CI, local experiment or product execution. Reconciled exact current base 8ad2351f537c35ee60ed9c8bb7ca12cd700f3213; source bytes unchanged from prior draft, historical ledger prefixes verified; current base/branch/submitter and 59/59 local regression checks. Existing review language historical; current delegated archive policy applies, no official trial or adoption.
+
 ### Change · 2026-12-27 · C261226201250N01
 
 Archive issue #18 trace-first and conditional differential-coverage method with synthetic fault-localization calibration, explicit ties, abstention and local comparison limits; preserve E02–E04.

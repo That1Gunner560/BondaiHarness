@@ -43,3 +43,4 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261226200205N01** · recommendation · [Issue 16 structured rename versus contextual edit methods and preparation evidence](research/investigationIssue16.md)
 - **S261226200530N01** · recommendation · [E07 methods: responsibility fan-out for a cross-cutting invariant](research/investigationIssue17.md)
 - **S261226201250N01** · recommendation · [Issue 18 trace-first conditional differential coverage localization methods and synthetic calibration](research/investigationIssue18.md)
+- **S261226201330N01** · recommendation · [Milestone ordering methods: prove the high-risk seam early](research/investigationIssue19.md)
