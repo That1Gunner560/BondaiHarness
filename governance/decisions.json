@@ -489,5 +489,69 @@
     "checks": [
       "tests/testGovern.py"
     ]
+  },
+  {
+    "id": "D994120099885N01",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Retire resolved research leads with preserved history",
+    "requirement": "When scoped research is resolved, archive evidence and final report, verify supporting links on main, then close the lead rather than deleting its notes or history. Keep incomplete and budget-limited external questions open; preserve human-approved deferrals and route local-only remaining work to the experiment backlog without claiming a completed trial.",
+    "evidence": [
+      {
+        "source": "S994120099885N01",
+        "quote": "Are there instructions for Jaden’s ai to delete research lead notes once it has sufficiently explored them?"
+      },
+      {
+        "source": "S994120099885N02",
+        "quote": "Closing it removes it from the active research queue, but preserves its history and helps prevent either agent from accidentally investigating the same question again."
+      },
+      {
+        "source": "S994120099885N01",
+        "quote": "I agree. Merge that change and add these completion rules including a status report when you see fit"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "docs/researchProtocol.md",
+      "AGENTS.md",
+      "contributorGuide.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
+  },
+  {
+    "id": "D994120099885N02",
+    "date": "2026-12-26",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Require research outcome and budget stopping reports",
+    "requirement": "Require a final research status footer for deep investigations and compatible scout handoffs, reporting completion vs budget limitation, blocker or experiment needed; distinguish measured, estimated and unknown token usage, actual stop reason, cumulative source/round counters and remaining work. Report useful checkpoints or interruptions as feasible. Do not fabricate telemetry or silently reset an investigation budget.",
+    "evidence": [
+      {
+        "source": "S994120099885N01",
+        "quote": "Also it has a certain token budget for deep research, can you have it add a clause to the end of its research that says whether it finished researching or exhausted its tokens?"
+      },
+      {
+        "source": "S994120099885N02",
+        "quote": "Every report should end with its status, budget usage (measured, estimated or unknown), and any remaining questions."
+      },
+      {
+        "source": "S994120099885N01",
+        "quote": "I agree. Merge that change and add these completion rules including a status report when you see fit"
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "docs/researchProtocol.md",
+      "AGENTS.md",
+      "contributorGuide.md"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
   }
 ]
