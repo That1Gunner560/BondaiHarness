@@ -1,0 +1,28 @@
+{
+  "TaskId": "Task261226202840",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "3d85dbc0aa30594290750a8e1102e6551848ec05",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "Single bounded documentation-only archival package of five remaining normal leads #21, #22, #23, #24, #25, oldest order; all high leads have draft review. Topics regressionSelection/verificationScheduling (E10), procedureTransfer/crossProjectLearning (E09), uncertaintyCalibration/reviewEscalation (exclude stalled attempts and worker effort), valueOfInformation/explorationStopping (E08, does not change #9), partialSalvage/patchDependencies (exclude restart decision #6). Five separately authorized completed external methods preparation notes, each ≤4 selected primary sources and ≤1 follow-up, exact tokens unknown, no new retrieval or official local trial. D243359284510N02–N03, D297162547456N01, D860017756807N02 preserved. Consolidate distinct notes in one review package to reduce repeated shared ledger reconciliation; no existing notes/backlog changes, product/code adoption, allocation, approval, private data, concealed evaluator or main merge. No overlap with existing claim paths. Q001 remains open.",
+  "Paths": [
+    "sources/research/investigationIssue21.md",
+    "sources/research/investigationIssue22.md",
+    "sources/research/investigationIssue23.md",
+    "sources/research/investigationIssue24.md",
+    "sources/research/investigationIssue25.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Claimed archival scope for previously prepared independent methods notes; no new trial or literature loop.",
+    "Rationale": "Protect review capacity by one coherent current-base documentation package while preserving lead-specific methods and footers.",
+    "Assumptions": "Exact current main and individual unclaimed lead receipts; all five are methods only; independent owner review.",
+    "Checks": "No official experiment, no new retrieval or allocation.",
+    "Risks": "Workload benefit unmeasured; conceptual relatedness to previous methods does not grant permission to revise those notes.",
+    "NextStep": "Review notes, append scoped source/change records, verify exact tree and candidate, draft PR for independent owner review.",
+    "References": "Issues #21–25; D243359284510N02–N03, D297162547456N01, D860017756807N02."
+  }
+}
