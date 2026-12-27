@@ -729,5 +729,43 @@
       "Generation": "shared",
       "System": "research"
     }
+  },
+  {
+    "id": "C261226213200N01",
+    "date": "2026-12-27",
+    "summary": "Route reviewed external methods into five existing comparison refinements and seven separately scoped proposed/unrun comparisons; preserve Q001 and independent trial authorization; owner deferred Q001/P001, canonical queue record pending separately.",
+    "decisions": [
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261226200021N01",
+      "S261226200205N01",
+      "S261226200530N01",
+      "S261226201250N01",
+      "S261226201330N01",
+      "S261226201445N01",
+      "S261226202840N01",
+      "S261226202840N02",
+      "S261226202840N03",
+      "S261226202840N04",
+      "S261226202840N05",
+      "S261226202330N01"
+    ],
+    "verification": "Exact base b1a1b4964ee4d623818e3a6f48cb5653366bd046 tree d48ac4b1e88721aa8af10c73d444c800d1d00bfa, archived note IDs/paths/SHA-256, task prerequisite receipts and exact published claim bytes; original backlog prefix retained, 18 distinct E IDs, 12 linked notes, all comparisons proposed/unrun. Local baseline and candidate 59/59 regressions, seal/base/branch/submitter and staged diff/ledger checks. Q001 recorded Open at base; owner deferred trial (comment 8112696794), canonical queue update pending separately. No new source or decisions, official trial, model request, allocation, production change, adoption or remote CI claim.",
+    "files": {
+      "docs/experiments/backlog.md": "b2661b1f46746df8f06a657c707897809977979cd5292cf22199d734cc2ff8c7",
+      "collaboration/tasks/task261226213200.json": "a4e0fab89438fea892bac5d0f5449d5e9ca72b5fd726424cef6e225182f9a698"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "research"
+    }
   }
 ]

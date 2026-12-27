@@ -70,6 +70,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226213200N01
+
+Route reviewed external methods into five existing comparison refinements and seven separately scoped proposed/unrun comparisons; preserve Q001 and independent trial authorization; owner deferred Q001/P001, canonical queue record pending separately.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226213200.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D297162547456N01, D821604731592N01, D821604731592N03, D821604731592N04
+
+Exact base b1a1b4964ee4d623818e3a6f48cb5653366bd046 tree d48ac4b1e88721aa8af10c73d444c800d1d00bfa, archived note IDs/paths/SHA-256, task prerequisite receipts and exact published claim bytes; original backlog prefix retained, 18 distinct E IDs, 12 linked notes, all comparisons proposed/unrun. Local baseline and candidate 59/59 regressions, seal/base/branch/submitter and staged diff/ledger checks. Q001 recorded Open at base; owner deferred trial (comment 8112696794), canonical queue update pending separately. No new source or decisions, official trial, model request, allocation, production change, adoption or remote CI claim.
+
 ### Change · 2026-12-27 · C261226202840N01
 
 Archive five distinct methods leads #21–25 in one bounded review package: safe intermediate regression selection, cross-repository procedure transfer, review escalation calibration, optional evidence break-even, dependency-closed failed-patch salvage. Preserve individual methods and required limitations; no trial or adoption.
