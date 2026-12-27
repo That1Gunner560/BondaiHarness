@@ -1,0 +1,24 @@
+{
+  "TaskId": "Task261226201445",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "3d85dbc0aa30594290750a8e1102e6551848ec05",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "Narrow source-first requirements/acceptance coverage method note for high lead #20, following #18/#19 independent claims. Topics requirementTranslation,specificationCoverage,independentSourceReading,sharedOmission. D243359284510N02–N03, D297162547456N01, D860017756807N02. Archive previously inspected primary methods locators and independently rerun disclosed synthetic obligation alignment demonstration, including failure if independent reference also wrong. No new literature retrieval, official trial, product/code adoption, approval, allocation, original case/register changes or policy. Existing preparation fixture not actual model extraction evaluation. Public-safe source note only, no private requirement text or concealed evaluator. Prior counters unknown; no budget request. No main merge.",
+  "Paths": [
+    "sources/research/investigationIssue20.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
