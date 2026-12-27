@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261226223000",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "4042a25a3c54bdccf4ea69194fa36ebc553adcf8",
+  "Updated": "2026-12-27",
+  "Status": "Claimed",
+  "Scope": "#67 speculativeToolUse, prefetch, idleLatency; distinct from E06 agent allocation; #68 toolDescription, typedSchemas, callErrors; distinct from E11 repo instruction cost; #69 toolFailureRouting, dynamicReplanning, errorTaxonomy; distinct from silent-failure detection and #6; #70 compilerDiagnostics, causalErrorFormat, typeErrors; complements #18; #71 candidatePortfolio, bestOfN, verifierReliability; distinct from E04 recovery; #72 actionRisk, selectiveExecution, consequentialEffects; distinct from #23 independent review; independent deep external review only, 20k estimated tokens, max12 retrievals and 3 rounds per issue, no trial or extra allocation",
+  "Paths": [
+    "sources/research/investigationIssue67.md",
+    "sources/research/investigationIssue68.md",
+    "sources/research/investigationIssue69.md",
+    "sources/research/investigationIssue70.md",
+    "sources/research/investigationIssue71.md",
+    "sources/research/investigationIssue72.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
