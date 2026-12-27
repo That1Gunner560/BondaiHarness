@@ -750,5 +750,53 @@
     "path": "sources/research/investigationIssue84.md",
     "origin": "External methods note for Task261226223500; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/84#issuecomment-8113974445. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
     "sha256": "57f4e1e1fafe9419396274e72c4396d0231571528c4ec7654abdad5a14f332d9"
+  },
+  {
+    "id": "S261226223801N01",
+    "kind": "recommendation",
+    "title": "Issue 85 — Idempotency and duplicate-effect prevention across recovery",
+    "path": "sources/research/investigationIssue85.md",
+    "origin": "External methods note for Task261226223801; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/85#issuecomment-8114017838. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "69d3be0179a21c043e1cacc6529ccc4b1de0f6201ca711661322cd8187303e4d"
+  },
+  {
+    "id": "S261226223801N02",
+    "kind": "recommendation",
+    "title": "Issue 86 — reuse build artifacts, not stale verification",
+    "path": "sources/research/investigationIssue86.md",
+    "origin": "External methods note for Task261226223801; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/86#issuecomment-8114018702. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "5821313daa88bf58f309d98a77c7de36342e6ae8fb1faed42cfac864be25b19a"
+  },
+  {
+    "id": "S261226223801N03",
+    "kind": "recommendation",
+    "title": "Issue 87 — recorded cut-point regression and counterfactual debugging",
+    "path": "sources/research/investigationIssue87.md",
+    "origin": "External methods note for Task261226223801; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/87#issuecomment-8114021663. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "01c023a9658040f85a36a264ce314692f64db8ca60fe98d1540f6b0551b58b31"
+  },
+  {
+    "id": "S261226223801N04",
+    "kind": "recommendation",
+    "title": "Issue 88 — Screen provider/model upgrades for behavioral regression",
+    "path": "sources/research/investigationIssue88.md",
+    "origin": "External methods note for Task261226223801; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/88#issuecomment-8114022722. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "02c3e316df7afe109c667586bc5e04b09508d485d36f4ca25e1a3dc1a23e68e1"
+  },
+  {
+    "id": "S261226223801N05",
+    "kind": "recommendation",
+    "title": "Issue 89 — distinguish skill retrieval, procedural adherence and useful transfer",
+    "path": "sources/research/investigationIssue89.md",
+    "origin": "External methods note for Task261226223801; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/89#issuecomment-8114023726. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "87ba40a2b84b6aeee15d0fb132f014490e10ba5dfefe5038d5dfa8f48266caa2"
+  },
+  {
+    "id": "S261226223801N06",
+    "kind": "recommendation",
+    "title": "Issue 90 — Instruction provenance and independent effect authorization",
+    "path": "sources/research/investigationIssue90.md",
+    "origin": "External methods note for Task261226223801; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/90#issuecomment-8114028456. Primary evidence, uncertainty and actual budget reporting in note; no private data or adoption.",
+    "sha256": "761b3a0988c5579d6dcbd208363ab6643499dc2c7e0662d56cb98365cd466ce3"
   }
 ]

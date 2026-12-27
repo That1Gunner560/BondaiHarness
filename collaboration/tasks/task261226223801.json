@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261226223801",
+  "Contributor": "jdnm25",
+  "ContributorId": "58309536",
+  "Agent": "dot",
+  "BaseCommit": "47dcc69283290e8c354e03cfc2a6037dfb52d1e9",
+  "Updated": "2026-12-27",
+  "Status": "Review",
+  "Scope": "#85 exactlyOnce, idempotency, sideEffects; implements P0 principle; #86 buildArtifactCache, hermeticInputs, artifactProvenance; distinct from tool-value caching and E10; #87 cutPointReplay, traceSimulation, harnessRegression; extends P0 replay; #88 modelDrift, compatibility, upgradeAcceptance; provider adapter adjacent; #89 skillInvocation, skillAdherence, procedureEvaluation; extends E09 transfer; #90 instructionAuthority, informationFlow, promptInjection; complements P1.3; independent deep external review only, 20k estimated tokens, max12 retrievals and 3 rounds per issue, no trial or extra allocation",
+  "Paths": [
+    "sources/research/investigationIssue85.md",
+    "sources/research/investigationIssue86.md",
+    "sources/research/investigationIssue87.md",
+    "sources/research/investigationIssue88.md",
+    "sources/research/investigationIssue89.md",
+    "sources/research/investigationIssue90.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Archived independently prepared source notes for #85, #86, #87, #88, #89, #90; evidence only.",
+    "Rationale": "Separate external methods from local performance; preserve contrary evidence and limitations.",
+    "Assumptions": "Per-note conclusions/counters preserved verbatim; no new authority or retroactive budget inference. Q001/P001 deferred; P002 existing authorized accessible redacted data only, awaiting suitable inputs. No product adoption.",
+    "Checks": "Exact current main d5dd7292ed5435e28df9ba3d569722b603497da6, tree 7c2d5f6c291cd9170c78dc0cfb97e9f8dcbaa01e; published claim head 2f68c1c99e7a2ad4ac9d4f5162f204c1cfd882a0, tree 6f6347e43b1810d9979883d91506a2340005cb0c, original claim base 47dcc69283290e8c354e03cfc2a6037dfb52d1e9 preserved. Exact source paths/bytes/footers, unchanged historical ledger prefixes, seal, base, branch, contributor and staged whitespace; baseline/candidate 65/65 local regressions. No remote CI, provider trial or product tests.",
+    "Risks": "External methods do not establish local benefit, actual provider compatibility or safety; any held or incomplete lead remains open until separately dispositioned.",
+    "NextStep": "Use each source note’s seven-field footer for status, stopping reason and actual counters; where experimentRequired, durable proposed/unrun local backlog entry is needed before closure/reroute. No trial or new allocation by archival. Root verifies exact published result and issues separately.",
+    "References": "https://github.com/That1Gunner560/BondaiHarness/issues/85#issuecomment-8114017838; https://github.com/That1Gunner560/BondaiHarness/issues/86#issuecomment-8114018702; https://github.com/That1Gunner560/BondaiHarness/issues/87#issuecomment-8114021663; https://github.com/That1Gunner560/BondaiHarness/issues/88#issuecomment-8114022722; https://github.com/That1Gunner560/BondaiHarness/issues/89#issuecomment-8114023726; https://github.com/That1Gunner560/BondaiHarness/issues/90#issuecomment-8114028456; source IDs S261226223801N01, S261226223801N02, S261226223801N03, S261226223801N04, S261226223801N05, S261226223801N06; current authority D297162547456N01, D243359284510N02, D243359284510N03, D609671560904N01, D609671560904N02, D821604731592N01, D821604731592N03"
+  }
+}
