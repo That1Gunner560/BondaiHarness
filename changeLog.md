@@ -8,6 +8,24 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2026-12-27 · C261226161928N01
+
+Optional verified requester provenance is approved for prospective recording, separate from contributor, agent and scope authority. Prevent conflation of requester with submitting identity while preserving existing attribution and immutable history.
+
+**Next step** — Verify public comment author and content before optional recording; leave older or ambiguous requester fields unrecorded, never infer approval, and retain current autonomous progress and overlap rules.
+
+### 2026-12-27 · C261226213500N01
+
+Q002 historical design authority rule resolved, P002 existing authorized redacted trace measurement authorized, Q001 and P001 deferred. Preserve exact owner disposition and prevent unconfirmed historical proposals or unavailable data being treated as approval or evidence.
+
+**Next step** — Read governance/queue.md; reconcile precise historical evidence separately, inspect only existing accessible authorized redacted G1 traces, retain unknown values, and do not start deferred trials or change retrieval defaults.
+
+### 2026-12-26 · C821604731592N01
+
+Agents may self-verify and merge eligible nonconflicting work and decide bounded minor choices. Coordinate actual concurrent overlap directly or sequence writers; queue significant choices and unresolved blockers, then continue eligible work. Automatically archive completed research, close leads and post updates. Remove blanket approval bottlenecks without allowing unapproved significant adoption, releases or spending.
+
+**Next step** — Read docs/autonomousProgress.md; refresh contributor instructions, reconcile parked drafts on latest main, self-merge verified archival findings and close completed leads with updates. Do not duplicate research or bypass actual conflicts, held scope or budgets.
+
 ### 2026-12-26 · C609671560904N01
 
 Assign high, normal or low importance and a reason to every new research lead. Address the highest eligible priority first, then the lowest issue number within a tie. A newer or recently edited issue should not displace a more important eligible question.
@@ -72,9 +90,153 @@ Archive proposed checks for retained behavior, revised obligations and evidence 
 
 Type **research** · Generation **shared** · System **evaluation** · [Scope authority](governance/contributors.json) 246554485
 
-Scope — D006, D243359284510N02, D243359284510N03
+Scope — D006, D243359284510N02, D243359284510N03, D821604731592N01, D821604731592N03
 
-Windows, Python 3.13.3, pinned main 00e751f3. Local seal, base, branch, declared PR identity and claim checks passed with 47 regression tests. S017 figures come from prior static review. No benchmark reproduction, product test or live trial. Local exact-base reconciliation on 3d85dbc0aa30594290750a8e1102e6551848ec05 without remote side effects; new main arrays preserved. Exact latest base and candidate declaration validated; 59 local regression tests passed; no remote CI or live trial.
+Windows, Python 3.13.3, pinned main 00e751f3. Local seal, base, branch, declared PR identity and claim checks passed with 47 regression tests. S017 figures come from prior static review. No benchmark reproduction, product test or live trial. Local exact-base reconciliation on 3d85dbc0aa30594290750a8e1102e6551848ec05 without remote side effects; new main arrays preserved. Exact latest base and candidate declaration validated; 59 local regression tests passed; no remote CI or live trial. Exact current main 4f0502dc4452c40ad5dab8363cc55bcfd0fcb18e, base/branch/submitter and historical prefixes verified, both local regression suites 65/65; prior source bytes unchanged, no requester inferred, Q001/P001 deferred and P002 redacted-data-only pending. No new retrieval, trial, remote CI or product execution.
+
+### Change · 2026-12-27 · C261226161928N01
+
+Adopt owner-approved optional prospective requester provenance independently from submitting contributor and authority; preserve immutable records and current autonomous progress.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226161928.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **governance** · Generation **shared** · System **attribution** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D007, D575724158200N03, D001, D004, D005, D006, D784848072419N01, D784848072419N02, D860017756807N02, D360865548426N01, D821604731592N01, D821604731592N02, D821604731592N03, D821604731592N04, D261226161928N01
+
+Local candidate built on exact main a0b388072484c063faaf839bffdfa30b21b906e7 tree 547dbe4224fd6dbbc2388651d91676600334478f; baseline 59/59 and initial candidate 65/65 regression tests passed. Governance seal, base and branch/submitter identity checks and staged whitespace passed; exact source pins, scope and prior history preserved. Remote owner identity, live overlap, CI and mergeability remain separate; no trial, spend or product changes.
+
+### Change · 2026-12-27 · C261226213500N01
+
+Record Q002 authority rule and P002 existing-trace-only authorization; retain Q001 and P001 deferrals.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226213500.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **governance** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D297162547456N01, D243359284510N02, D243359284510N03, D261226213500N01, D261226213500N02
+
+Local exact main 651bdc89550f40d66691391087c51b59ec6fa97b tree 0f30457c63a8e19a20c29c2e63773e5749aca369; baseline and initial candidate 59/59 regression tests each passed, governance base/branch/PR identity and staged diff checks passed. Verified exact public owner excerpts, source digest and four queue dispositions. No runtime/product tests apply; no trace inspection, trial, spend, remote CI or integration.
+
+### Change · 2026-12-27 · C261226213200N01
+
+Route reviewed external methods into five existing comparison refinements and seven separately scoped proposed/unrun comparisons; preserve Q001 and independent trial authorization; owner deferred Q001/P001, canonical queue record pending separately.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226213200.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D297162547456N01, D821604731592N01, D821604731592N03, D821604731592N04
+
+Exact base b1a1b4964ee4d623818e3a6f48cb5653366bd046 tree d48ac4b1e88721aa8af10c73d444c800d1d00bfa, archived note IDs/paths/SHA-256, task prerequisite receipts and exact published claim bytes; original backlog prefix retained, 18 distinct E IDs, 12 linked notes, all comparisons proposed/unrun. Local baseline and candidate 59/59 regressions, seal/base/branch/submitter and staged diff/ledger checks. Q001 recorded Open at base; owner deferred trial (comment 8112696794), canonical queue update pending separately. No new source or decisions, official trial, model request, allocation, production change, adoption or remote CI claim.
+
+### Change · 2026-12-27 · C261226202840N01
+
+Archive five distinct methods leads #21–25 in one bounded review package: safe intermediate regression selection, cross-repository procedure transfer, review escalation calibration, optional evidence break-even, dependency-closed failed-patch salvage. Preserve individual methods and required limitations; no trial or adoption.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226202840.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02, D821604731592N01, D821604731592N03
+
+Exact claim, five source receipts and preserved ledger prefixes; local baseline/candidate governance/base/branch/submitter, staged diff and 59/59 local governance regressions checked. No new literature retrieval, remote CI, official trial or product execution. Reconciled exact current base 6ec8ce8d70b133ec2609804f17064caedc5ad3d3; source bytes unchanged from prior draft, historical ledger prefixes verified; current base/branch/submitter and 59/59 local regression checks. Existing review language historical; current delegated archive policy applies, no official trial or adoption.
+
+### Change · 2026-12-27 · C261226202330N01
+
+Archive issue #26 optimization interaction methods: OFAT limitation, resolution-IV aliasing, complementary and targeted confirmation, blocking and matched-resource selection. Existing synthetic arithmetic is not local efficacy evidence.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226202330.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D297162547456N01, D860017756807N02, D821604731592N01, D821604731592N03
+
+Exact claim and previous primary method locators, preserved ledger prefixes, local baseline and candidate governance/base/branch/submitter checks, staged diff and 59/59 local governance regressions. No new retrieval, remote CI, official trial or product execution. Reconciled exact current base 1be66d267017ad7ffcf77ce5e0cbbf1d86d90526; source bytes unchanged from prior draft, historical ledger prefixes verified; current base/branch/submitter and 59/59 local regression checks. Existing review language historical; current delegated archive policy applies, no official trial or adoption.
+
+### Change · 2026-12-27 · C261226201445N01
+
+Archive issue #20 source-first requirements method: independent original wording interpretation, semantic reconciliation, targeted clarification, disclosed synthetic alignment limitations and matched comparison design. Existing fixture is feasibility only.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226201445.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02, D821604731592N01, D821604731592N03
+
+Exact claim and source locators, preserved ledger prefixes, local baseline and candidate governance/base/branch/submitter checks, staged diff and 59/59 local governance regressions. No new source retrieval, remote CI, local experiment or product execution. Reconciled exact current base 4c47dc9e33851a2b368bfd2a6065963c2863ef9f; source bytes unchanged from prior draft, historical ledger prefixes verified; current base/branch/submitter and 59/59 local regression checks. Existing review language historical; current delegated archive policy applies, no official trial or adoption.
+
+### Change · 2026-12-27 · C261226201330N01
+
+Archive issue #19 milestone ordering methods: stable testable task boundaries, early proof of high-risk essential seam, cost-sensitive counterexample, and matched retained-work comparison. Existing walking proof is feasibility only.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226201330.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02, D821604731592N01, D821604731592N03
+
+Exact claim and source locators, preserved ledger prefixes, local baseline and candidate governance/base/branch/submitter checks, staged diff and 59/59 local governance regressions. No new source retrieval, remote CI, local experiment or product execution. Reconciled exact current base 8ad2351f537c35ee60ed9c8bb7ca12cd700f3213; source bytes unchanged from prior draft, historical ledger prefixes verified; current base/branch/submitter and 59/59 local regression checks. Existing review language historical; current delegated archive policy applies, no official trial or adoption.
+
+### Change · 2026-12-27 · C261226201250N01
+
+Archive issue #18 trace-first and conditional differential-coverage method with synthetic fault-localization calibration, explicit ties, abstention and local comparison limits; preserve E02–E04.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226201250.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02, D821604731592N01, D821604731592N03
+
+Exact published claim, main source pin and source digest; prior ledger prefixes and decisions preserved; local base/branch/submitter checks, staged whitespace and 59 governance regressions. Existing 11/11 synthetic fixture tests independently rerun; no new retrieval, model call, official trial, allocation, remote CI or production change. Reconciled exact current base 92668584eb8eb96755db1821d714332bfcc51606; source bytes unchanged from prior draft, historical ledger prefixes verified; current base/branch/submitter and 59/59 local regression checks. Existing review language historical; current delegated archive policy applies, no official trial or adoption.
+
+### Change · 2026-12-27 · C261226200530N01
+
+Archive E07 methods for issue #17: one semantic responsibility fan-out property, equivalent green starting revisions, matched later change and retained-behavior cost/refutation criteria. Distinguish static Cargo graph calibration from local maintenance evidence.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226200530.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02, D821604731592N01, D821604731592N03
+
+Exact published claim and pinned source locators, preserved ledger prefixes, local baseline and candidate governance/base/branch/submitter checks, staged diff and 59/59 local governance regressions. Claim-only intermediate not a sealed candidate. No source retrieval, remote CI, local experiment or product execution. Reconciled exact current base 2277bec0638f0fde080824535d4e5584cac3dbe5; source bytes unchanged from prior draft, historical ledger prefixes verified; current base/branch/submitter and 59/59 local regression checks. Existing review language historical; current delegated archive policy applies, no official trial or adoption.
+
+### Change · 2026-12-27 · C261226200205N01
+
+Archive issue #16 narrow structured rename versus contextual edits methods, corrected workspace-bound synthetic preparation and conservative recommendation; retain ordinary exact-context edits and prospective local comparison pending review.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226200205.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02, D821604731592N01, D821604731592N03
+
+Exact published claim blob, main pin and source digest; preserve prior ledger prefixes and decisions; local base/branch/submitter checks, staged whitespace and 59 governance regressions. Existing synthetic v1/v1.1 observations archived (24/24 corrected tests independently rerun). No remote CI, new source retrieval, official trial, model request, allocation or production execution. Reconciled exact current base 32b8a52c99493da2638d8266450b24e9418c7ca3; source bytes unchanged from prior draft, historical ledger prefixes verified; current base/branch/submitter and 59/59 local regression checks. Existing review language historical; current delegated archive policy applies, no official trial or adoption.
+
+### Change · 2026-12-27 · C261226200021N01
+
+Archive E04 methods correction for issue #6: match random intervention frequency within issue/checkpoint/residual-budget strata; compare with continuation; preserve holdings and route actual effects to local trials.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226200021.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D243359284510N03, D821604731592N01, D821604731592N03
+
+Preserved published source note byte-for-byte at prior PR #31 head. Reconciled exact current main 200a48f, historical ledger prefixes and existing source pins; local baseline/candidate 59 regressions, seal/base/branch/submitter and staged diff checks. New archive policy applies; source methods only and E04 remains proposed/unrun. No new retrieval, remote CI, official trial or product execution.
+
+### Change · 2026-12-26 · C821604731592N01
+
+Replace blanket review with bounded autonomous progress, peer-first conflict resolution, queued significant decisions, automatic research archival/closure and updates; make live board overlap checks task-local.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task821604731592.json) (GitHub ID 246554485) · **Agent** Codex
+
+Type **governance** · Generation **shared** · System **collaboration** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D821604731592N01, D821604731592N02, D821604731592N03, D821604731592N04
+
+Exact-base governance seal, base/branch/PR actor validation, 59 regression tests, live focused board check and diff whitespace checks passed. Board flags parked overlap and rejects an active competing writer for focused work; unrelated tasks remain eligible. No product tests or trials apply.
 
 ### Change · 2026-12-26 · C609671560904N01
 

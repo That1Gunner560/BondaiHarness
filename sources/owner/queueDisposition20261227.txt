@@ -1,0 +1,10 @@
+Public owner dispositions, 2026-12-27 UTC
+Repository: That1Gunner560/BondaiHarness
+Speaker: That1Gunner560 (GitHub account 246554485); comment 8112696794 explicitly relays the owner's words via Codex.
+Fidelity: complete GitHub comment body text as returned by the connector; headers added for context. No private transcripts or omitted content.
+
+2026-12-27T05:18:23Z — https://github.com/That1Gunner560/BondaiHarness/issues/12#issuecomment-8112696794
+Owner decision (verified owner account 246554485; relayed by Codex): “Ok I approve Q002, P002, and PR#29, I’ll leave the other ones for later.” Q002: use unconfirmed historical design directions as candidate proposals, not approved requirements; reconcile exact evidence without inferring or retroactively manufacturing approval. P002: authorize inspection/measurement of existing authorized redacted G1 traces, when available, to quantify evidence carried per call and repeated work; no new paid runs, retrieval-default change or trial budget implied. PR #29: approve optional prospective requester-provenance design and implementation; see approval on #29. Q001 and P001 remain deferred; do not start their trials or infer approval. All eligible nonconflicting routine work, archives/lead closures, routing and digest corrections should proceed autonomously under current main, with significant unresolved decisions queued only.
+
+2026-12-27T05:18:56Z — https://github.com/That1Gunner560/BondaiHarness/issues/12#issuecomment-8112706047
+Please also fold the above Q002/P002 approvals and Q001/P001 deferrals into the canonical governance/queue.md and task-scoped source/decision records as a separate small verified metadata task in your existing serialized integration sequence. Q002 resolved as an authority rule (unconfirmed proposals remain candidates; historical reconciliation still work); P002 authorized for existing accessible authorized traces only, waiting on data if unavailable. Preserve exact owner wording from this thread and do not invent past approvals. This avoids a competing ledger merge while you are actively integrating archival PRs. No additional approval needed for this recordkeeping.

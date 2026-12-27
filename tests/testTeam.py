@@ -164,3 +164,44 @@ class TeamTests(unittest.TestCase):
         a['System'] = 'TaskBoard'
         with self.assertRaisesRegex(ValueError, 'LCC'):
             t.attribution(row,self.config)
+
+
+    def test_request_provenance_is_distinct_from_submitter(self):
+        row = copy.deepcopy(self.rows[-1])
+        row['Attribution'] = dict(ContributorId='58309536',Username='jdnm25',Agent='dot',
+                                  ChangeType='testing',Generation='shared',System='tests')
+        request = dict(requesterId='246554485',requesterUsername='That1Gunner560',
+                       evidenceSource='S123456789012N01')
+        row['requestProvenance'] = request
+        self.assertEqual(t.history([row],self.config,{'requesterId':'246554485'})[0]['requestProvenance'],request)
+        self.assertEqual(t.history([row],self.config,{'ContributorId':'58309536'})[0]['requestProvenance'],request)
+        self.assertEqual(t.history([row],self.config,{'requesterId':'58309536'}),[])
+        self.assertIsNone(t.history(self.rows,self.config,{})[-1]['requestProvenance'])
+        t.verify_submitter(row,'58309536','jdnm25')
+        with self.assertRaises(ValueError):
+            t.verify_submitter(row,'246554485','That1Gunner560')
+        row['files']['governance/contributors.json'] = None
+        with self.assertRaises(ValueError):
+            t.verify_submitter(row,'58309536','jdnm25')
+
+    def test_request_provenance_shape_and_unrecorded(self):
+        self.assertIsNone(t.request_provenance({}))
+        for value in (None,{},dict(requesterId='not-numeric',requesterUsername='That1Gunner560',evidenceSource='S123456789012N01'),
+                      dict(requesterId='246554485',requesterUsername='bad name',evidenceSource='S123456789012N01'),
+                      dict(requesterId='246554485',requesterUsername='That1Gunner560',evidenceSource='S001'),
+                      dict(requesterId='246554485',requesterUsername='That1Gunner560',evidenceSource='S123456789012N01',approved=True)):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                t.request_provenance({'requestProvenance':value})
+
+    def test_request_evidence_needs_exact_public_comment_reference(self):
+        url='https://github.com/That1Gunner560/BondaiHarness/issues/12#issuecomment-12345'
+        row=dict(kind='reference',origin=url,requestEvidence=dict(requesterId='246554485',
+                 requesterUsername='That1Gunner560',origin=url))
+        self.assertEqual(t.request_evidence(row),row['requestEvidence'])
+        for invalid in ('https://example.com/issues/12#issuecomment-12345',
+                        'https://github.com/That1Gunner560/BondaiHarness/issues/12',
+                        url+'?secret=x'):
+            bad=copy.deepcopy(row);bad['origin']=bad['requestEvidence']['origin']=invalid
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):t.request_evidence(bad)
+        row['kind']='owner'
+        with self.assertRaises(ValueError):t.request_evidence(row)

@@ -83,7 +83,7 @@ Append this shape to `governance/changes.json`. Include the receipt and all modi
 }
 ```
 
-### Verify and request review
+### Verify and merge eligible work
 
 ```sh
 git fetch origin --prune
@@ -94,7 +94,7 @@ python3 -m unittest discover -s tests -p "test*.py" -v
 git status --short
 ```
 
-If main advanced, first [reconcile the histories](../collaboration/workflow.md). Sealing hashes declared paths and rebuilds the four views. Remaining nulls mean intentional deletions. Inspect them. Repeat sealing after changes to the handoff or deliverables. Stage only intended files, inspect `git diff --cached`, commit, push and open a pull request. An agent without execution access must disclose unrun checks and hand off to a checkout with Python before claiming verification.
+If main advanced, first [reconcile the histories](../collaboration/workflow.md). Sealing hashes declared paths and rebuilds the four views. Remaining nulls mean intentional deletions. Inspect them. Repeat sealing after changes to the handoff or deliverables. Stage only intended files, inspect `git diff --cached`, commit, push and open a pull request. Self-merge eligible nonconflicting work after checks; coordinate actual competing edits or queue a significant decision and move on. An agent without execution access must disclose unrun checks and hand off to a checkout with Python before claiming verification.
 
 ## Example B · Replace behavior
 
@@ -104,3 +104,15 @@ Suppose a future owner explicitly changes a test retry default while keeping pro
 - Add a new product decision using `replace` and the prior ID in `replaces`. State the new default and preservation of production and overrides. Record the relevant source excerpts and whether implementation is authorized.
 - With execution approval, list exact implementation and test paths. Check both environments and overrides. Record the new decision ID, changed paths, verification and any skipped cases in the change entry. Seal, inspect, and run both governance and product checks.
 - Check that the old ID remains in history, the new ID is active and the old one points to its successor. Keep old evidence intact. A release still needs its own authorization.
+
+For a new, verified request with a task-owned reference source, an optional task and change record field can have this structure (illustrative IDs; do not use them as evidence):
+
+```json
+"requestProvenance": {
+  "requesterId": "12345",
+  "requesterUsername": "ExampleRequester",
+  "evidenceSource": "S123456789012N01"
+}
+```
+
+The local reference source includes matching optional `requestEvidence` metadata: `requesterId`, `requesterUsername`, and the exact verified public GitHub issue/PR comment URL as `origin`; registered source `origin` must match and the source bytes remain pinned. The verifying agent checks the real comment identity. If the requester is unverified or the evidence is not suitable for public registration, omit both provenance fields. This does not alter the contributor, agent, approval or review process.

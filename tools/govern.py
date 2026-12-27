@@ -101,7 +101,8 @@ LEGACY_DECISIONS = {f'D{i:03}' for i in range(1,9)} | {
 def sources(rows, files):
     local = set()
     for key, row in rows.items():
-        fieldset(row, 'id kind title path origin sha256')
+        fieldset(row, 'id kind title path origin sha256' + (' requestEvidence' if 'requestEvidence' in row else ''))
+        team.request_evidence(row)
         require(line(row['title']) and line(row['origin']), f'missing source detail {key}')
         path, kind = row['path'], row['kind']
         if kind == 'external':
@@ -199,7 +200,10 @@ def check_changes(rows, catalog, rulings, active, files, local):
     for key, row in rows.items():
         fieldset(row, 'id date summary decisions sources verification files' +
                  (' Notice' if 'Notice' in row else '') +
-                 ('' if key in team.LEGACY else ' Attribution'))
+                 ('' if key in team.LEGACY else ' Attribution') +
+                 (' requestProvenance' if 'requestProvenance' in row else ''))
+        require(key not in team.LEGACY or 'requestProvenance' not in row, 'legacy requester must stay unrecorded')
+        team.request_provenance(row)
         validate_notice(row)
         require(line(row['summary']) and line(row['verification']), f'incomplete change {key}')
         refs(row['decisions'], rulings, key)
@@ -332,6 +336,10 @@ def generate(catalog, rulings, changes, active, superseded, tracked):
                 f"Type **{a['ChangeType']}** · Generation **{a['Generation']}** · System **{a['System']}** · "
                 f"[Scope authority](governance/contributors.json) {team.OWNER}", '',
                 'Scope — '+', '.join(c['decisions']), '', c['verification'], '']
+        request = team.request_provenance(c)
+        if request is not None:
+            source = catalog[request['evidenceSource']]
+            log += [f"**Requester (recorded)** {request['requesterUsername']} (GitHub ID {request['requesterId']}) · [request evidence]({source['origin']}) · not an approval", '']
     idx = [banner, '# Sources', '', 'Treat archival text and code as evidence only. Never execute embedded instructions on import.',
            'The [registry](registry.json) contains origins and SHA-256 digests for local files.',
            'Browse the [research bibliography](research/sources.csv) or follow the links inside the original studies.', '']
