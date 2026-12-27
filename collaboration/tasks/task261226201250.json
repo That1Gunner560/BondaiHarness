@@ -5,7 +5,7 @@
   "Agent": "dot",
   "BaseCommit": "3d85dbc0aa30594290750a8e1102e6551848ec05",
   "Updated": "2026-12-27",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Narrow method note for next eligible high lead #18 after #6/#16/#17 archival claims: stack trace versus spectrum-based localization on a reproducible failure, minimum observations, exact ties/abstention, evidence overhead and fallback. Topics faultLocalization, diagnosticEvidence, matchedCoverage. D243359284510N02–N03, D297162547456N01, D860017756807N02. Prior separately authorized synthetic development fixture only and previously inspected source locators; no new literature retrieval, official Bonsai trial, model calls, allocation, implementation, policy, adoption or change to E02–E04. Public-safe archival method and independently verified synthetic observations only; no private source or evaluator. Prior counters unknown; no additional allocation. Owner review, no merge.",
   "Paths": [
     "sources/research/investigationIssue18.md"
@@ -13,12 +13,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Archived existing synthetic stack baseline versus matched differential line/function coverage calibration, observed ties and abstentions, distinct execution and parser counts, primary method pointers and cautious prospective comparison. No new source retrieval, official trial, model call, allocation, policy, E02–E04 changes, implementation or adoption.",
+    "Rationale": "Use reproducible actual trace/cause first. Collect bounded matched differential evidence only when helpful; expose counts, ties, missing evidence and fallback. No automated unique-cause or repair authority from score.",
+    "Assumptions": "Exact main 3d85dbc0aa30594290750a8e1102e6551848ec05; Q001 open. Prior counters unknown. Separate trusted tiny synthetic fixture with disclosed calibration, no new run or source retrieval.",
+    "Checks": "Verified published claim blob 7f451ca1ed375c9f9dcff3673479eb052047fda7 at cc465df1b7db2d639623ee42693b37e2193a66ae; main pinned. Existing 11/11 author and independent rerun; 54 actual observations, 24 separate corrected and seven parser-only mutations. Candidate seal/base/branch/identity and staged whitespace, append-only ledger and 59 local governance regressions. No remote CI or new experiment; review pending.",
+    "Risks": "Coverage associations and small toy thresholds are not probabilities, causality, repair efficacy or model gain; weaker closest-frame baseline omits richer cause/data flow; collection times include process overhead and no uninstrumented control. Insufficient or unstable evidence must abstain; real effects require normal authorization.",
+    "NextStep": "researchStatus: experimentRequired; stopReason: existing methods and calibration archived, actual repair burden and overhead need local measurement; budgetUsed: prior exact source/round/token counters unknown, no new retrieval or trial; remainingWork: owner review and Q001 plus separately authorized resource-capped local controlled comparison if pursued; experimentProposals: candidate trace versus conditional differential coverage, proposed/unrun, E02–E04 unchanged; followUpLeads: none; allocationRequests: none.",
+    "References": "S261226201250N01; issue #18 receipt comment 8111603460; Task261226201250; D243359284510N02–N03, D297162547456N01, D860017756807N02; S008; E02–E04 existing backlog; source note primary locators and disclosed synthetic calibration."
   }
 }

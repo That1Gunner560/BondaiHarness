@@ -254,5 +254,13 @@
     "path": "sources/owner/researchPriorityRequest.txt",
     "origin": "Bonsai Harness owner message, 26 December 2026 (Pacific). Complete instruction with final newline added.",
     "sha256": "67903029561b2fede19f8998c6651c2d224ce98bf6a9f596d942c5eab42f6326"
+  },
+  {
+    "id": "S261226201250N01",
+    "kind": "recommendation",
+    "title": "Issue 18 trace-first conditional differential coverage localization methods and synthetic calibration",
+    "path": "sources/research/investigationIssue18.md",
+    "origin": "Existing prior preparation and primary method pointers archived under issue #18 claim receipt 8111603460; independently rerun synthetic observations; no new literature or official trial.",
+    "sha256": "6951ee6e254d156ba5516475ef70c0900fd07bf4feba9a2a13134af04fa68d4d"
   }
 ]

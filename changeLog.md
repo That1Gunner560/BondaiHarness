@@ -64,6 +64,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-27 · C261226201250N01
+
+Archive issue #18 trace-first and conditional differential-coverage method with synthetic fault-localization calibration, explicit ties, abstention and local comparison limits; preserve E02–E04.
+
+**Contributor** [jdnm25](collaboration/tasks/task261226201250.json) (GitHub ID 58309536) · **Agent** dot
+
+Type **research** · Generation **shared** · System **research** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D243359284510N02, D243359284510N03, D297162547456N01, D860017756807N02
+
+Exact published claim, main source pin and source digest; prior ledger prefixes and decisions preserved; local base/branch/submitter checks, staged whitespace and 59 governance regressions. Existing 11/11 synthetic fixture tests independently rerun; no new retrieval, model call, official trial, allocation, remote CI or production change.
+
 ### Change · 2026-12-26 · C609671560904N01
 
 Require priority when filing leads, order eligible work by importance, and provide a read-only queue checker. Verified the eleven owner-requested issues #16–#26.

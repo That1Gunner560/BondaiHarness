@@ -460,5 +460,31 @@
       "Why": "A newer or recently edited issue should not displace a more important eligible question.",
       "Action": "Use docs/researchPriority.md when filing or selecting leads. Check permissions, budget and claims separately. Flag invalid priority metadata."
     }
+  },
+  {
+    "id": "C261226201250N01",
+    "date": "2026-12-27",
+    "summary": "Archive issue #18 trace-first and conditional differential-coverage method with synthetic fault-localization calibration, explicit ties, abstention and local comparison limits; preserve E02–E04.",
+    "decisions": [
+      "D243359284510N02",
+      "D243359284510N03",
+      "D297162547456N01",
+      "D860017756807N02"
+    ],
+    "sources": [
+      "S261226201250N01"
+    ],
+    "verification": "Exact published claim, main source pin and source digest; prior ledger prefixes and decisions preserved; local base/branch/submitter checks, staged whitespace and 59 governance regressions. Existing 11/11 synthetic fixture tests independently rerun; no new retrieval, model call, official trial, allocation, remote CI or production change.",
+    "files": {
+      "collaboration/tasks/task261226201250.json": "906a9c1f6af6678e6115885671bd6abf9ecd6859e81ced66d73c95b244a9646d"
+    },
+    "Attribution": {
+      "ContributorId": "58309536",
+      "Username": "jdnm25",
+      "Agent": "dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "research"
+    }
   }
 ]
