@@ -5,7 +5,7 @@
   "Agent": "dot",
   "BaseCommit": "35d5f2e210b19805b9a82a84c50176ee912e9600",
   "Updated": "2026-12-27",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "#91 documentationFidelity, contextRepresentation, roundtripEval; adjacent E11; #92 humanReview, evidencePresentation, reviewCost; distinct from #23 escalation; #93 maintainability, technicalDebt, structuralDrift; extends #17; #94 libraryVersion, APIContracts, dependencyHallucination; distinct from environment setup; #95 codeReuse, duplicateImplementation, affordanceSearch; E07 adjacent; #96 memoryEvaluation, longitudinalRetention, correction; distinct from localization benchmark; independent deep external review only, 20k estimated tokens, max12 retrievals and 3 rounds per issue, no trial or extra allocation",
   "Paths": [
     "sources/research/investigationIssue91.md",
@@ -18,12 +18,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Archived independently prepared source notes for #91, #92, #93, #94, #95, #96; evidence only.",
+    "Rationale": "Separate external methods from local performance; preserve contrary evidence and limitations.",
+    "Assumptions": "Per-note conclusions/counters preserved verbatim; no new authority or retroactive budget inference. Q001/P001 deferred; P002 existing authorized accessible redacted data only, awaiting suitable inputs. No product adoption.",
+    "Checks": "Exact current main 50e1d1ee72be828a33eb99e063ed8e42d38a9e9d, tree 3eec5746c150e35b42e8f8b544cee5fe576dfbdf; published claim head 108f8b76698f73055ec2fb01abac556c56e77330, tree d7a0f8329b4e65fc73cac3b9436f78b3cf2157bd, original claim base 35d5f2e210b19805b9a82a84c50176ee912e9600 preserved. Exact source paths/bytes/footers, unchanged historical ledger prefixes, seal, base, branch, contributor and staged whitespace; baseline/candidate 65/65 local regressions. No remote CI, provider trial or product tests.",
+    "Risks": "External methods do not establish local benefit, actual provider compatibility or safety; any held or incomplete lead remains open until separately dispositioned.",
+    "NextStep": "Use each source note’s seven-field footer for status, stopping reason and actual counters; where experimentRequired, durable proposed/unrun local backlog entry is needed before closure/reroute. No trial or new allocation by archival. Root verifies exact published result and issues separately.",
+    "References": "https://github.com/That1Gunner560/BondaiHarness/issues/91#issuecomment-8114086442; https://github.com/That1Gunner560/BondaiHarness/issues/92#issuecomment-8114087880; https://github.com/That1Gunner560/BondaiHarness/issues/93#issuecomment-8114088675; https://github.com/That1Gunner560/BondaiHarness/issues/94#issuecomment-8114089823; https://github.com/That1Gunner560/BondaiHarness/issues/95#issuecomment-8114090986; https://github.com/That1Gunner560/BondaiHarness/issues/96#issuecomment-8114092095; source IDs S261226224200N01, S261226224200N02, S261226224200N03, S261226224200N04, S261226224200N05, S261226224200N06; current authority D297162547456N01, D243359284510N02, D243359284510N03, D609671560904N01, D609671560904N02, D821604731592N01, D821604731592N03"
   }
 }
