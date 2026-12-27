@@ -7,12 +7,12 @@ This is Bonsai's operating procedure for implementing the [infrastructure reques
 | Question | Evidence to use |
 | --- | --- |
 | What behavior was approved? | Exact owner wording and the decision's scope, including exclusions and exceptions. |
-| Can it be implemented? | Explicit work authorization covering this action. Design approval alone leaves execution pending. |
+| Can it be implemented? | Explicit work authorization or bounded [standing delegation](autonomousProgress.md) covering this action. Significant design approval alone leaves execution pending. |
 | What exists? | Actual working files and the dated change record. |
 | What works? | Results from specified checks on an identified revision, including failures and skips. |
 | What shipped? | Separate owner release approval for a specific Git commit, verified against an independently retained SHA. |
 
-A proposal may be recorded immediately. Approval, implementation, verification and release can happen on different dates. Record each transition separately. Keep any explicit owner hold in the queue and stop only affected work until its stated conditions are met. A newer statement resolves a conflict only when its scope is clear. Log both sources and the resolution. An unresolved conflict blocks that part of the change.
+A proposal may be recorded immediately. Approval, implementation, verification and release can happen on different dates. Record each transition separately. Queue significant decisions and keep any explicit owner hold in the queue; stop only affected work until its stated conditions are met. A newer statement resolves a conflict only when its scope is clear. Log both sources and the resolution. An unresolved conflict blocks that part of the change.
 
 ## Capture evidence once
 
@@ -70,4 +70,4 @@ Include ContributorId, Username, Agent, ChangeType, Generation and System in eac
 
 Use [the worked procedure](examples.md) against a trusted base. Preserve previous array entries, source bytes and prior IDs. Compare before merging, especially after rebases. Inspect changes to the checker, workflow, test selection, ignore rules and permissions directly. A failed check calls for restoring missing work or recording an authorized change. Never reset history to obtain a pass. For accidental edits restore only affected paths from a verified revision, preserve unrelated work and log the correction.
 
-The validator cannot authenticate a speaker, infer the intent of a quote, detect every invented behavior inside an authorized file or prove test quality. Content review and behavioral tests remain essential. A local check cannot prevent a direct push. For enforced review use a protected branch with required checks and separate review of governance changes where available. Verify a release pin against an independent owner record before calling it canonical. If a source or revision cannot be checked, report the gap.
+The validator cannot authenticate a speaker, infer the intent of a quote, detect every invented behavior inside an authorized file or prove test quality. Self-verification of content and behavioral tests remain essential; peer review only for actual concurrent overlap. See [autonomous progress](autonomousProgress.md). A local check cannot prevent a direct push. For enforced review use a protected branch with required checks and separate review of governance changes where available. Verify a release pin against an independent owner record before calling it canonical. If a source or revision cannot be checked, report the gap.

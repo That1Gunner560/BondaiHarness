@@ -86,8 +86,15 @@ class CollaborationTests(unittest.TestCase):
                 publish(self.claim('223456789012','docs/other.md'))
                 self.assertEqual(len(c.board()), 2)
                 publish(self.claim('223456789012'))
-                with self.assertRaisesRegex(ValueError,'overlap'):
-                    c.board()
+                self.assertEqual(len(c.board()), 2)  # parked overlap is advisory
+                c.board(self.claim())
+                active = self.claim('223456789012')
+                active['Status'] = 'Active'
+                publish(active)
+                self.assertEqual(len(c.board()), 2)  # board does not stall unrelated work
+                with self.assertRaisesRegex(ValueError, 'overlap'):
+                    c.board(self.claim())
+                c.board(self.claim('323456789012', 'docs/independent.md'))
                 c.git('update-ref','refs/remotes/origin/main','HEAD')
                 self.assertEqual([r['TaskId'] for r in c.board()], ['Task123456789012'])
 
