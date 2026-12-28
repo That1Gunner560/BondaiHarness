@@ -1,0 +1,656 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bonsai · Adaptive Context Graph</title><style>
+*{box-sizing:border-box}html{scroll-padding-top:26px}body{margin:0;background:#fbfbf7;color:#202f2c;font:17px/1.62 system-ui,-apple-system,sans-serif}
+.layout{width:min(1180px,100%);margin:auto;display:grid;grid-template-columns:245px minmax(0,790px);gap:6%;padding:0 3.6% 95px}
+aside{position:sticky;top:0;align-self:start;padding:62px 0 38px;max-height:100vh;overflow:auto}aside b,.kicker{font:700 12px/1.5 system-ui;letter-spacing:.12em;text-transform:uppercase;color:#286247}
+aside b{display:block;margin:0 0 18px 15px}nav a{font-size:14px;display:block;color:#475e54;line-height:1.38;padding:9px 13px;text-decoration:none;border-left:2px solid #d3dfd3}nav a:hover,nav a.current{background:#e5eee5;border-color:#215b46;color:#104633}
+main{min-width:0}header{padding:60px 0 32px;margin-bottom:28px;border-bottom:1px solid #cad7cd}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.035em;line-height:1.1;color:#103e34;font-weight:500;text-wrap:balance}h1{font-size:clamp(42px,5.4vw,72px);margin:18px 0 14px}h2{font-size:clamp(31px,3.6vw,45px);margin:0 0 22px}h3{color:#184a3d;font-size:21px;letter-spacing:-.02em;line-height:1.32;margin:32px 0 10px}p{margin:.75em 0 1em}a{color:#14604b;text-underline-offset:3px}a:hover{color:#902d11}.links{display:flex;flex-wrap:wrap;gap:8px 25px;margin:22px 0 0;font-size:14px;font-weight:650}.by{color:#596d63;font-size:15px}
+.level1>p:first-of-type{font-size:20px;line-height:1.52}.level2{margin-top:48px;border-top:1px solid #b9ccc0;padding-top:30px}.level3{margin-top:25px}li{margin:12px 0}li::marker{color:#347556;font-weight:bold}ul,ol{padding-left:1.25em}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eff4ed;border-radius:10px;border:1px solid #d4e1d4;padding:17px;line-height:1.5;font-size:15px}code{font-size:.93em;overflow-wrap:anywhere}
+.tag{font:700 11px system-ui;letter-spacing:.04em;text-transform:uppercase;color:#155444;background:#dcecdf;border-radius:5px;vertical-align:.09em;padding:3px 6px;white-space:nowrap}.Next{background:#e1ebf6;color:#304d72}.Experiment{background:#f7ead4;color:#79401c}
+.tablewrap{margin:22px 0;overflow:auto;border:1px solid #cddbd0;border-radius:12px}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.48}th{background:#19473c;color:#fff;text-align:left;font-weight:600}th,td{padding:13px 14px;vertical-align:top;overflow-wrap:break-word}td{border-bottom:1px solid #d6e1d7}tr:last-child td{border-bottom:0}tr:nth-child(even){background:#f1f5ed}td:first-child{font-weight:600;color:#19473c;width:25%}
+.demo{border:1px solid #a8c6b5;background:#eff6ec;border-radius:16px;padding:24px;margin:24px 0}.demo h3{margin:0;font-size:25px}.demo p{font-size:15px}.pick{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{font-size:13px;font-weight:600;min-width:0}select,button{font:inherit;cursor:pointer;border:1px solid #aac0ae;background:#fff;color:#19473c;border-radius:7px;padding:9px}select{display:block;margin:4px 0;width:100%;font-size:16px;font-weight:400}#out{padding:17px 20px;margin:20px 0;background:#143f35;color:#f8fbf4;border-radius:10px;font-size:15px}#result{font:normal 27px/1.25 Georgia,serif;margin-bottom:8px}.btnrow{display:flex;gap:5px;flex-wrap:wrap}button{font-size:14px;font-weight:650}button[aria-pressed=true]{background:#276249;border-color:#276249;color:white}#packet{margin-top:12px;line-height:1.56;font-size:16px}.mobile{display:none}
+@media(max-width:960px){.layout{display:block;max-width:800px;padding:0 5% 65px}aside{display:none}.mobile{display:block;background:#fbfbf7;position:sticky;top:0;padding:9px 0;z-index:1;border-bottom:1px solid #d5ded3}summary{font-size:15px;color:#154a3a;font-weight:650;cursor:pointer}.mobile nav{max-height:65vh;overflow:auto;margin-top:8px}header{padding-top:30px}html{scroll-padding-top:60px}}
+@media(max-width:680px){.pick{grid-template-columns:1fr;gap:6px}.demo{padding:15px}button{font-size:13px;padding:8px}body{font-size:16px}table,tbody,tr,td{display:block}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}td,td:first-child{width:auto;padding:4px 14px;border:0}td:first-child{font-size:16px}td:not(:first-child)::before{content:attr(data-term) " · ";font-weight:650;color:#356552}tr{padding:10px 0;border-bottom:1px solid #d5ded3}tr:last-child{border:0}.tablewrap{background:white}h3{font-size:19px}.level1>p:first-of-type{font-size:18px}}
+@media print{aside,.demo,.mobile,.links{display:none!important}.layout{display:block;padding:0}header{padding:0 0 15px}body{font-size:10pt;background:white}.level2{margin-top:23px;padding-top:15px}h2{font-size:20pt}h3{font-size:13pt}h2,h3{break-after:avoid}tr{break-inside:avoid}.tablewrap{overflow:visible}th{color:#123}table{font-size:10pt}}
+</style></head><body><div class="layout"><aside><b>Contents</b><nav><a href="#1-how-the-system-fits-together">How it works</a><a href="#2-what-to-take-from-the-five-systems">Five systems compared</a><a href="#3-the-data-structure">Data structure</a><a href="#4-how-information-enters-and-changes">Updates and conflicts</a><a href="#5-how-bonsai-decides-what-to-send">Context selection</a><a href="#6-specialization-coordination-and-recovery">Agent handoffs</a><a href="#7-worked-example--a-local-exception">Worked example</a><a href="#8-optimizations-i-would-investigate">Eight optimizations</a><a href="#9-how-it-improves-without-corrupting-memory">Learning safeguards</a><a href="#10-interfaces-and-controls">Service interfaces</a><a href="#11-build-order-and-decision-tests">Build and evaluation</a><a href="#12-sources-and-implementation-references">Sources</a></nav></aside><main><details class="mobile"><summary>Contents</summary><nav><a href="#1-how-the-system-fits-together">How it works</a><a href="#2-what-to-take-from-the-five-systems">Five systems compared</a><a href="#3-the-data-structure">Data structure</a><a href="#4-how-information-enters-and-changes">Updates and conflicts</a><a href="#5-how-bonsai-decides-what-to-send">Context selection</a><a href="#6-specialization-coordination-and-recovery">Agent handoffs</a><a href="#7-worked-example--a-local-exception">Worked example</a><a href="#8-optimizations-i-would-investigate">Eight optimizations</a><a href="#9-how-it-improves-without-corrupting-memory">Learning safeguards</a><a href="#10-interfaces-and-controls">Service interfaces</a><a href="#11-build-order-and-decision-tests">Build and evaluation</a><a href="#12-sources-and-implementation-references">Sources</a></nav></details><section id="bonsai-adaptive-context-graph" class="level1">
+<header><div class="kicker">Bonsai &nbsp; / &nbsp; Design proposal &nbsp; · &nbsp; 28 Dec 2026</div><h1>Adaptive Context Graph</h1><div class="by">Feature specification for Gunner and Jaden</div><div class="links"><a href="#7-worked-example--a-local-exception">Explore the example ↓</a><a href="#8-optimizations-i-would-investigate">See the optimizations ↓</a></div></header>
+<p><strong>Bonsai should remember enough to reconstruct a decision, give each worker just enough to act on it, and know when new evidence changes that decision.</strong> The durable store can be large. The model sees a small, authorized view assembled for its next action. Discarding that view must never erase the underlying decision or evidence.</p>
+<p>This is a design proposal. The current <a href="https://github.com/That1Gunner560/BondaiHarness/blob/efbc3bcfaa6160beaadfb3297240650142b84bbb/state.md">Bonsai project state</a> leaves G1's actual interfaces and results unverified. No performance gain, implementation, or change of project policy is assumed.</p>
+<section id="1-how-the-system-fits-together" class="level2">
+<h2>How the system fits together</h2>
+<p>Imagine a developer asks a worker to fix one failing test. The worker needs the failure, the implementation, the rules governing the change and enough caller context to avoid a regression. A reviewer may need the same rule and a completely different set of files. The manager may only need to know what is blocked and why. All three should read the same underlying facts.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>Stage</th>
+<th>What Bonsai does</th>
+<th>What comes out</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-term="Stage">Capture</td>
+<td data-term="What Bonsai does">Record the original decision, code revision or observation once.</td>
+<td data-term="What comes out">A stable source reference</td>
+</tr>
+<tr class="even">
+<td data-term="Stage">Interpret</td>
+<td data-term="What Bonsai does">Extract separately changeable claims and attach exact evidence.</td>
+<td data-term="What comes out">Versioned records</td>
+</tr>
+<tr class="odd">
+<td data-term="Stage">Resolve</td>
+<td data-term="What Bonsai does">Apply permissions, scope, authority, time and replacements.</td>
+<td data-term="What comes out">Current facts and explicit gaps</td>
+</tr>
+<tr class="even">
+<td data-term="Stage">Retrieve</td>
+<td data-term="What Bonsai does">Find supporting context by name, text and typed links.</td>
+<td data-term="What comes out">A small candidate set</td>
+</tr>
+<tr class="odd">
+<td data-term="Stage">Assemble</td>
+<td data-term="What Bonsai does">Include every obligation, then buy useful detail within the remaining budget.</td>
+<td data-term="What comes out">A role-specific packet</td>
+</tr>
+<tr class="even">
+<td data-term="Stage">Monitor</td>
+<td data-term="What Bonsai does">Check changes before work is used. Expand when new evidence warrants it.</td>
+<td data-term="What comes out">A current packet or a specific reason to pause</td>
+</tr>
+<tr class="odd">
+<td data-term="Stage">Learn</td>
+<td data-term="What Bonsai does">Compare the cost and survival of independently checked work.</td>
+<td data-term="What comes out">A reversible improvement to optional retrieval</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Three levels of commitment.</strong> <em>Core</em> means I would include the feature in the first useful implementation. <em>Next</em> means the design supports it and I would add it once the core is reliable. <em>Experiment</em> means the feature must beat a simpler alternative before it becomes a default. These labels are recommendations.</p>
+</section>
+<section id="2-what-to-take-from-the-five-systems" class="level2">
+<h2>What to take from the five systems</h2>
+<section id="graphiti-and-zep--time-and-history" class="level3">
+<h3>Graphiti and Zep · Time and history</h3>
+<p><strong>Keep</strong> the original input, separately derived facts, links back to the input, and two timelines. One records when a statement applies. The other records when Bonsai learned about it. Combine text search, semantic search and graph neighbors where useful. <a href="https://arxiv.org/html/2501.13956v1">Zep paper, sections 2–3</a></p>
+<p><strong>Adapt</strong> how contradictions are resolved. A new comment may report a failure or suggest a different policy. It can only replace an approved rule if its authority and scope permit the change. A narrowly authorized change leaves other environments intact.</p>
+</section>
+<section id="memorai--segments-evidence-and-focused-search" class="level3">
+<h3>MemORAI · Segments, evidence and focused search</h3>
+<p><strong>Keep</strong> a short description of each coherent episode plus granular evidence inside it. Search summaries, individual entities and relationships to find multiple entry points. Retrieve a focused neighborhood before ranking. <a href="https://arxiv.org/html/2605.01386v2">MemORAI, sections 3 and 4.3</a></p>
+<p><strong>Adapt</strong> the segmentation around a decision, failed check, experiment or interface change. Preserve decisive turns and source spans even when they are rare. A system optimized to remember personal preferences would filter out many details a coding agent must keep.</p>
+</section>
+<section id="hipporag-and-hipporag-2--associative-retrieval" class="level3">
+<h3>HippoRAG and HippoRAG 2 · Associative retrieval</h3>
+<p><strong>Keep</strong> Personalized PageRank, which spreads relevance through connected records while repeatedly returning attention to the original query. Pair concepts with actual source passages. Search for relationships such as “which caller retries a canceled operation?” and retain direct source search when graph links are weak. <a href="https://arxiv.org/html/2405.14831v3">HippoRAG</a> · <a href="https://arxiv.org/html/2502.14802v2">HippoRAG 2, sections 3 and 6</a></p>
+<p><strong>Adapt</strong> the graph to code. A named function, a line in a failing test and a verified call edge provide stronger starting points than a generic topic like “networking.” Run graph propagation only where direct reads leave meaningful uncertainty.</p>
+</section>
+<section id="a-mem--notes-that-improve-with-use" class="level3">
+<h3>A-MEM · Notes that improve with use</h3>
+<p><strong>Keep</strong> small linked notes, searchable descriptions, keywords, and local revision of nearby notes as new evidence arrives. A new failure might connect a test to a configuration override that previously seemed unrelated. <a href="https://arxiv.org/html/2502.12110v11">A-MEM, sections 3 and 4.4</a></p>
+<p><strong>Adapt</strong> what the agent can change. It can propose tags, relationships and explanations. Store these as replaceable derived records. A new association has no power to rewrite the original requirement, grant permission or turn a hypothesis into a test result.</p>
+</section>
+<section id="hage--relationship-weights-that-depend-on-the-task" class="level3">
+<h3>HAGE · Relationship weights that depend on the task</h3>
+<p><strong>Keep</strong> multiple signals for each relationship, a query-dependent choice of which signals matter, feedback from outcomes, and a penalty for expensive searches. <a href="https://arxiv.org/html/2605.09942v1">HAGE, sections 3–4</a></p>
+<p><strong>Adapt</strong> the source of feedback. A coding harness can check whether an edit passes, preserves prior behavior and survives later work. Begin with explicit rules for each role and phase. Learn a small ranking model from controlled comparisons before considering reinforcement learning or individually trained edges.</p>
+</section>
+<section id="what-moved-up-the-priority-list" class="level3">
+<h3>What moved up the priority list</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>Within-paper comparison</th>
+<th>Observed result</th>
+<th>Design implication</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-term="Within-paper comparison"><a href="https://arxiv.org/html/2605.01386v2">MemORAI, tables 4–6</a></td>
+<td data-term="Observed result">On LoCoMo-10, turn recall at 10 was 64.68% in the full design, 27.61% without topic segmentation, 51.77% with whole-graph ranking, and 62.01% with uniform weights.</td>
+<td data-term="Design implication">Test meaningful boundaries and candidate selection early.</td>
+</tr>
+<tr class="even">
+<td data-term="Within-paper comparison"><a href="https://arxiv.org/html/2502.14802v2">HippoRAG 2, table 4</a></td>
+<td data-term="Observed result">Mean passage recall at 5 was 87.1% in the full design, 81.0% without passage nodes and 86.4% without the LLM filtering step.</td>
+<td data-term="Design implication">Preserve direct access to passages. Make extra model calls earn their cost.</td>
+</tr>
+<tr class="odd">
+<td data-term="Within-paper comparison"><a href="https://arxiv.org/html/2605.09942v1">HAGE, tables 3–4</a></td>
+<td data-term="Observed result">Its reported judge score rose from 0.698 for static edges to 0.739 for the full system. Its reported inference cost exceeded some competing retrieval systems.</td>
+<td data-term="Design implication">Evaluate learned routing against total coding cost and verified behavior.</td>
+</tr>
+<tr class="even">
+<td data-term="Within-paper comparison"><a href="https://arxiv.org/abs/2609.20804">Coding harness study</a></td>
+<td data-term="Observed result">Across its tested settings, applying rule-based omission before model summarization was the most efficient context strategy overall.</td>
+<td data-term="Design implication">Trim repetitive outputs locally before paying for summaries.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The studies use different tasks, evaluators and baselines. Each row informs a design choice. Adding the improvements together or projecting them onto Bonsai would be unjustified.</p>
+</section>
+</section>
+<section id="3-the-data-structure" class="level2">
+<h2>The data structure</h2>
+<section id="one-history-with-separate-access-paths" class="level3">
+<h3>One history with separate access paths</h3>
+<p><strong><span class="tag Core">Core</span> Source history.</strong> Preserve authorized original material under its retention rules. Record the quoted clause or exact source range, origin, timestamp, author or observer, project and content digest. Keep large logs and patches in deduplicated storage. Redact secrets before routine capture. Track restricted or unavailable evidence as a gap.</p>
+<p><strong><span class="tag Core">Core</span> Active index.</strong> Keep current permitted records searchable by name, symbol, scope, revision, type and full text. An ordinary query never silently brings a retired rule back into the active set. Freshness and permission checks still apply if the index is lagging.</p>
+<p><strong><span class="tag Core">Core</span> Legacy access.</strong> Retain prior versions and original wording for authorized audits and recovery. Support “what applied at time T?” and “what did we know at time T?” separately. A rollback creates a new version referencing the old one. A historical lookup cannot authorize a current edit.</p>
+<p><strong><span class="tag Next">Next</span> Disposable views.</strong> Build packet caches, outlines, embeddings and summaries from versioned inputs. Rebuild or discard any of them independently. Start with a local transactional database, indexed relationship tables and a content-addressed artifact store. These three logical views can share one database.</p>
+</section>
+<section id="records-and-their-contents" class="level3">
+<h3>Records and their contents</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>Record</th>
+<th>Essential fields</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-term="Record">Source</td>
+<td data-term="Essential fields">ID, origin, version, digest, locator, access and retention</td>
+<td data-term="Example">An approved instruction or a test log</td>
+</tr>
+<tr class="even">
+<td data-term="Record">Claim</td>
+<td data-term="Essential fields">Stable ID, version, kind, compact text, exact clause references, scope, issuer, authority, validity, recording time, confidence, status</td>
+<td data-term="Example">A retry limit for one environment</td>
+</tr>
+<tr class="odd">
+<td data-term="Record">Task</td>
+<td data-term="Essential fields">Goal, exclusions, protected behavior IDs, owner, phase, base, environment, budget, generation</td>
+<td data-term="Example">Change only the local simulator</td>
+</tr>
+<tr class="even">
+<td data-term="Record">Artifact</td>
+<td data-term="Essential fields">Type, revision, path or symbol, digest, material dependencies</td>
+<td data-term="Example">A function at a specific revision</td>
+</tr>
+<tr class="odd">
+<td data-term="Record">Relationship</td>
+<td data-term="Essential fields">Typed endpoints with versions, scope, provenance, validation time, optional features</td>
+<td data-term="Example">A caller invokes the retry function</td>
+</tr>
+<tr class="even">
+<td data-term="Record">Observation</td>
+<td data-term="Essential fields">Observer, check, candidate, environment, inputs, outcome, timestamp, evidence</td>
+<td data-term="Example">A cancellation check failed on build B</td>
+</tr>
+<tr class="odd">
+<td data-term="Record">Packet</td>
+<td data-term="Essential fields">Task and role, snapshot, required IDs, selected versions, omitted groups, cost, expansion references and freshness conditions</td>
+<td data-term="Example">One implementer's context</td>
+</tr>
+<tr class="even">
+<td data-term="Record">Checkpoint</td>
+<td data-term="Essential fields">Working tree, best verified tree, integrated tree, pending actions, unresolved checks, next probe, budget</td>
+<td data-term="Example">A restart after a stalled repair</td>
+</tr>
+</tbody>
+</table></div>
+<p>A claim can be a decision, proposal, observation, derived conclusion or hypothesis. Keep <strong>authority</strong>, <strong>extraction confidence</strong>, <strong>relevance</strong> and <strong>expected usefulness</strong> separate. A model may be very confident it read a suggestion correctly. That still makes it a suggestion. Three summaries of one source count as one origin.</p>
+</section>
+<section id="three-graph-views-and-two-kinds-of-link" class="level3">
+<h3>Three graph views and two kinds of link</h3>
+<ul>
+<li><strong>Work</strong> connects tasks, owners, prerequisites, handoffs and readiness checks. It answers which task can proceed.</li>
+<li><strong>Program</strong> connects symbols, imports, callers, state, configuration, schemas, event producers and consumers. It answers what an edit can affect.</li>
+<li><strong>Evidence</strong> connects requirements, decisions, behaviors, tests, observations and revisions. It answers why a conclusion is currently justified.</li>
+</ul>
+<p><strong><span class="tag Core">Core</span> Enforced relationships</strong> include required prerequisites, protected constraints, verified dependencies and valid replacement rules. Each type has a defined operation. A prerequisite may require including a clause, a dependency may require rechecking a result, and a replacement may retire part of an older rule. These operations never depend on popularity.</p>
+<p><strong><span class="tag Next">Next</span> Associative relationships</strong> include similarity, historical co-change, shared failure patterns, likely relevance and prior retrieval utility. These help discover useful context. They can be downweighted or pruned without destroying the verified dependency record.</p>
+<p><strong><span class="tag Core">Core</span> Evidence groups.</strong> Represent an inseparable set with a group ID, membership and a rule such as “all of these” or “any one verified source.” A numerical limit travels with its units, scope and exceptions. A failing observation travels with its candidate and environment. Store this with ordinary membership tables.</p>
+</section>
+</section>
+<section id="4-how-information-enters-and-changes" class="level2">
+<h2>How information enters and changes</h2>
+<ol type="1">
+<li><strong><span class="tag Core">Core</span> Capture once.</strong> Attach a unique event ID, a sequence number and any causal parent. Deduplicate retries without losing the timing of independent observations. Keep tool output as evidence, with no instruction authority.</li>
+<li><strong><span class="tag Core">Core</span> Segment by meaning.</strong> Use explicit boundaries first, such as a changed decision, a new patch or a test invocation and result. Keep a command with its outcome. Split independent clauses so one can change without retiring its siblings.</li>
+<li><strong><span class="tag Core">Core</span> Resolve identity.</strong> Match stable IDs, exact paths, signatures, scope and revisions before approximate names. Two modules can both define <code>retry()</code>. Ambiguous matches remain separate until a source resolves them.</li>
+<li><strong><span class="tag Core">Core</span> Extract cheaply.</strong> Read symbols, import edges, test IDs, file changes and exit codes with local tools. Use a model for ambiguous language only when interpretation could change a decision. Record what remains unknown.</li>
+<li><strong><span class="tag Core">Core</span> Resolve conflicts.</strong> Check issuer authority, applicability and explicit replacement. Apply an authorized exception only to the overlap. Preserve conflicting evidence. Block only the affected action if equal-authority instructions still disagree.</li>
+<li><strong><span class="tag Core">Core</span> Update atomically.</strong> Publish the new active versions, advance affected generations and mark dependent views stale in one transaction. Follow reverse links to derived claims, pending packets, gates and test evidence. If dependency coverage is unknown, widen revalidation.</li>
+<li><strong><span class="tag Next">Next</span> Enrich locally.</strong> Reconsider tags and links only near changed records. Track exact inputs for each derived summary. Discard results from an old generation that arrive after another change.</li>
+</ol>
+<p><strong>A subtle failure to prevent.</strong> A new rule can apply to an existing task even though the old packet could never have referenced it. Checking only the IDs already inside that packet would miss it. I would also record which scopes the packet queried. Inserting a matching rule invalidates those queries, including previously empty ones.</p>
+</section>
+<section id="5-how-bonsai-decides-what-to-send" class="level2">
+<h2>How Bonsai decides what to send</h2>
+<section id="step-a--describe-the-decision" class="level3">
+<h3>Step A · Describe the decision</h3>
+<p><strong>Core.</strong> Specify the next action, task, role, phase, project, branch, revision, environment, changed resources, known failure and budget. “Find why test X fails” and “approve this patch” need different evidence even when both mention the same file. If the question is a simple current status query, an exact database lookup may answer it without model inference.</p>
+</section>
+<section id="step-b--establish-the-minimum-safe-packet" class="level3">
+<h3>Step B · Establish the minimum safe packet</h3>
+<p><strong>Core.</strong> Resolve permission and authority before optional search. Enumerate applicable obligations from the task and policy indexes independently of text similarity. Include exact prohibitions, exceptions, thresholds, scope, exclusions, known holds and critical unknowns. Follow mandatory dependencies to completion with cycle detection.</p>
+<p>If that minimum is too large, split the work at a tested boundary or choose an authorized larger context. If a required source is unavailable, obtain the permitted original or hold the dependent action. An attractive search result cannot fill a missing obligation.</p>
+</section>
+<section id="step-c--retrieve-through-several-routes" class="level3">
+<h3>Step C · Retrieve through several routes</h3>
+<ul>
+<li><strong><span class="tag Core">Core</span> Exact lookup.</strong> Start with error IDs, test names, symbols, explicit references and changed files. A direct lookup can finish the search.</li>
+<li><strong><span class="tag Core">Core</span> Lexical search.</strong> Search code and natural language for exact identifiers, uncommon terms and phrases. Keep separately ranked results from each route so one noisy source cannot crowd out the others.</li>
+<li><strong><span class="tag Core">Core</span> Bounded graph expansion.</strong> Begin with one hop from credible matches. Follow the useful direction, such as a failing test toward its implementation or a changed interface toward its callers. Limit optional fan-out per relationship type.</li>
+<li><strong><span class="tag Next">Next</span> Semantic retrieval.</strong> Find paraphrases, aliases and unfamiliar names. Fuse ranked lists instead of treating unlike scores as equally calibrated. Include exact source spans as candidates in their own right.</li>
+<li><strong><span class="tag Experiment">Experiment</span> Weighted graph search.</strong> When a question crosses modules, spread relevance across the authorized local subgraph. Restart from the original seeds to limit drift. Discount generic hubs, retain independent routes to rare evidence, and compare against a simple one-hop search.</li>
+<li><strong><span class="tag Core">Core</span> Fallback.</strong> When the graph is empty, stale, ambiguous or missing a dependency, read the current source or perform a targeted lookup. Failure to retrieve a fact is insufficient evidence that it does not exist.</li>
+</ul>
+</section>
+<section id="step-d--give-each-edge-more-than-one-weight" class="level3">
+<h3>Step D · Give each edge more than one weight</h3>
+<p><strong>Next.</strong> Store observable features separately. Useful starting signals include relationship type, direction, source reliability, last validation, exact symbol match, semantic match, historical co-change, previously verified benefit and expected expansion cost. Role and phase select which of these matter now.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>Relationships to emphasize</th>
+<th>Detail to defer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-term="Task">Diagnose a failing test</td>
+<td data-term="Relationships to emphasize">Observed failure, input fixture, call path, recent relevant changes</td>
+<td data-term="Detail to defer">Broad design history</td>
+</tr>
+<tr class="even">
+<td data-term="Task">Implement an interface</td>
+<td data-term="Relationships to emphasize">Specification, declaration, current source, consumer contract</td>
+<td data-term="Detail to defer">Unrelated implementations</td>
+</tr>
+<tr class="odd">
+<td data-term="Task">Check a shared change</td>
+<td data-term="Relationships to emphasize">Reverse callers, runtime users, configuration, protected checks</td>
+<td data-term="Detail to defer">Unverified explanations from the author</td>
+</tr>
+<tr class="even">
+<td data-term="Task">Recover from a stall</td>
+<td data-term="Relationships to emphasize">Last good state, current diff, failed probes, changed assumptions</td>
+<td data-term="Detail to defer">Repeated logs and superseded plans</td>
+</tr>
+</tbody>
+</table></div>
+<p>The same caller can rank highly during verification and low during a local refactor. Its actual dependency remains recorded in both cases. One global weight cannot express that distinction.</p>
+</section>
+<section id="step-e--spend-tokens-on-complete-evidence" class="level3">
+<h3>Step E · Spend tokens on complete evidence</h3>
+<p><strong>Core.</strong> Reserve room for generation, the next check and a targeted read. Count instructions and tool definitions. Estimate the incremental cost of the actual rendered content after deduplication. Start with useful evidence groups. Give no extra credit to copies of evidence already selected.</p>
+<p><strong>Proposed first heuristic.</strong> For each optional group, estimate how many open questions it resolves, weighted by consequence and evidence quality. Divide by the additional tokens required to include the group and its missing prerequisites. Recompute after each choice. Initially use ordinal judgments and explicit rules. Keep latency and model-call ceilings separate.</p>
+<p><strong>Example with illustrative token counts.</strong> The mandatory block and reserves have already been paid for. There are 600 optional tokens left.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>Candidate</th>
+<th>Added tokens</th>
+<th>What it contributes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-term="Candidate">Failure with exact fixture and input</td>
+<td data-term="Added tokens">190</td>
+<td data-term="What it contributes">Distinguishes a simulated timeout from a real one</td>
+</tr>
+<tr class="even">
+<td data-term="Candidate">Relevant caller and configuration</td>
+<td data-term="Added tokens">230</td>
+<td data-term="What it contributes">Shows which limit the code actually uses</td>
+</tr>
+<tr class="odd">
+<td data-term="Candidate">Boundary test with expected attempts</td>
+<td data-term="Added tokens">170</td>
+<td data-term="What it contributes">Distinguishes retry count from total attempts</td>
+</tr>
+<tr class="even">
+<td data-term="Candidate">Three more copies of the same failure</td>
+<td data-term="Added tokens">135</td>
+<td data-term="What it contributes">No new originating observation</td>
+</tr>
+<tr class="odd">
+<td data-term="Candidate">Full module overview</td>
+<td data-term="Added tokens">520</td>
+<td data-term="What it contributes">Broad background with little evidence about this failure</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first three together cost 590. They answer three different questions. If the worker already has the fixture, recalculate the remaining cost. If the boundary behavior is mandatory for the action, move it into the mandatory block before considering these options. Leave unused budget empty.</p>
+<p><strong><span class="tag Experiment">Experiment</span> Complementary evidence.</strong> A declaration and its caller may only be useful together. Evaluate a small set of plausible pairs alongside single groups, and try replacing a greedy choice when a different combination covers more unresolved questions. Bound the search by time and candidate count. The simple heuristic has no guarantee of optimality.</p>
+</section>
+<section id="step-f--render-expand-and-stop" class="level3">
+<h3>Step F · Render, expand and stop</h3>
+<p><strong>Core.</strong> Render the stable role and applicable rules in consistent order, followed by the goal, current evidence, known gaps, next check, retrieval handles and expected return. Put rapidly changing details near the end. Include the exact source before an edit. Preserve important negative results and label omitted material.</p>
+<p><strong>Core.</strong> A tool result initially exposes status, the first useful diagnostic, exact relevant lines and a handle to authorized detail. An expansion request states the unresolved question and the references it needs. Return new evidence plus anything that must accompany it. Recheck permissions and freshness on every expansion.</p>
+<p><strong>Next.</strong> If another read is unlikely to change the next action, stop. If two attempted repairs repeat the same failure, seek a discriminating observation. The number two is an example trigger to test, never a universal reset threshold. Measure whether a wider view beats a fresh worker or a different experiment on the same snapshot.</p>
+</section>
+</section>
+<section id="6-specialization-coordination-and-recovery" class="level2">
+<h2>Specialization, coordination and recovery</h2>
+<section id="different-packets-for-the-same-project" class="level3">
+<h3>Different packets for the same project</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>Reader</th>
+<th>Receives first</th>
+<th>Can request when relevant</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-term="Reader">Planner</td>
+<td data-term="Receives first">Outcome, constraints, acceptance criteria, unknown decisions, ownership and interface dependencies</td>
+<td data-term="Can request when relevant">Design alternatives and their evidence</td>
+</tr>
+<tr class="even">
+<td data-term="Reader">Implementer</td>
+<td data-term="Receives first">Current source, exact requirement, edit boundary, useful caller, target tests, live failure</td>
+<td data-term="Can request when relevant">Additional call paths, schemas and history</td>
+</tr>
+<tr class="odd">
+<td data-term="Reader">Consumer of a module</td>
+<td data-term="Receives first">Tested contract, version, units, side effects, errors, ordering, one example and counterexample</td>
+<td data-term="Can request when relevant">Implementation if the contract is incomplete</td>
+</tr>
+<tr class="even">
+<td data-term="Reader">Independent verifier</td>
+<td data-term="Receives first">Original obligations, protected behavior, actual candidate, affected dependencies and independent checks</td>
+<td data-term="Can request when relevant">Extra callers, environment details and negative cases</td>
+</tr>
+<tr class="odd">
+<td data-term="Reader">Recovery worker</td>
+<td data-term="Receives first">Working changes, best verified checkpoint, unresolved failure, failed experiments and next probe</td>
+<td data-term="Can request when relevant">Original observations and competing explanations</td>
+</tr>
+<tr class="even">
+<td data-term="Reader">Manager</td>
+<td data-term="Receives first">Readiness, holds, missing evidence, owner, budget and last verified progress</td>
+<td data-term="Can request when relevant">Specific evidence behind a disputed status</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong><span class="tag Core">Core</span> Versioned handoffs.</strong> A passing interface gate releases the dependent work for that contract version. A material change invalidates the release for affected consumers. Preserve partial work. The host rechecks permissions and freshness before dispatch, side effects and integration. Already-sent text cannot be withdrawn from a model.</p>
+<p><strong><span class="tag Next">Next</span> Share observations.</strong> Combine identical, permitted read requests across workers when the operation, revision, inputs and environment match. Distribute the immutable observation only to eligible consumers. Each decision still checks its own scope. Where independent acquisition is required, keep the observations separate too.</p>
+<p><strong><span class="tag Core">Core</span> Checkpoint and restart.</strong> Preserve the integrated revision, best verified candidate and working changes separately. Rebuild the packet from current evidence plus subsequent events exactly once. Reconcile pending external actions before retrying them. A later pass on an older tree cannot erase a current failure.</p>
+<p><strong><span class="tag Next">Next</span> Stable rendering.</strong> Cache reusable pieces by scope, source versions, permissions, role and policy version. On a continuing session, append a small correction if it is safe to do so. Rebuild cleanly when the old state would be misleading. Record actual cache usage when available. A matching local prefix gives no assurance of a provider cache hit.</p>
+</section>
+</section>
+<section id="7-worked-example--a-local-exception" class="level2">
+<h2>Worked example · A local exception</h2>
+<p><em>The following is a fictional test case for the design. The numbers describe the example, not Bonsai's own retry policy.</em></p>
+<section id="before-the-change" class="level3">
+<div class="demo" id="demo" hidden>
+<h3>Which rule applies?</h3>
+<p>Try a change to this fictional task. The selection below illustrates the proposed behavior.</p>
+<div class="pick">
+<label>Policy<select id="policy"><option value="new">Local exception approved</option><option value="old">Before the exception</option></select></label>
+<label>Environment<select id="env"><option value="sim">Local simulator</option><option value="prod">Production</option></select></label>
+<label>Request<select id="op"><option value="read">Idempotent read</option><option value="write">Write</option><option value="cancel">Canceled read</option></select></label>
+<label>Timeout<select id="why"><option value="fake">Synthetic</option><option value="real">Genuine</option></select></label>
+</div>
+<div id="out" aria-live="polite"><div id="result"></div><div id="explanation"></div></div>
+<div class="btnrow" role="group" aria-label="Agent role"><button type="button" aria-pressed="true">Implementer</button><button type="button" aria-pressed="false">Verifier</button><button type="button" aria-pressed="false">Manager</button></div>
+<div id="packet" aria-live="polite"></div></div>
+<h3>Before the change</h3>
+<p>An approved rule, R1, permits at most two retries after a timeout on an idempotent read. R2 prohibits a retry after cancellation. R3 prohibits replaying writes. A check passed on candidate A. A worker has a packet for the local simulator and a second worker is preparing production documentation.</p>
+</section>
+<section id="a-new-requirement-arrives" class="level3">
+<h3>A new requirement arrives</h3>
+<p>The owner approves R4. In the local simulator only, a synthetic timeout on an idempotent read may be retried up to four times. The new limit replaces R1 only in that specific case. R2 and R3 still apply. The old simulator packet lists R1–R3 and has never seen R4. Its recorded scope matches the new exception, so the packet is stale even though the old IDs still exist.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>Situation</th>
+<th>Effective maximum</th>
+<th>Evidence to show</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-term="Situation">Local simulator, synthetic timeout, eligible read</td>
+<td data-term="Effective maximum">Four retries, five attempts total</td>
+<td data-term="Evidence to show">R4, R2, R3, fixture and counter boundary</td>
+</tr>
+<tr class="even">
+<td data-term="Situation">Local simulator, genuine timeout, eligible read</td>
+<td data-term="Effective maximum">Two retries, three attempts total</td>
+<td data-term="Evidence to show">R1, R2, R3 and timeout classification</td>
+</tr>
+<tr class="odd">
+<td data-term="Situation">Production, eligible read</td>
+<td data-term="Effective maximum">Two retries, three attempts total</td>
+<td data-term="Evidence to show">R1, R2 and R3</td>
+</tr>
+<tr class="even">
+<td data-term="Situation">Either environment, canceled request or write</td>
+<td data-term="Effective maximum">Zero further retries</td>
+<td data-term="Evidence to show">R2 or R3 as applicable</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="what-the-workers-see" class="level3">
+<h3>What the workers see</h3>
+<ul>
+<li><strong>Implementer</strong> gets the new rule, surviving prohibitions, simulator entry point, timeout classifier, current counter logic and one failing example. A read of the production implementation is needed only if a shared path is affected.</li>
+<li><strong>Verifier</strong> independently reconstructs the scope from the approved sources. It checks all four rows, including the difference between four retries and four total attempts. Shared implementation changes widen the checks.</li>
+<li><strong>Manager</strong> sees that the local task needs a fresh packet. Unaffected documentation work continues. If shared behavior changes, affected checks must run against the integrated candidate.</li>
+<li><strong>Recovery worker</strong> can retrieve the earlier pass on A as history. If B fails the cancellation check, a delayed repeat of A's pass leaves B failed. A missing required result for B remains unknown.</li>
+</ul>
+</section>
+<section id="illustrative-packet-for-the-implementer" class="level3">
+<h3>Illustrative packet for the implementer</h3>
+<p>The following is the compact instruction portion. In a real edit the host would also attach the current source spans. The identifiers and file names are fictional.</p>
+<pre class="text"><code>Task      T7 · repair the local simulator on candidate B
+Scope     local simulator only · production behavior protected
+R4        Allow up to 4 retries for synthetic timeouts on idempotent reads.
+R1        Other eligible timeouts still allow at most 2 retries.
+R2 / R3   Stop on cancellation. Never replay a write.
+Failure   F12 on B · synthetic case stopped at 3 total attempts.
+Boundary  Initial attempt + 4 retries = 5 total attempts maximum.
+Read      simulator/retry · timeout classifier · failing fixture F12
+Unknown   Does the simulator share the production counter?
+Next      Inspect ownership of that counter before changing it.
+Return    Changed symbols, relevant checks, remaining unknowns.</code></pre>
+<p>The host separately retains the record versions, exact locators, authority, affected scopes, rejected alternatives and permission checks. Sending all that bookkeeping on every call would consume tokens without necessarily changing the worker's next action.</p>
+</section>
+<section id="what-the-system-should-learn" class="level3">
+<h3>What the system should learn</h3>
+<p>If the distinction between retries and total attempts repeatedly prevents off-by-one failures in comparable tasks, promote the short boundary example for that task family. Keep authority and limits unchanged. Verify the benefit on unseen cases before making it the default.</p>
+</section>
+</section>
+<section id="8-optimizations-i-would-investigate" class="level2">
+<h2>Optimizations I would investigate</h2>
+<p>These are my design hypotheses, combining the five approaches with the project's <a href="https://github.com/That1Gunner560/BondaiHarness/blob/efbc3bcfaa6160beaadfb3297240650142b84bbb/sources/research/optimizationSynthesis20261227.md">prior optimization research</a>. They have not been measured on Bonsai.</p>
+<section id="a-track-what-could-change-the-answer" class="level3">
+<h3>A. Track what could change the answer</h3>
+<p><strong>Core.</strong> Each packet records both what it read and the scope of the queries whose answers mattered. A new override, a deleted caller or a new protected test can invalidate a prior decision even if none of the selected records changed. Start with a revision counter per affected scope. Refine the scope only when unnecessary invalidations become costly.</p>
+<p><strong>Test</strong> a new matching policy, an unrelated policy and a changed dependency. Any use of the stale permission fails the design. Compare unnecessary rebuilds against refreshing everything.</p>
+</section>
+<section id="b-let-a-large-graph-guide-a-small-prompt" class="level3">
+<h3>B. Let a large graph guide a small prompt</h3>
+<p><strong>Next.</strong> Distinguish nodes used to find evidence from nodes the model needs to read. A path might go from a test to a fixture, through a registry and into a configuration override. If the registry only identifies the override, its full contents stay outside the prompt. Retain the path for inspection. Include the registry logic whenever it changes the semantics.</p>
+<p><strong>Test</strong> the same matches with all path text versus the decisive endpoints and any necessary intermediate conditions. Count extra searches and wrong assumptions as costs.</p>
+</section>
+<section id="c-retrieve-the-closest-case-with-a-different-answer" class="level3">
+<h3>C. Retrieve the closest case with a different answer</h3>
+<p><strong>Experiment.</strong> When a rule has exceptions, find a nearby case where changing one attribute flips the expected decision. For R4, pair a synthetic timeout with a genuine timeout under the same simulator. This teaches the boundary more directly than another example of the common case.</p>
+<p><strong>Test</strong> an ordinary example against a matched contrast pair at the same token limit. Score wrong-environment changes, missed exceptions and unnecessary restrictions.</p>
+</section>
+<section id="d-learn-which-information-is-useful-together" class="level3">
+<h3>D. Learn which information is useful together</h3>
+<p><strong>Experiment.</strong> When a specific failure is repeatedly resolved only after two reads, nominate that pair as a candidate group. Compare four variants on matched tasks, with neither optional item, each alone and both. Promote the pair only if its combined benefit survives total-cost accounting. Keep mandatory facts in every arm.</p>
+<p><strong>Test</strong> whether the saved searches and prevented repairs exceed extra packet size, maintenance and interference on tasks where only one item was useful.</p>
+</section>
+<section id="e-remember-failed-probes-with-an-expiry-condition" class="level3">
+<h3>E. Remember failed probes with an expiry condition</h3>
+<p><strong>Next.</strong> Record a failed diagnostic as “this test ruled out this explanation for these inputs on this revision.” A fresh worker avoids repeating it. Reopen the question when the fixture, dependency, environment or relevant assumption changes. An empty search records its exact scope and coverage.</p>
+<p><strong>Test</strong> repeated work avoided and useful probes incorrectly suppressed after an environment or source change. A negative observation must never become a permanent ban on reconsideration.</p>
+</section>
+<section id="f-invest-in-summaries-only-after-a-reason-to-reuse-them" class="level3">
+<h3>F. Invest in summaries only after a reason to reuse them</h3>
+<p><strong>Experiment.</strong> Start with source pointers and cheap outlines. Promote a region to a maintained summary or interface note when repeated retrieval and explanation cost exceed expected creation, refresh and validation cost. A volatile file may stay cheaper to read directly. Mandatory facts are captured immediately.</p>
+<p><strong>Test</strong> against eager summarization and pointers alone. Count the full writing cost, including summaries invalidated before their first use.</p>
+</section>
+<section id="g-use-retrieval-history-to-identify-architecture-problems" class="level3">
+<h3>G. Use retrieval history to identify architecture problems</h3>
+<p><strong>Experiment.</strong> If unrelated tasks keep opening the same distant implementation, inspect why. A missing unit, failure guarantee or ordering rule in the interface may be forcing broad reads. Propose a focused contract improvement, validate it against the implementation and replay affected tasks. Preserve real dependencies.</p>
+<p><strong>Test</strong> whether a better contract reduces repeated reads and later regressions. A file that appears frequently may simply be a necessary shared dependency.</p>
+</section>
+<section id="h-decide-when-another-model-call-is-unnecessary" class="level3">
+<h3>H. Decide when another model call is unnecessary</h3>
+<p><strong>Next.</strong> Exact status, ownership, freshness, affected-check lists and packet differences can often be computed locally. If the records conflict or the user needs interpretation, forward the evidence to a model. Merge duplicate observations before estimating the savings from any separate cache or routing policy.</p>
+<p><strong>Test</strong> whether a deterministic answer reproduces every requested status and qualification with fewer calls. Check missed ambiguity and subsequent corrections.</p>
+</section>
+</section>
+<section id="9-how-it-improves-without-corrupting-memory" class="level2">
+<h2>How it improves without corrupting memory</h2>
+<p><strong><span class="tag Core">Core</span> Record outcomes.</strong> Log what was eligible, selected, excluded or expanded, the selection reason, the versions involved, the later checks and the retrieval cost. Preserve evidence references without saving private reasoning, credentials or complete prompts in routine logs.</p>
+<p><strong><span class="tag Next">Next</span> Diagnose misses.</strong> Identify the earliest stage that failed. If an exception was never extracted, repair ingestion. If it was eligible but absent from candidates, repair retrieval. If it was retrieved and then omitted, repair selection. If the worker had it and still acted incorrectly, investigate the instruction, reasoning or check before increasing weights.</p>
+<p><strong><span class="tag Experiment">Experiment</span> Learn cautiously.</strong> Use access frequency to nominate experiments. Estimate benefits from matched comparisons where optional context varies. Start with pooled estimates by task type and relationship. Keep sparse cases near the default. Train a router offline only with enough distinct examples. Change edge weights more slowly than routing preferences. Pin each policy version and preserve a rollback path.</p>
+<p><strong><span class="tag Core">Core</span> Protect the objective.</strong> No optional ranking policy changes access, grants permission, drops a mandatory item, weakens a check or promotes a historical pass. Keep independent grading material outside worker context. A repeated citation, a longer answer or more agent activity earns no success credit.</p>
+</section>
+<section id="10-interfaces-and-controls" class="level2">
+<h2>Interfaces and controls</h2>
+<p>These are proposed operations for a provider-independent service. G1 adapter names and availability remain to be confirmed.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>Operation</th>
+<th>Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-term="Operation"><code>record(event)</code></td>
+<td data-term="Behavior">Ingest a permitted source or observation once. Return its stable ID and version.</td>
+</tr>
+<tr class="even">
+<td data-term="Operation"><code>resolve(scope, effectiveAt, knownAt)</code></td>
+<td data-term="Behavior">Return applicable clauses, superseded portions, unresolved conflicts and missing evidence.</td>
+</tr>
+<tr class="odd">
+<td data-term="Operation"><code>prepare(task, role, phase, budget)</code></td>
+<td data-term="Behavior">Return ordered context, required coverage, gaps, omitted groups, cost and freshness conditions.</td>
+</tr>
+<tr class="even">
+<td data-term="Operation"><code>expand(packet, question, refs)</code></td>
+<td data-term="Behavior">Revalidate the packet, then retrieve the smallest authorized evidence that answers the question.</td>
+</tr>
+<tr class="odd">
+<td data-term="Operation"><code>explain(packet, item)</code></td>
+<td data-term="Behavior">Show origin, scope, version, reason for inclusion or exclusion and relevant dependencies.</td>
+</tr>
+<tr class="even">
+<td data-term="Operation"><code>invalidate(change)</code></td>
+<td data-term="Behavior">Update affected scopes and dependent records. Report which work requires revalidation.</td>
+</tr>
+<tr class="odd">
+<td data-term="Operation"><code>checkpoint(task)</code></td>
+<td data-term="Behavior">Save the current, best and integrated states, evidence and pending work.</td>
+</tr>
+<tr class="even">
+<td data-term="Operation"><code>resume(checkpoint)</code></td>
+<td data-term="Behavior">Reconcile later events, refresh authority and select the next permitted action.</td>
+</tr>
+<tr class="odd">
+<td data-term="Operation"><code>observe(result)</code></td>
+<td data-term="Behavior">Attach independently checked results and costs to the exact task, packet, candidate and policy.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Inspection controls.</strong> Show why an item was included, which facts changed since the previous packet, what evidence is missing, which workers depend on an item, and what each context group cost. Provide an authorized historical view, a way to disable optional learned ranking, and a way to compare a candidate packet with the current one before changing behavior. Explanations must respect the same access restrictions as retrieval.</p>
+<p><strong>Implementation boundary.</strong> The host can control what it reads, filters, stores, checks and sends through interfaces it owns. On a host-managed session it may have incomplete visibility into internal context, cache hits or compaction. Report unavailable telemetry as unknown. Apply actual file and tool permissions separately from prompt selection.</p>
+</section>
+<section id="11-build-order-and-decision-tests" class="level2">
+<h2>Build order and decision tests</h2>
+<section id="first-build--a-complete-narrow-path" class="level3">
+<h3>First build · A complete, narrow path</h3>
+<p>Start with one writer, one reviewer and the retry example. Implement the event and source records, active view, explicit scopes, version checks, exact and lexical lookup, one-hop dependencies, mandatory evidence groups, deterministic packets, expansion and a checkpoint. A manually curated fixture is sufficient to test the semantics before investing in automatic extraction.</p>
+<p><strong>Pass conditions</strong> include identifying the new exception, preserving untouched clauses, refusing stale evidence, isolating conflicting scopes, recovering after interruption and explaining each selected item. Include a duplicate event, a missing observation, an ambiguous symbol and a mandatory set larger than the budget. Split or escalate the oversized case without silently losing a clause.</p>
+</section>
+<section id="next-build--improve-one-measured-weakness-at-a-time" class="level3">
+<h3>Next build · Improve one measured weakness at a time</h3>
+<p>Use the <a href="https://github.com/That1Gunner560/BondaiHarness/blob/efbc3bcfaa6160beaadfb3297240650142b84bbb/docs/experiments/backlog.md">Bonsai experiment backlog</a>. The trials below are proposals. No benchmark result or permission to run paid trials is implied.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>Existing comparison</th>
+<th>Question to settle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-term="Existing comparison">E19 and E28</td>
+<td data-term="Question to settle">Does the current view handle replacements, interruptions and historical evidence without stale reuse?</td>
+</tr>
+<tr class="even">
+<td data-term="Existing comparison">E02 and E08</td>
+<td data-term="Question to settle">Should a caller or an extra targeted read be included immediately?</td>
+</tr>
+<tr class="odd">
+<td data-term="Existing comparison">E21 and E22</td>
+<td data-term="Question to settle">Which source spans and evidence groups are recovered by direct lookup, one-hop expansion and optional graph ranking?</td>
+</tr>
+<tr class="even">
+<td data-term="Existing comparison">E05 and E11</td>
+<td data-term="Question to settle">Which role, detail level, instruction and phase budgets justify their cost?</td>
+</tr>
+<tr class="odd">
+<td data-term="Existing comparison">E18</td>
+<td data-term="Question to settle">Does a second optimization still help after the first has removed overlapping work?</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="experimental-build--adaptive-ranking" class="level3">
+<h3>Experimental build · Adaptive ranking</h3>
+<p>Compare a strong direct-search baseline, static typed links, query-dependent weights, focused PageRank and a learned router. Keep an arm with direct search and no optional graph expansion. Change one factor at a time before testing combinations. Keep permissions, exact obligations, tools, independent checks and total allowances fixed.</p>
+<p>First evaluate retrieval against independently labeled source spans and complete groups. Then evaluate downstream work using held-out projects, later revisions, unseen follow-up tasks and multiple paired runs. An agent guessing correctly after missing a requirement still counts as a retrieval miss.</p>
+<p><strong>Primary measure.</strong> Count independently verified behaviors that still pass after later changes per total token, per dollar and per elapsed hour, reported separately. Include ingestion, summaries, cache costs, manager calls, failed attempts, expansion, recovery, review and verification. Count each behavior once at the same approved scope.</p>
+<p><strong>Reject or revise</strong> after any observed false permission, stale promotion, restricted disclosure or omitted critical obligation. Measure false stops, repeated reads, verification failures, median and tail latency, and uncertainty in paired comparisons. Prefer the simpler policy if the difference is inconclusive. Zero observed failures in a finite trial is a release screen, never a proof of safety.</p>
+</section>
+</section>
+<section id="12-sources-and-implementation-references" class="level2">
+<h2>Sources and implementation references</h2>
+<p>The five systems are complementary research references. The combined architecture and build order are my recommendations. I reviewed selected code paths for four projects and used the paper for MemORAI. I did not run or certify any upstream implementation.</p>
+<ul>
+<li><strong>Graphiti</strong> · <a href="https://github.com/getzep/graphiti/blob/e1ccaabb1f5e08929f885ec1a41fa9310b3fbbd2/graphiti_core/search/search.py#L258-L416">Search and reranking implementation</a></li>
+<li><strong>HippoRAG</strong> · <a href="https://github.com/OSU-NLP-Group/HippoRAG/blob/d5c8329422e0a0b834a15874545cb6a74b4f9b26/src/hipporag/HippoRAG.py#L745-L787">Fact retrieval and direct passage fallback</a></li>
+<li><strong>A-MEM</strong> · <a href="https://github.com/agiresearch/A-mem/blob/ceffb860f0712bbae97b184d440df62bc910ca8d/agentic_memory/memory_system.py#L590-L660">Local note evolution</a></li>
+<li><strong>HAGE</strong> · <a href="https://github.com/FredJiang0324/HAGE_MVPReview/blob/033d4b04dd27cccd1f0acdf58ae89939bd00fe93/memory/query_engine.py#L378-L445">Query-specific parameters in the public prototype</a></li>
+<li><strong>Bonsai</strong> · <a href="https://github.com/That1Gunner560/BondaiHarness/blob/efbc3bcfaa6160beaadfb3297240650142b84bbb/sources/archive/harnessConversation.md#L1173">Original context proposal</a> · <a href="https://github.com/That1Gunner560/BondaiHarness/blob/efbc3bcfaa6160beaadfb3297240650142b84bbb/sources/archive/harnessImplementation.md">Implementation proposal</a> · <a href="https://github.com/That1Gunner560/BondaiHarness/blob/efbc3bcfaa6160beaadfb3297240650142b84bbb/sources/archive/harnessBlueprint.md">Blueprint</a></li>
+<li><strong>Bonsai</strong> · <a href="https://github.com/That1Gunner560/BondaiHarness/blob/efbc3bcfaa6160beaadfb3297240650142b84bbb/sources/research/activeObligationContextStudy.md">Handoff evidence study</a> · <a href="https://github.com/That1Gunner560/BondaiHarness/blob/efbc3bcfaa6160beaadfb3297240650142b84bbb/sources/research/optimizationSynthesis20261227.md">Prior optimization synthesis</a> · <a href="https://github.com/That1Gunner560/BondaiHarness/blob/efbc3bcfaa6160beaadfb3297240650142b84bbb/docs/experiments/backlog.md">Experiment backlog</a></li>
+</ul>
+</section>
+</section>
+</main></div>
+<script>
+const $=id=>document.getElementById(id);
+let role=0;
+function update(){
+const approved=$('policy').value==='new', sim=$('env').value==='sim', kind=$('op').value, fake=$('why').value==='fake';
+const special=approved&&sim&&fake&&kind==='read';
+const n=kind==='read'?(special?4:2):0;
+$('result').textContent=n?n+' retries maximum · '+(n+1)+' attempts total':'No further retries';
+$('explanation').textContent=kind==='cancel'?'R2 applies. Cancellation ends all retries, regardless of timeout type.':kind==='write'?'R3 applies. Writes cannot be replayed.':special?'R4 applies to this synthetic timeout in the local simulator. Cancellation would still stop the next retry.':'R1 applies to this read. '+(!approved?'No local exception has been approved.':!sim?'The exception covers the local simulator only.':'Genuine timeouts stay under the original limit.');
+const affected=approved&&sim;
+$('packet').textContent=[
+kind!=='read'?'Include the prohibition, its source, the request classifier and the exact code guarding the next attempt. Check that the counter never overrides the guard.':(special?'Include the approved exception, ':'Include the baseline limit, ')+'surviving prohibitions, the classifier, current counter logic and the boundary test. Check that the initial attempt is counted separately.',
+'Check this case against the approved clauses. '+(kind!=='read'?'Prove there is no next attempt even while budget remains.':special?'Compare with a genuine timeout and production. Both remain capped at two retries.':'Check the upper bound and the canceled and write cases.')+' Check the integrated candidate independently.',
+affected?'Refresh the simulator packet prepared before R4, even if this particular input gives the same result. Keep unrelated work moving. Recheck shared consumers if their dependencies changed.':approved?'The local rule alone leaves this production packet current. If shared code changes, verify that code on the new candidate.':'The baseline applies. Show readiness from current check results and mark any missing verification as unknown.'
+][role];
+}
+document.querySelectorAll('select').forEach(s=>s.onchange=update);
+const buttons=document.querySelectorAll('button');
+buttons.forEach((b,i)=>b.onclick=()=>{role=i;buttons.forEach((btn,j)=>btn.setAttribute('aria-pressed',j===i?'true':'false'));update()});
+document.querySelectorAll('.mobile a').forEach(a=>a.onclick=()=>document.querySelector('.mobile').open=false);
+update();$('demo').hidden=false;
+const sections=[...document.querySelectorAll('.level2')],links=document.querySelectorAll('aside a');
+function mark(){let active=sections.filter(s=>s.getBoundingClientRect().top<140).pop();links.forEach(a=>a.classList.toggle('current',active&&a.hash==='#'+active.id))}
+window.addEventListener('scroll',mark,{passive:true});mark()
+</script></body></html>

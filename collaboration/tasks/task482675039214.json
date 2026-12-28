@@ -1,0 +1,25 @@
+{
+  "TaskId": "Task482675039214",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT",
+  "BaseCommit": "efbc3bcfaa6160beaadfb3297240650142b84bbb",
+  "Updated": "2026-12-28",
+  "Status": "Review",
+  "Scope": "Archive the existing Bonsai Adaptive Context Graph breakdown as a proposal in sources/archive/bonsaiContextGraph.md and sources/archive/bonsaiContextGraph.html. Topics contextGraphArchive, contextAllocation, designReference. D006 cataloging only. Preserve current policies and holds. No new research, runtime work, adoption, trials or budget changes.",
+  "Paths": [
+    "sources/archive/bonsaiContextGraph.md",
+    "sources/archive/bonsaiContextGraph.html"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Archived the complete Markdown specification and interactive HTML companion. Both are indexed as recommendations.",
+    "Rationale": "Keep both the reviewable specification and the interactive example accessible from the source catalog.",
+    "Assumptions": "Scope is archival only. No requirement was adopted. Q001 and P001 remain deferred and P002 retains its existing-data limit.",
+    "Checks": "Byte comparison against saved originals passed. Refreshed the GitHub task board. Python 3.12 tools/govern.py --base origin/main with --seal and separate branch and submitter validation, tools/coordinate.py Check and unittest discovery (65 tests) passed. The archived Markdown retains its original trailing blank line. No product tests apply.",
+    "Risks": "The proposal is unvalidated on G1. Download the HTML and open it locally for interaction.",
+    "NextStep": "Use the indexed documents for design review. Implementation and any new trials require separate decisions.",
+    "References": "D006, D821604731592N01, S482675039214N01, S482675039214N02. Base efbc3bcfaa6160beaadfb3297240650142b84bbb. Published claim 9b07edc6bffaf8532c30697732478e370adaeb09."
+  }
+}
