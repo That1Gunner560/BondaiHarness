@@ -1,0 +1,25 @@
+{
+  "TaskId": "Task482675039214",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT",
+  "BaseCommit": "efbc3bcfaa6160beaadfb3297240650142b84bbb",
+  "Updated": "2026-12-28",
+  "Status": "Claimed",
+  "Scope": "Archive the existing Bonsai Adaptive Context Graph breakdown as a proposal in sources/archive/bonsaiContextGraph.md and sources/archive/bonsaiContextGraph.html. Topics contextGraphArchive, contextAllocation, designReference. D006 cataloging only. Preserve current policies and holds. No new research, runtime work, adoption, trials or budget changes.",
+  "Paths": [
+    "sources/archive/bonsaiContextGraph.md",
+    "sources/archive/bonsaiContextGraph.html"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
