@@ -902,5 +902,21 @@
     "path": "sources/research/optimizationSynthesis20261227.md",
     "origin": "Original cross-topic inference synthesis for Task261226233100; exact published issue receipt https://github.com/That1Gunner560/BondaiHarness/issues/12#issuecomment-8114926341. Existing archived research only, explicit contrary evidence, ranked hypotheses, falsifiers and limits; no trial, private data or adoption.",
     "sha256": "43bf316c17621e23379aba590af83003ecbd4afdbbecab9b71a3daa812822413"
+  },
+  {
+    "id": "S482675039214N01",
+    "kind": "recommendation",
+    "title": "Bonsai Adaptive Context Graph · feature specification (Markdown)",
+    "path": "sources/archive/bonsaiContextGraph.md",
+    "origin": "ChatGPT, 2026-12-28. Complete Bonsai-Context-Graph.md from the owner-supplied Bonsai design materials, archived under the project naming convention with original bytes intact. Proposal only. The example is illustrative.",
+    "sha256": "ea1607abcd4dc97f906951f06f34c11a7a19aae602d124e3fee71f7d05446b41"
+  },
+  {
+    "id": "S482675039214N02",
+    "kind": "recommendation",
+    "title": "Bonsai Adaptive Context Graph · interactive design walkthrough (HTML)",
+    "path": "sources/archive/bonsaiContextGraph.html",
+    "origin": "ChatGPT, 2026-12-28. Complete Bonsai-Context-Graph.html from the owner-supplied Bonsai design materials, archived under the project naming convention with original bytes intact. Proposal only. The example is illustrative.",
+    "sha256": "ee6c41825776448b1b4a3823783dbe89bc433fc11de223c35c536ba0de587726"
   }
 ]

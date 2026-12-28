@@ -1390,5 +1390,30 @@
       "Generation": "shared",
       "System": "research"
     }
+  },
+  {
+    "id": "C482675039214N01",
+    "date": "2026-12-28",
+    "summary": "Archive the Bonsai Adaptive Context Graph specification and interactive worked example for review.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT",
+      "ChangeType": "documentation",
+      "Generation": "shared",
+      "System": "context"
+    },
+    "decisions": [
+      "D006",
+      "D821604731592N01"
+    ],
+    "sources": [
+      "S482675039214N01",
+      "S482675039214N02"
+    ],
+    "verification": "Compared both archived files with their originals at the SHA-256 digests in the source registry. Base and candidate passed governance and all 65 regression tests on Python 3.12. Task branch, submitter and registered source checks passed. No changes to product behavior, scope, trial approvals or release status.",
+    "files": {
+      "collaboration/tasks/task482675039214.json": "80519f61658290e17dc17ff147ed0a5d76aad3ca24873fe43f73942d4bf18a13"
+    }
   }
 ]

@@ -82,6 +82,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-28 · C482675039214N01
+
+Archive the Bonsai Adaptive Context Graph specification and interactive worked example for review.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task482675039214.json) (GitHub ID 246554485) · **Agent** ChatGPT
+
+Type **documentation** · Generation **shared** · System **context** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D821604731592N01
+
+Compared both archived files with their originals at the SHA-256 digests in the source registry. Base and candidate passed governance and all 65 regression tests on Python 3.12. Task branch, submitter and registered source checks passed. No changes to product behavior, scope, trial approvals or release status.
+
 ### Change · 2026-12-27 · C261226233100N01
 
 Archive owner-requested ranked inference synthesis for #12; existing methods interactions, falsification and uncertainty, no trial or adoption.

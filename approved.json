@@ -1153,7 +1153,9 @@
     "S261226224400N04": "sources/research/investigationIssue100.md",
     "S261226224400N05": "sources/research/investigationIssue101.md",
     "S261226224400N06": "sources/research/investigationIssue102.md",
-    "S261226233100N01": "sources/research/optimizationSynthesis20261227.md"
+    "S261226233100N01": "sources/research/optimizationSynthesis20261227.md",
+    "S482675039214N01": "sources/archive/bonsaiContextGraph.md",
+    "S482675039214N02": "sources/archive/bonsaiContextGraph.html"
   },
   "files": {
     ".gitattributes": [
@@ -1439,6 +1441,10 @@
     "collaboration/tasks/task360865548426.json": [
       "D860017756807N02",
       "D360865548426N01"
+    ],
+    "collaboration/tasks/task482675039214.json": [
+      "D006",
+      "D821604731592N01"
     ],
     "collaboration/tasks/task575724158200.json": [
       "D004",
