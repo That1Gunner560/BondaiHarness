@@ -1189,3 +1189,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E06 · Research lead 397
 
 **Status:** proposed/unrun. **Source:** [#397](../../sources/research/investigationIssue397.md). **Comparison:** Explicit input ownership vs shared subprocess input, daemon scope and output-batching controls separately; verify actual input/termination behavior.
+
+### E11/E24 · Research lead 398
+
+**Status:** proposed/unrun. **Source:** [#398](../../sources/research/investigationIssue398.md). **Comparison:** Separate grammar-induced pressure from chosen-action confidence; offline paired replay across eligible backends with held-out diagnostic and semantic action outcome.
+
+### E27 · Research lead 399
+
+**Status:** proposed/unrun. **Source:** [#399](../../sources/research/investigationIssue399.md). **Comparison:** Residual fault denominator after ordinary tests pass, add incremental guard arm to stable E27 mutation campaign rather than duplicate campaign.
+
+### E11 · Research lead 400
+
+**Status:** proposed/unrun. **Source:** [#400](../../sources/research/investigationIssue400.md). **Comparison:** Same deployable advice wrapped as prose or comments, generic-comment placebo and ordinary context, matched evidence and cost.
+
+### E05/E26 · Research lead 401
+
+**Status:** proposed/unrun. **Source:** [#401](../../sources/research/investigationIssue401.md). **Comparison:** Second authorized revision-pinned manifest challenge vs narrowing only before memory promotion, least-privilege scope and shadow replay.
+
+### E22 · Research lead 402
+
+**Status:** proposed/unrun. **Source:** [#402](../../sources/research/investigationIssue402.md). **Comparison:** Offline single false alias perturbation across search, packing and final supporting citation, clean, unreachable-edge and genuine-alias controls.
+
+### E10 · Research lead 403
+
+**Status:** proposed/unrun. **Source:** [#403](../../sources/research/investigationIssue403.md). **Comparison:** Independent task outcome and misuse/recovery metrics against exact tool-sequence evaluator, matched safe recovery and unauthorized-action negatives.

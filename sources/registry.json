@@ -2590,5 +2590,53 @@
     "path": "sources/research/investigationIssue397.md",
     "origin": "External methods note Task261231035128, https://github.com/That1Gunner560/BondaiHarness/issues/397; verification and limitations in note; no adoption.",
     "sha256": "63af39d8ed2577fb3768326739591f5f991fbe84e33c6f2b5a682727fd14dfff"
+  },
+  {
+    "id": "S261231035424N01",
+    "kind": "recommendation",
+    "title": "Issue 398 — Separate grammar pressure from confidence in the chosen action",
+    "path": "sources/research/investigationIssue398.md",
+    "origin": "External methods note Task261231035424, https://github.com/That1Gunner560/BondaiHarness/issues/398; verification and limitations in note; no adoption.",
+    "sha256": "480525e7937cd814f7003732c64e0dd28e4a460dac811908a58103ee9113a968"
+  },
+  {
+    "id": "S261231035424N02",
+    "kind": "recommendation",
+    "title": "Issue 399 — Measure what survives the ordinary regression gate",
+    "path": "sources/research/investigationIssue399.md",
+    "origin": "External methods note Task261231035424, https://github.com/That1Gunner560/BondaiHarness/issues/399; verification and limitations in note; no adoption.",
+    "sha256": "cfa0e3fc9baf3de95a20c401f02d6e7bb6d85449952942e1400c86b0a139af18"
+  },
+  {
+    "id": "S261231035424N03",
+    "kind": "recommendation",
+    "title": "Issue 400 — Test the advice separately from the comment syntax",
+    "path": "sources/research/investigationIssue400.md",
+    "origin": "External methods note Task261231035424, https://github.com/That1Gunner560/BondaiHarness/issues/400; verification and limitations in note; no adoption.",
+    "sha256": "91959a9c5ab021db6a27e8db9e2511d85a72d708befb968ee4a1d05319778753"
+  },
+  {
+    "id": "S261231035424N04",
+    "kind": "recommendation",
+    "title": "Issue 401 — # Issue 401: Verify the scope of reusable memories before promotion",
+    "path": "sources/research/investigationIssue401.md",
+    "origin": "External methods note Task261231035424, https://github.com/That1Gunner560/BondaiHarness/issues/401; verification and limitations in note; no adoption.",
+    "sha256": "8b6541bda608ebcd502ed798a13f089e9025278a14504267639cb90c1537a2c7"
+  },
+  {
+    "id": "S261231035424N05",
+    "kind": "recommendation",
+    "title": "Issue 402 — # Task261231035424 · Bonsai #402 · Trace a false identity merge through evidence packing",
+    "path": "sources/research/investigationIssue402.md",
+    "origin": "External methods note Task261231035424, https://github.com/That1Gunner560/BondaiHarness/issues/402; verification and limitations in note; no adoption.",
+    "sha256": "4ac7232a386639dbafedab44cacbe01c729e5a63d2d2429c9f8cec11525d1a06"
+  },
+  {
+    "id": "S261231035424N06",
+    "kind": "recommendation",
+    "title": "Issue 403 — A successful repair is not a clean first pass",
+    "path": "sources/research/investigationIssue403.md",
+    "origin": "External methods note Task261231035424, https://github.com/That1Gunner560/BondaiHarness/issues/403; verification and limitations in note; no adoption.",
+    "sha256": "41c73451a7ca9d3f83037eed376f51c6e86f9300baf7d80b52a60b83aa801b61"
   }
 ]
