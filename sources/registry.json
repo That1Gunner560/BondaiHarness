@@ -1302,5 +1302,101 @@
     "path": "sources/research/investigationIssue236.md",
     "origin": "External methods note Task261231023900, https://github.com/That1Gunner560/BondaiHarness/issues/236; verification and limitations in note; no adoption.",
     "sha256": "c9cae4b754d08348203ee24104234f039d3067940836b9ce92e59cd2cba6544a"
+  },
+  {
+    "id": "S261231024220N01",
+    "kind": "recommendation",
+    "title": "Issue 237 — Replay validation against unfixed code",
+    "path": "sources/research/investigationIssue237.md",
+    "origin": "External methods note Task261231024220, https://github.com/That1Gunner560/BondaiHarness/issues/237; verification and limitations in note; no adoption.",
+    "sha256": "ea212353ce44248570ae2c5e99be20acabc455690d5b35c6ddfffff0af35d328"
+  },
+  {
+    "id": "S261231024220N02",
+    "kind": "recommendation",
+    "title": "Issue 238 — Preserve prepared siblings without premature publication",
+    "path": "sources/research/investigationIssue238.md",
+    "origin": "External methods note Task261231024220, https://github.com/That1Gunner560/BondaiHarness/issues/238; verification and limitations in note; no adoption.",
+    "sha256": "abdb72d7a84cf3ae861c14b7b4df4695d42d5e031238339cb0e9ec666bc83d8a"
+  },
+  {
+    "id": "S261231024220N03",
+    "kind": "recommendation",
+    "title": "Issue 239 — Verify effective enforced benchmark limits",
+    "path": "sources/research/investigationIssue239.md",
+    "origin": "External methods note Task261231024220, https://github.com/That1Gunner560/BondaiHarness/issues/239; verification and limitations in note; no adoption.",
+    "sha256": "5a24662ba44e3aa5b57365c51096f4241a381be2900b756191e0fb6bae1261d3"
+  },
+  {
+    "id": "S261231024220N04",
+    "kind": "recommendation",
+    "title": "Issue 240 — Compare optional review against another attempt",
+    "path": "sources/research/investigationIssue240.md",
+    "origin": "External methods note Task261231024220, https://github.com/That1Gunner560/BondaiHarness/issues/240; verification and limitations in note; no adoption.",
+    "sha256": "bb36185d59a125c5f6b5f167a6d88abbd80c1de2cabed1947b2e1f45bf3a4270"
+  },
+  {
+    "id": "S261231024220N05",
+    "kind": "recommendation",
+    "title": "Issue 241 — Reversible repetitive table representation",
+    "path": "sources/research/investigationIssue241.md",
+    "origin": "External methods note Task261231024220, https://github.com/That1Gunner560/BondaiHarness/issues/241; verification and limitations in note; no adoption.",
+    "sha256": "c16b38626e81feef65b3f847b0b275bb3b7eb34d0e2e5fa5fe772bc8271a118c"
+  },
+  {
+    "id": "S261231024220N06",
+    "kind": "recommendation",
+    "title": "Issue 242 — Check helper reuse against whole installed-version contract",
+    "path": "sources/research/investigationIssue242.md",
+    "origin": "External methods note Task261231024220, https://github.com/That1Gunner560/BondaiHarness/issues/242; verification and limitations in note; no adoption.",
+    "sha256": "4aacdb11be76b55e7d4a379053ea7984cdbebd7bbf0f0cfa02ad5e5ec8d62462"
+  },
+  {
+    "id": "S261231024500N01",
+    "kind": "recommendation",
+    "title": "Issue 243 — Bound supervisor dispatch turns",
+    "path": "sources/research/investigationIssue243.md",
+    "origin": "External methods note Task261231024500, https://github.com/That1Gunner560/BondaiHarness/issues/243; verification and limitations in note; no adoption.",
+    "sha256": "bfdc9cac850330bd6e6e4954d3d6d2fe70ff2246bd848369a74e3ccd3400146b"
+  },
+  {
+    "id": "S261231024500N02",
+    "kind": "recommendation",
+    "title": "Issue 244 — Separate conformance verdict from remedy",
+    "path": "sources/research/investigationIssue244.md",
+    "origin": "External methods note Task261231024500, https://github.com/That1Gunner560/BondaiHarness/issues/244; verification and limitations in note; no adoption.",
+    "sha256": "b162be7a80ddd53b90c793934afef38b0620c6e7ec3fe1f27e732d340a964aad"
+  },
+  {
+    "id": "S261231024500N03",
+    "kind": "recommendation",
+    "title": "Issue 245 — Perturb starting state, preserve requirement",
+    "path": "sources/research/investigationIssue245.md",
+    "origin": "External methods note Task261231024500, https://github.com/That1Gunner560/BondaiHarness/issues/245; verification and limitations in note; no adoption.",
+    "sha256": "2c049c3cb069cdcdd93fa5b9f736d25a4888e0a221dc694e364063ed682fc49c"
+  },
+  {
+    "id": "S261231024500N04",
+    "kind": "recommendation",
+    "title": "Issue 246 — Distinct omitted/default/clear fields",
+    "path": "sources/research/investigationIssue246.md",
+    "origin": "External methods note Task261231024500, https://github.com/That1Gunner560/BondaiHarness/issues/246; verification and limitations in note; no adoption.",
+    "sha256": "845e661e946f7d1116e141b831e53c2991176b3f728f03ee2d1ed5ec632b972c"
+  },
+  {
+    "id": "S261231024500N05",
+    "kind": "recommendation",
+    "title": "Issue 247 — Named-edit rescue for mechanical failure",
+    "path": "sources/research/investigationIssue247.md",
+    "origin": "External methods note Task261231024500, https://github.com/That1Gunner560/BondaiHarness/issues/247; verification and limitations in note; no adoption.",
+    "sha256": "1a5aa6ef6145831701cba9479e2721f8742d84683d1a40cf0a1d4b9253c554d5"
+  },
+  {
+    "id": "S261231024500N06",
+    "kind": "recommendation",
+    "title": "Issue 248 — Recombined patches are new candidates",
+    "path": "sources/research/investigationIssue248.md",
+    "origin": "External methods note Task261231024500, https://github.com/That1Gunner560/BondaiHarness/issues/248; verification and limitations in note; no adoption.",
+    "sha256": "443daa9b82a69a067eceeaed8c0e9dd6291ccb5cd5cad3e767f2eed15872e15c"
   }
 ]
