@@ -521,3 +521,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E05 · Research lead 230
 
 **Status:** proposed/unrun. **Source:** [#230](../../sources/research/investigationIssue230.md). **Comparison:** present fanout vs per-receiver/shared optional packet allowance and deferred immutable authorized reference; mandatory evidence remains pinned. Retry/removal dedup and inadequate receiver headroom controls. **Deciding observation:** no mandatory loss or unauthorized material, token overflow/recovery calls, total cost and verified outcome. Ordering separate arm. No trial/adoption.
+
+### E30/E31 · Research lead 231
+
+**Status:** proposed/unrun. **Source:** [#231](../../sources/research/investigationIssue231.md). **Comparison:** serialized observations vs union of separately authorized immutable-snapshot receipts under two workers, conflicting observations and last-slot ownership control. **Deciding observation:** preserve both observations without granting authority, no capacity breach/early completion; cost. No trial/adoption.
+
+### E30/E31 · Research lead 232
+
+**Status:** proposed/unrun. **Source:** [#232](../../sources/research/investigationIssue232.md). **Comparison:** strict serial check before draft vs isolated draft during checks and exact-revision verification plus separate authorization before release; failed, stale, missing and containment controls. **Deciding observation:** no unverified or unauthorized external release, correctness and elapsed work. No live writes/trial/adoption.
+
+### E19/E28 · Research lead 233
+
+**Status:** proposed/unrun. **Source:** [#233](../../sources/research/investigationIssue233.md). **Comparison:** independent complete retrieval records/full scan versus immutable receipt IDs, scoped shared payload, version-aware conservative pruning on two-version fixture. **Deciding observation:** exact authorized receipt identities, no conflation, false negatives or authority leakage, bytes/lookup cost. No trial/adoption.
+
+### E04 · Research lead 234
+
+**Status:** proposed/unrun. **Source:** [#234](../../sources/research/investigationIssue234.md). **Comparison:** existing full-history response vs negotiated metadata-only reattachment *only if supported*, same native session, held context/effect unknown control. **Deciding observation:** exact identity/status, full evidence when required, no inferred context retention or completed effect, transport bytes and latency. No live use/trial/adoption.
+
+### E03 · Research lead 235
+
+**Status:** proposed/unrun. **Source:** [#235](../../sources/research/investigationIssue235.md). **Comparison:** ordinary model loop vs terminal receipt-only or guarded fusion, only where verified result settles response; stale/partial/observation-dependent and handoff controls. **Deciding observation:** no lost required evidence/duplicate effects, all-attempt verified success before turns and costs. No hosted control or trial/adoption implied.
+
+### E16 · Research lead 236
+
+**Status:** proposed/unrun. **Source:** [#236](../../sources/research/investigationIssue236.md). **Comparison:** identical initial snapshot and checks, neutral repeat vs feedback-assisted repeat, independent check on resulting artifacts; split fixed initial failures and new failures among initially passing. **Deciding observation:** paired targeted fix and collateral harm rates, denominators, abstentions and cost. No trial/adoption.
+
+### E27 · Research lead 237
+
+**Status:** proposed/unrun. **Source:** [#237](../../sources/research/investigationIssue237.md). **Comparison:** preserve actual validation event and replay same eligible check on pinned unfixed baseline versus fixed revision; compare final-green-only to discriminating outcome/unchanged regression label. **Deciding observation:** independent correctness, avoid conflating always-pass with repair evidence, replay cost and unknowns. No live trial/adoption.
+
+### E04 · Research lead 238
+
+**Status:** proposed/unrun. **Source:** [#238](../../sources/research/investigationIssue238.md). **Comparison:** rerun entire sibling group vs retained authorized prepared output only on retry of same pinned unfinished group, with fork/replay and stale controls. **Deciding observation:** no incomplete group release, invalid reuse or stale receipt, verified outcome/repeated work. No trial/adoption.
+
+### E34 · Research lead 239
+
+**Status:** proposed/unrun. **Source:** [#239](../../sources/research/investigationIssue239.md). **Comparison:** nominal policy check versus resolved effective cap record on same 20-second synthetic traces with 30-second match, 300-second override and hidden cap; expected match/mismatch/unknown. **Deciding observation:** equal-budget claims only when enforcement evidence, no fabricated provider info or changed real limit. No trial/adoption.
+
+### E10 · Research lead 240
+
+**Status:** proposed/unrun. **Source:** [#240](../../sources/research/investigationIssue240.md). **Comparison:** same total allowance for optional review/repair versus additional generation and deployable selector, independently evaluate actual selected patch for every task, include abstention and cost. **Deciding observation:** verified success at equal total spend; no oracle pass@2 or weakening mandatory gates. No trial/adoption.
+
+### E05 · Research lead 241
+
+**Status:** proposed/unrun. **Source:** [#241](../../sources/research/investigationIssue241.md). **Comparison:** compact JSON vs typed header-once homogeneous repeated table with mechanical round-trip and raw bypass, pinned required evidence and budget. **Deciding observation:** no semantic/byte or provenance loss, actual token counts and whole verified task cost. No codec adoption or G0 speed claim.
+
+### E21/E22 · Research lead 242
+
+**Status:** proposed/unrun. **Source:** [#242](../../sources/research/investigationIssue242.md). **Comparison:** same helper candidate pool/installed versions, symbol-only retrieval evaluation versus independently observed whole-contract behavior/version coverage. **Deciding observation:** missing mandatory capability, incorrect release, false verification, held-out success and cost. No trial/adoption.

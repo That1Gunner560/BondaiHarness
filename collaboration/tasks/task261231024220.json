@@ -5,7 +5,7 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "ede9b2ec5cbe616d3cd9eddc3f68070248ad122d",
   "Updated": "2026-12-31",
-  "Status": "Active",
+  "Status": "Review",
   "Scope": "Owner-authorized normal-priority investigations #237 independent oracle/test validity, #238 salvage/selective reruns, #239 backpressure/stall/feasibility, #240 comparative verification costs, #241 reversible representation/tokenizer cost, #242 helper/API reuse capability/version. Topics oracleValidity, selectiveRerun, backpressure, verificationCost, representation, apiReuse. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation ≤4000 estimated tokens, ≤4 external requests including repeat/fail and ≤1 follow-up within cap; exact unknown. Archive only, no trials, adoption, implementation, spend, deferred Q001/P001 or backlog edit before prior writer merges. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue237.md",
@@ -19,12 +19,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "External reviews returning.",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Six bounded external decisions resolved; source-read counts and gaps explicit; no local trials or measured gains.",
+    "Rationale": "Archive external methods for separately authorized local comparisons; do not imply efficacy or adoption.",
+    "Assumptions": "Actual Bonsai implementation, baseline and trace availability remain unverified.",
+    "Checks": "Exact candidate and current base governance plus 65 regression tests before publishing. No runtime execution, adoption, implementation or spend.",
+    "Risks": "Preliminary external support; remaining source gaps are explicit.",
+    "NextStep": "Verify candidate, merge archive, close only resolved questions after exact main readback; leave partial issues open.",
+    "References": "#237, #238, #239, #240, #241, #242; S261231024220N01, S261231024220N02, S261231024220N03, S261231024220N04, S261231024220N05, S261231024220N06"
   }
 }
