@@ -1369,3 +1369,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E09 · Research lead 139
 
 **Status:** proposed/unrun. **Source:** [#139](../../sources/research/investigationIssue139.md). **Comparison:** First-turn tool manifest gate and isolated compatible negotiation vs configured registry list, compare actually exposed required tools and valid optional fallbacks.
+
+### E04/E33 · Research lead 140
+
+**Status:** proposed/unrun. **Source:** [#140](../../sources/research/investigationIssue140.md). **Comparison:** Pin-all vs switch-all vs history-gated migration, validate already-executed prefix against candidate workflow before continued use.
+
+### E05 · Research lead 141
+
+**Status:** proposed/unrun. **Source:** [#141](../../sources/research/investigationIssue141.md). **Comparison:** No fold vs explicit closure vs detector-nominated folds with identical closure gate, restore receipts and folded-token volume; late evidence controls.
+
+### E20/E38 · Research lead 142
+
+**Status:** proposed/unrun. **Source:** [#142](../../sources/research/investigationIssue142.md). **Comparison:** Requirement-gated vs benchmark-only harness selection on frozen candidates and paired holdouts; separate induced workload from fixed task gains.
+
+### E30 · Research lead 143
+
+**Status:** proposed/unrun. **Source:** [#143](../../sources/research/investigationIssue143.md). **Comparison:** Synthetic poll/submit transition replay; retire completed handles, one-shot validation inputs and retry envelope information vs size.
+
+### E09/E03 · Research lead 144
+
+**Status:** proposed/unrun. **Source:** [#144](../../sources/research/investigationIssue144.md). **Comparison:** Validate complete replacement plugin catalog before retiring old working catalog; invalid addition, failed replacement and concurrent read controls.
+
+### E28/E08 · Research lead 145
+
+**Status:** proposed/unrun. **Source:** [#145](../../sources/research/investigationIssue145.md). **Comparison:** Observed tool-result reuse rank signal vs matched prefix-only baseline, retain freshness/first use and pinned evidence; quantify verified outcome and token benefit.
