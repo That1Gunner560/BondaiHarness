@@ -136,3 +136,6 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261231021700N01** · recommendation · [Issue 201 — Route one retrieval recovery](research/investigationIssue201.md)
 - **S261231021700N02** · recommendation · [Issue 202 — Preserve contested facts and invariant decisions](research/investigationIssue202.md)
 - **S261231021700N03** · recommendation · [Issue 203 — Verify original byte spans for transformed edit views](research/investigationIssue203.md)
+- **S261231022010N01** · recommendation · [Issue 204 — Measure eligibility-to-valid-result latency](research/investigationIssue204.md)
+- **S261231022010N02** · recommendation · [Issue 205 — Retry the correct recovery unit](research/investigationIssue205.md)
+- **S261231022010N03** · recommendation · [Issue 206 — Replication and variance controls](research/investigationIssue206.md)

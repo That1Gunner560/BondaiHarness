@@ -1038,5 +1038,29 @@
     "path": "sources/research/investigationIssue203.md",
     "origin": "External methods note Task261231021700, https://github.com/That1Gunner560/BondaiHarness/issues/203; verification and limitations in note; no adoption.",
     "sha256": "d5551d93bcf2942b0e8fc3e78f3a75d0102a92aa8576fbc954ec6b3cf3a9b223"
+  },
+  {
+    "id": "S261231022010N01",
+    "kind": "recommendation",
+    "title": "Issue 204 — Measure eligibility-to-valid-result latency",
+    "path": "sources/research/investigationIssue204.md",
+    "origin": "External methods note Task261231022010, https://github.com/That1Gunner560/BondaiHarness/issues/204; verification and limitations in note; no adoption.",
+    "sha256": "93e041f1b44be3e3ff8ea955c874ecdf47ad70233fcd9708298420c858279735"
+  },
+  {
+    "id": "S261231022010N02",
+    "kind": "recommendation",
+    "title": "Issue 205 — Retry the correct recovery unit",
+    "path": "sources/research/investigationIssue205.md",
+    "origin": "External methods note Task261231022010, https://github.com/That1Gunner560/BondaiHarness/issues/205; verification and limitations in note; no adoption.",
+    "sha256": "67e8b0a311e1441942934a594ec31d29e0069268da9bdec6090eafe007ece104"
+  },
+  {
+    "id": "S261231022010N03",
+    "kind": "recommendation",
+    "title": "Issue 206 — Replication and variance controls",
+    "path": "sources/research/investigationIssue206.md",
+    "origin": "External methods note Task261231022010, https://github.com/That1Gunner560/BondaiHarness/issues/206; verification and limitations in note; no adoption.",
+    "sha256": "c8406be8e79028547211abc3917a59e3d36db4493e03cc810c348edf58a3d2ea"
   }
 ]

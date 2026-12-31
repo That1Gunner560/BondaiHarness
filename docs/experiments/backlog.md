@@ -413,3 +413,15 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E12/E19 · Research lead 203
 
 **Status:** proposed/unrun. **Source:** [#203](../../sources/research/investigationIssue203.md). **Comparison:** exact-only edit locator vs typed transformed-view locator followed by one verified current original-byte preimage, no-write on ambiguity. Frozen CRLF/LF/BOM, emoji, quote collisions, elisions, reorder and stale revision controls. **Deciding observation:** no wrong target/non-target byte change or stale write; compare correct accepted edits, refusals, rereads and cost. No trial/adoption.
+
+### E04 · Research lead 204
+
+**Status:** proposed/unrun. **Source:** [#204](../../sources/research/investigationIssue204.md). **Comparison:** success-only service durations vs eligibility-to-valid-result and all-outcome ledger on fixed synthetic arrivals including queued tasks, expiry, outstanding and opaque SDK timestamps. **Deciding observation:** all eligible tasks counted once, manual oracle matches, no opaque wait attributed to provider compute; cost per event. Related E41/#97. No trial/adoption.
+
+### E04/E30/E31 · Research lead 205
+
+**Status:** proposed/unrun. **Source:** [#205](../../sources/research/investigationIssue205.md). **Comparison:** generic bounded retry vs typed call/transaction/prerequisite recovery under same global budget, existing uncertain-effect guard fixed. Fixture transient read, stale version, unmet prerequisite, verified quota, queued retries after fault clears, lost acknowledgment before/after commit. **Deciding observation:** zero duplicate effects/unsafe restarts, correct completions, needless calls and false parks, latency. No trial/adoption.
+
+### E29/E01 · Research lead 206
+
+**Status:** proposed/unrun. **Source:** [#206](../../sources/research/investigationIssue206.md). **Comparison:** random-order unchanged control and candidate within held-out task/model-version blocks, quantify unchanged-harness variation and practical margin; trace parameter-importance nominates comparison only. **Deciding observation:** independent task-level evidence, counted failed runs, effect vs unchanged variance, no attribution from surrogate alone. No trial/adoption.
