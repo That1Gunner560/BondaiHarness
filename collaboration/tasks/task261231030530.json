@@ -5,7 +5,7 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "a49e2af907c86d5c4cde036f99c093aa48f88ca6",
   "Updated": "2026-12-31",
-  "Status": "Active",
+  "Status": "Review",
   "Scope": "Owner-authorized normal-priority investigations #272 independent patch intent review, #273 no-edit/minimal control, #274 alert and async communication, #275 cheap eligibility predicate evaluation, #276 caller traces and exception propagation, #277 prompt/schema versioned instructions. Topics intentReview, scopeTermination, asynchronousAlerts, eligibilityPredicate, observedCallerContract, promptSchemaVersioning. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue272.md",
@@ -19,12 +19,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Bounded external reviews returning.",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Six bounded external methods notes and proposed/unrun backlog refinements. No experiment, adoption or implementation.",
+    "Rationale": "Archive external methods for separately authorized local comparisons; do not imply efficacy or adoption.",
+    "Assumptions": "Actual Bonsai implementation, baseline and trace availability remain unverified.",
+    "Checks": "Source retrievals and limitations documented; local governance and unit suite, candidate diff check; CI and exact main readback pending.",
+    "Risks": "Preliminary external support; remaining source gaps are explicit.",
+    "NextStep": "Verify candidate, merge archive, close only resolved questions after exact main readback; leave partial issues open.",
+    "References": "#272, #273, #274, #275, #276, #277; S261231030530N01, S261231030530N02, S261231030530N03, S261231030530N04, S261231030530N05, S261231030530N06"
   }
 }
