@@ -733,3 +733,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E05 · Research lead 283
 
 **Status:** proposed/unrun. **Source:** [#283](../../sources/research/investigationIssue283.md). **Comparison:** Deterministic elision vs on-demand and host-gated exact recall, plus exposure duration ablation; compare verified success, tokens and recall cost.
+
+### E10 · Research lead 284
+
+**Status:** proposed/unrun. **Source:** [#284](../../sources/research/investigationIssue284.md). **Comparison:** Ordinary logs vs receiver-contract trace with independent post-state oracle; validate what each receiver parsed and attribute failures.
+
+### E06 · Research lead 285
+
+**Status:** proposed/unrun. **Source:** [#285](../../sources/research/investigationIssue285.md). **Comparison:** Keep-warm vs rebuild vs quiescent checkpoint/release/resume; first-correct-command parity, reclaimed capacity, restore tails.
+
+### E08 · Research lead 286
+
+**Status:** proposed/unrun. **Source:** [#286](../../sources/research/investigationIssue286.md). **Comparison:** Faithful retrieval vs native-only vs matched placebo tool; distinguish information value, distraction, adoption and actual repair.
+
+### E26/E31 · Research lead 287
+
+**Status:** proposed/unrun. **Source:** [#287](../../sources/research/investigationIssue287.md). **Comparison:** Fresh vs same-base fork and historical vs maintained task reconstruction; compare paired per-candidate verdicts, nested environment blocks, setup cost.
+
+### E04 · Research lead 288
+
+**Status:** proposed/unrun. **Source:** [#288](../../sources/research/investigationIssue288.md). **Comparison:** Omission, attempted failure, stale verified state and switched focus strata; selective resume versus full restart, joint verified success and repeated work.
+
+### E10 · Research lead 289
+
+**Status:** proposed/unrun. **Source:** [#289](../../sources/research/investigationIssue289.md). **Comparison:** Unchanged vs final-hunk vs trajectory-group minimization at matched validation budget, retain original passing patch; separate blinded review-render comparison.
