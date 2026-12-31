@@ -1273,3 +1273,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E10/E26 · Research lead 421
 
 **Status:** proposed/unrun. **Source:** [#421](../../sources/research/investigationIssue421.md). **Comparison:** Aggregate green vs exact-head/name vs contract-aware check classification across changing heads/test-merge, reruns, superseded suites, missing/optional checks and skipped jobs.
+
+### E40 · Research lead 116
+
+**Status:** proposed/unrun. **Source:** [#116](../../sources/research/investigationIssue116.md). **Comparison:** Retire old policy only after delayed callbacks accounted for; compare generation retirement and late callback handoff separately from model upgrade screening.
+
+### E26/E33 · Research lead 117
+
+**Status:** proposed/unrun. **Source:** [#117](../../sources/research/investigationIssue117.md). **Comparison:** Paired model-by-harness matrix independent execution ledger, matched short/long task stages; distinguish execution delivery from incorrect result.
+
+### E14 · Research lead 118
+
+**Status:** proposed/unrun. **Source:** [#118](../../sources/research/investigationIssue118.md). **Comparison:** Operation-aware dispatch versus current edit path under stale, partial and missing-preimage cases; mixed operations, all-or-nothing publication vs best-effort undo.
+
+### E10/E30 · Research lead 119
+
+**Status:** proposed/unrun. **Source:** [#119](../../sources/research/investigationIssue119.md). **Comparison:** Match exact corrective witness to revision and current integration candidate, including cross-file correction and stale thread closure controls.
+
+### E05 · Research lead 120
+
+**Status:** proposed/unrun. **Source:** [#120](../../sources/research/investigationIssue120.md). **Comparison:** Lifetime compaction vs preserving cached prefix, charge summary construction, rereads and persistent memory over whole task; source-filtered rereading control.
+
+### E05 · Research lead 121
+
+**Status:** proposed/unrun. **Source:** [#121](../../sources/research/investigationIssue121.md). **Comparison:** Eager rewriting vs prefix-stable eager vs prefix-stable batched optional history updates; isolate prefix loss, cache residency, prefill and verified completion.

@@ -2758,5 +2758,53 @@
     "path": "sources/research/investigationIssue421.md",
     "origin": "External methods note Task261231040223, https://github.com/That1Gunner560/BondaiHarness/issues/421; verification and limitations in note; no adoption.",
     "sha256": "7ea9f440607e5b40cc36c39a7b72e506126f48a940c9c3643ac47a0a41a1660c"
+  },
+  {
+    "id": "S261231040517N01",
+    "kind": "recommendation",
+    "title": "Issue 116 — Retire a policy generation only when its delayed work is accounted for",
+    "path": "sources/research/investigationIssue116.md",
+    "origin": "External methods note Task261231040517, https://github.com/That1Gunner560/BondaiHarness/issues/116; verification and limitations in note; no adoption.",
+    "sha256": "ba3920b442efc1302934302566236ddc15c9f3fc38e32eab93aeaa1b4256f0e1"
+  },
+  {
+    "id": "S261231040517N02",
+    "kind": "recommendation",
+    "title": "Issue 117 — # Investigation 117: Distinguish model-specific harness fit from execution failure",
+    "path": "sources/research/investigationIssue117.md",
+    "origin": "External methods note Task261231040517, https://github.com/That1Gunner560/BondaiHarness/issues/117; verification and limitations in note; no adoption.",
+    "sha256": "bb44f6b9eb5a70b79b8212cef30d543803a4e6f7974a99e09eb621246e31b95d"
+  },
+  {
+    "id": "S261231040517N03",
+    "kind": "recommendation",
+    "title": "Issue 118 — # Issue 118: Choose the failure contract for a multi-file edit before dispatch",
+    "path": "sources/research/investigationIssue118.md",
+    "origin": "External methods note Task261231040517, https://github.com/That1Gunner560/BondaiHarness/issues/118; verification and limitations in note; no adoption.",
+    "sha256": "f5125d1e1aed5f588d8f1697775162d8d103df1bcc7983d05ae25a1e53cdb57e"
+  },
+  {
+    "id": "S261231040517N04",
+    "kind": "recommendation",
+    "title": "Issue 119 — Bind review findings to the change that fixed them",
+    "path": "sources/research/investigationIssue119.md",
+    "origin": "External methods note Task261231040517, https://github.com/That1Gunner560/BondaiHarness/issues/119; verification and limitations in note; no adoption.",
+    "sha256": "ac7479bc5034faebdc47dc8d33fe3c51de70a18579f8657e6b92489dc60b8410"
+  },
+  {
+    "id": "S261231040517N05",
+    "kind": "recommendation",
+    "title": "Issue 120 — Charge compaction and memory to the full task, not the shortened prompt",
+    "path": "sources/research/investigationIssue120.md",
+    "origin": "External methods note Task261231040517, https://github.com/That1Gunner560/BondaiHarness/issues/120; verification and limitations in note; no adoption.",
+    "sha256": "5bb27dab4d8ceb21bdc20058e347edaf8a757261379551109ccad32c3c9a524f"
+  },
+  {
+    "id": "S261231040517N06",
+    "kind": "recommendation",
+    "title": "Issue 121 — # Issue 121: Batch eligible history edits; don't schedule for cache residency",
+    "path": "sources/research/investigationIssue121.md",
+    "origin": "External methods note Task261231040517, https://github.com/That1Gunner560/BondaiHarness/issues/121; verification and limitations in note; no adoption.",
+    "sha256": "4242c8ddc42e245be22d51934d371b8d27eaa27e89fbd27d65c14cff821093fc"
   }
 ]
