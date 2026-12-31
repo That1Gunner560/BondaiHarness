@@ -5,23 +5,24 @@
   "Agent": "ChatGPT Dot (Astra 6.3 high research agents)",
   "BaseCommit": "f70fad0595e8529c98583652e353d6767c3aaa23",
   "Updated": "2026-12-31",
-  "Status": "Claimed",
+  "Status": "Blocked",
   "Scope": "Owner explicitly authorized investigation of normal-priority research leads first (override normal priority ordering for this batch). Scoped external review of #189 missing evidence/negative claims, #190 branch-specific context eligibility and hard consistency, #191 deterministic crash/concurrency testing. Topics evidenceCompleteness, branchScope, inference, runtimeFaultRecovery. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation scout limits 4000 estimated research tokens, 4 source reads, 1 follow-up round; Astra 6.3 high; measured usage unknown. Archive bounded findings and proposed/unrun local test refinements only if necessary; no live experiment, runtime code, implementation, product adoption, spending or deferred Q001/P001 work.",
   "Paths": [
     "sources/research/investigationIssue189.md",
     "sources/research/investigationIssue190.md",
-    "sources/research/investigationIssue191.md",
-    "docs/experiments/backlog.md"
+    "sources/research/investigationIssue191.md"
   ],
   "DependsOn": [],
-  "Blockers": [],
+  "Blockers": [
+    "Requested gpt-6.3-astra high research-agent calls failed before any external source retrieval, including fresh unattached retry. Resume only when requested model becomes available or owner explicitly selects a supported alternative."
+  ],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Published and rechecked claim for #189–191; checked current main/claims, no external research completed.",
+    "Rationale": "Owner requested normal-priority first and Astra 6.3 high. Do not silently substitute.",
+    "Assumptions": "Existing research leads remain open; no model outcome or research source evidence established.",
+    "Checks": "Three exact-model launch attempts rejected before research, including one fresh turn without attached computer. No source reads, no runtime tests, no changes to main.",
+    "Risks": "No research results; another agent should not interpret this as an investigated or completed lead.",
+    "NextStep": "Await owner model selection or requested model availability. Refresh claim and current repo state before resuming; reserve backlog only if a specific refinement is needed.",
+    "References": "#189, #190, #191; D243359284510N02–N03 and D821604731592N01–N04."
   }
 }
