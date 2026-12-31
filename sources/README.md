@@ -133,3 +133,6 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261231021420N01** · recommendation · [Issue 198 — Measure successor rediscovery](research/investigationIssue198.md)
 - **S261231021420N02** · recommendation · [Issue 199 — Separate bindings from call paths](research/investigationIssue199.md)
 - **S261231021420N03** · recommendation · [Issue 200 — Share in-flight reads without sharing completion authority](research/investigationIssue200.md)
+- **S261231021700N01** · recommendation · [Issue 201 — Route one retrieval recovery](research/investigationIssue201.md)
+- **S261231021700N02** · recommendation · [Issue 202 — Preserve contested facts and invariant decisions](research/investigationIssue202.md)
+- **S261231021700N03** · recommendation · [Issue 203 — Verify original byte spans for transformed edit views](research/investigationIssue203.md)

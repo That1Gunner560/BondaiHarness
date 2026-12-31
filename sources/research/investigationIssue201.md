@@ -1,0 +1,20 @@
+# #201 | Read the evidence already in hand before searching again
+Task261231021700 • normal priority • bounded literature investigation. Moderate potential; no verified Bonsai gain.
+
+**Decision:** Test a single recovery step conditioned on the missing evidence instead of always rewriting the query. For each unresolved requirement record either a concrete file/line span that may answer it, a missing fact, or a known access/coverage error. This extends #189’s coverage reporting; it is not a retriever replacement. With a plausible span, give only the requirement and the same authorized evidence to a fresh reader, no tools or prior conclusion; accept only a directly supported answer, not agreement by the same model. With a genuine gap and a concrete discriminator, spend the one step on one targeted search instead. On inaccessible/truncated inputs or after an inconclusive step, mark unresolved with cause, not “absent.” Never bypass permissions. This decision rule is a synthesis, not a validated failure predictor.
+
+**Evidence and limits:**
+- [Qin & Xie, Agent Retrieval Bench](https://arxiv.org/abs/2607.24882): 25 repos; thresholds calibrated on wrong-repo controls did not improve selective success on natural no-gold cases. Calibrate abstention on real no-evidence tasks; wrong-repo controls are a separate check. Missing a labeled file is not proof the task cannot be answered. File retrieval is not patch correctness.
+- [Woo et al., Retrieval Myopia](https://aclanthology.org/2026.findings-emnlp.1713/): even with gold documents injected, five RL agents missed answers on up to 46.2% of examples across three QA benchmarks; a plain QA reread of the same evidence recovered some errors. Supports a cheap comparator, not a Bonsai effect size or a statistically independent verifier.
+- [Wei et al., Beyond Retrieval Failure](https://arxiv.org/abs/2610.21184): holding model, corpus and retriever fixed, tracking unresolved requirements reduced missing-evidence errors, but premature resolutions and abstentions rose. More hits are not enough; score final supported answers and both directions of abstention error.
+- No source-backed recommendation for a learned predictor, training-style centroid alarm, or synonym-vs-concept rewriting. The [query-reformulation pointer](https://www.sciencedirect.com/science/article/pii/S0950584922001434) was inaccessible; the style and gray-failure pointers were not inspected. The targeted-query branch is a testable baseline, not an empirical conclusion about the pointer.
+
+**Minimal proposed local comparison (not run):** Pair frozen, permission-identical repo snapshots, original queries and first-pass spans across ordinary one-more-search and one routed recovery step. Label blinded cases as sufficient-visible, reachable-but-missing, natural no-evidence, or access/coverage unknown. Use held-out repos for scoring; keep model, tools and total tokens/time allowance identical. Primary: correctly supported resolutions per case and false “resolved” rate; separately log false abstentions on answerable cases, correct abstentions, query count, tokens and latency. Do not promote if fewer searches merely buy more false conclusions/abstentions, if there is no held-out benefit, or if repeated evidence cannot be isolated. Local and hosted routes require controllable context; on opaque hosted routes without a clean, permission-filtered reread, mark branch unavailable rather than simulate independence.
+
+researchStatus: experimentRequired
+stopReason: External evidence supports a bounded decision; Bonsai efficacy requires local comparison, not another source.
+budgetUsed: 4/4 external retrieval requests: 3 accessible primary abstracts, 1 failed open; initial round of 3 requests plus 1 follow-up round of 1. Estimated research ceiling 4,000 tokens; exact metering unknown.
+remainingWork: Validate routing and cost/error tradeoffs on held-out Bonsai traces; no deployment or demonstrated speedup.
+experimentProposals: E08/E21 proposed refinement, paired unrun retrieval recovery ablation using existing evaluation.
+followUpLeads: None.
+allocationRequests: None.

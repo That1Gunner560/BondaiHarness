@@ -401,3 +401,15 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E03/E06 · Research lead 200
 
 **Status:** proposed/unrun. **Source:** [#200](../../sources/research/investigationIssue200.md). **Comparison:** ordinary dispatch vs in-flight join of identical authorized read; fixed snapshot/overlay, permissions, mismatch, cancellation, shared failure and fresh post-termination request. Separately reuse #85 and E06 for late/duplicate/wrong-owner deferred receipts. **Deciding observation:** count actual starts, leakage, stale result, missing independent required check, net cost. Unknown effects held for reconciliation. No trial/adoption.
+
+### E08/E21 · Research lead 201
+
+**Status:** proposed/unrun. **Source:** [#201](../../sources/research/investigationIssue201.md). **Comparison:** one additional search vs one bounded routed recovery (same eligible evidence reread, targeted query or explicit stop), on frozen labeled sufficient/missing/natural no-evidence/coverage-unknown cases. **Deciding observation:** supported resolutions, false resolution/abstention, held-out effect, cost and latency. No trial/adoption.
+
+### E19 · Research lead 202
+
+**Status:** proposed/unrun shadow comparison. **Source:** [#202](../../sources/research/investigationIssue202.md). **Comparison:** latest-write-wins, blanket stop and preserve alternatives with decision invariance on timestamp-permuted synthetic records; complete nonempty modeled interpretation set required. **Deciding observation:** no unauthorized release or incorrect action, fewer unnecessary stalls, provenance and cost. Mandatory permissions and verification fixed; no actual effect or adoption authorized.
+
+### E12/E19 · Research lead 203
+
+**Status:** proposed/unrun. **Source:** [#203](../../sources/research/investigationIssue203.md). **Comparison:** exact-only edit locator vs typed transformed-view locator followed by one verified current original-byte preimage, no-write on ambiguity. Frozen CRLF/LF/BOM, emoji, quote collisions, elisions, reorder and stale revision controls. **Deciding observation:** no wrong target/non-target byte change or stale write; compare correct accepted edits, refusals, rereads and cost. No trial/adoption.
