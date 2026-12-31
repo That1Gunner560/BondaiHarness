@@ -1321,3 +1321,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E04 · Research lead 127
 
 **Status:** proposed/unrun. **Source:** [#127](../../sources/research/investigationIssue127.md). **Comparison:** Disposable two-version launcher provisional activation until independent supervisor confirmation, known-good restore, slow healthy and stale confirmation/timeout controls.
+
+### E11/E24 · Research lead 128
+
+**Status:** proposed/unrun. **Source:** [#128](../../sources/research/investigationIssue128.md). **Comparison:** Offered vs actually used route and matched enforced-interface pairs, retain mixed-route runs; evidence replay and cost parity.
+
+### E26 · Research lead 129
+
+**Status:** proposed/unrun. **Source:** [#129](../../sources/research/investigationIssue129.md). **Comparison:** Same-run rescoring to separate grader drift, activation coverage and held-out task performance with paired context selection.
+
+### E26 · Research lead 130
+
+**Status:** proposed/unrun. **Source:** [#130](../../sources/research/investigationIssue130.md). **Comparison:** Restrictive whole-artifact vs source-aware release under current permissions, distinguish recipient disclosure from action authorization; approved projections vs free-text summaries.
+
+### E21/E23 · Research lead 131
+
+**Status:** proposed/unrun. **Source:** [#131](../../sources/research/investigationIssue131.md). **Comparison:** Role-boundary × representation comparison: cheap read-only investigator, frontier supervisor owns changes/acceptance; failed handoff costs and explicit interface ablation.
+
+### E28/E19 · Research lead 132
+
+**Status:** proposed/unrun. **Source:** [#132](../../sources/research/investigationIssue132.md). **Comparison:** Target-bound corrections vs undifferentiated transcript under fixed context and gates; scope, quoted stale vs live correction, silence vs approval controls.
+
+### E05 · Research lead 133
+
+**Status:** proposed/unrun. **Source:** [#133](../../sources/research/investigationIssue133.md). **Comparison:** Background summary vs original context and validated switching arm at same actual next decision, cross-block integrity and precommit check before replacing.
+
+### E09 · Research lead 134
+
+**Status:** proposed/unrun. **Source:** [#134](../../sources/research/investigationIssue134.md). **Comparison:** Retrieve copied skill families by similarity, separately inspect fix eligibility and variant behavior; no inherited fix assumptions.
+
+### E26 · Research lead 135
+
+**Status:** proposed/unrun. **Source:** [#135](../../sources/research/investigationIssue135.md). **Comparison:** No-effect guard-completeness test: an allow decision with errored mandatory forbid versus independent evidence all required predicates evaluated before dispatch.
+
+### E03/E39 · Research lead 136
+
+**Status:** proposed/unrun. **Source:** [#136](../../sources/research/investigationIssue136.md). **Comparison:** Negative lookup dependency controls; invalidate cached result when previously absent overriding input appears, compare snapshot with positive-only dependencies.
+
+### E05 · Research lead 137
+
+**Status:** proposed/unrun. **Source:** [#137](../../sources/research/investigationIssue137.md). **Comparison:** Bind cache formatting and options to actual receiving backend at each retry, failover contract and cache-priced timing controls.
+
+### E30 · Research lead 138
+
+**Status:** proposed/unrun. **Source:** [#138](../../sources/research/investigationIssue138.md). **Comparison:** Synthetic paired provider-boundary replay: validate outgoing request after middleware instead of only preassembly, verify tool/results integrity.
+
+### E09 · Research lead 139
+
+**Status:** proposed/unrun. **Source:** [#139](../../sources/research/investigationIssue139.md). **Comparison:** First-turn tool manifest gate and isolated compatible negotiation vs configured registry list, compare actually exposed required tools and valid optional fallbacks.
