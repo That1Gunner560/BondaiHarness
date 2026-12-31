@@ -1,0 +1,27 @@
+{
+  "TaskId": "Task261231021005",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "f70fad0595e8529c98583652e353d6767c3aaa23",
+  "Updated": "2026-12-31",
+  "Status": "Review",
+  "Scope": "Owner authorized normal-priority first and strongest available high-effort research model. External methods review #192 stall and progress timeout semantics, #193 conditional reviewer effectiveness and model pairing, #194 obligation-complete context selection. Topics stallRecovery, progressTimeout, reviewerCalibration, evidenceSelection. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation scout ≤4000 estimated tokens, at most 4 external retrievals including repeat requests and 1 follow-up round; actual token meter unavailable. Archive only; no live experiments, implementation, adoption, spend, deferred Q001/P001, or shared backlog edit until prior batch archived; reserve proposed/unrun refinements now that prior PR merged.",
+  "Paths": [
+    "sources/research/investigationIssue192.md",
+    "sources/research/investigationIssue193.md",
+    "sources/research/investigationIssue194.md",
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Three bounded external investigations #192–194, reports and linked proposed/unrun refinements.",
+    "Rationale": "Distinguish liveness and obligation progress, test marginal reviewer yield and exact evidence requirement coverage.",
+    "Assumptions": "Actual Bonsai adapter, traces and performance remain unverified.",
+    "Checks": "Four requested external retrievals per lead; 0/1 follow-up rounds, estimated token ceiling 4000 each, exact use unknown. Candidate governance and regression checks before promotion. Initial sealed candidate passed governance and all 65 regression tests. Final handoff must be re-sealed and rechecked.",
+    "Risks": "Preliminary external methods, no measured Bonsai impact or implementation.",
+    "NextStep": "Verify exact candidate and merge evidence; close external questions only after archival on main.",
+    "References": "#192–194, S261231021005N01–N03, E04/E30, E16, E21."
+  }
+}
