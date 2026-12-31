@@ -1,0 +1,20 @@
+{
+  "TaskId": "Task261231030333",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "23a521e8bf3b1e9d0b60a503ccb5effd9b755246",
+  "Updated": "2026-12-31",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #266 authoritative fact preflight/independent challenge, #267 shared evidence/dedup, #268 probabilistic compositional cost forecasts, #269 outcome-gated memory revision, #270 requirement groups and specification audits, #271 verification of technical claims/assumptions. Topics factPreflight, sharedEvidenceDedup, costForecasts, memoryRevision, specificationAudit, claimVerification. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Paths": [
+    "sources/research/investigationIssue266.md",
+    "sources/research/investigationIssue267.md",
+    "sources/research/investigationIssue268.md",
+    "sources/research/investigationIssue269.md",
+    "sources/research/investigationIssue270.md",
+    "sources/research/investigationIssue271.md"
+  ],
+  "DependsOn": [],
+  "Blockers": []
+}
