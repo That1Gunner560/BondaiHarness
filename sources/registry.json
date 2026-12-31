@@ -2110,5 +2110,101 @@
     "path": "sources/research/investigationIssue337.md",
     "origin": "External methods note Task261231032705, https://github.com/That1Gunner560/BondaiHarness/issues/337; verification and limitations in note; no adoption.",
     "sha256": "94c417f716a23117c4fd6fa7821cd0e56d21eb7c228b5d161edae25d83b8bc67"
+  },
+  {
+    "id": "S261231032933N01",
+    "kind": "recommendation",
+    "title": "Issue 338 — Shuffle the links, not the evidence, before crediting the context graph",
+    "path": "sources/research/investigationIssue338.md",
+    "origin": "External methods note Task261231032933, https://github.com/That1Gunner560/BondaiHarness/issues/338; verification and limitations in note; no adoption.",
+    "sha256": "9e426efa1c7e71e429117b24a17fde2f9e5e1e443003a8d07b0b02db38be5fe4"
+  },
+  {
+    "id": "S261231032933N02",
+    "kind": "recommendation",
+    "title": "Issue 339 — Test the missing skill failure mode with an independently resolved fixture",
+    "path": "sources/research/investigationIssue339.md",
+    "origin": "External methods note Task261231032933, https://github.com/That1Gunner560/BondaiHarness/issues/339; verification and limitations in note; no adoption.",
+    "sha256": "9cb3a690303aa34c8c249325b394e042437a305538fccdfd6d38a0a7622f954a"
+  },
+  {
+    "id": "S261231032933N03",
+    "kind": "recommendation",
+    "title": "Issue 340 — Replace the failed workflow without treating its conclusions as reusable facts",
+    "path": "sources/research/investigationIssue340.md",
+    "origin": "External methods note Task261231032933, https://github.com/That1Gunner560/BondaiHarness/issues/340; verification and limitations in note; no adoption.",
+    "sha256": "27010278a5c6f040dafbe0b7fc0a975bddc22fa8339146894e9faa09c8b00dcb"
+  },
+  {
+    "id": "S261231032933N04",
+    "kind": "recommendation",
+    "title": "Issue 341 — Reconstruct live tool availability instead of replaying a stale tool cache",
+    "path": "sources/research/investigationIssue341.md",
+    "origin": "External methods note Task261231032933, https://github.com/That1Gunner560/BondaiHarness/issues/341; verification and limitations in note; no adoption.",
+    "sha256": "a0bb18a42b28998cd47aac0536f6884d7a61aab7edf3d68bab90c357e669f77b"
+  },
+  {
+    "id": "S261231032933N05",
+    "kind": "recommendation",
+    "title": "Issue 342 — Schedule synthesis when independently valid findings outrun integration",
+    "path": "sources/research/investigationIssue342.md",
+    "origin": "External methods note Task261231032933, https://github.com/That1Gunner560/BondaiHarness/issues/342; verification and limitations in note; no adoption.",
+    "sha256": "812289a7160b122c55feae8c526abb73a263a00f090a6e6f2baa59f7cec46f58"
+  },
+  {
+    "id": "S261231032933N06",
+    "kind": "recommendation",
+    "title": "Issue 343 — Test the skill description even when the agent never opens the skill",
+    "path": "sources/research/investigationIssue343.md",
+    "origin": "External methods note Task261231032933, https://github.com/That1Gunner560/BondaiHarness/issues/343; verification and limitations in note; no adoption.",
+    "sha256": "f86ec49ed0c815fff1e25cd88ff2333a25d341a25be0d72c7791492f4631d88e"
+  },
+  {
+    "id": "S261231033155N01",
+    "kind": "recommendation",
+    "title": "Issue 344 — Rank proposed edits before generating them; keep the incumbent when repair can do harm",
+    "path": "sources/research/investigationIssue344.md",
+    "origin": "External methods note Task261231033155, https://github.com/That1Gunner560/BondaiHarness/issues/344; verification and limitations in note; no adoption.",
+    "sha256": "f789ecfca64a15d18617f6da03228918d5fe2fa944e8e8174bca26eb1811fcd2"
+  },
+  {
+    "id": "S261231033155N02",
+    "kind": "recommendation",
+    "title": "Issue 345 — Count the correct patches a wider portfolio loses, not just the ones it finds",
+    "path": "sources/research/investigationIssue345.md",
+    "origin": "External methods note Task261231033155, https://github.com/That1Gunner560/BondaiHarness/issues/345; verification and limitations in note; no adoption.",
+    "sha256": "0ee2f5bf7f7c4281c7a4fd86ea1b619c97175db172362c3c1bc92a5435dcaa27"
+  },
+  {
+    "id": "S261231033155N03",
+    "kind": "recommendation",
+    "title": "Issue 346 — Treat repeatedly rebuilt workarounds as clues, not feature requests",
+    "path": "sources/research/investigationIssue346.md",
+    "origin": "External methods note Task261231033155, https://github.com/That1Gunner560/BondaiHarness/issues/346; verification and limitations in note; no adoption.",
+    "sha256": "8ffa3eeefd8d7acc779b7fac317f487df4635759b29e3cf4299910dcfd8df19a"
+  },
+  {
+    "id": "S261231033155N04",
+    "kind": "recommendation",
+    "title": "Issue 347 — Charge pre-task environment study against the future tasks that actually reuse it",
+    "path": "sources/research/investigationIssue347.md",
+    "origin": "External methods note Task261231033155, https://github.com/That1Gunner560/BondaiHarness/issues/347; verification and limitations in note; no adoption.",
+    "sha256": "428dd9c30f3c6642a7d0ffc876831c0eedbbc2195150716fa0e54918b3218eb1"
+  },
+  {
+    "id": "S261231033155N05",
+    "kind": "recommendation",
+    "title": "Issue 348 — Keep the feedback, not necessarily the previous prompt edit",
+    "path": "sources/research/investigationIssue348.md",
+    "origin": "External methods note Task261231033155, https://github.com/That1Gunner560/BondaiHarness/issues/348; verification and limitations in note; no adoption.",
+    "sha256": "37e80627df17db41aebf3adf402001e0828f6031316d165ab5eeb9d4251a5b54"
+  },
+  {
+    "id": "S261231033155N06",
+    "kind": "recommendation",
+    "title": "Issue 349 — Make the witness match the claim's scope",
+    "path": "sources/research/investigationIssue349.md",
+    "origin": "External methods note Task261231033155, https://github.com/That1Gunner560/BondaiHarness/issues/349; verification and limitations in note; no adoption.",
+    "sha256": "614253d3edff238f5168d49b3508d70f743c901f62e5f3e4f045d95fe919faee"
   }
 ]
