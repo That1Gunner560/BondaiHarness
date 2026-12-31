@@ -2206,5 +2206,53 @@
     "path": "sources/research/investigationIssue349.md",
     "origin": "External methods note Task261231033155, https://github.com/That1Gunner560/BondaiHarness/issues/349; verification and limitations in note; no adoption.",
     "sha256": "614253d3edff238f5168d49b3508d70f743c901f62e5f3e4f045d95fe919faee"
+  },
+  {
+    "id": "S261231033425N01",
+    "kind": "recommendation",
+    "title": "Issue 350 — Require retrieval to ignore wording changes but react to changes in the source fact",
+    "path": "sources/research/investigationIssue350.md",
+    "origin": "External methods note Task261231033425, https://github.com/That1Gunner560/BondaiHarness/issues/350; verification and limitations in note; no adoption.",
+    "sha256": "ae0fc325f526df953f5f87bd5cf66b4f1eadb294656f52c5a70857615f6eca2b"
+  },
+  {
+    "id": "S261231033425N02",
+    "kind": "recommendation",
+    "title": "Issue 351 — Give the router fresh health evidence, not additional authority",
+    "path": "sources/research/investigationIssue351.md",
+    "origin": "External methods note Task261231033425, https://github.com/That1Gunner560/BondaiHarness/issues/351; verification and limitations in note; no adoption.",
+    "sha256": "4f5f4fab04a0e7b582eb2f99c70437e578d41e8f396ea73ce3aca8b21da7686a"
+  },
+  {
+    "id": "S261231033425N03",
+    "kind": "recommendation",
+    "title": "Issue 352 — Return field-level repair instructions without repeating the invalid call",
+    "path": "sources/research/investigationIssue352.md",
+    "origin": "External methods note Task261231033425, https://github.com/That1Gunner560/BondaiHarness/issues/352; verification and limitations in note; no adoption.",
+    "sha256": "a324aebc9f9c7e1da0c060bf1f43d72f0fd06c56f18cc4974434d2c78f5a345e"
+  },
+  {
+    "id": "S261231033425N04",
+    "kind": "recommendation",
+    "title": "Issue 353 — Keep a disputed inference open even when its supporting observations are true",
+    "path": "sources/research/investigationIssue353.md",
+    "origin": "External methods note Task261231033425, https://github.com/That1Gunner560/BondaiHarness/issues/353; verification and limitations in note; no adoption.",
+    "sha256": "6f9bb48ed679346005780d9b09b93dcf3f156834ab0ec3a2e86a706d5973faa4"
+  },
+  {
+    "id": "S261231033425N05",
+    "kind": "recommendation",
+    "title": "Issue 354 — Measure what a treatment does to untreated jobs on the same resource",
+    "path": "sources/research/investigationIssue354.md",
+    "origin": "External methods note Task261231033425, https://github.com/That1Gunner560/BondaiHarness/issues/354; verification and limitations in note; no adoption.",
+    "sha256": "106cbb056fe86d2ee55a02b3cbd8e1441c1f547b1e6634a4929e14cd0173fb75"
+  },
+  {
+    "id": "S261231033425N06",
+    "kind": "recommendation",
+    "title": "Issue 355 — Test whether architecture examples convey the function or merely encourage copying the implementation",
+    "path": "sources/research/investigationIssue355.md",
+    "origin": "External methods note Task261231033425, https://github.com/That1Gunner560/BondaiHarness/issues/355; verification and limitations in note; no adoption.",
+    "sha256": "d6d94bd56cf421a393448443d839775dee994565b7c1400067a5bb29b08fccb5"
   }
 ]

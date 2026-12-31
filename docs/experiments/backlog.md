@@ -997,3 +997,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E26 · Research lead 349
 
 **Status:** proposed/unrun. **Source:** [#349](../../sources/research/investigationIssue349.md). **Comparison:** Compare representative row vs whole-population witnesses; synthetic completion versus actual checked-out executable behavior, independent verification of scope.
+
+### E08 · Research lead 350
+
+**Status:** proposed/unrun. **Source:** [#350](../../sources/research/investigationIssue350.md). **Comparison:** Paired wording-only expected invariance vs changed-source-fact expected flip; gold delivery, no docs, relocation and genuine invalidation controls.
+
+### E04 · Research lead 351
+
+**Status:** proposed/unrun. **Source:** [#351](../../sources/research/investigationIssue351.md). **Comparison:** Fresh health cards vs neutral/stale cards and deterministic host selection with identical enforced grants and silent failures.
+
+### E11/E24 · Research lead 352
+
+**Status:** proposed/unrun. **Source:** [#352](../../sources/research/investigationIssue352.md). **Comparison:** Full vs aggregate vs bounded field-level retry feedback across argument visibility and layered failures, grounded versus fictional examples separately.
+
+### E26 · Research lead 353
+
+**Status:** proposed/unrun. **Source:** [#353](../../sources/research/investigationIssue353.md). **Comparison:** Claim-attached contradiction and typed unresolved objection ledger vs flat log; independent origin, admissible possible world and cross-time controls.
+
+### E06 · Research lead 354
+
+**Status:** proposed/unrun. **Source:** [#354](../../sources/research/investigationIssue354.md). **Comparison:** Matched pool saturation and within-pool job assignment; measure direct gain, untreated-job spillovers and whole-queue effect, independent reducer checks.
+
+### E07 · Research lead 355
+
+**Status:** proposed/unrun. **Source:** [#355](../../sources/research/investigationIssue355.md). **Comparison:** No architecture example vs diagram/implementation vs same example decomposed to responsibilities and constraints, verify suitability not superficial novelty.
