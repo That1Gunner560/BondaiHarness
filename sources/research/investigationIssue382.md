@@ -1,0 +1,22 @@
+# #382: Report what became false as well as what became true, without inventing why
+
+Task261231034640. Bounded methods review only.
+
+**Decision.** Test whether requiring a report to distinguish newly observed behavior, lost behavior, unresolved source conflict and attributed rationale improves what a reader can safely infer. A replacement can both add a new guarantee and break an old one. A plausible explanation of that replacement is not evidence of the author's intent. Do not require every report to contain all four types; an empty or unknown category is preferable to an invented claim.
+
+**Primary evidence.**
+- [Puljak et al., internal reporting discrepancies](https://pubmed.ncbi.nlm.nih.gov/31541692/) define incompatibility as two claims that cannot both hold, illustrate conflicting descriptions inside single manuscripts and recommend checking separate locations. This is methodological advice, not a prevalence estimate or proof that tables outrank prose. Match outcome, denominator, units and time before marking a contradiction; two passages that repeat one source are not independent corroboration. If still incompatible, preserve both locations and mark the disputed fact unresolved.
+- [Degiovanni et al., DeltaSpec](https://arxiv.org/abs/2301.12403) infer assertion sets that change truth in opposite directions across revisions. Across 57 commits their tool inferred 88% of manually written commit-relevant assertions expressible in its language; the restriction matters. This supports paired checking on matched inputs, not treating an unobserved property as universally false or a changed assertion as necessarily a bug. An untested side of a pair remains unknown.
+- [Casillo et al., ICPC 2025](https://conf.researchr.org/details/icpc-2025/icpc-2025-replications-and-negative-results--rene-/2/Towards-Generating-the-Rationale-for-Code-Changes) distinguished rationale extraction from generating it. In their dataset of 45,945 commits the extraction method had 75% precision, and rationale generation worked only in a minority of cases. Label a cited author's explanation as stated rationale; leave diff-only explanations as hypotheses. A stated motive is attributable, not proof of causation or of the intended outcome. This evaluation does not establish current frontier-model error rates.
+
+**Distinct from prior work.** #272 changes when a reviewer sees the author's story; #353 locates an objection on an evidence or inference edge; #357 verifies run attribution. This lead tests whether the *finished change report* preserves both directions of behavioral change while keeping conflicts and motivations distinguishable. The same evidence bundle and same reviewer can be used in both arms.
+
+**Proposed comparison, unrun.** E10/#57 with E26/#63: freeze old and new revisions, admitted inputs, witnesses, source passages and report budget. Compare ordinary evidence-linked prose to structured claim checks. Include a replacement that loses an existing property, a merely enlarged test suite, paraphrases of the same fact, same-scope disagreement versus differing denominators, and identical diffs with two plausible motives. Include explicit attributed rationale as a positive control. Blind adjudicators independently label behavioral polarity on held-out inputs, conflict detection and false flags, unsupported rationale promoted to fact, correct abstentions and report-reading cost. Test each format component separately before crediting the bundle. Keep existing verifiers and approvals; report completeness cannot certify the patch. Risks are extra execution/review cost, noisy dynamic assertions and low-value flags for legitimate scope changes.
+
+researchStatus: experimentRequired
+stopReason: All three source methods addressed; benefit of claim typing versus ordinary linked prose requires a local comparison.
+budgetUsed: Three external source opens, no retries or follow-up; estimated ceiling 4,000 tokens, actual usage unknown. Internal issue and three adjacent report headers checked separately.
+remainingWork: Obtain permitted paired revision fixtures and independently classified rationales and discrepancies; no experiment run.
+experimentProposals: E10/#57 and E26/#63 frozen evidence comparison of ordinary versus polarity-aware change reports, matched-scope discrepancy flags and attributed versus inferred rationale; proposed/unrun.
+followUpLeads: None requested.
+allocationRequests: None.

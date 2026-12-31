@@ -2446,5 +2446,53 @@
     "path": "sources/research/investigationIssue379.md",
     "origin": "External methods note Task261231034407, https://github.com/That1Gunner560/BondaiHarness/issues/379; verification and limitations in note; no adoption.",
     "sha256": "66ef0122832a12b28c17e568fb551a6a70cbb56a4fe84385757bc405080c0fa7"
+  },
+  {
+    "id": "S261231034640N01",
+    "kind": "recommendation",
+    "title": "Issue 380 — A search snippet is not a fetched page, even when it is longer",
+    "path": "sources/research/investigationIssue380.md",
+    "origin": "External methods note Task261231034640, https://github.com/That1Gunner560/BondaiHarness/issues/380; verification and limitations in note; no adoption.",
+    "sha256": "1a45bb1d564296b3d34bcf74081668515c6a69bd94fa51f48aa61cb4c85f8e62"
+  },
+  {
+    "id": "S261231034640N02",
+    "kind": "recommendation",
+    "title": "Issue 381 — Follow empirical comparisons and correction notices, not every paper that cites the source",
+    "path": "sources/research/investigationIssue381.md",
+    "origin": "External methods note Task261231034640, https://github.com/That1Gunner560/BondaiHarness/issues/381; verification and limitations in note; no adoption.",
+    "sha256": "70cfa6e226720159669923cd48c05b560db1f50df28c5423b42d1647df18975a"
+  },
+  {
+    "id": "S261231034640N03",
+    "kind": "recommendation",
+    "title": "Issue 382 — Report what became false as well as what became true, without inventing why",
+    "path": "sources/research/investigationIssue382.md",
+    "origin": "External methods note Task261231034640, https://github.com/That1Gunner560/BondaiHarness/issues/382; verification and limitations in note; no adoption.",
+    "sha256": "c10cf2ebcbd63bfab10d9cc7d2333f0676b10eafb4b36b98ab8d37856845dcc3"
+  },
+  {
+    "id": "S261231034640N04",
+    "kind": "recommendation",
+    "title": "Issue 383 — Compare near-cutoff leads only when the comparison can change the next selection",
+    "path": "sources/research/investigationIssue383.md",
+    "origin": "External methods note Task261231034640, https://github.com/That1Gunner560/BondaiHarness/issues/383; verification and limitations in note; no adoption.",
+    "sha256": "99d2703c68deee05f0b4f7e62482f71fc8ea1b77a9e1f8f849aa008bf3027176"
+  },
+  {
+    "id": "S261231034640N05",
+    "kind": "recommendation",
+    "title": "Issue 384 — Price the switch from this history, not the successor model in isolation",
+    "path": "sources/research/investigationIssue384.md",
+    "origin": "External methods note Task261231034640, https://github.com/That1Gunner560/BondaiHarness/issues/384; verification and limitations in note; no adoption.",
+    "sha256": "3e88ce20ccdd75db72f0c2ad61e0a36390b0882acaf0e7e7bd16640fd29daea1"
+  },
+  {
+    "id": "S261231034640N06",
+    "kind": "recommendation",
+    "title": "Issue 385 — A short preview is not a bounded read, diff or file-handle lifetime",
+    "path": "sources/research/investigationIssue385.md",
+    "origin": "External methods note Task261231034640, https://github.com/That1Gunner560/BondaiHarness/issues/385; verification and limitations in note; no adoption.",
+    "sha256": "42ca5d9af5da23e2df360d740d13f35cd2103ca5dacc42395fa93e68c43fd49b"
   }
 ]
