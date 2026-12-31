@@ -2494,5 +2494,101 @@
     "path": "sources/research/investigationIssue385.md",
     "origin": "External methods note Task261231034640, https://github.com/That1Gunner560/BondaiHarness/issues/385; verification and limitations in note; no adoption.",
     "sha256": "42ca5d9af5da23e2df360d740d13f35cd2103ca5dacc42395fa93e68c43fd49b"
+  },
+  {
+    "id": "S261231034904N01",
+    "kind": "recommendation",
+    "title": "Issue 386 — Test whether a learned router beats a well-chosen random mixture before training it",
+    "path": "sources/research/investigationIssue386.md",
+    "origin": "External methods note Task261231034904, https://github.com/That1Gunner560/BondaiHarness/issues/386; verification and limitations in note; no adoption.",
+    "sha256": "87bdeffb45975a8ba2f31bd8e85ef21d2e678d69606be87941f1db0510602a2a"
+  },
+  {
+    "id": "S261231034904N02",
+    "kind": "recommendation",
+    "title": "Issue 387 — Count repairs to the original requirement, not every later edit",
+    "path": "sources/research/investigationIssue387.md",
+    "origin": "External methods note Task261231034904, https://github.com/That1Gunner560/BondaiHarness/issues/387; verification and limitations in note; no adoption.",
+    "sha256": "1365a95761973615e0576d32a82956fc46d21cb611d043c769a99b8e0c0fb213"
+  },
+  {
+    "id": "S261231034904N03",
+    "kind": "recommendation",
+    "title": "Issue 388 — Spend search evaluations on comparable feedback and final evaluations on unresolved choices",
+    "path": "sources/research/investigationIssue388.md",
+    "origin": "External methods note Task261231034904, https://github.com/That1Gunner560/BondaiHarness/issues/388; verification and limitations in note; no adoption.",
+    "sha256": "e71ed204f357aadd13473ecdee6e69a74495aeb8532838314a300887d94a7247"
+  },
+  {
+    "id": "S261231034904N04",
+    "kind": "recommendation",
+    "title": "Issue 389 — Test what the supervisor can recover and correct, not just what the report mentions",
+    "path": "sources/research/investigationIssue389.md",
+    "origin": "External methods note Task261231034904, https://github.com/That1Gunner560/BondaiHarness/issues/389; verification and limitations in note; no adoption.",
+    "sha256": "4da3a1301d10bce4bfcc914e553400271f2c59a7d3802c43f79a501f8f53a402"
+  },
+  {
+    "id": "S261231034904N05",
+    "kind": "recommendation",
+    "title": "Issue 390 — Count distinct inputs reaching valid outputs; charge notification work to the write",
+    "path": "sources/research/investigationIssue390.md",
+    "origin": "External methods note Task261231034904, https://github.com/That1Gunner560/BondaiHarness/issues/390; verification and limitations in note; no adoption.",
+    "sha256": "e3cc0ce6498b47f0e26758bfc9bae2af01cb57eb5791cb8f300b5dcf3cbe619c"
+  },
+  {
+    "id": "S261231034904N06",
+    "kind": "recommendation",
+    "title": "Issue 391 — Judge a verification display by whether reviewers catch a wrong claim, not whether they like the display",
+    "path": "sources/research/investigationIssue391.md",
+    "origin": "External methods note Task261231034904, https://github.com/That1Gunner560/BondaiHarness/issues/391; verification and limitations in note; no adoption.",
+    "sha256": "43f7981aa7f588c5781b2a6ade24ea6251aac296e1fdf7948e1de4e7b45ce91f"
+  },
+  {
+    "id": "S261231035128N01",
+    "kind": "recommendation",
+    "title": "Issue 392 — Separate logical work from the cost of representing it",
+    "path": "sources/research/investigationIssue392.md",
+    "origin": "External methods note Task261231035128, https://github.com/That1Gunner560/BondaiHarness/issues/392; verification and limitations in note; no adoption.",
+    "sha256": "2cf33ad50f8c653f05debcaf50cf6a146a873b586f8f8a22436273aa130035e1"
+  },
+  {
+    "id": "S261231035128N02",
+    "kind": "recommendation",
+    "title": "Issue 393 — # Issue 393: Keep failure evidence without replaying the failed command",
+    "path": "sources/research/investigationIssue393.md",
+    "origin": "External methods note Task261231035128, https://github.com/That1Gunner560/BondaiHarness/issues/393; verification and limitations in note; no adoption.",
+    "sha256": "35c3b8a48165ee0d05723dd332e7a57d67264feec52c5f89cd7cd6ac199ad204"
+  },
+  {
+    "id": "S261231035128N03",
+    "kind": "recommendation",
+    "title": "Issue 394 — Require scoped deployment evidence for feature-flag retirement",
+    "path": "sources/research/investigationIssue394.md",
+    "origin": "External methods note Task261231035128, https://github.com/That1Gunner560/BondaiHarness/issues/394; verification and limitations in note; no adoption.",
+    "sha256": "b45978bd873149ba946b425060cc7876f7acd2602deb54c662b97908f4a04d88"
+  },
+  {
+    "id": "S261231035128N04",
+    "kind": "recommendation",
+    "title": "Issue 395 — # Issue 395: When the producer or its output disappears",
+    "path": "sources/research/investigationIssue395.md",
+    "origin": "External methods note Task261231035128, https://github.com/That1Gunner560/BondaiHarness/issues/395; verification and limitations in note; no adoption.",
+    "sha256": "07c24f4c3187ca491eeff4c774e4e11a92c2214378beddba58842a1038061afb"
+  },
+  {
+    "id": "S261231035128N05",
+    "kind": "recommendation",
+    "title": "Issue 396 — Separate UI diagnosis from acceptance",
+    "path": "sources/research/investigationIssue396.md",
+    "origin": "External methods note Task261231035128, https://github.com/That1Gunner560/BondaiHarness/issues/396; verification and limitations in note; no adoption.",
+    "sha256": "70a56632918386102ef12c2033e61212b42b2622cf2067e286ef0d9072b9e7a8"
+  },
+  {
+    "id": "S261231035128N06",
+    "kind": "recommendation",
+    "title": "Issue 397 — Give each subprocess an explicit input owner",
+    "path": "sources/research/investigationIssue397.md",
+    "origin": "External methods note Task261231035128, https://github.com/That1Gunner560/BondaiHarness/issues/397; verification and limitations in note; no adoption.",
+    "sha256": "63af39d8ed2577fb3768326739591f5f991fbe84e33c6f2b5a682727fd14dfff"
   }
 ]

@@ -1141,3 +1141,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E10/E03 · Research lead 385
 
 **Status:** proposed/unrun. **Source:** [#385](../../sources/research/investigationIssue385.md). **Comparison:** Downstream truncation vs producer-bounded reads/diffs; independently vary preview ownership and post-close consumer compatibility, measure resource cleanup and coverage.
+
+### E23 · Research lead 386
+
+**Status:** proposed/unrun. **Source:** [#386](../../sources/research/investigationIssue386.md). **Comparison:** Direct dispatch and cost-matched two-model random mixture vs learned routing; separate cascade ceiling, repeated specialization and decision-sensitive proxy audit.
+
+### E07 · Research lead 387
+
+**Status:** proposed/unrun. **Source:** [#387](../../sources/research/investigationIssue387.md). **Comparison:** Raw churn vs revisit vs intent-only vs origin-linked corrective attribution, blinded labels, censoring and forward work controls.
+
+### E29 · Research lead 388
+
+**Status:** proposed/unrun. **Source:** [#388](../../sources/research/investigationIssue388.md). **Comparison:** Sparse independent vs shared-core search feedback, no/random/paired shortlist confirmation, frozen vs regenerated pool effects at matched cost.
+
+### E30/E05 · Research lead 389
+
+**Status:** proposed/unrun. **Source:** [#389](../../sources/research/investigationIssue389.md). **Comparison:** Equal-information supervision views, recovered facts and selected/delivered revision; matched chat vs anchored correction with stale-target controls.
+
+### E06 · Research lead 390
+
+**Status:** proposed/unrun. **Source:** [#390](../../sources/research/investigationIssue390.md). **Comparison:** Raw input/output rates vs verified distinct lineage, setup/standing/mutation work rather than flat subscriber cost, shared and missing lineage controls.
+
+### E16 · Research lead 391
+
+**Status:** proposed/unrun. **Source:** [#391](../../sources/research/investigationIssue391.md). **Comparison:** Diagnostic information vs formatting and evidence vs confidence cues; independent reviewer decisions and optional timing.
+
+### E06 · Research lead 392
+
+**Status:** proposed/unrun. **Source:** [#392](../../sources/research/investigationIssue392.md). **Comparison:** PARTIAL/budgetLimited: source pointers unverified. Hypothetical independent event, metadata, aggregate and sparse-job comparisons only; no supported method decision; keep lead open.
+
+### E04 · Research lead 393
+
+**Status:** proposed/unrun. **Source:** [#393](../../sources/research/investigationIssue393.md). **Comparison:** Verbatim failure record vs structured non-executable receipt, repeat and justified-retry guard; measure wasted and incorrectly suppressed retries.
+
+### E10 · Research lead 394
+
+**Status:** proposed/unrun. **Source:** [#394](../../sources/research/investigationIssue394.md). **Comparison:** Repository-only vs stale/wrong-scope vs fresh scoped deployment evidence; settled, staged, emergency and unavailable flags with independent retirement oracle.
+
+### E03 · Research lead 395
+
+**Status:** proposed/unrun. **Source:** [#395](../../sources/research/investigationIssue395.md). **Comparison:** Exact consumer-visible manifest membership vs declared-output correctness; isolated views and clean-build controls, retired producers and unowned-file preservation.
+
+### E10/E27 · Research lead 396
+
+**Status:** proposed/unrun. **Source:** [#396](../../sources/research/investigationIssue396.md). **Comparison:** Same-build screenshot/diagnostic feedback vs executable localization and independent final verification; distinguish narrowed hypothesis from certified fix.
+
+### E06 · Research lead 397
+
+**Status:** proposed/unrun. **Source:** [#397](../../sources/research/investigationIssue397.md). **Comparison:** Explicit input ownership vs shared subprocess input, daemon scope and output-batching controls separately; verify actual input/termination behavior.
