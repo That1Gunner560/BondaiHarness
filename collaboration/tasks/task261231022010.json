@@ -5,7 +5,7 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "a791f645503f307b8905ec5026b9afb43ba2c5c3",
   "Updated": "2026-12-31",
-  "Status": "Active",
+  "Status": "Review",
   "Scope": "Owner-authorized normal-priority investigations #204 latency measurement with censored/hidden waits, #205 retry loops/typed recovery, #206 replication/variance. Topics latencyMeasurement, retryRecovery, experimentVariance. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation ≤4000 estimated tokens, ≤4 total external requests including repeat/failed, ≤1 follow-up within cap; actual unknown. Archive only, no live trial, implementation, adoption, spending, deferred Q001/P001, or backlog edit until prior writer completes. Prior backlog writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue204.md",
@@ -16,12 +16,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "External reports returned.",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Three scoped external questions resolved; retrieval counts including internal lookups distinguished in notes; no measured model token use.",
+    "Rationale": "Archive external methods for separately authorized local comparisons; do not imply efficacy or adoption.",
+    "Assumptions": "Actual Bonsai implementation, baseline and trace availability remain unverified.",
+    "Checks": "Prior base verified; exact candidate governance and 65 regression tests before publication. No live trial, implementation, spend or adoption.",
+    "Risks": "Preliminary external support; remaining source gaps are explicit.",
+    "NextStep": "Verify candidate, merge archive, close only resolved questions after exact main readback; leave partial issues open.",
+    "References": "#204, #205, #206; S261231022010N01, S261231022010N02, S261231022010N03"
   }
 }
