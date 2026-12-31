@@ -5,17 +5,18 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "4616eb142cf4d71f293cdbbef33d4717820547bb",
   "Updated": "2026-12-31",
-  "Status": "Claimed",
-  "Scope": "Owner-authorized normal-priority investigations #201 retrieval failure diagnosis and bounded recovery; #202 conflicting evidence without forced resolution; #203 projected/fuzzy edit coordinates and stable anchors. Topic keys retrievalRecovery, evidenceConflict, editCoordinates. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation ≤4000 estimated tokens, ≤4 total external requests including repeat/failed requests, ≤1 follow-up within cap; actual unknown. Archive only; no trial, implementation, adoption, spending, deferred Q001/P001, or backlog edit until prior writer completes.",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #201 retrieval failure diagnosis and bounded recovery; #202 conflicting evidence without forced resolution; #203 projected/fuzzy edit coordinates and stable anchors. Topic keys retrievalRecovery, evidenceConflict, editCoordinates. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation ≤4000 estimated tokens, ≤4 total external requests including repeat/failed requests, ≤1 follow-up within cap; actual unknown. Archive only; no trial, implementation, adoption, spending, deferred Q001/P001, or backlog edit until prior writer completes. Prior writer merged; reserve proposed/unrun comparison refinements only.",
   "Paths": [
     "sources/research/investigationIssue201.md",
     "sources/research/investigationIssue202.md",
-    "sources/research/investigationIssue203.md"
+    "sources/research/investigationIssue203.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
+    "Completed": "All three bounded external reports returned.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
