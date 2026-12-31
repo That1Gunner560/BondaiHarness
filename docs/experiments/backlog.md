@@ -685,3 +685,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E10 · Research lead 271
 
 **Status:** proposed/unrun. **Source:** [#271](../../sources/research/investigationIssue271.md). **Comparison:** Normal verification vs matched random and consequence-selected premise checks; count false assumptions that would alter the decision and validated outcomes.
+
+### E16 · Research lead 272
+
+**Status:** proposed/unrun. **Source:** [#272](../../sources/research/investigationIssue272.md). **Comparison:** Matched evidence order × assurance framing; reconstruct actual patch behavior before author rationale, then compare against requirements. Measure defect detection and false positives at fixed budget.
+
+### E10 · Research lead 273
+
+**Status:** proposed/unrun. **Source:** [#273](../../sources/research/investigationIssue273.md). **Comparison:** Compare unchanged tree, first correct patch and final patch with per-snapshot adjudication versus known minimal repair controls; measure post-correctness edits and time while preserving required verification.
+
+### E06 · Research lead 274
+
+**Status:** proposed/unrun. **Source:** [#274](../../sources/research/investigationIssue274.md). **Comparison:** Compare all alerts, subject-only coalescing and revision-sensitive deduplication; measure interruptions only after changed-evidence coverage and mandatory notices hold.
+
+### E16 · Research lead 275
+
+**Status:** proposed/unrun. **Source:** [#275](../../sources/research/investigationIssue275.md). **Comparison:** Fixed-order versus ranked cheap rejection predicates against identical exhaustive reference; distinguish skipped checks from passes, explain narrow failure and handle thresholds.
+
+### E10 · Research lead 276
+
+**Status:** proposed/unrun. **Source:** [#276](../../sources/research/investigationIssue276.md). **Comparison:** Compare ordinary assertions, boundary deltas and caller-outcome-confirmed deltas for undocumented contracts, exceptions and actual affected callers at matched review cost.
+
+### E11 · Research lead 277
+
+**Status:** proposed/unrun. **Source:** [#277](../../sources/research/investigationIssue277.md). **Comparison:** Prompt-only, schema-only and joint wording changes against strongest single-channel baseline; replay counterfactual actions, evaluate actual tool behavior and semantic validity, not just valid JSON.

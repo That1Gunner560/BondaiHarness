@@ -1,0 +1,19 @@
+# #277: Test prompt and schema edits as one behavioral change
+
+Task261231030530 | Normal-priority external methods review; no local trial or adoption.
+
+**Decision.** A schema rename that leaves JSON validation intact can still change the decision the model makes. Version the exact rendered prompt, ordered schema keys/descriptions and route together for purposes of *evaluation*. Don't infer that duplicating a rule in both places improves adherence. This adds a behavioral check to [#50](investigationIssue50.md)'s revision-bound instruction freshness audit rather than replacing it.
+
+**Primary evidence, abstract-level.** [Lin](https://arxiv.org/abs/2608.08254) used a single-field nonce-label classification task: putting conflicting definitions in the schema changed accuracy, but the preferred location differed across models. [Le, v3](https://arxiv.org/abs/2604.14862) varied schema-key wording under constrained decoding: effects could be positive or negative and varied by math benchmark; combining prompt and key signals was not additive. These are not coding-task performance claims. [Li et al.](https://aclanthology.org/2026.findings-emnlp.767/) found that relatively few ordered pattern pairs beat their stronger constituent in three exhaustively tested models: compare a combination with the best single variant chosen on a disjoint calibration set, not just a weak default. [Ling et al.](https://arxiv.org/abs/2612.12229) found coding agents sometimes exhibited the requested process even after its instruction was removed. An action's mere occurrence is not evidence the instruction caused it.
+
+**Proposed E11 refinement, unrun.** Freeze route, model version, hidden result requirements, fixture contents, available tools and a checker of actual action order. Use two harmless read-only actions with counterbalanced requested order. Compare neither channel, prompt only, schema only, and both aligned; add conflict/reversal as diagnostic *only in this inert fixture*. Hold field grammar and parser semantics fixed through a reversible key alias; isolate description wording versus key wording. Record parse validity, intended action order, task success, tokens and latency separately. Within a winning arm, permute only formatting or evidence grouping while preserving evidence IDs, content, order and checks; count paired decision flips instead of presuming formats equivalent. Repeat under independent seeds/tasks rather than treating multiple runs on one fixture as independent tasks. Keep existing rendering unless held-out benefit exceeds the strongest single variant at comparable cost and does not regress hidden requirements. Pin opaque hosted adapter behavior as unknown if emitted schema can't be observed. No need to request private reasoning traces. Never reverse real safety or authorization gates.
+
+**Limits.** Different models, tasks and decoding routes may reverse effects. Format, grouping, tokenizer-specific drift and architectural choice remain unverified scout hypotheses, not established mechanisms here. Alias costs, adapter support and sufficient representative Bonsai traces are unknown; a syntax pass is not behavioral equivalence.
+
+researchStatus: experimentRequired
+stopReason: Primary studies support a specific behavioral comparison; Bonsai transfer and costs require local evidence.
+budgetUsed: Four external primary abstracts opened in one round; no repeats, failures or follow-up rounds. Internal intake: #277 and prior #50 report. Estimated token ceiling 4,000; actual usage unknown.
+remainingWork: Specify inert replay tasks, hidden checks and adapter observability before any independently authorized trial.
+experimentProposals: E11 prompt/schema interaction and counterfactual action replay, proposed/unrun.
+followUpLeads: None requested.
+allocationRequests: None.
