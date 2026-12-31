@@ -593,3 +593,47 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E36 · Research lead 248
 
 **Status:** proposed/unrun. **Source:** [#248](../../sources/research/investigationIssue248.md). **Comparison:** actual selector over fixed same-base originals vs add one compatible crossover candidate vs spend equivalent budget on additional original/check, separate controls. **Deciding observation:** final selected verified patch, rescues/harms/abstentions and total cost, no inherited verdict or oracle best-of-pool. No trial/adoption.
+
+### E31 · Research lead 249
+
+**Status:** proposed/unrun. **Source:** [#249](../../sources/research/investigationIssue249.md). **Comparison:** endpoint-only vs host-observed uninterrupted guard/ownership continuity and fresh permission after a callback; scripted loss/reacquisition and legitimate fresh path, fake effect sink. **Deciding observation:** zero invalid-interval effects and no rejection of valid fresh path. No trial/adoption.
+
+### E10 · Research lead 250
+
+**Status:** proposed/unrun. **Source:** [#250](../../sources/research/investigationIssue250.md). **Comparison:** typed optional supervisory decisions vs existing controller plus matched-frequency placebo at fixed model, workload and allowed actions; independent final acceptance. **Deciding observation:** downstream work, actual cost and success, false interventions, not routing score alone. No trial/adoption.
+
+### E04 · Research lead 251
+
+**Status:** proposed/unrun. **Source:** [#251](../../sources/research/investigationIssue251.md). **Comparison:** fixed cap vs elastic inner turns from non-renewable outer allowance, same absolute budget/deadline; noisy oscillation, genuine progress and restart replay controls. **Deciding observation:** verified-by-deadline, hard-bound violation, duplicated grants, costs and abandoned recoverable tasks. No trial/adoption.
+
+### E22/E21 · Research lead 252
+
+**Status:** proposed/unrun. **Source:** [#252](../../sources/research/investigationIssue252.md). **Comparison:** fixed localization and snapshot, full target files vs exact spans vs spans plus surrounding signatures; on-demand reads equal. Separately scope-membership check if actual omission found. **Deciding observation:** verified patch, omission, reads and realized cost at equal budget, no stability/authority bypass. No trial/adoption.
+
+### E24/E11 · Research lead 253
+
+**Status:** proposed/unrun. **Source:** [#253](../../sources/research/investigationIssue253.md). **Comparison:** full tool, equivalent lookup-only information and absent tool at fixed access/budget; example choice separately matched. **Deciding observation:** actual verified task success, failure recovery, cost and unavailable capability, not tool invocation counts. No tool removal/trial/adoption.
+
+### E19/E28 · Research lead 254
+
+**Status:** proposed/unrun. **Source:** [#254](../../sources/research/investigationIssue254.md). **Comparison:** verdict-focused evidence check versus independent cited-witness validation on frozen evidence sources, including correct/unsupported/stale and mislocated witness controls. **Deciding observation:** support correctness, abstention, false acceptance and overhead; no invented authority. No trial/adoption.
+
+### E16 · Research lead 255
+
+**Status:** proposed/unrun. **Source:** [#255](../../sources/research/investigationIssue255.md). **Comparison:** single judge before/after vs crossed blind replay on unchanged and known-regressed artifacts with independent oracle. **Deciding observation:** identify judge-only change versus artifact regression, false alarms, paired outcome at same call allowance. No trial/adoption.
+
+### E03/E09 · Research lead 256
+
+**Status:** proposed/unrun. **Source:** [#256](../../sources/research/investigationIssue256.md). **Comparison:** reviewed procedure text vs fixed local helper vs guarded parameterized fast path derived from eligible completed invocation; held-out tasks and fallback, independent outcome checks. **Deciding observation:** recurring avoidable work, transfer, invalid capsule acceptance and total cost. No implementation/trial/adoption.
+
+### E07/E10 · Research lead 257
+
+**Status:** proposed/unrun. **Source:** [#257](../../sources/research/investigationIssue257.md). **Comparison:** same pinned starting method, intent-conditioned companion-location ranking vs ordinary ranking for distinct change purposes; independently labeled held-out impact and optional error-path witness. **Deciding observation:** relevant locations, false mandatory writes, cost and verified behavior. No trial/adoption.
+
+### E29/E34 · Research lead 258
+
+**Status:** proposed/unrun. **Source:** [#258](../../sources/research/investigationIssue258.md). **Comparison:** fixed pre-outcome menus, known costs and prerequisite graph; existing order vs seeded random feasible vs prerequisite-aware selector, charging shared prerequisites once plus overhead. **Deciding observation:** held-out verified outcomes at same hard budget, wall/correctness guardrails, uncertainty and sample coverage. No portfolio adoption/trial.
+
+### E30/E31 · Research lead 259
+
+**Status:** proposed/unrun. **Source:** [#259](../../sources/research/investigationIssue259.md). **Comparison:** last event/quiescence or count-only join vs declared IDs with producer closure and terminal receipts, delayed/duplicate/abort/missing/stale/cross-generation controls. **Deciding observation:** no false success, unresolved loss explicit, in-order completion, overhead. No trial/adoption.

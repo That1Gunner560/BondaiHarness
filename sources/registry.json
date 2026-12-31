@@ -1398,5 +1398,93 @@
     "path": "sources/research/investigationIssue248.md",
     "origin": "External methods note Task261231024500, https://github.com/That1Gunner560/BondaiHarness/issues/248; verification and limitations in note; no adoption.",
     "sha256": "443daa9b82a69a067eceeaed8c0e9dd6291ccb5cd5cad3e767f2eed15872e15c"
+  },
+  {
+    "id": "S261231024800N01",
+    "kind": "recommendation",
+    "title": "Issue 249 — Guard continuity through callbacks",
+    "path": "sources/research/investigationIssue249.md",
+    "origin": "External methods note Task261231024800, https://github.com/That1Gunner560/BondaiHarness/issues/249; verification and limitations in note; no adoption.",
+    "sha256": "bbee86f03718143c6ff9621f55c9081120e9278ba568f2b0f7e0224b4a7fe706"
+  },
+  {
+    "id": "S261231024800N02",
+    "kind": "recommendation",
+    "title": "Issue 250 — Account for downstream work from supervisor choices",
+    "path": "sources/research/investigationIssue250.md",
+    "origin": "External methods note Task261231024800, https://github.com/That1Gunner560/BondaiHarness/issues/250; verification and limitations in note; no adoption.",
+    "sha256": "a4843e7c441d120414d87a1b0526030359c5bd1876f2220de5a8409f765a65cd"
+  },
+  {
+    "id": "S261231024800N03",
+    "kind": "recommendation",
+    "title": "Issue 251 — Non-renewable outer recovery allowance",
+    "path": "sources/research/investigationIssue251.md",
+    "origin": "External methods note Task261231024800, https://github.com/That1Gunner560/BondaiHarness/issues/251; verification and limitations in note; no adoption.",
+    "sha256": "b2a83761cad081546689af2299c45ca4b73631342c055b364235df7809f8e596"
+  },
+  {
+    "id": "S261231024800N04",
+    "kind": "recommendation",
+    "title": "Issue 252 — Exact local spans before extra outlines",
+    "path": "sources/research/investigationIssue252.md",
+    "origin": "External methods note Task261231024800, https://github.com/That1Gunner560/BondaiHarness/issues/252; verification and limitations in note; no adoption.",
+    "sha256": "5f13c64cfd19851f219e53d3da21f50c0faf8c617063b8117548e93bf8bb166f"
+  },
+  {
+    "id": "S261231024800N05",
+    "kind": "recommendation",
+    "title": "Issue 253 — Separate tool information from operations",
+    "path": "sources/research/investigationIssue253.md",
+    "origin": "External methods note Task261231024800, https://github.com/That1Gunner560/BondaiHarness/issues/253; verification and limitations in note; no adoption.",
+    "sha256": "7386bd2f802622a0af1b09094eb79f69720f00bc2ac65575ee3240100bd6fb17"
+  },
+  {
+    "id": "S261231024800N06",
+    "kind": "recommendation",
+    "title": "Issue 254 — Validate cited witness support",
+    "path": "sources/research/investigationIssue254.md",
+    "origin": "External methods note Task261231024800, https://github.com/That1Gunner560/BondaiHarness/issues/254; verification and limitations in note; no adoption.",
+    "sha256": "cad399bca711bf950d3638e34c0abf93f42a87e2de6aefbd001bd172b5156d32"
+  },
+  {
+    "id": "S261231025400N01",
+    "kind": "recommendation",
+    "title": "Issue 255 — Separate judge drift from artifact changes",
+    "path": "sources/research/investigationIssue255.md",
+    "origin": "External methods note Task261231025400, https://github.com/That1Gunner560/BondaiHarness/issues/255; verification and limitations in note; no adoption.",
+    "sha256": "8cd30532cd87594d0c2e55f58515b0e176f317ea8bbd842c8109ac0f366ebd44"
+  },
+  {
+    "id": "S261231025400N02",
+    "kind": "recommendation",
+    "title": "Issue 256 — Qualify a skill fast path",
+    "path": "sources/research/investigationIssue256.md",
+    "origin": "External methods note Task261231025400, https://github.com/That1Gunner560/BondaiHarness/issues/256; verification and limitations in note; no adoption.",
+    "sha256": "bbe3e98c22b42c68cb4387c59cdfd5bdc8c30b11b927c8cda193d0e1da068cf5"
+  },
+  {
+    "id": "S261231025400N03",
+    "kind": "recommendation",
+    "title": "Issue 257 — Intent-conditioned companion edits",
+    "path": "sources/research/investigationIssue257.md",
+    "origin": "External methods note Task261231025400, https://github.com/That1Gunner560/BondaiHarness/issues/257; verification and limitations in note; no adoption.",
+    "sha256": "c07c4eb7a84f0611f6fe906a0b6cbc4d6be11aff93644d68c58a0d16459788c3"
+  },
+  {
+    "id": "S261231025400N04",
+    "kind": "recommendation",
+    "title": "Issue 258 — Prerequisite-aware portfolio selection",
+    "path": "sources/research/investigationIssue258.md",
+    "origin": "External methods note Task261231025400, https://github.com/That1Gunner560/BondaiHarness/issues/258; verification and limitations in note; no adoption.",
+    "sha256": "a62decfc3ba0bb857cbff3dbf3981c338a2eec219b8c63292a0c24a5788dc890"
+  },
+  {
+    "id": "S261231025400N05",
+    "kind": "recommendation",
+    "title": "Issue 259 — Account for announced in-flight evidence",
+    "path": "sources/research/investigationIssue259.md",
+    "origin": "External methods note Task261231025400, https://github.com/That1Gunner560/BondaiHarness/issues/259; verification and limitations in note; no adoption.",
+    "sha256": "8ac20e1219eac7aa61c6eb4a54822b24808163911b6d66ff4492af2bae214346"
   }
 ]
