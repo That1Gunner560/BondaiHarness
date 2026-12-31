@@ -5,20 +5,21 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "ede9b2ec5cbe616d3cd9eddc3f68070248ad122d",
   "Updated": "2026-12-31",
-  "Status": "Claimed",
-  "Scope": "Owner-authorized normal-priority investigations #237 independent oracle/test validity, #238 salvage/selective reruns, #239 backpressure/stall/feasibility, #240 comparative verification costs, #241 reversible representation/tokenizer cost, #242 helper/API reuse capability/version. Topics oracleValidity, selectiveRerun, backpressure, verificationCost, representation, apiReuse. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation ≤4000 estimated tokens, ≤4 external requests including repeat/fail and ≤1 follow-up within cap; exact unknown. Archive only, no trials, adoption, implementation, spend, deferred Q001/P001 or backlog edit before prior writer merges.",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #237 independent oracle/test validity, #238 salvage/selective reruns, #239 backpressure/stall/feasibility, #240 comparative verification costs, #241 reversible representation/tokenizer cost, #242 helper/API reuse capability/version. Topics oracleValidity, selectiveRerun, backpressure, verificationCost, representation, apiReuse. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation ≤4000 estimated tokens, ≤4 external requests including repeat/fail and ≤1 follow-up within cap; exact unknown. Archive only, no trials, adoption, implementation, spend, deferred Q001/P001 or backlog edit before prior writer merges. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue237.md",
     "sources/research/investigationIssue238.md",
     "sources/research/investigationIssue239.md",
     "sources/research/investigationIssue240.md",
     "sources/research/investigationIssue241.md",
-    "sources/research/investigationIssue242.md"
+    "sources/research/investigationIssue242.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
+    "Completed": "External reviews returning.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
