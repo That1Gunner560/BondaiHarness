@@ -6,19 +6,20 @@
   "BaseCommit": "2e253e10c37c72defe1a2abec3f312e17af3ccd6",
   "Updated": "2026-12-31",
   "Status": "Active",
-  "Scope": "Owner-authorized high-priority investigations #146 revision-consistent worker snapshots, #147 dependency invalidation, #148 index completeness under missed events, #149 scope-safe cancellation and stale-worker fencing, #150 patch integration/regression preservation, #151 delayed-outcome causal routing evaluation. Topics revisionSnapshot, dependencyInvalidation, indexCompleteness, cancellationFencing, patchIntegration, delayedCausalRouting. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Scope": "Owner-authorized high-priority investigations #146 revision-consistent worker snapshots, #147 dependency invalidation, #148 index completeness under missed events, #149 scope-safe cancellation and stale-worker fencing, #150 patch integration/regression preservation, #151 delayed-outcome causal routing evaluation. Topics revisionSnapshot, dependencyInvalidation, indexCompleteness, cancellationFencing, patchIntegration, delayedCausalRouting. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue146.md",
     "sources/research/investigationIssue147.md",
     "sources/research/investigationIssue148.md",
     "sources/research/investigationIssue149.md",
     "sources/research/investigationIssue150.md",
-    "sources/research/investigationIssue151.md"
+    "sources/research/investigationIssue151.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Claim prepared.",
+    "Completed": "Bounded external reviews returning.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
