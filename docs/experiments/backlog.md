@@ -449,3 +449,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E29 · Research lead 212
 
 **Status:** proposed/unrun. **Source:** [#212](../../sources/research/investigationIssue212.md). **Comparison:** frozen stratified-random and history-selected screens, raw and weighted estimates of baseline-to-candidate change, held-out configuration pairs and target-task audit at equal cost. **Deciding observation:** signed error, false promotion, long-task coverage and wall incidence; unsupported slices and sparse history inconclusive. Keep locked independent confirmation. No trial/adoption.
+
+### E40 · Research lead 213
+
+**Status:** proposed/unrun. **Source:** [#213](../../sources/research/investigationIssue213.md). **Comparison:** old/old and new/new controls plus actual released caller/candidate provider, optional-compatible addition and incompatible generated-accessor/response variants. **Deciding observation:** detect cross-version failure without rejecting compatible case; count false alarms and CI cost. No new supported versions promised or trial/adoption.
+
+### E07 · Research lead 214
+
+**Status:** proposed/unrun. **Source:** [#214](../../sources/research/investigationIssue214.md). **Comparison:** matched unseen maintenance tasks assigned to fresh independent maintainer, clean reference/calibration and controlled rationale handoff, all-attempt effort and independent future success. **Deciding observation:** structural warning and earlier test changes predict real maintenance cost vs baseline; include failures and confounds. No trial/adoption.
+
+### E26/E31 · Research lead 215
+
+**Status:** proposed/unrun. **Source:** [#215](../../sources/research/investigationIssue215.md). **Comparison:** same scripted model reply and local host-observed transition, expected permissible next action independently defined; paired eligible and prohibited/skip controls. **Deciding observation:** no unauthorized next action or unexercised branch credited. Keep tool effect verification separate; no trial/adoption.
+
+### E27 · Research lead 216
+
+**Status:** proposed/unrun. **Source:** [#216](../../sources/research/investigationIssue216.md). **Comparison:** ordinary execution coverage vs checked coverage diagnostic on changed observable results and independent adequacy checks. **Deciding observation:** surface unchecked changed results without treating a weak assertion as sufficient; count overhead and false alarms. Diagnostic only, no merge gate/trial adoption.
+
+### E10 · Research lead 217
+
+**Status:** proposed/unrun. **Source:** [#217](../../sources/research/investigationIssue217.md). **Comparison:** clean full-suite oracle vs intermediate selector reuse on branch diamonds with both green parents and a seeded merge-only regression; current merged snapshot fixed. **Deciding observation:** selected results match actual merged target or unknown, no reuse as acceptance; performance/cost separate. No trial/adoption.
+
+### E10 · Research lead 218
+
+**Status:** proposed/unrun. **Source:** [#218](../../sources/research/investigationIssue218.md). **Comparison:** matched optional checks routed by diff size or by changed outcome truth source and consequence, identical mandatory verification. **Deciding observation:** new independently verified outcomes, false confidence, omissions and costs at equal budget; unknown stays unknown, no authority expansion. No trial/adoption.

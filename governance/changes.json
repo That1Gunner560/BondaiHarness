@@ -1655,5 +1655,38 @@
       "collaboration/tasks/task261231022605.json": "27476b9450788174b22c6871fb2e61bfa7931c936527348c01a4b60b8b2687af",
       "docs/experiments/backlog.md": "07dbd7027fa503275322a1f103d507b40167b94257acb40e119995df9032adbd"
     }
+  },
+  {
+    "id": "C261231022905N01",
+    "date": "2026-12-31",
+    "summary": "Archive six normal-priority external research leads #213–218 and proposed local comparison refinements.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261231022905N01",
+      "S261231022905N02",
+      "S261231022905N03",
+      "S261231022905N04",
+      "S261231022905N05",
+      "S261231022905N06"
+    ],
+    "verification": "Candidate exact tree, governance and 65 regression tests checked before publication. Source counts and gaps in reports, no runtime trial or adoption.",
+    "files": {
+      "collaboration/tasks/task261231022905.json": "eec258a22f81a52fbddef26a36a1eb98aea22b0f3a8617515083430d21997aa7",
+      "docs/experiments/backlog.md": "e0eb0abc53306f0076ea86e027b748a78a88e6a8d7466fd7fdd60a83a5246b07"
+    }
   }
 ]
