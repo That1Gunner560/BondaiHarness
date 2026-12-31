@@ -6,19 +6,20 @@
   "BaseCommit": "8f2a58547dca066ede1ee86dfe45c6ea541a6b1e",
   "Updated": "2026-12-31",
   "Status": "Active",
-  "Scope": "Owner-authorized normal-priority investigations #398 constrained generation intent and uncertainty, #399 residual fault robustness, #400 prompt/comment counterfactuals, #401 least-privilege async memory curator, #402 false graph identity links, #403 task-level tool evaluation. Topics grammarIntent, residualFaults, promptCommentControls, scopedMemoryCuration, falseIdentityLinks, toolOutcomeEvaluation. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Scope": "Owner-authorized normal-priority investigations #398 constrained generation intent and uncertainty, #399 residual fault robustness, #400 prompt/comment counterfactuals, #401 least-privilege async memory curator, #402 false graph identity links, #403 task-level tool evaluation. Topics grammarIntent, residualFaults, promptCommentControls, scopedMemoryCuration, falseIdentityLinks, toolOutcomeEvaluation. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue398.md",
     "sources/research/investigationIssue399.md",
     "sources/research/investigationIssue400.md",
     "sources/research/investigationIssue401.md",
     "sources/research/investigationIssue402.md",
-    "sources/research/investigationIssue403.md"
+    "sources/research/investigationIssue403.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Claim prepared.",
+    "Completed": "Bounded external reviews returning.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
