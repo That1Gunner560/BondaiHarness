@@ -6,19 +6,20 @@
   "BaseCommit": "c7aa4103dada6abaea57dc10b67de9efbe83ae1e",
   "Updated": "2026-12-31",
   "Status": "Active",
-  "Scope": "Owner-authorized normal-priority investigations #338 controlled representation/linkage invariance, #339 procedural skill invocation, #340 orchestration-plan revision with independent evidence, #341 artifact/tool cache integrity, #342 contribution/synthesis prioritization, #343 skill effectiveness controls. Topics representationInvariance, skillInvocation, planRevision, artifactCacheIntegrity, synthesisPriority, skillEffectiveness. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Scope": "Owner-authorized normal-priority investigations #338 controlled representation/linkage invariance, #339 procedural skill invocation, #340 orchestration-plan revision with independent evidence, #341 artifact/tool cache integrity, #342 contribution/synthesis prioritization, #343 skill effectiveness controls. Topics representationInvariance, skillInvocation, planRevision, artifactCacheIntegrity, synthesisPriority, skillEffectiveness. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue338.md",
     "sources/research/investigationIssue339.md",
     "sources/research/investigationIssue340.md",
     "sources/research/investigationIssue341.md",
     "sources/research/investigationIssue342.md",
-    "sources/research/investigationIssue343.md"
+    "sources/research/investigationIssue343.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Claim prepared.",
+    "Completed": "Bounded external reviews returning.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
