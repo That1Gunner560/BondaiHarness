@@ -569,3 +569,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E21/E22 · Research lead 242
 
 **Status:** proposed/unrun. **Source:** [#242](../../sources/research/investigationIssue242.md). **Comparison:** same helper candidate pool/installed versions, symbol-only retrieval evaluation versus independently observed whole-contract behavior/version coverage. **Deciding observation:** missing mandatory capability, incorrect release, false verification, held-out success and cost. No trial/adoption.
+
+### E06 · Research lead 243
+
+**Status:** proposed/unrun. **Source:** [#243](../../sources/research/investigationIssue243.md). **Comparison:** current busy supervisor vs bounded ready-work turns at identical queue load; insert cancellation/verification events, include idle and blocking-handler controls. **Deciding observation:** improved control responsiveness without missed checks, duplicate effects or unacceptable throughput/admission costs. No trial/adoption.
+
+### E16 · Research lead 244
+
+**Status:** proposed/unrun. **Source:** [#244](../../sources/research/investigationIssue244.md). **Comparison:** combined conformance verdict/rationale/fix vs verdict first then conditional remedy; frozen correct, incorrect and valid noncanonical artifacts, independent labels and matched budget. **Deciding observation:** false reject/accept, downstream repairs and harm plus cost; no adoption or weakened checks.
+
+### E29 · Research lead 245
+
+**Status:** proposed/unrun. **Source:** [#245](../../sources/research/investigationIssue245.md). **Comparison:** matched starting states with same request, changed concrete intended object and same grader; four expected outcome controls. **Deciding observation:** grader follows requirement/current target, not stale ID, quarantine incompatible fixtures. No agent trial/adoption.
+
+### E19/E31 · Research lead 246
+
+**Status:** proposed/unrun. **Source:** [#246](../../sources/research/investigationIssue246.md). **Comparison:** complete snapshot oracle vs value merge vs explicit touched-path/clear operations on omission, default, zero/false, list and unknown-path controls. **Deciding observation:** exact intended snapshot or atomic explicit rejection, no unrelated mutation or permission expansion. No trial/adoption.
+
+### E12 · Research lead 247
+
+**Status:** proposed/unrun. **Source:** [#247](../../sources/research/investigationIssue247.md). **Comparison:** same pinned failed first patch, exact-text retry vs named-function retry on mechanical vs behavioral failures; binding/identity/adversarial controls. **Deciding observation:** independently correct task, zero wrong-target/collateral writes, total retries/cost; default unchanged if no benefit. No runtime trial/adoption.
+
+### E36 · Research lead 248
+
+**Status:** proposed/unrun. **Source:** [#248](../../sources/research/investigationIssue248.md). **Comparison:** actual selector over fixed same-base originals vs add one compatible crossover candidate vs spend equivalent budget on additional original/check, separate controls. **Deciding observation:** final selected verified patch, rescues/harms/abstentions and total cost, no inherited verdict or oracle best-of-pool. No trial/adoption.

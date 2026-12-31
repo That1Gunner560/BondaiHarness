@@ -1,0 +1,20 @@
+# #243: Give a busy supervisor a bounded turn
+Task261231024500. Usefulness 5/10: actionable new regression fixture, but narrowly applicable; actual Bonsai exposure and benefit unknown.
+
+Decision: test a bounded drain of ready work before adding more timeout logic. A stream can always be ready, so “we await each event” is not a responsiveness guarantee. Yielding lets cancellation and verification handlers run; it does not promise either will run next.
+
+Mechanism | Contract, fit and limit
+- Cooperative turn budget: [Tokio cooperative scheduling](https://docs.rs/tokio/latest/tokio/task/coop/index.html) documents starvation by an always-ready input and explicit yield points. Inference for Bonsai: if we own dispatch, limit ready handlers per turn and reschedule the remainder, checking pending control work at the boundary. A single blocking handler is not made preemptible; execution inside a hosted/model backend is not controllable this way.
+- Nested supervisor callbacks: [Dapr actor reentrancy](https://docs.dapr.io/developing-applications/building-blocks/actors/actor-reentrancy/) allows reentry into a locked actor only for a matching call chain, with a depth cap. Relevant only to a supervisor that holds an exclusive turn and waits for a child that calls back into it. Do not infer arbitrary reentry is safe: if state is partially updated or chain identity unavailable, compare ending the turn before waiting, not bypassing the lock. This resource cycle is separate from #221's logical planning cycle.
+- Completion-before-admission: the consulted [Flink paper excerpt](https://www.vldb.org/pvldb/vol18/p4846-mei.pdf) supports use of an asynchronous runtime, not by itself this precise priority guarantee. Leave strict completion priority unverified and unadopted; continuous completions could delay admissions. Neither admission reserves (#219) nor readiness checks (#220) guarantee callbacks are dispatched.
+- Stream backpressure despite an acyclic plan: original scout pointer not examined under this cap; unverified. Do not infer a static Bonsai rejection rule. Negative boundary: if no bounded channels or blocking producers exist, this fixture has no target.
+
+Comparison with prior scopes as supplied by coordinating agent, not independently re-read: #192's progress-based timeout detects lateness, not whether a ready control handler received CPU. #219 reserves verify capacity, #220 checks successor readiness, #221 concerns planning cycles. Increment here: budget the dispatch turn itself; no new detector or global priority rule.
+
+- researchStatus: experimentRequired (decision scoped to the supported turn-budget contract; other mechanisms above not resolved by assumption).
+- stopReason: actionable comparator isolated; no evidence for a Bonsai parameter, measured gain, or default adoption.
+- budgetUsed: 4 total source reads including 1 repository intake and 3 external source opens; zero repeat/follow-up requests. Actual tokens not metered; 4,000 estimated-token allocation.
+- remainingWork: establish whether the actual local dispatcher drains ready work without an intervening control check, whether a single handler blocks, and whether callback timing is observable. If not applicable, retire without implementing.
+- experimentProposals: unrun E06-related dispatch fixture; compare current scheduler with bounded dispatch turns at identical queue load and worker count. Flood an always-ready normal queue, then enqueue cancellation and a verification completion; timestamp enqueue, dispatch and release. Sweep bounded turn sizes, record p95/p99 control delay, missed deadlines, throughput, ordinary admission delay and duplicate or premature releases. Include idle, continuous completions, and a single blocking handler as controls. Prefer only if missed control deadlines drop without worse correctness and throughput/admission costs fit a preset local tolerance. No trial authorized or run.
+- followUpLeads: none queued; inspect unmatched mechanisms only if target runtime exhibits those wait patterns.
+- allocationRequests: none.
