@@ -877,3 +877,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E06 · Research lead 319
 
 **Status:** proposed/unrun. **Source:** [#319](../../sources/research/investigationIssue319.md). **Comparison:** Serial vs simple diff merge vs current-state observation replay, including empty search predicate, changed match and non-replayable effect controls.
+
+### E06 · Research lead 320
+
+**Status:** proposed/unrun. **Source:** [#320](../../sources/research/investigationIssue320.md). **Comparison:** Residual-start receiver comparison against clean and correct starting states, equal-cost inspection and varied predecessor claims; distinguish inherited errors from misleading summaries.
+
+### E06 · Research lead 321
+
+**Status:** proposed/unrun. **Source:** [#321](../../sources/research/investigationIssue321.md). **Comparison:** Static route vs deterministic justified skip, selective and every-step replanning, identical gates/costs and silent wrong-plan controls.
+
+### E06 · Research lead 322
+
+**Status:** proposed/unrun. **Source:** [#322](../../sources/research/investigationIssue322.md). **Comparison:** Connected-component serialization vs residual-bridge scheduling; compare independent and branch-consistent dependent-write acceptance, preserve assumptions.
+
+### E32 · Research lead 323
+
+**Status:** proposed/unrun. **Source:** [#323](../../sources/research/investigationIssue323.md). **Comparison:** Question–reply–behavior comparison with decisive vs lookalike facts and omission controls, matched turns, unchanged mandatory gates.
+
+### E38 · Research lead 324
+
+**Status:** proposed/unrun. **Source:** [#324](../../sources/research/investigationIssue324.md). **Comparison:** Absolute memory and latency baseline vs profile-shape adjunct, magnitude counterexamples, held-out inputs and repeatability.
+
+### E30 · Research lead 325
+
+**Status:** proposed/unrun. **Source:** [#325](../../sources/research/investigationIssue325.md). **Comparison:** Deletion vs relationship-preserving sanitization against synthetic reference on bad/fixed/alternate failure revisions; separate fidelity and privacy gates.
