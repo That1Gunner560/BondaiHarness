@@ -829,3 +829,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E06 · Research lead 307
 
 **Status:** proposed/unrun. **Source:** [#307](../../sources/research/investigationIssue307.md). **Comparison:** Drain versus preempt productive work when reallocating finite capacity; measure donor delay, recipient gains, verified completion and cancellation overhead.
+
+### E04 · Research lead 308
+
+**Status:** proposed/unrun. **Source:** [#308](../../sources/research/investigationIssue308.md). **Comparison:** Shadow-trigger matched recovery versus ordinary retry at first eligible checkpoint with equal cost, terminal independent verdict, all-task and eligible outcomes.
+
+### E10 · Research lead 309
+
+**Status:** proposed/unrun. **Source:** [#309](../../sources/research/investigationIssue309.md). **Comparison:** Default/all versus legal intermediate combinations versus adaptive reachability at matched discretionary budget, crossed specification and service revisions.
+
+### E26 · Research lead 310
+
+**Status:** proposed/unrun. **Source:** [#310](../../sources/research/investigationIssue310.md). **Comparison:** Qualify instruments against clean/seeded state and request parity, matched tracing mode, predecessor order and judge-order controls with independent truth.
+
+### E03 · Research lead 311
+
+**Status:** proposed/unrun. **Source:** [#311](../../sources/research/investigationIssue311.md). **Comparison:** Compare aged reconstruction-cost-sensitive retention versus hit-count and LRU, validated unused carry-forward and shared outer-analysis scheduling with isolated controls.
+
+### E08 · Research lead 312
+
+**Status:** proposed/unrun. **Source:** [#312](../../sources/research/investigationIssue312.md). **Comparison:** Stage attrition delivery/use/action, pre-action evidence restoration versus late restoration and workspace-reset controls; verify causal action and final result.
+
+### E10 · Research lead 313
+
+**Status:** proposed/unrun. **Source:** [#313](../../sources/research/investigationIssue313.md). **Comparison:** Bound pre-teardown capture versus timeout only; independently witness actually used resources rather than declared resource reports, matched overhead and hang diagnosis.
+
+### E13/E10 · Research lead 314
+
+**Status:** proposed/unrun. **Source:** [#314](../../sources/research/investigationIssue314.md). **Comparison:** Alert-all vs method-only vs repository-calibrated symptom grouping; new symptoms reopen triage, matched revision and resource stress, unchanged acceptance.
+
+### E34/E29 · Research lead 315
+
+**Status:** proposed/unrun. **Source:** [#315](../../sources/research/investigationIssue315.md). **Comparison:** No probe vs charged calibration and coupled vs uncoupled assignment search at equal total cost; verify held-out allocation frontier and quality.
+
+### E11 · Research lead 316
+
+**Status:** proposed/unrun. **Source:** [#316](../../sources/research/investigationIssue316.md). **Comparison:** Compact vs extractive vs original spans, exact wording/continuity and semantic attribution measured separately from fast-path runtime parity.
+
+### E30/E13 · Research lead 317
+
+**Status:** proposed/unrun. **Source:** [#317](../../sources/research/investigationIssue317.md). **Comparison:** Object-projection linked events counted once; bounded function-invocation navigation vs flat trace, matched facts and capture overhead.
+
+### E07 · Research lead 318
+
+**Status:** proposed/unrun. **Source:** [#318](../../sources/research/investigationIssue318.md). **Comparison:** Independently audit feature-to-code links after split and claim-specific Replay equivalence vs exact transcript identity; label alternative valid traces.
+
+### E06 · Research lead 319
+
+**Status:** proposed/unrun. **Source:** [#319](../../sources/research/investigationIssue319.md). **Comparison:** Serial vs simple diff merge vs current-state observation replay, including empty search predicate, changed match and non-replayable effect controls.
