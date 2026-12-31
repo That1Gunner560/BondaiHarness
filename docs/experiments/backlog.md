@@ -473,3 +473,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E10 · Research lead 218
 
 **Status:** proposed/unrun. **Source:** [#218](../../sources/research/investigationIssue218.md). **Comparison:** matched optional checks routed by diff size or by changed outcome truth source and consequence, identical mandatory verification. **Deciding observation:** new independently verified outcomes, false confidence, omissions and costs at equal budget; unknown stays unknown, no authority expansion. No trial/adoption.
+
+### E34 · Research lead 219
+
+**Status:** proposed/unrun. **Source:** [#219](../../sources/research/investigationIssue219.md). **Comparison:** FIFO with hard budget/deadline reserve vs verifier-slot reservation and joint-feasibility replanning on held-out branched DAGs with contested final slot and correlated shocks. **Deciding observation:** fully verified workflows within both limits, zero breaches, p95 wait/planner cost. No trial/adoption.
+
+### E06 · Research lead 220
+
+**Status:** proposed/unrun. **Source:** [#220](../../sources/research/investigationIssue220.md). **Comparison:** fixed cap, eager and actual-readiness-gated compensation on immediate result, true block, racing release and opaque wait. **Deciding observation:** no double admission, dependent overlap or resource cap violation; progress and overhead. No trial/adoption.
+
+### E14/E33 · Research lead 221
+
+**Status:** proposed/unrun. **Source:** [#221](../../sources/research/investigationIssue221.md). **Comparison:** ordinary cycle hold vs compatible set/interface envelope and one reversible scoped assumption on small synthetic cycle, with explicit discharge before integration; independently check valid witness. **Deciding observation:** no unsatisfied dependencies or false integration, progress under fixed budget. No refactor/trial/adoption.
+
+### E38 · Research lead 222
+
+**Status:** proposed/unrun. **Source:** [#222](../../sources/research/investigationIssue222.md). **Comparison:** fixed-graph parallel slow-span negative control vs serial controllable stage positive control, paired unchanged reruns and same verified outcome. **Deciding observation:** attributable change vs duration rank, hidden work and cost; no G0 latency optimization or provider control implied. No trial/adoption.
+
+### E30 · Research lead 223
+
+**Status:** proposed/unrun. **Source:** [#223](../../sources/research/investigationIssue223.md). **Comparison:** independent worker polls vs single committed assignment revision for ownership handoff, stale/opaque controls. **Deciding observation:** no impossible joint ownership/history or stale authorization; report unknown if revision unavailable. No trial/adoption.
+
+### E06/E07 · Research lead 224
+
+**Status:** proposed/unrun. **Source:** [#224](../../sources/research/investigationIssue224.md). **Comparison:** ordinary per-file partition vs changing contract and tightly coupled consumers assigned together, stable import negative control, same workers/task/budget. **Deciding observation:** independent verified integration, cross-worker rework/synchronization, idle time and no loss of protected behavior. No architectural refactor/trial/adoption.
+
+### E13/E08 · Research lead 225
+
+**Status:** proposed/unrun. **Source:** [#225](../../sources/research/investigationIssue225.md). **Comparison:** full cause discrimination vs bounded decision-region stopping on frozen complete hypothesis fixtures, independent safe action oracle; probe-filter ablation separately. **Deciding observation:** identical verified safe useful action, wrong-release and false stop, diagnostic cost; abstain for incomplete coverage. No trial/adoption.
+
+### E10 · Research lead 226
+
+**Status:** proposed/unrun. **Source:** [#226](../../sources/research/investigationIssue226.md). **Comparison:** clean verifier vs checked repair/replay on versioned derivation with changed middle, valid and invalid suffix, changed premise/specification. **Deciding observation:** no unsound acceptance/verdict mismatch, steps and replay overhead; opaque verifiers fully rerun. No trial/adoption.
+
+### E19 · Research lead 227
+
+**Status:** proposed/unrun. **Source:** [#227](../../sources/research/investigationIssue227.md). **Comparison:** full replan vs support-scoped invalidation vs same plus decision-local version coherence/refresh on frozen traces. Include mixed reads, valid alternatives, true crossings, within-bound change and uncertain cross-resource coverage. **Deciding observation:** no false acceptance; avoid needless restart, cost and recovery states. No trial/adoption.
+
+### E12/E21 · Research lead 228
+
+**Status:** proposed/unrun. **Source:** [#228](../../sources/research/investigationIssue228.md). **Comparison:** matched exact-version migration task, generic editing vs upstream applicable rule vs rule plus independent adoption/retirement validation at affected binding; preserve intentional compatibility. **Deciding observation:** correct resolved target version and usage, superseded usage removed where required, wrong arguments or behavior rejected, cost. No trial/adoption.
+
+### E25/E31 · Research lead 229
+
+**Status:** proposed/unrun shadow comparison. **Source:** [#229](../../sources/research/investigationIssue229.md). **Comparison:** parent-only vs versioned approved root+parent vs full lineage on frozen delegated cases including valid scope changes, exploratory detours and sustained drift. **Deciding observation:** missed drift, false holds, overhead and independent current authorization fixed. No learned detector adoption or trial.
+
+### E05 · Research lead 230
+
+**Status:** proposed/unrun. **Source:** [#230](../../sources/research/investigationIssue230.md). **Comparison:** present fanout vs per-receiver/shared optional packet allowance and deferred immutable authorized reference; mandatory evidence remains pinned. Retry/removal dedup and inadequate receiver headroom controls. **Deciding observation:** no mandatory loss or unauthorized material, token overflow/recovery calls, total cost and verified outcome. Ordering separate arm. No trial/adoption.
