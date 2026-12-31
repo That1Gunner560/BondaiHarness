@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261231035128",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "87168fe8d060d521f72c47df705bd553e8e3f84e",
+  "Updated": "2026-12-31",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #392 scalable events/metadata/aggregate state, #393 structured summaries avoiding repeated failed actions, #394 production deployment flags, #395 generated-output manifests/producer ownership, #396 application diagnostics vs degraded feedback, #397 subprocess isolation boundaries. Topics scalableAggregates, repeatedFailureSummary, deploymentFlags, outputManifestOwnership, applicationDiagnostics, subprocessIsolation. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Paths": [
+    "sources/research/investigationIssue392.md",
+    "sources/research/investigationIssue393.md",
+    "sources/research/investigationIssue394.md",
+    "sources/research/investigationIssue395.md",
+    "sources/research/investigationIssue396.md",
+    "sources/research/investigationIssue397.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Claim prepared.",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
