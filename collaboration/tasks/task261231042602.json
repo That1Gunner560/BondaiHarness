@@ -5,7 +5,7 @@
   "Agent": "ChatGPT Codex (owner scout)",
   "BaseCommit": "80892d4d5fef73e49ae9b3b7a815e8ecc41218d6",
   "Updated": "2026-12-31",
-  "Status": "Active",
+  "Status": "Review",
   "Scope": "Owner-authorized high-priority investigations #158 prewarm transport without inference, #159 executable task-specific obligations, #160 provider-observable compaction continuity, #161 benchmark lifecycle/metrics, #162 evaluator provenance and leakage, #163 generation/wakeup/batch/replay identities. Topics transportPrewarm, executableObligations, providerCompaction, benchmarkLifecycle, evaluatorLeakage, replayGenerationIdentity. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Resume under the owner's recovery instruction. At most 4,000 estimated research tokens, four external reads including failed attempts and one follow-up round per interrupted investigation in this recovery pass. Prior use remains unknown. Archive only, including unrun backlog refinements. No trials, implementation, spend, adoption or Q001/P001.",
   "Paths": [
     "sources/research/investigationIssue158.md",
@@ -19,12 +19,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Accepted the paused owner-side task from ChatGPT Dot at 563cb15b2559b35a631d78b307e4922de4aab6b2. Preserved its ID, original base and commits. Reconciled main 6e6b22dbb1c9fa8bbb1ea7afdcabc80e56fa651b after the earlier backlog writers merged.",
-    "Rationale": "Owner requested these interrupted investigations first. No draft reports were present on the branch.",
-    "Assumptions": "Recovery reconstructs evidence independently. No claim that inaccessible draft findings or original source counts are known.",
-    "Checks": "Read claim, live topics, issues, main queue, backlog and prior handoff. Checked that the old branch contains only its task record relative to its fork.",
-    "Risks": "Historical source counts and tokens are unknown. Bound and report the new pass separately.",
-    "NextStep": "Recheck live claims, verify external methods, record sources and limitations, and route local effects to proposed comparisons.",
-    "References": "#158, #159, #160, #161, #162, #163"
+    "Completed": "Resumed the original owner claim at 563cb15b2559b35a631d78b307e4922de4aab6b2 on request and reconciled main 6e6b22dbb1c9fa8bbb1ea7afdcabc80e56fa651b. Rebuilt six bounded external reviews and proposed comparisons. No product or trial change.",
+    "Rationale": "Preserve the original handoff and distinguish current evidence from inaccessible prior work. Measure provider effects and harness behavior only on a separately authorized baseline.",
+    "Assumptions": "The earlier private drafts and counts were unavailable. Per-lead recovery counts are separate. No API capability is inferred for a subscription adapter.",
+    "Checks": "Nine local queue tests, source digests, original ledger prefixes, generated views, branch identity and scoped diff. Full base, branch and regression checks run in Governance CI. No runtime trial applies to this archive.",
+    "Risks": "Prior usage unknown. Some pointers inaccessible. Route support, measurement validity and replay observability require local confirmation.",
+    "NextStep": "Verify CI, merge and read back all evidence on main before retiring the external questions. Keep trial comparisons pending.",
+    "References": "#158, #159, #160, #161, #162, #163. S261231042602N01, S261231042602N02, S261231042602N03, S261231042602N04, S261231042602N05, S261231042602N06"
   }
 }
