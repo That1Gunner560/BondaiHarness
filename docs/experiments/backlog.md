@@ -853,3 +853,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E10 · Research lead 313
 
 **Status:** proposed/unrun. **Source:** [#313](../../sources/research/investigationIssue313.md). **Comparison:** Bound pre-teardown capture versus timeout only; independently witness actually used resources rather than declared resource reports, matched overhead and hang diagnosis.
+
+### E13/E10 · Research lead 314
+
+**Status:** proposed/unrun. **Source:** [#314](../../sources/research/investigationIssue314.md). **Comparison:** Alert-all vs method-only vs repository-calibrated symptom grouping; new symptoms reopen triage, matched revision and resource stress, unchanged acceptance.
+
+### E34/E29 · Research lead 315
+
+**Status:** proposed/unrun. **Source:** [#315](../../sources/research/investigationIssue315.md). **Comparison:** No probe vs charged calibration and coupled vs uncoupled assignment search at equal total cost; verify held-out allocation frontier and quality.
+
+### E11 · Research lead 316
+
+**Status:** proposed/unrun. **Source:** [#316](../../sources/research/investigationIssue316.md). **Comparison:** Compact vs extractive vs original spans, exact wording/continuity and semantic attribution measured separately from fast-path runtime parity.
+
+### E30/E13 · Research lead 317
+
+**Status:** proposed/unrun. **Source:** [#317](../../sources/research/investigationIssue317.md). **Comparison:** Object-projection linked events counted once; bounded function-invocation navigation vs flat trace, matched facts and capture overhead.
+
+### E07 · Research lead 318
+
+**Status:** proposed/unrun. **Source:** [#318](../../sources/research/investigationIssue318.md). **Comparison:** Independently audit feature-to-code links after split and claim-specific Replay equivalence vs exact transcript identity; label alternative valid traces.
+
+### E06 · Research lead 319
+
+**Status:** proposed/unrun. **Source:** [#319](../../sources/research/investigationIssue319.md). **Comparison:** Serial vs simple diff merge vs current-state observation replay, including empty search predicate, changed match and non-replayable effect controls.

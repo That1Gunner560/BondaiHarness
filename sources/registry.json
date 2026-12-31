@@ -1918,5 +1918,53 @@
     "path": "sources/research/investigationIssue313.md",
     "origin": "External methods note Task261231031847, https://github.com/That1Gunner560/BondaiHarness/issues/313; verification and limitations in note; no adoption.",
     "sha256": "cc81d388206bed5ee4e27eff1e1269672d73e4588c8d7adefcf9490a9c649487"
+  },
+  {
+    "id": "S261231032048N01",
+    "kind": "recommendation",
+    "title": "Issue 314 — Reopen triage when an already-red test changes its failure symptom",
+    "path": "sources/research/investigationIssue314.md",
+    "origin": "External methods note Task261231032048, https://github.com/That1Gunner560/BondaiHarness/issues/314; verification and limitations in note; no adoption.",
+    "sha256": "fef261d4cec1f5ca61ba518b6ef285c065d7f8b4040ca492bef0fa3bb7f7e594"
+  },
+  {
+    "id": "S261231032048N02",
+    "kind": "recommendation",
+    "title": "Issue 315 — Charge the calibration run before trusting a cheaper configuration",
+    "path": "sources/research/investigationIssue315.md",
+    "origin": "External methods note Task261231032048, https://github.com/That1Gunner560/BondaiHarness/issues/315; verification and limitations in note; no adoption.",
+    "sha256": "d2d2c6e29c1b2823a106dd2a5c5a604e710182d72c3bd002bff951226c5e3cf7"
+  },
+  {
+    "id": "S261231032048N03",
+    "kind": "recommendation",
+    "title": "Issue 316 — Verify compact answers against the original passage, not their own summary",
+    "path": "sources/research/investigationIssue316.md",
+    "origin": "External methods note Task261231032048, https://github.com/That1Gunner560/BondaiHarness/issues/316; verification and limitations in note; no adoption.",
+    "sha256": "14a4d32e356ae21b6cdead861a41ea71f328206c56c079411d2164d80d07168e"
+  },
+  {
+    "id": "S261231032048N04",
+    "kind": "recommendation",
+    "title": "Issue 317 — Link one event to every relevant work object; drill into a function invocation only when needed",
+    "path": "sources/research/investigationIssue317.md",
+    "origin": "External methods note Task261231032048, https://github.com/That1Gunner560/BondaiHarness/issues/317; verification and limitations in note; no adoption.",
+    "sha256": "bec2add11be2e881d7f1e7a91836fd1f30c734e1bd1020b94c40ba7dc68fa999"
+  },
+  {
+    "id": "S261231032048N05",
+    "kind": "recommendation",
+    "title": "Issue 318 — Reproduce the claimed behavior, not the transcript that produced it",
+    "path": "sources/research/investigationIssue318.md",
+    "origin": "External methods note Task261231032048, https://github.com/That1Gunner560/BondaiHarness/issues/318; verification and limitations in note; no adoption.",
+    "sha256": "d799beab887361c9c0f57de30c33096bfe712bca72da4b78f562f7226fbbe37c"
+  },
+  {
+    "id": "S261231032048N06",
+    "kind": "recommendation",
+    "title": "Issue 319 — Replay the observation behind a parallel edit, including a search that found nothing",
+    "path": "sources/research/investigationIssue319.md",
+    "origin": "External methods note Task261231032048, https://github.com/That1Gunner560/BondaiHarness/issues/319; verification and limitations in note; no adoption.",
+    "sha256": "6382b6c99188f9ee4681b154726b9e535f45ed9f577409aeee26bd306fd02147"
   }
 ]
