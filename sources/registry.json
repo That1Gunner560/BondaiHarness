@@ -2638,5 +2638,53 @@
     "path": "sources/research/investigationIssue403.md",
     "origin": "External methods note Task261231035424, https://github.com/That1Gunner560/BondaiHarness/issues/403; verification and limitations in note; no adoption.",
     "sha256": "41c73451a7ca9d3f83037eed376f51c6e86f9300baf7d80b52a60b83aa801b61"
+  },
+  {
+    "id": "S261231035658N01",
+    "kind": "recommendation",
+    "title": "Issue 404 — Prefetch documented specialist answers only during an observed availability gap",
+    "path": "sources/research/investigationIssue404.md",
+    "origin": "External methods note Task261231035658, https://github.com/That1Gunner560/BondaiHarness/issues/404; verification and limitations in note; no adoption.",
+    "sha256": "1c85f9d13ed2b9ea0fea659c54ee349df54593135e76ceb20205f2ceaf95dbab"
+  },
+  {
+    "id": "S261231035658N02",
+    "kind": "recommendation",
+    "title": "Issue 405 — Keep the joint query intact; check clauses during reranking",
+    "path": "sources/research/investigationIssue405.md",
+    "origin": "External methods note Task261231035658, https://github.com/That1Gunner560/BondaiHarness/issues/405; verification and limitations in note; no adoption.",
+    "sha256": "724dfbbfa0be879a0c8d1bd5d1fee959e6eb6b0f241496a2772a1f3679dd017d"
+  },
+  {
+    "id": "S261231035658N03",
+    "kind": "recommendation",
+    "title": "Issue 406 — Measure endpoint-preserving calls without calling them wasted",
+    "path": "sources/research/investigationIssue406.md",
+    "origin": "External methods note Task261231035658, https://github.com/That1Gunner560/BondaiHarness/issues/406; verification and limitations in note; no adoption.",
+    "sha256": "034d0c8c52726f900e2fec4e617741a778a9b720fa71b0939e852a4661113f32"
+  },
+  {
+    "id": "S261231035658N04",
+    "kind": "recommendation",
+    "title": "Issue 407 — # Issue 407: Verify the handoff from the recipient's side",
+    "path": "sources/research/investigationIssue407.md",
+    "origin": "External methods note Task261231035658, https://github.com/That1Gunner560/BondaiHarness/issues/407; verification and limitations in note; no adoption.",
+    "sha256": "581ace21444a2c93aecf7073dc7e95787f45f1b6b1835324638268f79d0b1a51"
+  },
+  {
+    "id": "S261231035658N05",
+    "kind": "recommendation",
+    "title": "Issue 408 — # Issue 408: distinguish unknown queue lag from a consumed result",
+    "path": "sources/research/investigationIssue408.md",
+    "origin": "External methods note Task261231035658, https://github.com/That1Gunner560/BondaiHarness/issues/408; verification and limitations in note; no adoption.",
+    "sha256": "004ad1c0d3f91e83d422df45b54befd240e0ca92ecdfd4163af5fd0a8baaf09f"
+  },
+  {
+    "id": "S261231035658N06",
+    "kind": "recommendation",
+    "title": "Issue 409 — Replace a teammate without importing another team's assumptions",
+    "path": "sources/research/investigationIssue409.md",
+    "origin": "External methods note Task261231035658, https://github.com/That1Gunner560/BondaiHarness/issues/409; verification and limitations in note; no adoption.",
+    "sha256": "2d82a301ed6b1fa82a58363ac44e0f63f6e1574abe2c1bffb40cd4d06453ef85"
   }
 ]
