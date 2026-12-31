@@ -617,3 +617,47 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E19/E28 · Research lead 254
 
 **Status:** proposed/unrun. **Source:** [#254](../../sources/research/investigationIssue254.md). **Comparison:** verdict-focused evidence check versus independent cited-witness validation on frozen evidence sources, including correct/unsupported/stale and mislocated witness controls. **Deciding observation:** support correctness, abstention, false acceptance and overhead; no invented authority. No trial/adoption.
+
+### E16 · Research lead 255
+
+**Status:** proposed/unrun. **Source:** [#255](../../sources/research/investigationIssue255.md). **Comparison:** single judge before/after vs crossed blind replay on unchanged and known-regressed artifacts with independent oracle. **Deciding observation:** identify judge-only change versus artifact regression, false alarms, paired outcome at same call allowance. No trial/adoption.
+
+### E03/E09 · Research lead 256
+
+**Status:** proposed/unrun. **Source:** [#256](../../sources/research/investigationIssue256.md). **Comparison:** reviewed procedure text vs fixed local helper vs guarded parameterized fast path derived from eligible completed invocation; held-out tasks and fallback, independent outcome checks. **Deciding observation:** recurring avoidable work, transfer, invalid capsule acceptance and total cost. No implementation/trial/adoption.
+
+### E07/E10 · Research lead 257
+
+**Status:** proposed/unrun. **Source:** [#257](../../sources/research/investigationIssue257.md). **Comparison:** same pinned starting method, intent-conditioned companion-location ranking vs ordinary ranking for distinct change purposes; independently labeled held-out impact and optional error-path witness. **Deciding observation:** relevant locations, false mandatory writes, cost and verified behavior. No trial/adoption.
+
+### E29/E34 · Research lead 258
+
+**Status:** proposed/unrun. **Source:** [#258](../../sources/research/investigationIssue258.md). **Comparison:** fixed pre-outcome menus, known costs and prerequisite graph; existing order vs seeded random feasible vs prerequisite-aware selector, charging shared prerequisites once plus overhead. **Deciding observation:** held-out verified outcomes at same hard budget, wall/correctness guardrails, uncertainty and sample coverage. No portfolio adoption/trial.
+
+### E30/E31 · Research lead 259
+
+**Status:** proposed/unrun. **Source:** [#259](../../sources/research/investigationIssue259.md). **Comparison:** last event/quiescence or count-only join vs declared IDs with producer closure and terminal receipts, delayed/duplicate/abort/missing/stale/cross-generation controls. **Deciding observation:** no false success, unresolved loss explicit, in-order completion, overhead. No trial/adoption.
+
+### E16 · Research lead 260
+
+**Status:** proposed/unrun. **Source:** [#260](../../sources/research/investigationIssue260.md). **Comparison:** Uniform vs risk-only vs risk-plus-random audit at matched review capacity; measure defects among unflagged changes, assurance and throughput.
+
+### E04/E30 · Research lead 261
+
+**Status:** proposed/unrun. **Source:** [#261](../../sources/research/investigationIssue261.md). **Comparison:** Same next task after fresh versus reused worker/workspace, with planted residue and expected state persistence. Check worker identity and workspace separately; unavailable observations are unverified.
+
+### E21/E22 · Research lead 262
+
+**Status:** proposed/unrun. **Source:** [#262](../../sources/research/investigationIssue262.md). **Comparison:** Snippet and version vs same with source/setup, execution mode and per-case observation; assess false runtime claims, true positives and abstentions, cost and latency.
+
+### E14/E33 · Research lead 263
+
+**Status:** proposed/unrun. **Source:** [#263](../../sources/research/investigationIssue263.md). **Comparison:** Compare revision-bound partial interface readiness against producer-complete gating with fixed-contract ablation; draft-only permission distinct from acceptance, validate at current revision.
+
+### E30/E31 · Research lead 264
+
+**Status:** proposed/unrun. **Source:** [#264](../../sources/research/investigationIssue264.md). **Comparison:** Frozen native receipt vs compacted summary vs restored receipt at matched evidence strength; measure unsupported completion assertions and retained valid checks.
+
+### E33 · Research lead 265
+
+**Status:** proposed/unrun. **Source:** [#265](../../sources/research/investigationIssue265.md). **Comparison:** Generic vs enforced execution for identical plans, then task-aware vs best fixed and matched shuffled modes with execution held fixed; measure compliance separately from held-out success and cost per resolved issue.
