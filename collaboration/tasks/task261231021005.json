@@ -5,17 +5,18 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "f70fad0595e8529c98583652e353d6767c3aaa23",
   "Updated": "2026-12-31",
-  "Status": "Claimed",
-  "Scope": "Owner authorized normal-priority first and strongest available high-effort research model. External methods review #192 stall and progress timeout semantics, #193 conditional reviewer effectiveness and model pairing, #194 obligation-complete context selection. Topics stallRecovery, progressTimeout, reviewerCalibration, evidenceSelection. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation scout ≤4000 estimated tokens, at most 4 external retrievals including repeat requests and 1 follow-up round; actual token meter unavailable. Archive only; no live experiments, implementation, adoption, spend, deferred Q001/P001, or shared backlog edit while previous batch owns path.",
+  "Status": "Active",
+  "Scope": "Owner authorized normal-priority first and strongest available high-effort research model. External methods review #192 stall and progress timeout semantics, #193 conditional reviewer effectiveness and model pairing, #194 obligation-complete context selection. Topics stallRecovery, progressTimeout, reviewerCalibration, evidenceSelection. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation scout ≤4000 estimated tokens, at most 4 external retrievals including repeat requests and 1 follow-up round; actual token meter unavailable. Archive only; no live experiments, implementation, adoption, spend, deferred Q001/P001, or shared backlog edit until prior batch archived; reserve proposed/unrun refinements now that prior PR merged.",
   "Paths": [
     "sources/research/investigationIssue192.md",
     "sources/research/investigationIssue193.md",
-    "sources/research/investigationIssue194.md"
+    "sources/research/investigationIssue194.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
+    "Completed": "Prior batch #189–191 archived on main; #192–194 external review underway.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
