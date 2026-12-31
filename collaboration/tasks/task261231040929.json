@@ -6,19 +6,20 @@
   "BaseCommit": "36e103408a18a012e3783554d139ae965268bb69",
   "Updated": "2026-12-31",
   "Status": "Active",
-  "Scope": "Owner-authorized high-priority investigations after normal pass #122 incomplete output salvage, #123 transactional context lifecycle, #124 process/resource ownership during cancellation, #125 code representation and understanding, #126 acceptance test freshness/evidence, #127 transaction rollback and ambiguous effects. Topics frameSalvage, contextLifecycle, cancellationOwnership, codeRepresentation, acceptanceFreshness, ambiguousEffects. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Scope": "Owner-authorized high-priority investigations after normal pass #122 incomplete output salvage, #123 transactional context lifecycle, #124 process/resource ownership during cancellation, #125 code representation and understanding, #126 acceptance test freshness/evidence, #127 transaction rollback and ambiguous effects. Topics frameSalvage, contextLifecycle, cancellationOwnership, codeRepresentation, acceptanceFreshness, ambiguousEffects. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue122.md",
     "sources/research/investigationIssue123.md",
     "sources/research/investigationIssue124.md",
     "sources/research/investigationIssue125.md",
     "sources/research/investigationIssue126.md",
-    "sources/research/investigationIssue127.md"
+    "sources/research/investigationIssue127.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Claim prepared.",
+    "Completed": "Bounded external reviews returning.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
