@@ -5,17 +5,18 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "80f6231dcc7880189d7aeb3ccd8a772e6db4d742",
   "Updated": "2026-12-31",
-  "Status": "Claimed",
-  "Scope": "Owner-authorized normal-priority investigations #210 recovery effectiveness and fault injection, #211 diagnostic evidence/certified fix routes, #212 benchmark population coverage/sample bias. Topics recoveryEffectiveness, diagnosticEvidence, sampleBias. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per question ≤4000 estimated tokens, ≤4 total external requests including repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, implementation, adoption, spending or deferred Q001/P001; backlog edits only after prior writer merges.",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #210 recovery effectiveness and fault injection, #211 diagnostic evidence/certified fix routes, #212 benchmark population coverage/sample bias. Topics recoveryEffectiveness, diagnosticEvidence, sampleBias. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per question ≤4000 estimated tokens, ≤4 total external requests including repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, implementation, adoption, spending or deferred Q001/P001; backlog edits only after prior writer merges. Prior writer archived; reserve proposed/unrun comparison refinements.",
   "Paths": [
     "sources/research/investigationIssue210.md",
     "sources/research/investigationIssue211.md",
-    "sources/research/investigationIssue212.md"
+    "sources/research/investigationIssue212.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
+    "Completed": "All three external reports returned.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
