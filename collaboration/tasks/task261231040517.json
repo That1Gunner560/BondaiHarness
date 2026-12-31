@@ -5,7 +5,7 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "36e103408a18a012e3783554d139ae965268bb69",
   "Updated": "2026-12-31",
-  "Status": "Active",
+  "Status": "Review",
   "Scope": "Owner-authorized investigation of research leads, normal-priority pass completed first. High-priority #116 policy upgrades and replacement safety, #117 model/harness interaction residuals, #118 transaction rollback guarantees, #119 revision-bound integration/review evidence, #120 compaction/persistent memory economics, #121 cache-aware batching and prefix-stable rewrite. Topics policyUpgradeSafety, modelHarnessInteraction, transactionRollback, revisionBoundReview, compactionEconomics, prefixCacheBatching. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue116.md",
@@ -19,12 +19,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Bounded external reviews returning.",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Bounded external methods notes and proposed/unrun backlog refinements. No experiment, adoption or implementation.",
+    "Rationale": "Archive external methods for separately authorized local comparisons; do not imply efficacy or adoption.",
+    "Assumptions": "Actual Bonsai implementation, baseline and trace availability remain unverified.",
+    "Checks": "Source retrievals and limitations documented; local governance and unit suite, candidate diff check; CI and exact main readback pending.",
+    "Risks": "Preliminary external support; remaining source gaps are explicit.",
+    "NextStep": "Verify candidate, merge archive, close only resolved questions after exact main readback; leave partial issues open.",
+    "References": "#116, #117, #118, #119, #120, #121; S261231040517N01, S261231040517N02, S261231040517N03, S261231040517N04, S261231040517N05, S261231040517N06"
   }
 }
