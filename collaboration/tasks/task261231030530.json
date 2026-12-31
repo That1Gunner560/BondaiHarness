@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261231030530",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "a49e2af907c86d5c4cde036f99c093aa48f88ca6",
+  "Updated": "2026-12-31",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #272 independent patch intent review, #273 no-edit/minimal control, #274 alert and async communication, #275 cheap eligibility predicate evaluation, #276 caller traces and exception propagation, #277 prompt/schema versioned instructions. Topics intentReview, scopeTermination, asynchronousAlerts, eligibilityPredicate, observedCallerContract, promptSchemaVersioning. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Paths": [
+    "sources/research/investigationIssue272.md",
+    "sources/research/investigationIssue273.md",
+    "sources/research/investigationIssue274.md",
+    "sources/research/investigationIssue275.md",
+    "sources/research/investigationIssue276.md",
+    "sources/research/investigationIssue277.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Claim prepared.",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
