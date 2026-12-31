@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261231024800",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "49eb4843310f2d55fab34c86006457595bf8a243",
+  "Updated": "2026-12-31",
+  "Status": "Claimed",
+  "Scope": "Owner-authorized normal-priority research #249 control-flow invariant enforcement, #250 typed supervisory decisions, #251 recovery/replenishment oscillation, #252 progressive repository navigation, #253 tool capability utility/example selection, #254 evidence provenance/logical support. Topics controlFlow, typedSupervisor, boundedRecovery, navigation, utility, provenance. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no experiment execution, adoption, implementation or spending, deferred Q001/P001, or shared backlog until prior writer merges.",
+  "Paths": [
+    "sources/research/investigationIssue249.md",
+    "sources/research/investigationIssue250.md",
+    "sources/research/investigationIssue251.md",
+    "sources/research/investigationIssue252.md",
+    "sources/research/investigationIssue253.md",
+    "sources/research/investigationIssue254.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
