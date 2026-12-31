@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261231035658",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "31736358fa0f56355bfb5d1e6552bee78eb45a59",
+  "Updated": "2026-12-31",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #404 availability-gap specialist knowledge prep, #405 compound multiconstraint queries, #406 controlled change/undo, #407 recipient-visible deliverables, #408 cursor and receipt lifecycle, #409 seat-specific handoff and graph/prose. Topics specialistPrefetch, jointConstraintRetrieval, changeUndo, visibleDeliverables, backgroundCursorLifecycle, seatHandoffRepresentation. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Paths": [
+    "sources/research/investigationIssue404.md",
+    "sources/research/investigationIssue405.md",
+    "sources/research/investigationIssue406.md",
+    "sources/research/investigationIssue407.md",
+    "sources/research/investigationIssue408.md",
+    "sources/research/investigationIssue409.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Claim prepared.",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
