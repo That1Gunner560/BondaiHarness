@@ -1093,3 +1093,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E06 · Research lead 373
 
 **Status:** proposed/unrun. **Source:** [#373](../../sources/research/investigationIssue373.md). **Comparison:** Gold evidence versus recipient-scoped reconciliation and selective/broadcast repair, as-of nondelivery and unaffected-worker controls.
+
+### E26 · Research lead 374
+
+**Status:** proposed/unrun. **Source:** [#374](../../sources/research/investigationIssue374.md). **Comparison:** Preregistered versus blinded-then-frozen analysis on identical retained associations, crossed method fidelity and separately blinded novelty-pair calibration.
+
+### E30 · Research lead 375
+
+**Status:** proposed/unrun. **Source:** [#375](../../sources/research/investigationIssue375.md). **Comparison:** Anchored held-out next-turn screen at actual failure points with flip and benign controls; independent end-to-end confirmation for whole task.
+
+### E08 · Research lead 376
+
+**Status:** proposed/unrun. **Source:** [#376](../../sources/research/investigationIssue376.md). **Comparison:** Finite residual screening audit vs acquisition recall from independently enumerated universe; conditional ranking/retention and source diversity at matched cost.
+
+### E09 · Research lead 377
+
+**Status:** proposed/unrun. **Source:** [#377](../../sources/research/investigationIssue377.md). **Comparison:** Per-step analogues, fact-only and process cards, current precondition gating and matched authorship; count regressions on baseline-solved tasks.
+
+### E06 · Research lead 378
+
+**Status:** proposed/unrun. **Source:** [#378](../../sources/research/investigationIssue378.md). **Comparison:** Fixed-topology peer feed format with same evidence, feasibility/coarse/exact assignment disclosure; independently assess utility and privacy.
+
+### E05 · Research lead 379
+
+**Status:** proposed/unrun. **Source:** [#379](../../sources/research/investigationIssue379.md). **Comparison:** Deterministic status-event renderer vs isolated delta summarizer vs full worker history at same cadence; measure reporting cost separately from worker cache reuse and factual fidelity.
