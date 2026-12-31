@@ -6,19 +6,20 @@
   "BaseCommit": "8733db962753ba4e98f37a67a5e81e1aba4c939c",
   "Updated": "2026-12-31",
   "Status": "Active",
-  "Scope": "Owner-authorized normal-priority investigations #320 cross-agent handoffs, #321 cost-sensitive workflow portfolios, #322 consistency and dependency conflicts, #323 low-burden clarification policies, #324 runtime memory profile patch selection, #325 evidence-fidelity trace reduction/redaction/replay. Topics crossAgentHandoff, workflowPortfolio, consistencyIsolation, clarificationPolicy, runtimeMemoryProfile, traceRedactionFidelity. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Scope": "Owner-authorized normal-priority investigations #320 cross-agent handoffs, #321 cost-sensitive workflow portfolios, #322 consistency and dependency conflicts, #323 low-burden clarification policies, #324 runtime memory profile patch selection, #325 evidence-fidelity trace reduction/redaction/replay. Topics crossAgentHandoff, workflowPortfolio, consistencyIsolation, clarificationPolicy, runtimeMemoryProfile, traceRedactionFidelity. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue320.md",
     "sources/research/investigationIssue321.md",
     "sources/research/investigationIssue322.md",
     "sources/research/investigationIssue323.md",
     "sources/research/investigationIssue324.md",
-    "sources/research/investigationIssue325.md"
+    "sources/research/investigationIssue325.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Claim prepared.",
+    "Completed": "Bounded external reviews returning.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
