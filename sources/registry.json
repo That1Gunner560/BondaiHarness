@@ -2902,5 +2902,53 @@
     "path": "sources/research/investigationIssue133.md",
     "origin": "External methods note Task261231041213, https://github.com/That1Gunner560/BondaiHarness/issues/133; verification and limitations in note; no adoption.",
     "sha256": "0706047f090cb11c72964fcefc0885cc2fe45761351439bcf2d2859858300308"
+  },
+  {
+    "id": "S261231041451N01",
+    "kind": "recommendation",
+    "title": "Issue 134 — Find copied skills without assuming they inherit a fix",
+    "path": "sources/research/investigationIssue134.md",
+    "origin": "External methods note Task261231041451, https://github.com/That1Gunner560/BondaiHarness/issues/134; verification and limitations in note; no adoption.",
+    "sha256": "faf605341d3160078c31c97a46dc415b4437b4721b7c1538192be1164adb91e0"
+  },
+  {
+    "id": "S261231041451N02",
+    "kind": "recommendation",
+    "title": "Issue 135 — # Issue 135: An allow decision is not proof that all mandatory guards ran",
+    "path": "sources/research/investigationIssue135.md",
+    "origin": "External methods note Task261231041451, https://github.com/That1Gunner560/BondaiHarness/issues/135; verification and limitations in note; no adoption.",
+    "sha256": "f2d6fa7967dbce70412e79fb376b3fa3c0da0045a4df208a86d07190302875b2"
+  },
+  {
+    "id": "S261231041451N03",
+    "kind": "recommendation",
+    "title": "Issue 136 — # Issue 136: a missing input can be part of a snapshot",
+    "path": "sources/research/investigationIssue136.md",
+    "origin": "External methods note Task261231041451, https://github.com/That1Gunner560/BondaiHarness/issues/136; verification and limitations in note; no adoption.",
+    "sha256": "b9816d35f92b775030d7ccbe466e1cd0041f50cec4cbbee38b1fec4aa0e3dda8"
+  },
+  {
+    "id": "S261231041451N04",
+    "kind": "recommendation",
+    "title": "Issue 137 — Bind cache formatting to the backend that actually receives the request",
+    "path": "sources/research/investigationIssue137.md",
+    "origin": "External methods note Task261231041451, https://github.com/That1Gunner560/BondaiHarness/issues/137; verification and limitations in note; no adoption.",
+    "sha256": "5a3c52a17732fe6188d851ecc0cd9cdcb0e43bcc1d479731e796baf4f640cd98"
+  },
+  {
+    "id": "S261231041451N05",
+    "kind": "recommendation",
+    "title": "Issue 138 — Check the request that actually leaves the harness",
+    "path": "sources/research/investigationIssue138.md",
+    "origin": "External methods note Task261231041451, https://github.com/That1Gunner560/BondaiHarness/issues/138; verification and limitations in note; no adoption.",
+    "sha256": "f06c42a69d1380667027cf3e19c1eb2a444f8a91295c5ca264e4c2d95228f5c5"
+  },
+  {
+    "id": "S261231041451N06",
+    "kind": "recommendation",
+    "title": "Issue 139 — Gate the first task request on the required tools it actually exposes",
+    "path": "sources/research/investigationIssue139.md",
+    "origin": "External methods note Task261231041451, https://github.com/That1Gunner560/BondaiHarness/issues/139; verification and limitations in note; no adoption.",
+    "sha256": "606cf3059a9f3c94b89d397eed59c79afda1b8c51162bc2c77b17d7fe43c9be3"
   }
 ]
