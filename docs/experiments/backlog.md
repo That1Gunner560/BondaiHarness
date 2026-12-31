@@ -973,3 +973,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E09 · Research lead 343
 
 **Status:** proposed/unrun. **Source:** [#343](../../sources/research/investigationIssue343.md). **Comparison:** Catalog absent vs neutral description vs dormant real description, then matched body/format/length across prerequisites; verified actual skill behavior.
+
+### E29 · Research lead 344
+
+**Status:** proposed/unrun. **Source:** [#344](../../sources/research/investigationIssue344.md). **Comparison:** Pre-generation expansion ranking versus ordinary sampling, independently varied incumbent replacement, matched costs and correct-incumbent damage controls.
+
+### E36 · Research lead 345
+
+**Status:** proposed/unrun. **Source:** [#345](../../sources/research/investigationIssue345.md). **Comparison:** Nested and budget-matched portfolio comparisons with paired incumbent losses, draw identity checks, supported versus unsupported criticism controls.
+
+### E11 · Research lead 346
+
+**Status:** proposed/unrun. **Source:** [#346](../../sources/research/investigationIssue346.md). **Comparison:** Ordinary workflow vs function-matched view vs generic note, stage-matched validation and stale-view controls; verified decisions.
+
+### E39 · Research lead 347
+
+**Status:** proposed/unrun. **Source:** [#347](../../sources/research/investigationIssue347.md). **Comparison:** Demand-driven vs fixed inventory vs capped task-blind preparation, frozen solver and held-out tasks; total-cost amortization and stale artifacts.
+
+### E04 · Research lead 348
+
+**Status:** proposed/unrun. **Source:** [#348](../../sources/research/investigationIssue348.md). **Comparison:** Root reset vs inherited policy edits at matched cumulative feedback and cost, independent held-out policy outcomes.
+
+### E26 · Research lead 349
+
+**Status:** proposed/unrun. **Source:** [#349](../../sources/research/investigationIssue349.md). **Comparison:** Compare representative row vs whole-population witnesses; synthetic completion versus actual checked-out executable behavior, independent verification of scope.
