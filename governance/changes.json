@@ -3103,5 +3103,38 @@
       "collaboration/tasks/task261231042602.json": "5066298ef278b158704b6c75657dc26e055200706d2c124dd42869991b0048c4",
       "docs/experiments/backlog.md": "ea267d89baa8f2e386ae057f2c2302e96a39668daa46b7d9e05b3f838e27fefa"
     }
+  },
+  {
+    "id": "C261231190240N01",
+    "date": "2026-12-31",
+    "summary": "Archive high-priority research #170–175 on tool schemas, test independence, replay, session queries, bounded search and escalation. Link six unrun comparisons.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Codex (owner scout)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D609671560904N01",
+      "D821604731592N03"
+    ],
+    "sources": [
+      "S261231190240N01",
+      "S261231190240N02",
+      "S261231190240N03",
+      "S261231190240N04",
+      "S261231190240N05",
+      "S261231190240N06"
+    ],
+    "verification": "Nine local queue tests passed. Scoped checks cover source digests, original ledger prefixes, generated views, task identity, backlog links and worked examples. Full branch, history and regression checks run in Governance CI. No runtime trial applies to this research archive.",
+    "files": {
+      "collaboration/tasks/task261231190240.json": "aee97cfae74c99c0244371a64f900c170658ef3c47a391e93678ac23dec89016",
+      "docs/experiments/backlog.md": "8fef7f9d01eb1522064794ee04635a5cabdf3f92519343e26a59bd880346d48f"
+    }
   }
 ]

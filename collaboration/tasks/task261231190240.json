@@ -1,0 +1,30 @@
+{
+  "TaskId": "Task261231190240",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Codex (owner scout)",
+  "BaseCommit": "d87279225f213a41f5cc9fc264715168f75f7d13",
+  "Updated": "2026-12-31",
+  "Status": "Review",
+  "Scope": "Owner-requested next high-priority leads #170 compact schemas, #171 oracle independence, #172 causal replay, #173 session queries and catalog maintenance, #174 bounded optimization and multiplicity, #175 feasibility and escalation. Topics toolSchemas, testOracles, causalReplay, sessionIndex, sequentialSearch, goalFeasibility. D006, D243359284510N02, D297162547456N01, D609671560904N01, D821604731592N03. Per investigation scout cap 4,000 estimated research tokens, four external reads including failed attempts and one follow-up round, actual tokens unknown. Separate earlier discovery. Archive and link proposed comparisons only. No runtime edits, spending, adoption, experiments or deferred Q001/P001.",
+  "Paths": [
+    "sources/research/investigationIssue170.md",
+    "sources/research/investigationIssue171.md",
+    "sources/research/investigationIssue172.md",
+    "sources/research/investigationIssue173.md",
+    "sources/research/investigationIssue174.md",
+    "sources/research/investigationIssue175.md",
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Prepared six bounded research notes and proposed comparisons for #170–175. No runtime code, experiment or adoption.",
+    "Rationale": "Identify which controls have transferable evidence, preserve the failure cases and leave workload-dependent decisions for matched local comparisons.",
+    "Assumptions": "Actual adapter access, historical state fidelity, budget visibility and baseline performance are unverified.",
+    "Checks": "Nine local queue tests passed. Scoped checks cover source digests, original ledger prefixes, generated views, task identity, backlog links and worked examples. Full branch, history and regression checks run in Governance CI. No runtime trial applies to this research archive.",
+    "Risks": "Several pointers were unavailable. The notes identify coverage gaps, conditional claims and proposed controls.",
+    "NextStep": "Verify PR checks and read back the merged evidence before retiring the six external questions. Proposed comparisons require separate authorization.",
+    "References": "#170, #171, #172, #173, #174, #175. S261231190240N01, S261231190240N02, S261231190240N03, S261231190240N04, S261231190240N05, S261231190240N06"
+  }
+}

@@ -1489,3 +1489,27 @@ Proposed and unrun. [#162](../../sources/research/investigationIssue162.md) · H
 ### E30/E34 · Research lead 163
 
 Proposed and unrun. [#163](../../sources/research/investigationIssue163.md) · Replay identical completion order with one versus two observable batches. Inject delayed wakeups, reordered tasks, dismissal, configuration drift and crash recovery. Check emitted tool calls, contiguous publication and overlapping-window totals.
+
+### E11/E31 · Research lead 170
+
+Proposed and unrun. [#170](../../sources/research/investigationIssue170.md) · Hold runtime validators fixed. Compare native and compact descriptions across provider translations, a mid-call catalog refresh and a later change to an inherited default. Check accepted operations, final state, prompt cost and retries.
+
+### E26/E27 · Research lead 171
+
+Proposed and unrun. [#171](../../sources/research/investigationIssue171.md) · Compare ordinary generated tests, independently checked expectations and input reuse after re-labelling. Challenge each suite with valid alternative implementations, faulty variants, shared oracle helpers and weakened repairs.
+
+### E30/E04 · Research lead 172
+
+Proposed and unrun. [#172](../../sources/research/investigationIssue172.md) · Compare frozen logs, selective re-execution and isolated checkpoint forks. Hold the initial state fixed, change one wrapper, vary selector order and add one extra random draw. Score file effects and recovery against unchanged continuations.
+
+### E22/E28 · Research lead 173
+
+Proposed and unrun. [#173](../../sources/research/investigationIssue173.md) · Start with malformed input before refresh. Then compare direct history and filesystem scans with bounded session queries, shared snapshots and indexed metadata. Inject a missed invalidation, late failure and scope change. Charge rebuilds and evidence expansion.
+
+### E29/E36 · Research lead 174
+
+Proposed and unrun. [#174](../../sources/research/investigationIssue174.md) · Compare linear, flat and tree search at equal total cost. Replay early exits against a complete panel and require identical winner and complete winning record. Log confirmation error spending separately and probe redundant true facts.
+
+### E16/E04 · Research lead 175
+
+Proposed and unrun. [#175](../../sources/research/investigationIssue175.md) · Pair solvable tasks with blocked twins sharing early symptoms. Compare ordinary retry, structured escalation and dependency-aware monitoring. Separate proof of infeasibility from forecasts and evaluate on untouched task and blocker families.
