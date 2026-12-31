@@ -805,3 +805,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E10 · Research lead 301
 
 **Status:** proposed/unrun. **Source:** [#301](../../sources/research/investigationIssue301.md). **Comparison:** Separate test feedback that teaches builder from independent held-out grading; compare feedback revisions versus equal-cost fresh sampling.
+
+### E06 · Research lead 302
+
+**Status:** proposed/unrun. **Source:** [#302](../../sources/research/investigationIssue302.md). **Comparison:** Optimized fixed route versus task difficulty, measured coordination marginal uplift and strategy bids with overhead/shuffled-bid controls.
+
+### E10 · Research lead 303
+
+**Status:** proposed/unrun. **Source:** [#303](../../sources/research/investigationIssue303.md). **Comparison:** Root-only frozen status vs per-member dependency closure and candidate configuration consumer witness.
+
+### E16/E29 · Research lead 304
+
+**Status:** proposed/unrun. **Source:** [#304](../../sources/research/investigationIssue304.md). **Comparison:** Fixed vs belief-guided optional evidence/refinement schedule, same mandatory verification, abstention accounting and verifier-selection ablation.
+
+### E09 · Research lead 305
+
+**Status:** proposed/unrun. **Source:** [#305](../../sources/research/investigationIssue305.md). **Comparison:** Frozen procedure vs skill-generator guide vs no skill on delayed unfamiliar tasks, artifact-withheld probe and acquisition-order controls.
+
+### E26 · Research lead 306
+
+**Status:** proposed/unrun. **Source:** [#306](../../sources/research/investigationIssue306.md). **Comparison:** Ordinary guards vs certificate-only vs original-obligation translation validation plus host-effect boundary, with positive controls and independent verdicts.
+
+### E06 · Research lead 307
+
+**Status:** proposed/unrun. **Source:** [#307](../../sources/research/investigationIssue307.md). **Comparison:** Drain versus preempt productive work when reallocating finite capacity; measure donor delay, recipient gains, verified completion and cancellation overhead.
+
+### E04 · Research lead 308
+
+**Status:** proposed/unrun. **Source:** [#308](../../sources/research/investigationIssue308.md). **Comparison:** Shadow-trigger matched recovery versus ordinary retry at first eligible checkpoint with equal cost, terminal independent verdict, all-task and eligible outcomes.
+
+### E10 · Research lead 309
+
+**Status:** proposed/unrun. **Source:** [#309](../../sources/research/investigationIssue309.md). **Comparison:** Default/all versus legal intermediate combinations versus adaptive reachability at matched discretionary budget, crossed specification and service revisions.
+
+### E26 · Research lead 310
+
+**Status:** proposed/unrun. **Source:** [#310](../../sources/research/investigationIssue310.md). **Comparison:** Qualify instruments against clean/seeded state and request parity, matched tracing mode, predecessor order and judge-order controls with independent truth.
+
+### E03 · Research lead 311
+
+**Status:** proposed/unrun. **Source:** [#311](../../sources/research/investigationIssue311.md). **Comparison:** Compare aged reconstruction-cost-sensitive retention versus hit-count and LRU, validated unused carry-forward and shared outer-analysis scheduling with isolated controls.
+
+### E08 · Research lead 312
+
+**Status:** proposed/unrun. **Source:** [#312](../../sources/research/investigationIssue312.md). **Comparison:** Stage attrition delivery/use/action, pre-action evidence restoration versus late restoration and workspace-reset controls; verify causal action and final result.
+
+### E10 · Research lead 313
+
+**Status:** proposed/unrun. **Source:** [#313](../../sources/research/investigationIssue313.md). **Comparison:** Bound pre-teardown capture versus timeout only; independently witness actually used resources rather than declared resource reports, matched overhead and hang diagnosis.
