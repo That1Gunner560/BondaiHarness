@@ -1,0 +1,16 @@
+# #416: Freeze coordination rules per round; version credit separately from provenance
+Task261231040223. External methods review only; no experiment, adoption, or repository changes.
+
+**Decision.** Permit prospective changes to how research work is proposed, assigned, rewarded, shared and credited only in a sandboxed comparison. Pin the complete rule bundle, evaluator, resource cap and rollback reference before opening a round. Keep an append-only record of who produced each artifact, which version a downstream researcher actually used, and where it changed their decision. Evolving a credit formula may alter future allocations; it must not rewrite prior settlements, evidence, author identity, permissions, or the test protocol. #44/E20 addresses improving a harness from traces; this lead concerns rules governing researchers, not edits to their prompts or runtime.
+
+**Basis.** [Wu et al., AMMA, §§3–4 and Appendix B](https://arxiv.org/html/2612.28492v1) freeze public and private rules before workers propose, evaluate frozen artifacts under a separate private audit, and apply feedback to subsequent rounds. Upstream citations can receive credit; search does not access the final test. Authors report gains on machine-learning engineering tasks, not research-review queues. A cited idea is evidence of possible reuse, not causal proof; an accurate negative finding may prevent wasted work without producing a winning submission. Independently spot-check artifact-to-decision links, including rejected leads; do not pay by citation count. [Dwork et al.](https://www.science.org/doi/10.1126/science.aaa9375) explain why repeated adaptive reuse can invalidate holdout estimates. Coarse audit feedback is development feedback, not evidence that future performance improved. A separate fresh final set is simpler here than implementing a formal reusable-holdout guarantee.
+
+**Unrun comparator.** Randomize matched batches of research tasks, split by source/topic family rather than ticket, between fixed coordination and a versioned next-round rule proposal. Match workforce, starting rules, budgets (including audits), attribution logging and evaluator. Keep final cases sealed from both workers and rule authors. Freeze both finalist policies before one blinded final comparison of independently verified, nonduplicate decisions per total researcher-and-reviewer hour; audit a sample of claimed reuse and overlooked contributions. Treat the result as bundle-level only. Reject changes if the sealed result does not support improvement, provenance becomes unreliable, or review cost outweighs savings. On a protocol breach, restore the pinned baseline and retain the event history; a leaked test set cannot be restored by rollback and must be retired.
+
+researchStatus: experimentRequired
+stopReason: External methods establish a credible comparison and a clear boundary; they do not establish Bonsai transfer.
+budgetUsed: Three external retrievals (seed abstract, contrary-source abstract, seed full text), one follow-up round; 4,000 estimated-token ceiling, actual usage unknown.
+remainingWork: Authorized local comparison and independent review; no trial run.
+experimentProposals: Fixed versus next-round adaptive coordination on sealed research-task families, as above.
+followUpLeads: None.
+allocationRequests: None.

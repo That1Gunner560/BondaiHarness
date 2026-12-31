@@ -2734,5 +2734,29 @@
     "path": "sources/research/investigationIssue415.md",
     "origin": "External methods note Task261231035938, https://github.com/That1Gunner560/BondaiHarness/issues/415; verification and limitations in note; no adoption.",
     "sha256": "25fbb27470df1c220e04a5c154908d7c484070f982353c5e55a02518e5f30459"
+  },
+  {
+    "id": "S261231040223N01",
+    "kind": "recommendation",
+    "title": "Issue 416 — Freeze coordination rules per round; version credit separately from provenance",
+    "path": "sources/research/investigationIssue416.md",
+    "origin": "External methods note Task261231040223, https://github.com/That1Gunner560/BondaiHarness/issues/416; verification and limitations in note; no adoption.",
+    "sha256": "701de558006a246f6c1573366d7ef10abf640f00f608b24e07726a1985df1e86"
+  },
+  {
+    "id": "S261231040223N02",
+    "kind": "recommendation",
+    "title": "Issue 420 — A one-off chain of dependent reads with a recoverable record",
+    "path": "sources/research/investigationIssue420.md",
+    "origin": "External methods note Task261231040223, https://github.com/That1Gunner560/BondaiHarness/issues/420; verification and limitations in note; no adoption.",
+    "sha256": "b6e98c6560bb60606108e20b2e78253ed36a6690a01c8d6207304ec64b022bbf"
+  },
+  {
+    "id": "S261231040223N03",
+    "kind": "recommendation",
+    "title": "Issue 421 — Verify the required checks that count for this PR, not just a green commit",
+    "path": "sources/research/investigationIssue421.md",
+    "origin": "External methods note Task261231040223, https://github.com/That1Gunner560/BondaiHarness/issues/421; verification and limitations in note; no adoption.",
+    "sha256": "7ea9f440607e5b40cc36c39a7b72e506126f48a940c9c3643ac47a0a41a1660c"
   }
 ]

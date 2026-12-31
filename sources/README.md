@@ -348,3 +348,6 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261231035938N04** · recommendation · [Issue 413 — Count verified handoffs before investing in a reusable program](research/investigationIssue413.md)
 - **S261231035938N05** · recommendation · [Issue 414 — Compare task-matched interfaces before choosing a protocol](research/investigationIssue414.md)
 - **S261231035938N06** · recommendation · [Issue 415 — Report what the evidence can settle](research/investigationIssue415.md)
+- **S261231040223N01** · recommendation · [Issue 416 — Freeze coordination rules per round; version credit separately from provenance](research/investigationIssue416.md)
+- **S261231040223N02** · recommendation · [Issue 420 — A one-off chain of dependent reads with a recoverable record](research/investigationIssue420.md)
+- **S261231040223N03** · recommendation · [Issue 421 — Verify the required checks that count for this PR, not just a green commit](research/investigationIssue421.md)

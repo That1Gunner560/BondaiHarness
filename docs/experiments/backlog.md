@@ -1261,3 +1261,15 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E26 · Research lead 415
 
 **Status:** proposed/unrun. **Source:** [#415](../../sources/research/investigationIssue415.md). **Comparison:** Preserve original evaluator, verified pass/fail/unknown reporting, mask decisive receipts while retaining independent truth; test valid bounds and historical obligations.
+
+### E06 · Research lead 416
+
+**Status:** proposed/unrun. **Source:** [#416](../../sources/research/investigationIssue416.md). **Comparison:** Fixed versus next-round adaptive coordination on sealed research-task families, freeze per-round rules and version contribution credit separately from provenance.
+
+### E03/E11 · Research lead 420
+
+**Status:** proposed/unrun. **Source:** [#420](../../sources/research/investigationIssue420.md). **Comparison:** Matched first-seen dependent-read program vs fixed queries, preserve host receipts and distinguish denied branch from true empty evidence, cost and completeness.
+
+### E10/E26 · Research lead 421
+
+**Status:** proposed/unrun. **Source:** [#421](../../sources/research/investigationIssue421.md). **Comparison:** Aggregate green vs exact-head/name vs contract-aware check classification across changing heads/test-merge, reruns, superseded suites, missing/optional checks and skipped jobs.
