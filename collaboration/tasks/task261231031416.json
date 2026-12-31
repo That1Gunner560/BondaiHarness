@@ -1,0 +1,30 @@
+{
+  "TaskId": "Task261231031416",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "cecf4128e0bdc0cdec0822ed17cd4407ace829e8",
+  "Updated": "2026-12-31",
+  "Status": "Review",
+  "Scope": "Owner-authorized normal-priority investigations #296 source search and context fidelity, #297 judge calibration and thresholds, #298 missing prerequisite and impossible action preflight, #299 kernel-enforced path confinement, #300 independent execution-success evidence, #301 test-generation feedback. Topics sourceSearchFidelity, judgeThresholds, prerequisitePreflight, safePathConfinement, independentExecutionEvidence, testFeedback. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
+  "Paths": [
+    "sources/research/investigationIssue296.md",
+    "sources/research/investigationIssue297.md",
+    "sources/research/investigationIssue298.md",
+    "sources/research/investigationIssue299.md",
+    "sources/research/investigationIssue300.md",
+    "sources/research/investigationIssue301.md",
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Bounded external methods notes and proposed/unrun backlog refinements. No experiment, adoption or implementation.",
+    "Rationale": "Archive external methods for separately authorized local comparisons; do not imply efficacy or adoption.",
+    "Assumptions": "Actual Bonsai implementation, baseline and trace availability remain unverified.",
+    "Checks": "Source retrievals and limitations documented; local governance and unit suite, candidate diff check; CI and exact main readback pending.",
+    "Risks": "Preliminary external support; remaining source gaps are explicit.",
+    "NextStep": "Verify candidate, merge archive, close only resolved questions after exact main readback; leave partial issues open.",
+    "References": "#296, #297, #298, #299, #300, #301; S261231031416N01, S261231031416N02, S261231031416N03, S261231031416N04, S261231031416N05, S261231031416N06"
+  }
+}
