@@ -1513,3 +1513,27 @@ Proposed and unrun. [#174](../../sources/research/investigationIssue174.md) · C
 ### E16/E04 · Research lead 175
 
 Proposed and unrun. [#175](../../sources/research/investigationIssue175.md) · Pair solvable tasks with blocked twins sharing early symptoms. Compare ordinary retry, structured escalation and dependency-aware monitoring. Separate proof of infeasibility from forecasts and evaluate on untouched task and blocker families.
+
+### E34/E41 · Research lead 176
+
+Proposed and unrun. [#176](../../sources/research/investigationIssue176.md) · Race replacements against a worker with an expired lease and an unsettled charge. Compare clock-based and verified-progress reserve release. Measure capacity held, deficits, settlement latency and retained verification.
+
+### E16/E26 · Research lead 177
+
+Proposed and unrun. [#177](../../sources/research/investigationIssue177.md) · Inject a missing upstream test result. Compare fixed and evidence-selected second checks with identical required safeguards. Randomize a single optional audit per eligible trajectory and measure joint misses, false blocks, verified outcomes and cost.
+
+### E06/E21 · Research lead 178
+
+Proposed and unrun. [#178](../../sources/research/investigationIssue178.md) · Fork the same partial answer into solo, repeated-solo and delegated repository search at equal total caps. Trace an annotated exception through the handoff. Vary summary visibility and coordinator load, scoring rescues and overturned correct answers separately.
+
+### E19/E28 · Research lead 179
+
+Proposed and unrun. [#179](../../sources/research/investigationIssue179.md) · Compare ranking before filtering, eligibility first and reserved required evidence. Inject stale near-matches, a delayed removal, unrelated pins and a changed permission. Score current and authorized historical queries separately.
+
+### E31/E16 · Research lead 180
+
+Proposed and unrun. [#180](../../sources/research/investigationIssue180.md) · Race distinct claim inserts under the same active-claim and budget predicates. Check committed histories against legal serial executions. Compare worker discovery with synthetic role-only and obsolete markers before and after revocation.
+
+### E30/E20 · Research lead 181
+
+Proposed and unrun. [#181](../../sources/research/investigationIssue181.md) · Contrast one reference path with all allowed prefixes. Compare random and longest-compatible successful traces, then rank repeated divergences by affected tasks. Include legal reordering, missing events and invalidated receipts.

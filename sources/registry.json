@@ -3238,5 +3238,53 @@
     "path": "sources/research/investigationIssue175.md",
     "origin": "Bounded external methods review, Task261231190240, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/175. Evidence, limitations and unrun comparison in note.",
     "sha256": "ab0fc2e441a788c4ee298309ce197fffa2a727a8e385b7460802cdf5a25ff9ea"
+  },
+  {
+    "id": "S261231193039N01",
+    "kind": "recommendation",
+    "title": "Issue 176 — Reassign workers without spending the same reserve twice",
+    "path": "sources/research/investigationIssue176.md",
+    "origin": "Bounded external methods review, Task261231193039, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/176. Evidence, limitations and unrun comparison in note.",
+    "sha256": "9ad2c51d34914a5fd7a613f390f625bd6bb8427047ca5f6f772d8ec0da54d9ed"
+  },
+  {
+    "id": "S261231193039N02",
+    "kind": "recommendation",
+    "title": "Issue 177 — Choose the second check by the evidence the first one used",
+    "path": "sources/research/investigationIssue177.md",
+    "origin": "Bounded external methods review, Task261231193039, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/177. Evidence, limitations and unrun comparison in note.",
+    "sha256": "e91fd5059760e3c1ad44f26600be2e6ac5fe4509b81f5b43739ba1fda8c08069"
+  },
+  {
+    "id": "S261231193039N03",
+    "kind": "recommendation",
+    "title": "Issue 178 — Measure whether delegation improves the answer from the current state",
+    "path": "sources/research/investigationIssue178.md",
+    "origin": "Bounded external methods review, Task261231193039, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/178. Evidence, limitations and unrun comparison in note.",
+    "sha256": "5aee012385ce470fdd02048f54318064e6aa1c94b3dfc21b04ab099f5ecdbc63"
+  },
+  {
+    "id": "S261231193039N04",
+    "kind": "recommendation",
+    "title": "Issue 179 — Filter memory by access, scope and time before ranking relevance",
+    "path": "sources/research/investigationIssue179.md",
+    "origin": "Bounded external methods review, Task261231193039, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/179. Evidence, limitations and unrun comparison in note.",
+    "sha256": "f791c3e2ad890278ed4432985177f07a887406ae1b6b32a94dc5b98da2382f99"
+  },
+  {
+    "id": "S261231193039N05",
+    "kind": "recommendation",
+    "title": "Issue 180 — Enforce roles at discovery and recheck shared state at commit",
+    "path": "sources/research/investigationIssue180.md",
+    "origin": "Bounded external methods review, Task261231193039, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/180. Evidence, limitations and unrun comparison in note.",
+    "sha256": "ef6508f351cbcfa8183d83e779f45dddef22ba6bb7fafcbcfdd0f9070d6f54bd"
+  },
+  {
+    "id": "S261231193039N06",
+    "kind": "recommendation",
+    "title": "Issue 181 — Use legal prefixes and successful runs to locate recurring failures",
+    "path": "sources/research/investigationIssue181.md",
+    "origin": "Bounded external methods review, Task261231193039, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/181. Evidence, limitations and unrun comparison in note.",
+    "sha256": "9114abc2e8cd927fcade80314e59d414ba6876b0ef239fd9587cf041ec34a245"
   }
 ]
