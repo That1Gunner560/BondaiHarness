@@ -1,0 +1,19 @@
+# #216: Flag changed results that passing tests never check
+Task261231022905 | Normal | Usefulness 5/10 (typical; new diagnostic on an existing adequacy experiment, not demonstrated fault reduction).
+Decision: Keep #52/E27's specification-based fault and property checks as the strength test. Add a candidate *diagnostic*, not a merge gate: distinguish “line ran” from “its result contributed to an executed check” on changed observable behavior. A missing link suggests where to review; a present link does not establish that the assertion could discriminate correct from incorrect output.
+
+Method | Assumption and limit | Integration and acceptance
+- Checked coverage: trace actual data/control dependencies backward from executed assertions. Requires observable checks and instrumentable dependencies; implicit exception oracles and unsupported boundaries should be marked unknown, not failed. In seven open-source projects, Schuler & Zeller studied sensitivity to absent checks. Their parser example had 83% statement coverage but 0% checked coverage; a non-null check alone raised checked coverage to 65%. This is evidence *against* treating a high score as strength. Use only on contested changed outcomes after ordinary tests pass. Accept as actionable only when a reviewer can identify a missed requirement. [Primary paper](https://www.st.cs.uni-saarland.de/publications/files/schuler-stvr-2013.pdf).
+- Coverage minus mutation score: Jain et al. report file-level gaps can surface weak oracles across Maven projects. Use only for prioritizing review where E27 already collects these signals; no new mutation campaign, no subtraction across unrelated scopes, and no portable cutoff. Equivalent mutants, lack of reached faults, and workload selection can mimic oracle weakness. Evaluate incremental confirmed misses per review minute, not the size of the gap. [Primary abstract](https://arxiv.org/abs/2309.02395).
+- Distinction: #52 already proposed targeted mutants/properties versus ordinary coverage, so no separate proposal for that; the narrower addition locates executed results disconnected from an actual assertion. No independent novelty claim versus #196 or #63 without a separate comparison.
+- Not independently verified: obligation scoring, reachability-normalized property coverage, dual-version path coverage, splitting assertions, exception origin, auditing assertion execution alone, restarting branch selection and disabling repeated instrumentation. None recommended here as independently supported.
+
+Smallest unrun comparison: use a single deterministic changed return value in an archived case, the same inputs and three assertion variants (no result check, non-null, exact expected value). Blind-review ordinary coverage versus a checked-coverage annotation against one known non-null wrong result. Keep only as a diagnostic if it identifies the unchecked outcome missed by ordinary coverage without labeling the non-null check sufficient; record overhead and separately confirm discrimination using E27's known fault. This is a feasibility check, not evidence of general effectiveness. If the tracing infrastructure is absent, hand-label the dependency for this feasibility comparison before considering integration.
+
+researchStatus: experimentRequired
+stopReason: Bounded design decision supported; actual diagnostic benefit and instrumentation cost remain local.
+budgetUsed: 4 total external retrievals (#216, #52, one primary PDF, one primary abstract); no repeated requests, no follow-up search; 4,000-token estimated budget, actual usage unknown.
+remainingWork: Optional local feasibility comparison only; no adoption or source claims for unmatched methods.
+experimentProposals: One unrun diagnostic arm of E27 as above; requires separate authorization.
+followUpLeads: None.
+allocationRequests: None.

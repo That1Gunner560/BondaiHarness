@@ -1,0 +1,25 @@
+# #215: Verify the harness branch, not just the tool result
+
+Task261231022905. Normal priority. Research only. Usefulness: 5/10 (actionable, but narrow; not measured performance). No code, experiment, adoption, or permissions change.
+
+**Decision:** For a model output that selects a consequential harness transition, specify the permitted next transition independently of the implementation. Test that transition with a fixed mock-model reply and a host-observed trace. A clean exit or valid reply alone is insufficient; an unexercised branch must not count as verified. This tests the harness *before* the next model request or tool is dispatched, rather than duplicating #57/#208's verification of tool results and effects, #63's benchmark-grader audit or #78's separation of reviewer capabilities.
+
+## Method matrix: evidence, boundary and limits
+
+| Method | Evidence and limits | Bonsai boundary and falsifiable check |
+|---|---|---|
+| Audit the consuming call site, not just the output schema | [Weng et al., v1 abstract](https://arxiv.org/abs/2610.24545). The authors trace outputs to uses and independently infer expected contracts. They report pre/post checks at 82% of sites but only 5.3% meeting the entire expected contract. Derived requirements and sampled repositories need not match ours. | Select one model-directed branch. Independently list the host-authorized transitions for its pre-state. A syntactically valid reply must not select an ineligible transition. Verify the exact observed next event, not the existence of validation code. |
+| Drive the frozen harness with a mock model | [Ge et al., Doc2Harness, v1 abstract](https://arxiv.org/abs/2610.20344). The authors use scripted replies, independent observable channels and positive controls. Tests isolate harness behavior; they do not estimate real-model failure rates or production task success. | Replace the provider with a scripted reply and capture the next request or fake event outside the harness. A permitted transition must actually occur, so a no-op harness cannot pass by doing nothing. |
+| Declare dry-run coverage | [Ansible check-mode documentation](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_checkmode.html). Unsupported modules do nothing and report nothing; registered-result-dependent tasks can lack output. Task configuration can explicitly force actual execution despite global check mode. This is a counterexample to treating simulation success as coverage, not evidence Bonsai has the same flaw. | Mark expected fixture branches observed, explicitly skipped, or unknown. An unvisited branch stays unknown; no claims about real side effects or full production coverage. |
+| Compare modes with indistinguishable presentations | [Scout PDF](https://psas.mit.edu/uploads/1997_Analyzing_Software_Specifications_for_Mo.pdf) returned unusable text; the proposed attribution is unverified. | Do not adopt a formal mode audit on this basis. A pair of host states with different permitted transitions is a useful local fixture independently of that paper. |
+| Container/system-call checks | [Scout pointer](https://arxiv.org/abs/2612.39844) not opened. No verified claim or recommendation for syscall monitoring. | Outside the narrow decision: a fake dispatch trace does not establish production isolation or OS-level enforcement. |
+
+**Smallest proposed comparison, not run:** freeze one model-directed completion branch, a schema-valid scripted “done” reply, and two artificial states: independent verification pending vs independently verified. Use the same no-provider fixture with the existing result/exit-code verdict and the proposed verdict from the independently specified state transition. Include one correct stub and one faulty stub that always emits a completion event; the latter must be detected in the pending fixture, and the verified fixture must produce an observed completion event in the correct stub. A deliberately skipped fixture must be reported as unknown, not passed. Record false accepts/rejects by named fixture and the added fixture-authoring effort. No real operation, process isolation trial, or performance target. If the existing check distinguishes all cases and identifies the skipped case, keep it and add no redundant machinery.
+
+researchStatus: experimentRequired
+stopReason: Distinct design choice supported; transfer and incremental value require a local comparator, not more articles.
+budgetUsed: 4/4 total external retrievals (one initial round: Ansible, MIT PDF with unreadable text, Weng abstract, Ge abstract); 0 follow-up rounds. Estimated allowance 4,000 tokens, measured usage unavailable. Internal repository checks separate.
+remainingWork: Proposed fixture only; no empirical Bonsai benefit established. Unverified peripheral pointers are not dependencies.
+experimentProposals: E26/E31 proposed refinement, unrun paired completion transition and coverage fixture as above; do not create a second tool-result read-back trial.
+followUpLeads: None.
+allocationRequests: None.

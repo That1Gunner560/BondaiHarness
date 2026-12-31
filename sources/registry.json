@@ -1110,5 +1110,101 @@
     "path": "sources/research/investigationIssue212.md",
     "origin": "External methods note Task261231022605, https://github.com/That1Gunner560/BondaiHarness/issues/212; verification and limitations in note; no adoption.",
     "sha256": "e199ce4eb0e84f06da06add44c43ac90f1fc8d42e87fd4754ae7b6af65e03259"
+  },
+  {
+    "id": "S261231022905N01",
+    "kind": "recommendation",
+    "title": "Issue 213 — Released callers versus proposed providers",
+    "path": "sources/research/investigationIssue213.md",
+    "origin": "External methods note Task261231022905, https://github.com/That1Gunner560/BondaiHarness/issues/213; verification and limitations in note; no adoption.",
+    "sha256": "6bd7acafab47b579c5fb37582771a7832d5ae4cfdbdd73f12775bf790fb0a4bc"
+  },
+  {
+    "id": "S261231022905N02",
+    "kind": "recommendation",
+    "title": "Issue 214 — Future-maintainer architecture debt",
+    "path": "sources/research/investigationIssue214.md",
+    "origin": "External methods note Task261231022905, https://github.com/That1Gunner560/BondaiHarness/issues/214; verification and limitations in note; no adoption.",
+    "sha256": "832b3ce2ac6155d640f56651da92e08d5bd60f10f2bd9eb838360d27ea5820d7"
+  },
+  {
+    "id": "S261231022905N03",
+    "kind": "recommendation",
+    "title": "Issue 215 — Verify next harness transition",
+    "path": "sources/research/investigationIssue215.md",
+    "origin": "External methods note Task261231022905, https://github.com/That1Gunner560/BondaiHarness/issues/215; verification and limitations in note; no adoption.",
+    "sha256": "974a6f46aaaa417b4d615479e1d0bcce0e88ab3bf8e19372bbe6da88322b4575"
+  },
+  {
+    "id": "S261231022905N04",
+    "kind": "recommendation",
+    "title": "Issue 216 — Checked coverage rather than executed lines",
+    "path": "sources/research/investigationIssue216.md",
+    "origin": "External methods note Task261231022905, https://github.com/That1Gunner560/BondaiHarness/issues/216; verification and limitations in note; no adoption.",
+    "sha256": "50d6411d7d591e3665eccd86d5ac1110feaac2a9b713c880c5bab51044c05d58"
+  },
+  {
+    "id": "S261231022905N05",
+    "kind": "recommendation",
+    "title": "Issue 217 — Regression selection across merge diamonds",
+    "path": "sources/research/investigationIssue217.md",
+    "origin": "External methods note Task261231022905, https://github.com/That1Gunner560/BondaiHarness/issues/217; verification and limitations in note; no adoption.",
+    "sha256": "6e6b497ed21f36f400086336221d820df94d14065d9b3d52320e15c8ef2dddf5"
+  },
+  {
+    "id": "S261231022905N06",
+    "kind": "recommendation",
+    "title": "Issue 218 — Route optional checks by truth source and consequences",
+    "path": "sources/research/investigationIssue218.md",
+    "origin": "External methods note Task261231022905, https://github.com/That1Gunner560/BondaiHarness/issues/218; verification and limitations in note; no adoption.",
+    "sha256": "3f76220abb4c781886398b3403cde2428cfa1b72a97a04adbbb324b7d03b19c2"
+  },
+  {
+    "id": "S261231023250N01",
+    "kind": "recommendation",
+    "title": "Issue 219 — Joint worker-slot credit and deadline feasibility",
+    "path": "sources/research/investigationIssue219.md",
+    "origin": "External methods note Task261231023250, https://github.com/That1Gunner560/BondaiHarness/issues/219; verification and limitations in note; no adoption.",
+    "sha256": "5c0a8ad24cc70f62ae46b56d4907d9c688952e51461abbd76e31763dedb3fe21"
+  },
+  {
+    "id": "S261231023250N02",
+    "kind": "recommendation",
+    "title": "Issue 220 — Ready-check before parallel compensation",
+    "path": "sources/research/investigationIssue220.md",
+    "origin": "External methods note Task261231023250, https://github.com/That1Gunner560/BondaiHarness/issues/220; verification and limitations in note; no adoption.",
+    "sha256": "e776f4d105396eba2475ab7a01e8f002e4515d860208a65d4af39c131a0421aa"
+  },
+  {
+    "id": "S261231023250N03",
+    "kind": "recommendation",
+    "title": "Issue 221 — Break planning deadlocks without discarding dependencies",
+    "path": "sources/research/investigationIssue221.md",
+    "origin": "External methods note Task261231023250, https://github.com/That1Gunner560/BondaiHarness/issues/221; verification and limitations in note; no adoption.",
+    "sha256": "4a7cf02930b7e038043c3940bb6dce22e9020b6d935d50a98a29c61763868ed6"
+  },
+  {
+    "id": "S261231023250N04",
+    "kind": "recommendation",
+    "title": "Issue 222 — Causal performance profiling",
+    "path": "sources/research/investigationIssue222.md",
+    "origin": "External methods note Task261231023250, https://github.com/That1Gunner560/BondaiHarness/issues/222; verification and limitations in note; no adoption.",
+    "sha256": "2012306703914d0f17def3712033c4faadd26538407901362c0c11ce3f0649b9"
+  },
+  {
+    "id": "S261231023250N05",
+    "kind": "recommendation",
+    "title": "Issue 223 — Coherent handoff snapshot",
+    "path": "sources/research/investigationIssue223.md",
+    "origin": "External methods note Task261231023250, https://github.com/That1Gunner560/BondaiHarness/issues/223; verification and limitations in note; no adoption.",
+    "sha256": "efecebe78917ac825c75d409d085b00f4ac43ae550e0fa165a035a031094d8c6"
+  },
+  {
+    "id": "S261231023250N06",
+    "kind": "recommendation",
+    "title": "Issue 224 — Partition by changing contracts and synchronization cost",
+    "path": "sources/research/investigationIssue224.md",
+    "origin": "External methods note Task261231023250, https://github.com/That1Gunner560/BondaiHarness/issues/224; verification and limitations in note; no adoption.",
+    "sha256": "e6111d28c46393ee4335ea60aefb9a22aba804008e7456c738c1d015a3ee76db"
   }
 ]

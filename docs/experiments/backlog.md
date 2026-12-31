@@ -449,3 +449,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E29 · Research lead 212
 
 **Status:** proposed/unrun. **Source:** [#212](../../sources/research/investigationIssue212.md). **Comparison:** frozen stratified-random and history-selected screens, raw and weighted estimates of baseline-to-candidate change, held-out configuration pairs and target-task audit at equal cost. **Deciding observation:** signed error, false promotion, long-task coverage and wall incidence; unsupported slices and sparse history inconclusive. Keep locked independent confirmation. No trial/adoption.
+
+### E40 · Research lead 213
+
+**Status:** proposed/unrun. **Source:** [#213](../../sources/research/investigationIssue213.md). **Comparison:** old/old and new/new controls plus actual released caller/candidate provider, optional-compatible addition and incompatible generated-accessor/response variants. **Deciding observation:** detect cross-version failure without rejecting compatible case; count false alarms and CI cost. No new supported versions promised or trial/adoption.
+
+### E07 · Research lead 214
+
+**Status:** proposed/unrun. **Source:** [#214](../../sources/research/investigationIssue214.md). **Comparison:** matched unseen maintenance tasks assigned to fresh independent maintainer, clean reference/calibration and controlled rationale handoff, all-attempt effort and independent future success. **Deciding observation:** structural warning and earlier test changes predict real maintenance cost vs baseline; include failures and confounds. No trial/adoption.
+
+### E26/E31 · Research lead 215
+
+**Status:** proposed/unrun. **Source:** [#215](../../sources/research/investigationIssue215.md). **Comparison:** same scripted model reply and local host-observed transition, expected permissible next action independently defined; paired eligible and prohibited/skip controls. **Deciding observation:** no unauthorized next action or unexercised branch credited. Keep tool effect verification separate; no trial/adoption.
+
+### E27 · Research lead 216
+
+**Status:** proposed/unrun. **Source:** [#216](../../sources/research/investigationIssue216.md). **Comparison:** ordinary execution coverage vs checked coverage diagnostic on changed observable results and independent adequacy checks. **Deciding observation:** surface unchecked changed results without treating a weak assertion as sufficient; count overhead and false alarms. Diagnostic only, no merge gate/trial adoption.
+
+### E10 · Research lead 217
+
+**Status:** proposed/unrun. **Source:** [#217](../../sources/research/investigationIssue217.md). **Comparison:** clean full-suite oracle vs intermediate selector reuse on branch diamonds with both green parents and a seeded merge-only regression; current merged snapshot fixed. **Deciding observation:** selected results match actual merged target or unknown, no reuse as acceptance; performance/cost separate. No trial/adoption.
+
+### E10 · Research lead 218
+
+**Status:** proposed/unrun. **Source:** [#218](../../sources/research/investigationIssue218.md). **Comparison:** matched optional checks routed by diff size or by changed outcome truth source and consequence, identical mandatory verification. **Deciding observation:** new independently verified outcomes, false confidence, omissions and costs at equal budget; unknown stays unknown, no authority expansion. No trial/adoption.
+
+### E34 · Research lead 219
+
+**Status:** proposed/unrun. **Source:** [#219](../../sources/research/investigationIssue219.md). **Comparison:** FIFO with hard budget/deadline reserve vs verifier-slot reservation and joint-feasibility replanning on held-out branched DAGs with contested final slot and correlated shocks. **Deciding observation:** fully verified workflows within both limits, zero breaches, p95 wait/planner cost. No trial/adoption.
+
+### E06 · Research lead 220
+
+**Status:** proposed/unrun. **Source:** [#220](../../sources/research/investigationIssue220.md). **Comparison:** fixed cap, eager and actual-readiness-gated compensation on immediate result, true block, racing release and opaque wait. **Deciding observation:** no double admission, dependent overlap or resource cap violation; progress and overhead. No trial/adoption.
+
+### E14/E33 · Research lead 221
+
+**Status:** proposed/unrun. **Source:** [#221](../../sources/research/investigationIssue221.md). **Comparison:** ordinary cycle hold vs compatible set/interface envelope and one reversible scoped assumption on small synthetic cycle, with explicit discharge before integration; independently check valid witness. **Deciding observation:** no unsatisfied dependencies or false integration, progress under fixed budget. No refactor/trial/adoption.
+
+### E38 · Research lead 222
+
+**Status:** proposed/unrun. **Source:** [#222](../../sources/research/investigationIssue222.md). **Comparison:** fixed-graph parallel slow-span negative control vs serial controllable stage positive control, paired unchanged reruns and same verified outcome. **Deciding observation:** attributable change vs duration rank, hidden work and cost; no G0 latency optimization or provider control implied. No trial/adoption.
+
+### E30 · Research lead 223
+
+**Status:** proposed/unrun. **Source:** [#223](../../sources/research/investigationIssue223.md). **Comparison:** independent worker polls vs single committed assignment revision for ownership handoff, stale/opaque controls. **Deciding observation:** no impossible joint ownership/history or stale authorization; report unknown if revision unavailable. No trial/adoption.
+
+### E06/E07 · Research lead 224
+
+**Status:** proposed/unrun. **Source:** [#224](../../sources/research/investigationIssue224.md). **Comparison:** ordinary per-file partition vs changing contract and tightly coupled consumers assigned together, stable import negative control, same workers/task/budget. **Deciding observation:** independent verified integration, cross-worker rework/synchronization, idle time and no loss of protected behavior. No architectural refactor/trial/adoption.
