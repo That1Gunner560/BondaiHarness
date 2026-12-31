@@ -401,3 +401,39 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E03/E06 · Research lead 200
 
 **Status:** proposed/unrun. **Source:** [#200](../../sources/research/investigationIssue200.md). **Comparison:** ordinary dispatch vs in-flight join of identical authorized read; fixed snapshot/overlay, permissions, mismatch, cancellation, shared failure and fresh post-termination request. Separately reuse #85 and E06 for late/duplicate/wrong-owner deferred receipts. **Deciding observation:** count actual starts, leakage, stale result, missing independent required check, net cost. Unknown effects held for reconciliation. No trial/adoption.
+
+### E08/E21 · Research lead 201
+
+**Status:** proposed/unrun. **Source:** [#201](../../sources/research/investigationIssue201.md). **Comparison:** one additional search vs one bounded routed recovery (same eligible evidence reread, targeted query or explicit stop), on frozen labeled sufficient/missing/natural no-evidence/coverage-unknown cases. **Deciding observation:** supported resolutions, false resolution/abstention, held-out effect, cost and latency. No trial/adoption.
+
+### E19 · Research lead 202
+
+**Status:** proposed/unrun shadow comparison. **Source:** [#202](../../sources/research/investigationIssue202.md). **Comparison:** latest-write-wins, blanket stop and preserve alternatives with decision invariance on timestamp-permuted synthetic records; complete nonempty modeled interpretation set required. **Deciding observation:** no unauthorized release or incorrect action, fewer unnecessary stalls, provenance and cost. Mandatory permissions and verification fixed; no actual effect or adoption authorized.
+
+### E12/E19 · Research lead 203
+
+**Status:** proposed/unrun. **Source:** [#203](../../sources/research/investigationIssue203.md). **Comparison:** exact-only edit locator vs typed transformed-view locator followed by one verified current original-byte preimage, no-write on ambiguity. Frozen CRLF/LF/BOM, emoji, quote collisions, elisions, reorder and stale revision controls. **Deciding observation:** no wrong target/non-target byte change or stale write; compare correct accepted edits, refusals, rereads and cost. No trial/adoption.
+
+### E04 · Research lead 204
+
+**Status:** proposed/unrun. **Source:** [#204](../../sources/research/investigationIssue204.md). **Comparison:** success-only service durations vs eligibility-to-valid-result and all-outcome ledger on fixed synthetic arrivals including queued tasks, expiry, outstanding and opaque SDK timestamps. **Deciding observation:** all eligible tasks counted once, manual oracle matches, no opaque wait attributed to provider compute; cost per event. Related E41/#97. No trial/adoption.
+
+### E04/E30/E31 · Research lead 205
+
+**Status:** proposed/unrun. **Source:** [#205](../../sources/research/investigationIssue205.md). **Comparison:** generic bounded retry vs typed call/transaction/prerequisite recovery under same global budget, existing uncertain-effect guard fixed. Fixture transient read, stale version, unmet prerequisite, verified quota, queued retries after fault clears, lost acknowledgment before/after commit. **Deciding observation:** zero duplicate effects/unsafe restarts, correct completions, needless calls and false parks, latency. No trial/adoption.
+
+### E29/E01 · Research lead 206
+
+**Status:** proposed/unrun. **Source:** [#206](../../sources/research/investigationIssue206.md). **Comparison:** random-order unchanged control and candidate within held-out task/model-version blocks, quantify unchanged-harness variation and practical margin; trace parameter-importance nominates comparison only. **Deciding observation:** independent task-level evidence, counted failed runs, effect vs unchanged variance, no attribution from surrogate alone. No trial/adoption.
+
+### E30/E31 · Research lead 207
+
+**Status:** proposed/unrun. **Source:** [#207](../../sources/research/investigationIssue207.md). **Comparison:** leaf-only success vs required-outcome verdict on four hand-labeled traces: all pass, failed required work + green cleanup, optional fails, missing required outcome. **Deciding observation:** success/failure/success/unknown as labeled without false positive; do not infer benefit frequency. No runtime trial or adoption.
+
+### E30/E31 · Research lead 208
+
+**Status:** proposed/unrun. **Source:** [#208](../../sources/research/investigationIssue208.md). **Comparison:** baseline adapter verdict vs separate delivered RPC, typed execution and independent postcondition: error envelope, exit-zero wrong target, successful mutation with misleading stdout, unknown timeout. **Deciding observation:** no false verified completion/false interruption/blind replay, count extra authorized reads, latency and unknowns. Reuse #85 control; no trial/adoption.
+
+### E22/E19 · Research lead 209
+
+**Status:** proposed/unrun. **Source:** [#209](../../sources/research/investigationIssue209.md). **Comparison:** source-only dependency union versus configuration-specific edges for two flag values of one tiny preset target. **Deciding observation:** no stale/inactive branches marked active, required active targets retained, extraction cost; no unsupported origin or configured-to-executed inference. No trial/adoption.
