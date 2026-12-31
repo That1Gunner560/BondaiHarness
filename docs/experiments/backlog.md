@@ -425,3 +425,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E29/E01 · Research lead 206
 
 **Status:** proposed/unrun. **Source:** [#206](../../sources/research/investigationIssue206.md). **Comparison:** random-order unchanged control and candidate within held-out task/model-version blocks, quantify unchanged-harness variation and practical margin; trace parameter-importance nominates comparison only. **Deciding observation:** independent task-level evidence, counted failed runs, effect vs unchanged variance, no attribution from surrogate alone. No trial/adoption.
+
+### E30/E31 · Research lead 207
+
+**Status:** proposed/unrun. **Source:** [#207](../../sources/research/investigationIssue207.md). **Comparison:** leaf-only success vs required-outcome verdict on four hand-labeled traces: all pass, failed required work + green cleanup, optional fails, missing required outcome. **Deciding observation:** success/failure/success/unknown as labeled without false positive; do not infer benefit frequency. No runtime trial or adoption.
+
+### E30/E31 · Research lead 208
+
+**Status:** proposed/unrun. **Source:** [#208](../../sources/research/investigationIssue208.md). **Comparison:** baseline adapter verdict vs separate delivered RPC, typed execution and independent postcondition: error envelope, exit-zero wrong target, successful mutation with misleading stdout, unknown timeout. **Deciding observation:** no false verified completion/false interruption/blind replay, count extra authorized reads, latency and unknowns. Reuse #85 control; no trial/adoption.
+
+### E22/E19 · Research lead 209
+
+**Status:** proposed/unrun. **Source:** [#209](../../sources/research/investigationIssue209.md). **Comparison:** source-only dependency union versus configuration-specific edges for two flag values of one tiny preset target. **Deciding observation:** no stale/inactive branches marked active, required active targets retained, extraction cost; no unsupported origin or configured-to-executed inference. No trial/adoption.
+
+### E04/E30 · Research lead 210
+
+**Status:** proposed/unrun. **Source:** [#210](../../sources/research/investigationIssue210.md). **Comparison:** same fake receiver lost-acknowledgment first cut, versus additional cut during reconciliation receipt persistence, current/candidate only if available. Include clean and unavailable receiver controls. **Deciding observation:** unique reproducible additional failures, exact single effect, no false success, verified recovery or explicit unknown hold. Reuse #191 if already covers exact two-stage cut. No trial/adoption.
+
+### E12/E13 · Research lead 211
+
+**Status:** proposed/unrun. **Source:** [#211](../../sources/research/investigationIssue211.md). **Comparison:** plain diagnostic text and ordinary edits vs typed producer applicability and exact current original replacement, fixed independent checks. Include placeholders, stale/conflicting multipart spans and compiling-but-wrong behavior. **Deciding observation:** no ineligible, stale or partial automatic edit; verified solve rate over all attempts, rework and cost. No implementation or trial authorized.
+
+### E29 · Research lead 212
+
+**Status:** proposed/unrun. **Source:** [#212](../../sources/research/investigationIssue212.md). **Comparison:** frozen stratified-random and history-selected screens, raw and weighted estimates of baseline-to-candidate change, held-out configuration pairs and target-task audit at equal cost. **Deciding observation:** signed error, false promotion, long-task coverage and wall incidence; unsupported slices and sparse history inconclusive. Keep locked independent confirmation. No trial/adoption.
+
+### E40 · Research lead 213
+
+**Status:** proposed/unrun. **Source:** [#213](../../sources/research/investigationIssue213.md). **Comparison:** old/old and new/new controls plus actual released caller/candidate provider, optional-compatible addition and incompatible generated-accessor/response variants. **Deciding observation:** detect cross-version failure without rejecting compatible case; count false alarms and CI cost. No new supported versions promised or trial/adoption.
+
+### E07 · Research lead 214
+
+**Status:** proposed/unrun. **Source:** [#214](../../sources/research/investigationIssue214.md). **Comparison:** matched unseen maintenance tasks assigned to fresh independent maintainer, clean reference/calibration and controlled rationale handoff, all-attempt effort and independent future success. **Deciding observation:** structural warning and earlier test changes predict real maintenance cost vs baseline; include failures and confounds. No trial/adoption.
+
+### E26/E31 · Research lead 215
+
+**Status:** proposed/unrun. **Source:** [#215](../../sources/research/investigationIssue215.md). **Comparison:** same scripted model reply and local host-observed transition, expected permissible next action independently defined; paired eligible and prohibited/skip controls. **Deciding observation:** no unauthorized next action or unexercised branch credited. Keep tool effect verification separate; no trial/adoption.
+
+### E27 · Research lead 216
+
+**Status:** proposed/unrun. **Source:** [#216](../../sources/research/investigationIssue216.md). **Comparison:** ordinary execution coverage vs checked coverage diagnostic on changed observable results and independent adequacy checks. **Deciding observation:** surface unchecked changed results without treating a weak assertion as sufficient; count overhead and false alarms. Diagnostic only, no merge gate/trial adoption.
+
+### E10 · Research lead 217
+
+**Status:** proposed/unrun. **Source:** [#217](../../sources/research/investigationIssue217.md). **Comparison:** clean full-suite oracle vs intermediate selector reuse on branch diamonds with both green parents and a seeded merge-only regression; current merged snapshot fixed. **Deciding observation:** selected results match actual merged target or unknown, no reuse as acceptance; performance/cost separate. No trial/adoption.
+
+### E10 · Research lead 218
+
+**Status:** proposed/unrun. **Source:** [#218](../../sources/research/investigationIssue218.md). **Comparison:** matched optional checks routed by diff size or by changed outcome truth source and consequence, identical mandatory verification. **Deciding observation:** new independently verified outcomes, false confidence, omissions and costs at equal budget; unknown stays unknown, no authority expansion. No trial/adoption.
