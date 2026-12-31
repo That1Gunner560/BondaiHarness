@@ -1302,5 +1302,53 @@
     "path": "sources/research/investigationIssue236.md",
     "origin": "External methods note Task261231023900, https://github.com/That1Gunner560/BondaiHarness/issues/236; verification and limitations in note; no adoption.",
     "sha256": "c9cae4b754d08348203ee24104234f039d3067940836b9ce92e59cd2cba6544a"
+  },
+  {
+    "id": "S261231024220N01",
+    "kind": "recommendation",
+    "title": "Issue 237 — Replay validation against unfixed code",
+    "path": "sources/research/investigationIssue237.md",
+    "origin": "External methods note Task261231024220, https://github.com/That1Gunner560/BondaiHarness/issues/237; verification and limitations in note; no adoption.",
+    "sha256": "ea212353ce44248570ae2c5e99be20acabc455690d5b35c6ddfffff0af35d328"
+  },
+  {
+    "id": "S261231024220N02",
+    "kind": "recommendation",
+    "title": "Issue 238 — Preserve prepared siblings without premature publication",
+    "path": "sources/research/investigationIssue238.md",
+    "origin": "External methods note Task261231024220, https://github.com/That1Gunner560/BondaiHarness/issues/238; verification and limitations in note; no adoption.",
+    "sha256": "abdb72d7a84cf3ae861c14b7b4df4695d42d5e031238339cb0e9ec666bc83d8a"
+  },
+  {
+    "id": "S261231024220N03",
+    "kind": "recommendation",
+    "title": "Issue 239 — Verify effective enforced benchmark limits",
+    "path": "sources/research/investigationIssue239.md",
+    "origin": "External methods note Task261231024220, https://github.com/That1Gunner560/BondaiHarness/issues/239; verification and limitations in note; no adoption.",
+    "sha256": "5a24662ba44e3aa5b57365c51096f4241a381be2900b756191e0fb6bae1261d3"
+  },
+  {
+    "id": "S261231024220N04",
+    "kind": "recommendation",
+    "title": "Issue 240 — Compare optional review against another attempt",
+    "path": "sources/research/investigationIssue240.md",
+    "origin": "External methods note Task261231024220, https://github.com/That1Gunner560/BondaiHarness/issues/240; verification and limitations in note; no adoption.",
+    "sha256": "bb36185d59a125c5f6b5f167a6d88abbd80c1de2cabed1947b2e1f45bf3a4270"
+  },
+  {
+    "id": "S261231024220N05",
+    "kind": "recommendation",
+    "title": "Issue 241 — Reversible repetitive table representation",
+    "path": "sources/research/investigationIssue241.md",
+    "origin": "External methods note Task261231024220, https://github.com/That1Gunner560/BondaiHarness/issues/241; verification and limitations in note; no adoption.",
+    "sha256": "c16b38626e81feef65b3f847b0b275bb3b7eb34d0e2e5fa5fe772bc8271a118c"
+  },
+  {
+    "id": "S261231024220N06",
+    "kind": "recommendation",
+    "title": "Issue 242 — Check helper reuse against whole installed-version contract",
+    "path": "sources/research/investigationIssue242.md",
+    "origin": "External methods note Task261231024220, https://github.com/That1Gunner560/BondaiHarness/issues/242; verification and limitations in note; no adoption.",
+    "sha256": "4aacdb11be76b55e7d4a379053ea7984cdbebd7bbf0f0cfa02ad5e5ec8d62462"
   }
 ]

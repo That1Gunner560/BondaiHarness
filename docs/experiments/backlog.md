@@ -545,3 +545,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E16 · Research lead 236
 
 **Status:** proposed/unrun. **Source:** [#236](../../sources/research/investigationIssue236.md). **Comparison:** identical initial snapshot and checks, neutral repeat vs feedback-assisted repeat, independent check on resulting artifacts; split fixed initial failures and new failures among initially passing. **Deciding observation:** paired targeted fix and collateral harm rates, denominators, abstentions and cost. No trial/adoption.
+
+### E27 · Research lead 237
+
+**Status:** proposed/unrun. **Source:** [#237](../../sources/research/investigationIssue237.md). **Comparison:** preserve actual validation event and replay same eligible check on pinned unfixed baseline versus fixed revision; compare final-green-only to discriminating outcome/unchanged regression label. **Deciding observation:** independent correctness, avoid conflating always-pass with repair evidence, replay cost and unknowns. No live trial/adoption.
+
+### E04 · Research lead 238
+
+**Status:** proposed/unrun. **Source:** [#238](../../sources/research/investigationIssue238.md). **Comparison:** rerun entire sibling group vs retained authorized prepared output only on retry of same pinned unfinished group, with fork/replay and stale controls. **Deciding observation:** no incomplete group release, invalid reuse or stale receipt, verified outcome/repeated work. No trial/adoption.
+
+### E34 · Research lead 239
+
+**Status:** proposed/unrun. **Source:** [#239](../../sources/research/investigationIssue239.md). **Comparison:** nominal policy check versus resolved effective cap record on same 20-second synthetic traces with 30-second match, 300-second override and hidden cap; expected match/mismatch/unknown. **Deciding observation:** equal-budget claims only when enforcement evidence, no fabricated provider info or changed real limit. No trial/adoption.
+
+### E10 · Research lead 240
+
+**Status:** proposed/unrun. **Source:** [#240](../../sources/research/investigationIssue240.md). **Comparison:** same total allowance for optional review/repair versus additional generation and deployable selector, independently evaluate actual selected patch for every task, include abstention and cost. **Deciding observation:** verified success at equal total spend; no oracle pass@2 or weakening mandatory gates. No trial/adoption.
+
+### E05 · Research lead 241
+
+**Status:** proposed/unrun. **Source:** [#241](../../sources/research/investigationIssue241.md). **Comparison:** compact JSON vs typed header-once homogeneous repeated table with mechanical round-trip and raw bypass, pinned required evidence and budget. **Deciding observation:** no semantic/byte or provenance loss, actual token counts and whole verified task cost. No codec adoption or G0 speed claim.
+
+### E21/E22 · Research lead 242
+
+**Status:** proposed/unrun. **Source:** [#242](../../sources/research/investigationIssue242.md). **Comparison:** same helper candidate pool/installed versions, symbol-only retrieval evaluation versus independently observed whole-contract behavior/version coverage. **Deciding observation:** missing mandatory capability, incorrect release, false verification, held-out success and cost. No trial/adoption.
