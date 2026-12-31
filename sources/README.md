@@ -127,3 +127,6 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261231021005N01** · recommendation · [Issue 192 — liveness and task progress deadlines](research/investigationIssue192.md)
 - **S261231021005N02** · recommendation · [Issue 193 — marginal reviewer yield](research/investigationIssue193.md)
 - **S261231021005N03** · recommendation · [Issue 194 — obligation-complete evidence selection](research/investigationIssue194.md)
+- **S261231021215N01** · recommendation · [Issue 195 — Failure witness reduction with stable fingerprints](research/investigationIssue195.md)
+- **S261231021215N02** · recommendation · [Issue 196 — Invariant reachability, necessity and independence](research/investigationIssue196.md)
+- **S261231021215N03** · recommendation · [Issue 197 — Document versions and watcher freshness (partial)](research/investigationIssue197.md)

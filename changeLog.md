@@ -82,6 +82,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-31 · C261231021215N01
+
+Archive normal-priority leads 195–196 and source-limited evidence for 197; propose two unrun refinements.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task261231021215.json) (GitHub ID 246554485) · **Agent** ChatGPT Dot (Astra 6.2 high research agents)
+
+Type **research** · Generation **shared** · System **harness** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D297162547456N01, D821604731592N03, D821604731592N04
+
+Four external retrieval requests per lead, including repeated/failed requests; #197 remains source-limited. Exact candidate and current base governance checks plus 65 regression tests; no runtime tests or adoption.
+
 ### Change · 2026-12-31 · C261231021005N01
 
 Archive normal-priority research leads 192–194 and proposed local comparison refinements.

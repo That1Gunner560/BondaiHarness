@@ -966,5 +966,29 @@
     "path": "sources/research/investigationIssue194.md",
     "origin": "External methods note for Task261231021005 and https://github.com/That1Gunner560/BondaiHarness/issues/194; primary evidence, limits and research counters within note; no adoption.",
     "sha256": "fd3399c6c2d375ce82ff663340a681c9a5986df0d87548b4100a68bead752374"
+  },
+  {
+    "id": "S261231021215N01",
+    "kind": "recommendation",
+    "title": "Issue 195 — Failure witness reduction with stable fingerprints",
+    "path": "sources/research/investigationIssue195.md",
+    "origin": "External methods note Task261231021215, https://github.com/That1Gunner560/BondaiHarness/issues/195; verification and limitations in note; no adoption.",
+    "sha256": "97ff3167bd75621503eb85cdcb529843e0206c600aab312a33fe08e64d63bf02"
+  },
+  {
+    "id": "S261231021215N02",
+    "kind": "recommendation",
+    "title": "Issue 196 — Invariant reachability, necessity and independence",
+    "path": "sources/research/investigationIssue196.md",
+    "origin": "External methods note Task261231021215, https://github.com/That1Gunner560/BondaiHarness/issues/196; verification and limitations in note; no adoption.",
+    "sha256": "3183b0aa95d3ca2bbe40b8550adb6901da0f1e5f580d214fd34b0ef164981eb3"
+  },
+  {
+    "id": "S261231021215N03",
+    "kind": "recommendation",
+    "title": "Issue 197 — Document versions and watcher freshness (partial)",
+    "path": "sources/research/investigationIssue197.md",
+    "origin": "External methods note Task261231021215, https://github.com/That1Gunner560/BondaiHarness/issues/197; verification and limitations in note; no adoption.",
+    "sha256": "6556f97aec332918f0f6efe173615904b08b1868fa569b2c57603f26bf0337a8"
   }
 ]

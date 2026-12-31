@@ -381,3 +381,11 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E21 · Research lead 194
 
 **Status:** proposed/unrun. **Source:** [#194](../../sources/research/investigationIssue194.md). **Comparison:** fixed snapshots, candidate pool and budget: current ranker versus source quota versus obligation-witness bundle selection. Use independently labeled simultaneous requirements and separate oracle ceiling; record all-obligation success, false completeness, source coverage, tokens, latency, downstream correctness. **Deciding observation:** improved complete evidence at equal cost without worse false completeness or verified outcome. No trial or adoption.
+
+### E13 · Research lead 195
+
+**Status:** proposed/unrun. **Source:** [#195](../../sources/research/investigationIssue195.md). **Comparison:** full trace vs flat and structured deletion on one repeatable fixture, fixed replay cap, planted prerequisites and same-exit-code decoy; unstable replay control. **Deciding observation:** smaller witness with target signature preserved on independent replay, no decoy acceptance, abstention on unstable original. Compare bytes, replays and time. No live replay or trial authorized.
+
+### E26/E27 · Research lead 196
+
+**Status:** proposed/unrun. **Source:** [#196](../../sources/research/investigationIssue196.md). **Comparison:** baseline vs separate reachability, necessity and independence audit on five frozen fixtures: canonical, no trigger, violating result, legal alternate order, reference-predicate delegate. **Deciding observation:** accept canonical and alternate, withhold unreachable and independence credit, reject actual violation, measure review time/inconclusive cases. No automatic rejection or trial authorized.
