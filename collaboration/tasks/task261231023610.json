@@ -5,20 +5,21 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "25d26d05590528689f9a5c245d6d454693553209",
   "Updated": "2026-12-31",
-  "Status": "Claimed",
-  "Scope": "Owner-authorized normal-priority investigations #225 diagnostic experiment design, #226 proof scope/incremental repair, #227 validity/assumption replanning, #228 version migration validation, #229 sustained intent drift/legitimate scope change, #230 receiver credit/context packing. Topics diagnosticDesign, proofScope, selectiveReplanning, versionMigration, intentDrift, contextFlow. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests including repeats/fails, ≤1 follow-up within cap; actual unknown. Archive only, no runtime trial, implementation, adoption, spending, deferred Q001/P001 or backlog edit until prior writer merges.",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #225 diagnostic experiment design, #226 proof scope/incremental repair, #227 validity/assumption replanning, #228 version migration validation, #229 sustained intent drift/legitimate scope change, #230 receiver credit/context packing. Topics diagnosticDesign, proofScope, selectiveReplanning, versionMigration, intentDrift, contextFlow. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests including repeats/fails, ≤1 follow-up within cap; actual unknown. Archive only, no runtime trial, implementation, adoption, spending, deferred Q001/P001 or backlog edit until prior writer merges. Previous writer merged; reserve small proposed/unrun local refinements for resolved leads.",
   "Paths": [
     "sources/research/investigationIssue225.md",
     "sources/research/investigationIssue226.md",
     "sources/research/investigationIssue227.md",
     "sources/research/investigationIssue228.md",
     "sources/research/investigationIssue229.md",
-    "sources/research/investigationIssue230.md"
+    "sources/research/investigationIssue230.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
+    "Completed": "Bounded external reviews returning; archive pending.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
