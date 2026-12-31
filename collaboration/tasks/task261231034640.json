@@ -6,19 +6,20 @@
   "BaseCommit": "d352579a697c50b2886900a6be7011248eca4658",
   "Updated": "2026-12-31",
   "Status": "Active",
-  "Scope": "Owner-authorized normal-priority investigations #380 source-kind provenance, #381 scholarly graph navigation/source updates, #382 semantic report claim/evidence checks, #383 sparse relative ranking after absolute merit, #384 model handoff direction/cache costs, #385 retrieval/diff resource limits. Topics sourceKindProvenance, scholarlyGraph, reportSemanticChecks, sparsePriorityRanking, modelHandoffCompatibility, outputResourceLimits. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Scope": "Owner-authorized normal-priority investigations #380 source-kind provenance, #381 scholarly graph navigation/source updates, #382 semantic report claim/evidence checks, #383 sparse relative ranking after absolute merit, #384 model handoff direction/cache costs, #385 retrieval/diff resource limits. Topics sourceKindProvenance, scholarlyGraph, reportSemanticChecks, sparsePriorityRanking, modelHandoffCompatibility, outputResourceLimits. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue380.md",
     "sources/research/investigationIssue381.md",
     "sources/research/investigationIssue382.md",
     "sources/research/investigationIssue383.md",
     "sources/research/investigationIssue384.md",
-    "sources/research/investigationIssue385.md"
+    "sources/research/investigationIssue385.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Claim prepared.",
+    "Completed": "Bounded external reviews returning.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
