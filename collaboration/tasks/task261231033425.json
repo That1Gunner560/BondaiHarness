@@ -5,7 +5,7 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "4d1ce7e4193b46eaa85bbaf4615535ae04814695",
   "Updated": "2026-12-31",
-  "Status": "Active",
+  "Status": "Review",
   "Scope": "Owner-authorized normal-priority investigations #350 retrieval counterfactual controls, #351 tool safety/health/failure routing, #352 schema feedback/recovery, #353 objections and contradiction, #354 experiment interference and reproducibility, #355 architecture examples and synthesis. Topics retrievalCounterfactuals, toolHealthSafety, schemaRecovery, objectionHandling, experimentInterference, architectureSynthesis. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue350.md",
@@ -19,12 +19,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Bounded external reviews returning.",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Bounded external methods notes and proposed/unrun backlog refinements. No experiment, adoption or implementation.",
+    "Rationale": "Archive external methods for separately authorized local comparisons; do not imply efficacy or adoption.",
+    "Assumptions": "Actual Bonsai implementation, baseline and trace availability remain unverified.",
+    "Checks": "Source retrievals and limitations documented; local governance and unit suite, candidate diff check; CI and exact main readback pending.",
+    "Risks": "Preliminary external support; remaining source gaps are explicit.",
+    "NextStep": "Verify candidate, merge archive, close only resolved questions after exact main readback; leave partial issues open.",
+    "References": "#350, #351, #352, #353, #354, #355; S261231033425N01, S261231033425N02, S261231033425N03, S261231033425N04, S261231033425N05, S261231033425N06"
   }
 }

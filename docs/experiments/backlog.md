@@ -973,3 +973,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E09 · Research lead 343
 
 **Status:** proposed/unrun. **Source:** [#343](../../sources/research/investigationIssue343.md). **Comparison:** Catalog absent vs neutral description vs dormant real description, then matched body/format/length across prerequisites; verified actual skill behavior.
+
+### E29 · Research lead 344
+
+**Status:** proposed/unrun. **Source:** [#344](../../sources/research/investigationIssue344.md). **Comparison:** Pre-generation expansion ranking versus ordinary sampling, independently varied incumbent replacement, matched costs and correct-incumbent damage controls.
+
+### E36 · Research lead 345
+
+**Status:** proposed/unrun. **Source:** [#345](../../sources/research/investigationIssue345.md). **Comparison:** Nested and budget-matched portfolio comparisons with paired incumbent losses, draw identity checks, supported versus unsupported criticism controls.
+
+### E11 · Research lead 346
+
+**Status:** proposed/unrun. **Source:** [#346](../../sources/research/investigationIssue346.md). **Comparison:** Ordinary workflow vs function-matched view vs generic note, stage-matched validation and stale-view controls; verified decisions.
+
+### E39 · Research lead 347
+
+**Status:** proposed/unrun. **Source:** [#347](../../sources/research/investigationIssue347.md). **Comparison:** Demand-driven vs fixed inventory vs capped task-blind preparation, frozen solver and held-out tasks; total-cost amortization and stale artifacts.
+
+### E04 · Research lead 348
+
+**Status:** proposed/unrun. **Source:** [#348](../../sources/research/investigationIssue348.md). **Comparison:** Root reset vs inherited policy edits at matched cumulative feedback and cost, independent held-out policy outcomes.
+
+### E26 · Research lead 349
+
+**Status:** proposed/unrun. **Source:** [#349](../../sources/research/investigationIssue349.md). **Comparison:** Compare representative row vs whole-population witnesses; synthetic completion versus actual checked-out executable behavior, independent verification of scope.
+
+### E08 · Research lead 350
+
+**Status:** proposed/unrun. **Source:** [#350](../../sources/research/investigationIssue350.md). **Comparison:** Paired wording-only expected invariance vs changed-source-fact expected flip; gold delivery, no docs, relocation and genuine invalidation controls.
+
+### E04 · Research lead 351
+
+**Status:** proposed/unrun. **Source:** [#351](../../sources/research/investigationIssue351.md). **Comparison:** Fresh health cards vs neutral/stale cards and deterministic host selection with identical enforced grants and silent failures.
+
+### E11/E24 · Research lead 352
+
+**Status:** proposed/unrun. **Source:** [#352](../../sources/research/investigationIssue352.md). **Comparison:** Full vs aggregate vs bounded field-level retry feedback across argument visibility and layered failures, grounded versus fictional examples separately.
+
+### E26 · Research lead 353
+
+**Status:** proposed/unrun. **Source:** [#353](../../sources/research/investigationIssue353.md). **Comparison:** Claim-attached contradiction and typed unresolved objection ledger vs flat log; independent origin, admissible possible world and cross-time controls.
+
+### E06 · Research lead 354
+
+**Status:** proposed/unrun. **Source:** [#354](../../sources/research/investigationIssue354.md). **Comparison:** Matched pool saturation and within-pool job assignment; measure direct gain, untreated-job spillovers and whole-queue effect, independent reducer checks.
+
+### E07 · Research lead 355
+
+**Status:** proposed/unrun. **Source:** [#355](../../sources/research/investigationIssue355.md). **Comparison:** No architecture example vs diagram/implementation vs same example decomposed to responsibilities and constraints, verify suitability not superficial novelty.
