@@ -2998,5 +2998,53 @@
     "path": "sources/research/investigationIssue145.md",
     "origin": "External methods note Task261231041736, https://github.com/That1Gunner560/BondaiHarness/issues/145; verification and limitations in note; no adoption.",
     "sha256": "b58981e1305e59905e000c6fa9a0b3d8ac7ffd5631baa030a4c01490d10e9b84"
+  },
+  {
+    "id": "S261231042039N01",
+    "kind": "recommendation",
+    "title": "Issue 146 — # Issue 146: Read-your-writes at worker handoffs",
+    "path": "sources/research/investigationIssue146.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/146; verification and limitations in note; no adoption.",
+    "sha256": "48a818295c55e06e356d3ed44e353a3fb4e3f52b2924276606a6f47e28b37a70"
+  },
+  {
+    "id": "S261231042039N02",
+    "kind": "recommendation",
+    "title": "Issue 147 — # Stop invalidation at unchanged evidence; replay dependencies in read order",
+    "path": "sources/research/investigationIssue147.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/147; verification and limitations in note; no adoption.",
+    "sha256": "d7d9f9f8b77a8b8af73105b44df66614641ef1ad2cd57a8f3f946a8f9f4e6e33"
+  },
+  {
+    "id": "S261231042039N03",
+    "kind": "recommendation",
+    "title": "Issue 148 — When an empty index response can count as evidence",
+    "path": "sources/research/investigationIssue148.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/148; verification and limitations in note; no adoption.",
+    "sha256": "d4ce445797f0ea3411ac18493459df914412d2d82a8b6a56baeef786cde9289e"
+  },
+  {
+    "id": "S261231042039N04",
+    "kind": "recommendation",
+    "title": "Issue 149 — Cancel narrow requests; fence stale publications at the commit boundary",
+    "path": "sources/research/investigationIssue149.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/149; verification and limitations in note; no adoption.",
+    "sha256": "ec57abe776b3bcafb5a86ee0e245b1966fe6e150d9c9c9c6a300322f061145db"
+  },
+  {
+    "id": "S261231042039N05",
+    "kind": "recommendation",
+    "title": "Issue 150 — Bind integration evidence to the predecessor and the exact candidate",
+    "path": "sources/research/investigationIssue150.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/150; verification and limitations in note; no adoption.",
+    "sha256": "84bb85950a304b324f1c2095108b47c114a3967c0511e7cff6905c7c2943dcbd"
+  },
+  {
+    "id": "S261231042039N06",
+    "kind": "recommendation",
+    "title": "Issue 151 — Evaluate optional routing by its effect, not by its trigger",
+    "path": "sources/research/investigationIssue151.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/151; verification and limitations in note; no adoption.",
+    "sha256": "5470ed5fc670328e20fb32e3b89fff45279e2c1720275619a1acdca3ae9c6e8e"
   }
 ]

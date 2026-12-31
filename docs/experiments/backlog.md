@@ -1393,3 +1393,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E28/E08 · Research lead 145
 
 **Status:** proposed/unrun. **Source:** [#145](../../sources/research/investigationIssue145.md). **Comparison:** Observed tool-result reuse rank signal vs matched prefix-only baseline, retain freshness/first use and pinned evidence; quantify verified outcome and token benefit.
+
+### E06/E30 · Research lead 146
+
+**Status:** proposed/unrun. **Source:** [#146](../../sources/research/investigationIssue146.md). **Comparison:** Pinned checkout vs per-family derived index readiness manifest for dependent workers, verify observed writes and transferred revision; only gate where index asynchronous.
+
+### E03/E39 · Research lead 147
+
+**Status:** proposed/unrun. **Source:** [#147](../../sources/research/investigationIssue147.md). **Comparison:** Ordered dependency replay vs eager invalidation/full recomputation; replace dependency trace even on equal bytes, stop only after observed inputs and output equality hold.
+
+### E08 · Research lead 148
+
+**Status:** proposed/unrun. **Source:** [#148](../../sources/research/investigationIssue148.md). **Comparison:** Receipt freshness vs per-record completeness and independent enumeration; missed events, degraded backend and delayed convergence controls.
+
+### E06 · Research lead 149
+
+**Status:** proposed/unrun. **Source:** [#149](../../sources/research/investigationIssue149.md). **Comparison:** Atomic generation gate at publication vs highest-seen gate, revoked-before-first-replacement-write and direction-specific cancellation.
+
+### E10 · Research lead 150
+
+**Status:** proposed/unrun. **Source:** [#150](../../sources/research/investigationIssue150.md). **Comparison:** Bind acceptance evidence to accepted predecessor, ordered patch revisions and exact integration candidate; detect regressions hidden by green worker branch.
+
+### E23/E29 · Research lead 151
+
+**Status:** proposed/unrun. **Source:** [#151](../../sources/research/investigationIssue151.md). **Comparison:** Eligible delayed-outcome intervention causal comparison vs matched ordinary routing; distinct predictor discrimination, intervention value and independent final outcome.
