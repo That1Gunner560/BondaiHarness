@@ -1,0 +1,19 @@
+# Task261231035424 · Bonsai #402 · Trace a false identity merge through evidence packing
+
+**Decision:** Evaluate an identity resolver upstream of retrieval, not just the final answer. A single plausible false merge can admit the wrong project record and evict the only correct citation while the answer still passes. A wrong candidate reaching search, one reaching the packed prompt, and one actually cited are distinct outcomes. This is an evaluation proposal, not a finding that Bonsai currently makes such errors.
+
+**Primary evidence:** Dev D. Goyal, [Tracing False Speaker Links Through Retrieval and Answering](https://aclanthology.org/2026.nora-1.10/), [Table 2 and discussion](https://aclanthology.org/2026.nora-1.10.pdf). With unchanged messages in two synthetic conversation benchmarks, adding known false person links let the author trace what changed in eligibility, delivered evidence, and answers. On one workplace configuration 81% of contexts changed yet net accuracy fell only 1.75 percentage points; answer improvements offset regressions. This is contrary evidence to treating every changed context as harmful. The numbers do not establish Bonsai’s rate of false merges or its likely loss.
+
+**Boundary and overlap:** #59 isolates retrieval quality from solver success; #63 asks whether grading obligations are complete. #338 compares representations/linkages with a controlled evidence pool. Here a single upstream false equivalence is deliberately allowed to *change the eligible pool*, while every record body, stable ID, and label stays fixed. Measure where propagation stops. No change to a live graph, permissions, or scoring policy is warranted.
+
+**Methods and unrun comparator:** Freeze one repository snapshot and select same-named symbols from different modules with known distinct IDs, plus questions with independently labeled supporting records. In an isolated copy, compare the clean index with exactly one injected false alias on the same question; include an unrelated query whose traversal cannot reach the edge and a repeated clean baseline. Hold retrieval, packing budget, ordering, and reader settings fixed. Capture eligible IDs, ordered packed IDs, last-support loss, and answer/citation gains and losses separately by query. First check that the unrelated query and repeated deterministic retrieval produce identical packs. Then require the trace to distinguish wrong-entity exposure without displacement from a lost final supporting record; verify every claimed last-support loss against the labeled record IDs. If no seeded edge reaches a query or no clean query has support, the fixture is inconclusive, not evidence of robustness. If alias expansion yields no clean retrieval benefit over exact-ID lookup on genuine aliases, test disabling it before investing in a more complex resolver. No adoption threshold can be inferred from the paper.
+
+**Limitations:** Correct alias labels and support sets are prerequisites; partial labels can falsely imply loss of all usable evidence. Synthetic speaker identities do not reproduce repository renames, branch boundaries, or realistic error prevalence. Paired retrieval differences locate a fault path; reader differences alone do not prove it, especially under nondeterministic generation.
+
+researchStatus: experimentRequired
+stopReason: External decision identified; Bonsai transfer requires local evidence.
+budgetUsed: Two external retrieval requests (ACL record and one PDF follow-up); bounded to 4,000 estimated tokens, actual token usage unknown. Separate repository scope reads.
+remainingWork: Local paired replay only; no trial or implementation performed.
+experimentProposals: Offline single-alias perturbation with clean, unreachable-edge, and genuine-alias controls as above.
+followUpLeads: None.
+allocationRequests: None.

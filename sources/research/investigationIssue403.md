@@ -1,0 +1,21 @@
+# #403 | A successful repair is not a clean first pass
+Task261231035424 · normal · bounded external methods review
+
+**Decision:** In a coded fixture, report two answers: did the whole task finish within its constraints, and what happened on the way? A permitted retry can pass the first question without erasing its error or cost from the second. Neither an exact action sequence nor a successful exit code answers both. This evaluates completed episodes; it does not replace #57's detector, #69's routing policy or #63's evaluator audit.
+
+**Methods and applicability**
+- [Schema First Tool APIs, v1](https://arxiv.org/abs/2603.13404): In a deterministic software-engineering pilot, schema-based conditions reduced interface errors without eliminating semantic misuse or yielding end-task successes. Distinguish rejection before execution, execution failure and valid-but-unproductive action. Host events cheaply identify the first two; only label the third where a fixture oracle can establish it. An exploratory read that leaves state unchanged is not automatically useless. One model and zero completions limit inference.
+- [Same Agent, Different Conclusion, v1](https://arxiv.org/abs/2612.34839): Scoring identical repair traces differently changed apparent performance. Compare final state plus required invariants against sequence matching on the same traces. Record first-pass versus recovered completions and calls/tokens separately. Do not waive permission, required tests, ordering guarantees or side-effect limits because the final snapshot looks right. Building that oracle is the main cost.
+- [ToolTurns, v1](https://arxiv.org/abs/2611.14925): Its best agent completed 69.6% of individual requests but 39.8% of full dialogues. For linked coding requests report each stage and the fraction of original episodes satisfying all obligations, even if an earlier failure prevents a later turn. Lower follow-up accuracy alone cannot establish context loss; follow-ups may intrinsically be harder. Scripted follow-ups are cheap; representative authoring is not.
+- [Action-class diagnostic, Findings of EMNLP](https://aclanthology.org/2026.findings-emnlp.305/): Separating action-class choice from correctness within the class distinguishes missing calls from bad calls. In annotated fixtures, count opportunities, emissions and correct results by allowed class (including ask/confirm); classify unavailable tools separately from missed opportunities. Multiple legal actions may exist; a single gold class can penalize legitimate alternatives. Local class labels require review.
+- Generated-code binding vs behavior: fifth seed not inspected within budget; no external claim or adoption. Proposed control only: a known-good implementation with an incompatible adapter should produce “not evaluated: binding failed,” not a behavioral verdict; a bound implementation returning an incorrect result should fail behavior.
+
+**Unrun paired comparator:** Score identical, frozen traces for a temporary-repo edit followed by a narrowing request under (A) reference-sequence match and (B) final-state and intermediate-obligation checks. Include clean completion, safe empty-read retry, malformed call repaired, stale first-turn edit, unintended duplicate write and missing required confirmation. Accept a repair with the same correct result; reject forbidden intermediate writes even if reverted. Blindly compare disagreements with human labels; report false passes, false failures, unclassifiable traces, primitive calls and authoring time. Do not prefer B if it hides any required-check violation. This tests scorer behavior, not whether retries improve an agent.
+
+researchStatus: experimentRequired
+stopReason: Bounded external research complete; transfer depends on local labeled traces.
+budgetUsed: Four external source requests; one follow-up round; 4,000 estimated-token allowance, actual token usage unknown. Four primary abstracts, no implementation inspection or reproduction.
+remainingWork: If separately approved, test the paired comparison and the binding negative control; no local gain established.
+experimentProposals: One offline paired scoring comparison, as above; not run or adopted.
+followUpLeads: None opened.
+allocationRequests: None.
