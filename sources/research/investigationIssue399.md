@@ -1,0 +1,20 @@
+# #399: Measure what survives the ordinary regression gate
+
+Task261231035424 | Bounded external-method review; no trial or implementation.
+
+**Decision.** If Bonsai evaluates an extra verifier or recovery step that runs only after ordinary tests pass, do not credit it for faults that the ordinary tests would already reject. Keep two separate views: all faults (for end-to-end coverage) and the faults that survive the frozen ordinary gate (for the incremental benefit). A survivor is a candidate residual fault, not proof of a real defect. This changes the evaluation denominator, not the production gate.
+
+**Evidence and method boundaries**
+- [Natella et al., IEEE TSE](https://www.iris.unina.it/handle/11588/411894). Their author-deposited abstract reports more than 3.8 million experiments in three systems: up to 72% of seeded faults were consistently caught by regression tests, and the distribution varied by file and function. They propose filtering the fault set using a classifier. Bonsai can instead label a small evaluation set by actually running its existing tests. Neither the published proportion nor classifier accuracy is a Bonsai estimate. Only the abstract was available at the supplied record.
+- [Just et al., FSE](https://homes.cs.washington.edu/~rjust/publ/mutants_real_faults_fse_2014.pdf). Their real-fault comparison found mutation detection correlated with real-fault detection independently of coverage, yet some faults were not coupled to any generated mutant. This supports retaining a synthetic control, not assuming that surviving mutants reproduce operational incidents. Ordinary tests can miss a mutation because the code is never exercised or the change is equivalent. Neither state establishes a plausible residual fault.
+- **Boundary with prior work.** #52/E27 asks whether generated *test suites* detect targeted mutants; #82/E38 asks whether optimization patches have sound performance evidence. Here the question is whether an *additional harness stage* catches or contains a confirmed fault *after the ordinary stage passes*. Reuse existing workloads and independent correctness checks rather than creating another generic mutation or performance campaign.
+
+**Proposed comparison (unrun).** Freeze ordinary tests, task inputs, seeds, and independent behavioral oracle before scoring. Label each fixture baseline-rejected, stable baseline survivor with independently confirmed harmful behavior, or inconclusive (including flaky, unreachable, or unconfirmed changes). Retain all counts. For identical confirmed survivors compare baseline-only versus baseline plus the candidate guard; use matched known-good cases to detect false blocks. Record additional harmful outcomes prevented / confirmed survivors, false blocks / good cases, incremental cost and per-component counts. Also report the end-to-end fraction using the full labeled population. Missing or zero eligible survivors means *not estimable*, not perfect protection. Report historical escaped regressions separately from synthetic fixtures; do not pool them as estimates of incident prevalence. Only recommend further consideration if the predeclared minimum incremental benefit and acceptable false-block/cost bounds are met on held-out cases; otherwise reject or mark inconclusive. No threshold or effect size is established by these papers.
+
+researchStatus: experimentRequired
+stopReason: The denominator and the falsifiable comparison are specified; local survivor mix, costs and benefit are unknown.
+budgetUsed: Ceiling 4,000 estimated tokens; actual tokens unknown. Two external retrieval requests (one direct institutional abstract; one follow-up search returning author-hosted primary-paper excerpts), one follow-up round; issue and related project records separate.
+remainingWork: Local paired comparison only if independently admitted; no operational protection claim.
+experimentProposals: Unrun residual-fault denominator and incremental-guard comparison, preferably an evaluation arm adjoining E27 rather than a second mutation campaign.
+followUpLeads: None.
+allocationRequests: None.

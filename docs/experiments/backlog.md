@@ -1189,3 +1189,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E06 · Research lead 397
 
 **Status:** proposed/unrun. **Source:** [#397](../../sources/research/investigationIssue397.md). **Comparison:** Explicit input ownership vs shared subprocess input, daemon scope and output-batching controls separately; verify actual input/termination behavior.
+
+### E11/E24 · Research lead 398
+
+**Status:** proposed/unrun. **Source:** [#398](../../sources/research/investigationIssue398.md). **Comparison:** Separate grammar-induced pressure from chosen-action confidence; offline paired replay across eligible backends with held-out diagnostic and semantic action outcome.
+
+### E27 · Research lead 399
+
+**Status:** proposed/unrun. **Source:** [#399](../../sources/research/investigationIssue399.md). **Comparison:** Residual fault denominator after ordinary tests pass, add incremental guard arm to stable E27 mutation campaign rather than duplicate campaign.
+
+### E11 · Research lead 400
+
+**Status:** proposed/unrun. **Source:** [#400](../../sources/research/investigationIssue400.md). **Comparison:** Same deployable advice wrapped as prose or comments, generic-comment placebo and ordinary context, matched evidence and cost.
+
+### E05/E26 · Research lead 401
+
+**Status:** proposed/unrun. **Source:** [#401](../../sources/research/investigationIssue401.md). **Comparison:** Second authorized revision-pinned manifest challenge vs narrowing only before memory promotion, least-privilege scope and shadow replay.
+
+### E22 · Research lead 402
+
+**Status:** proposed/unrun. **Source:** [#402](../../sources/research/investigationIssue402.md). **Comparison:** Offline single false alias perturbation across search, packing and final supporting citation, clean, unreachable-edge and genuine-alias controls.
+
+### E10 · Research lead 403
+
+**Status:** proposed/unrun. **Source:** [#403](../../sources/research/investigationIssue403.md). **Comparison:** Independent task outcome and misuse/recovery metrics against exact tool-sequence evaluator, matched safe recovery and unauthorized-action negatives.
+
+### E35 · Research lead 404
+
+**Status:** proposed/unrun. **Source:** [#404](../../sources/research/investigationIssue404.md). **Comparison:** Availability-stratified documented specialist answer prefetch vs normal wait; preserve #77 packet and mandatory expert reviews, compare net wait and stale advice.
+
+### E08 · Research lead 405
+
+**Status:** proposed/unrun. **Source:** [#405](../../sources/research/investigationIssue405.md). **Comparison:** Keep joint query intact during retrieval, compare clause checks at retrieval vs reranking with equal budget and wrong-target/cross-file controls.
+
+### E10 · Research lead 406
+
+**Status:** proposed/unrun. **Source:** [#406](../../sources/research/investigationIssue406.md). **Comparison:** Paired change-and-undo reference tree attribution, measure mutating/endpoint-preserving calls and verification separately, avoid stall thresholds based solely on nonmutating share.
+
+### E07 · Research lead 407
+
+**Status:** proposed/unrun. **Source:** [#407](../../sources/research/investigationIssue407.md). **Comparison:** Prompt-only vs restricted actual recipient-view reader, independent artifact access/delivery witness, matched evidence and cost.
+
+### E30 · Research lead 408
+
+**Status:** proposed/unrun. **Source:** [#408](../../sources/research/investigationIssue408.md). **Comparison:** Process-lifetime dedup and numeric lag vs independent receipt retention and explicit unknown; cursor gaps, reordered delivery, crashes and multiple consumers.
+
+### E06 · Research lead 409
+
+**Status:** proposed/unrun. **Source:** [#409](../../sources/research/investigationIssue409.md). **Comparison:** Evaluate task facts vs team/seat/epoch-scoped notes on teammate replacement, then graph/prose with matched content; reject stale partner/permission assumptions.
