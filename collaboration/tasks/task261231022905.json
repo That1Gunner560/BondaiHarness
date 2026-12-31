@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261231022905",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "67ab2ef94d74dae45c6fe61a2e9c018339a91256",
+  "Updated": "2026-12-31",
+  "Status": "Claimed",
+  "Scope": "Owner-authorized normal-priority investigations #213 compatibility/partial contracts, #214 architecture debt causal evidence, #215 tool/control-plane contracts, #216 assertion coverage/discrimination, #217 regression selection soundness, #218 risk-based optional verification. Topics compatibility, architectureDebt, toolContract, assertionCoverage, regressionSelection, verificationAllocation. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 total external retrievals incl repeats/fails, ≤1 follow-up within cap; actual unknown. Archive only, no runtime trials, implementation, adoption, spending, deferred Q001/P001 or backlog edit until prior writer merges.",
+  "Paths": [
+    "sources/research/investigationIssue213.md",
+    "sources/research/investigationIssue214.md",
+    "sources/research/investigationIssue215.md",
+    "sources/research/investigationIssue216.md",
+    "sources/research/investigationIssue217.md",
+    "sources/research/investigationIssue218.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
