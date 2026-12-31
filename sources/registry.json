@@ -1062,5 +1062,29 @@
     "path": "sources/research/investigationIssue206.md",
     "origin": "External methods note Task261231022010, https://github.com/That1Gunner560/BondaiHarness/issues/206; verification and limitations in note; no adoption.",
     "sha256": "c8406be8e79028547211abc3917a59e3d36db4493e03cc810c348edf58a3d2ea"
+  },
+  {
+    "id": "S261231022320N01",
+    "kind": "recommendation",
+    "title": "Issue 207 — Separate readiness and required completion",
+    "path": "sources/research/investigationIssue207.md",
+    "origin": "External methods note Task261231022320, https://github.com/That1Gunner560/BondaiHarness/issues/207; verification and limitations in note; no adoption.",
+    "sha256": "8351b7ec5ee42e0564c528b393a285c9527e9aab1924c88515923e11541ba92d"
+  },
+  {
+    "id": "S261231022320N02",
+    "kind": "recommendation",
+    "title": "Issue 208 — Distinguish delivered reply and verified effect",
+    "path": "sources/research/investigationIssue208.md",
+    "origin": "External methods note Task261231022320, https://github.com/That1Gunner560/BondaiHarness/issues/208; verification and limitations in note; no adoption.",
+    "sha256": "0adfe2c5cdc9c6d541bf5fe996e8b36f3060c1a9f3e6f2106325c80a3093df21"
+  },
+  {
+    "id": "S261231022320N03",
+    "kind": "recommendation",
+    "title": "Issue 209 — Configured build dependency provenance",
+    "path": "sources/research/investigationIssue209.md",
+    "origin": "External methods note Task261231022320, https://github.com/That1Gunner560/BondaiHarness/issues/209; verification and limitations in note; no adoption.",
+    "sha256": "2145e7e166705adf791f1e80316ce75c4b69ccac78e22afdd21d22e00dab317d"
   }
 ]

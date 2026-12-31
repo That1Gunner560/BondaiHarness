@@ -425,3 +425,15 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E29/E01 · Research lead 206
 
 **Status:** proposed/unrun. **Source:** [#206](../../sources/research/investigationIssue206.md). **Comparison:** random-order unchanged control and candidate within held-out task/model-version blocks, quantify unchanged-harness variation and practical margin; trace parameter-importance nominates comparison only. **Deciding observation:** independent task-level evidence, counted failed runs, effect vs unchanged variance, no attribution from surrogate alone. No trial/adoption.
+
+### E30/E31 · Research lead 207
+
+**Status:** proposed/unrun. **Source:** [#207](../../sources/research/investigationIssue207.md). **Comparison:** leaf-only success vs required-outcome verdict on four hand-labeled traces: all pass, failed required work + green cleanup, optional fails, missing required outcome. **Deciding observation:** success/failure/success/unknown as labeled without false positive; do not infer benefit frequency. No runtime trial or adoption.
+
+### E30/E31 · Research lead 208
+
+**Status:** proposed/unrun. **Source:** [#208](../../sources/research/investigationIssue208.md). **Comparison:** baseline adapter verdict vs separate delivered RPC, typed execution and independent postcondition: error envelope, exit-zero wrong target, successful mutation with misleading stdout, unknown timeout. **Deciding observation:** no false verified completion/false interruption/blind replay, count extra authorized reads, latency and unknowns. Reuse #85 control; no trial/adoption.
+
+### E22/E19 · Research lead 209
+
+**Status:** proposed/unrun. **Source:** [#209](../../sources/research/investigationIssue209.md). **Comparison:** source-only dependency union versus configuration-specific edges for two flag values of one tiny preset target. **Deciding observation:** no stale/inactive branches marked active, required active targets retained, extraction cost; no unsupported origin or configured-to-executed inference. No trial/adoption.

@@ -1,0 +1,27 @@
+{
+  "TaskId": "Task261231022320",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "2a08285feaebaf715a57cecadb99663ad630a87e",
+  "Updated": "2026-12-31",
+  "Status": "Review",
+  "Scope": "Owner-authorized normal-priority investigations #207 lifecycle readiness/completion, #208 end-to-end tool-effect integrity, #209 actual build configuration provenance. Topics lifecycleCompletion, toolEffectIntegrity, buildProvenance. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests including repeats/fails and ≤1 follow-up within cap; exact usage unknown. Archive only, no trials, implementation, adoption, spending, deferred Q001/P001 or backlog edits until earlier writer merges. Prior writer merged; reserve proposed/unrun comparison refinements only.",
+  "Paths": [
+    "sources/research/investigationIssue207.md",
+    "sources/research/investigationIssue208.md",
+    "sources/research/investigationIssue209.md",
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Three scoped external decisions resolved, source caps preserved and reported; actual token use unknown.",
+    "Rationale": "Archive external methods for separately authorized local comparisons; do not imply efficacy or adoption.",
+    "Assumptions": "Actual Bonsai implementation, baseline and trace availability remain unverified.",
+    "Checks": "Exact sealed candidate governance and 65 regression tests before publication; no runtime trial or adoption.",
+    "Risks": "Preliminary external support; remaining source gaps are explicit.",
+    "NextStep": "Verify candidate, merge archive, close only resolved questions after exact main readback; leave partial issues open.",
+    "References": "#207, #208, #209; S261231022320N01, S261231022320N02, S261231022320N03"
+  }
+}
