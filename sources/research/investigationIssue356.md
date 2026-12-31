@@ -1,0 +1,21 @@
+# #356: Make an evaluator rewrite disagree on a small legal dataset before calling it wrong
+
+Task261231033640. Bounded normal-priority methods review only.
+
+**Decision.** For an evaluator expressed as a deterministic relational query, generate small *legal* input tables that distinguish the existing rule from its proposed rewrite. Replay the candidate witness against both actual rule versions. Disagreement proves a behavior change on that input; the requirement, not whichever rule is older, decides whether it is a regression. No witness within a finite bound is not proof that the rewrite preserves behavior for arbitrary runs.
+
+**Primary method.** [He et al., VeriEQL, OOPSLA 2024](https://arxiv.org/html/2403.03193v2) encode pairs of SQL queries over symbolic tuples subject to declared integrity constraints. They distinguish bag from ordered-list semantics and can return an input database on which the outputs differ. The authors evaluate SQL equivalence, not Bonsai traces or natural-language judges. Their approach supplies the missing mechanism for this lead: derive the input from a *pair of rules*, rather than merely scoring both on whatever records are available. Directly applicable only if relevant evaluator semantics fit the supported relational fragment. For a small finite trace domain, explicit enumeration is a simpler competing generator; no reason to assume a solver is cheaper.
+
+**Relationship.** #63 audits the evaluator as a whole, including whether the reference is justified. #26 concerns optimization interactions. This proposal specifically constructs data that separates two apparently equivalent implementations of one metric. Complementary to #349's scope-matched witnesses: here the rules, not a published result, are the objects under comparison.
+
+**Proposed/unrun E26/#63 comparison.** Freeze a reference requirement, implementation pair, target engine and schema contract for a toy completed-task counter. Include duplicates from retries, legitimately absent outcomes, two distinct attempts sharing a task, and empty groups only where allowed. Explicitly distinguish an unknown result from false. Use both true equivalents and intentionally non-equivalent rewrites, including a difference needing more rows than the smallest search bound. Compare current example fixtures, constraint-aware random or enumerated records, and bounded pair-directed generation at equal generation/validation time. Blind-adjudicate the requirement, replay on the real evaluator adapter, and retain only reproducing, admissible witnesses. If shrinking a witness, recheck legality and disagreement after each reduction. Record discriminated non-equivalent pairs, false alarms on true equivalents, replay failures, unknowns, and resource cost per confirmed rule change. Keep a held-out set of rewrite families. Prefer targeted generation only if it adds confirmed differences beyond the cheap comparator without promoting invalid cases; never turn bounds, timeout, unsupported operations or equal incorrect rules into an unrestricted validity claim.
+
+**Boundary.** No local trial, actual defect, new evaluator rule, implementation, or adoption. Operational ordering/uniqueness assumptions not encoded in the generator can create spurious findings or conceal real ones. A SQL reduction is not evidence of equivalence for an arbitrary stateful or model-based judge.
+
+researchStatus: experimentRequired
+stopReason: Primary method verified and bounded decision identified; transfer depends on local rule semantics and measurable incremental detection.
+budgetUsed: 2 external retrievals (paper abstract, then original HTML; 1 follow-up). Local issue and two adjacent report excerpts checked separately. 4,000 estimated-token ceiling; actual usage unknown.
+remainingWork: Select a narrow relational evaluator and requirements-derived admissible data constraints; compare against inexpensive enumeration under separate trial authorization.
+experimentProposals: E26/#63 bounded rule-pair witness generation versus example and constraint-aware random/enumerative fixtures, with target-engine replay, equivalent controls, and above-bound cases; proposed/unrun.
+followUpLeads: None.
+allocationRequests: None.

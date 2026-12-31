@@ -1021,3 +1021,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E07 · Research lead 355
 
 **Status:** proposed/unrun. **Source:** [#355](../../sources/research/investigationIssue355.md). **Comparison:** No architecture example vs diagram/implementation vs same example decomposed to responsibilities and constraints, verify suitability not superficial novelty.
+
+### E26 · Research lead 356
+
+**Status:** proposed/unrun. **Source:** [#356](../../sources/research/investigationIssue356.md). **Comparison:** Bounded rule-pair counterexample generation versus example and constraint-aware random/enumerated fixtures; target-engine replay, equivalent positives and above-bound cases.
+
+### E26 · Research lead 357
+
+**Status:** proposed/unrun. **Source:** [#357](../../sources/research/investigationIssue357.md). **Comparison:** Value-only vs claim-context and same-value decoy checks, wrong-run/valid-duplicate controls; arithmetic consistency and anchored field completion independently.
+
+### E36 · Research lead 358
+
+**Status:** proposed/unrun. **Source:** [#358](../../sources/research/investigationIssue358.md). **Comparison:** Frozen checkpoint measure production, recognition, marginal continuation value and blind arbitration; compare error-only and independent-failure baselines at fixed budget.
+
+### E10 · Research lead 359
+
+**Status:** proposed/unrun. **Source:** [#359](../../sources/research/investigationIssue359.md). **Comparison:** Fresh verification vs candidate-mapped checked reuse, independent obligation bound validity and off-diff change controls.
+
+### E09/E03 · Research lead 360
+
+**Status:** proposed/unrun. **Source:** [#360](../../sources/research/investigationIssue360.md). **Comparison:** Duplicate-root precedence and consumer-visible staged resources, separate verification of compiled operations.
+
+### E30 · Research lead 361
+
+**Status:** proposed/unrun. **Source:** [#361](../../sources/research/investigationIssue361.md). **Comparison:** Per-stream contract reducer vs universal append/overwrite, terminal snapshot versus delta-only output and terminal failure controls, independently witnessed completeness.
+
+### E27 · Research lead 362
+
+**Status:** proposed/unrun. **Source:** [#362](../../sources/research/investigationIssue362.md). **Comparison:** Stable mutant panel and kill-set preservation vs regenerated denominator and aggregate score; independently measure real-defect discovery and qualified compiler pruning.
+
+### E10 · Research lead 363
+
+**Status:** proposed/unrun. **Source:** [#363](../../sources/research/investigationIssue363.md). **Comparison:** Structural checks vs documented ordinary examples vs disagreement-targeted semantic pairs; independently label source/request/effect.
+
+### E26/E29 · Research lead 364
+
+**Status:** proposed/unrun. **Source:** [#364](../../sources/research/investigationIssue364.md). **Comparison:** Versioned false-pass witness augmentation and cross-version anchor replay, positive alternative repairs and selection-pressure controls.
+
+### E06 · Research lead 365
+
+**Status:** proposed/unrun. **Source:** [#365](../../sources/research/investigationIssue365.md). **Comparison:** Exhaustive mailbox search vs indexed and proven fresh reference lookup; reused-ID, interrupted-session and control-message fallbacks.
+
+### E30 · Research lead 366
+
+**Status:** proposed/unrun. **Source:** [#366](../../sources/research/investigationIssue366.md). **Comparison:** Cross stale derivation vs damaged transport/repeated restore, actual consumer parity and prerequisite-checked incremental transfer vs full permitted snapshot.
+
+### E30 · Research lead 367
+
+**Status:** proposed/unrun. **Source:** [#367](../../sources/research/investigationIssue367.md). **Comparison:** Selected-output producer and shaping-request reference, durable spill outcome replay vs actual writes/readback, source disposition with identical-answer controls.
