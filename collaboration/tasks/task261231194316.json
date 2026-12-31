@@ -1,0 +1,34 @@
+{
+  "TaskId": "Task261231194316",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Codex (owner scout)",
+  "BaseCommit": "42edb41bb54b3b60f26ef313c35b8f56884bf6d5",
+  "Updated": "2026-12-31",
+  "Status": "Claimed",
+  "Scope": "Owner-requested continuation of the high-priority queue. #182–188 prefix and cache effects, routing amortization, reusable harnesses, compaction boundaries, visual evidence, procedural recovery and skill diagnosis. #474–476 seed ranking, statement-level context and temporal facts. Topics prefixEffects, portfolioCost, adapterParity, workflowSegmentation, multimodalContext, procedureDrift, skillDiagnosis, graphRanking, statementContext, temporalGraph. D006, D243359284510N02, D297162547456N01, D609671560904N01, D821604731592N03. Per investigation owner scout ceiling 4,000 estimated research tokens, four external reads including unsuccessful access and one follow-up round. Actual tokens unknown. Archive bounded reviews and link unrun comparisons only. No code adoption, trial, spending, Q001 or P001.",
+  "Paths": [
+    "sources/research/investigationIssue182.md",
+    "sources/research/investigationIssue183.md",
+    "sources/research/investigationIssue184.md",
+    "sources/research/investigationIssue185.md",
+    "sources/research/investigationIssue186.md",
+    "sources/research/investigationIssue187.md",
+    "sources/research/investigationIssue188.md",
+    "sources/research/investigationIssue474.md",
+    "sources/research/investigationIssue475.md",
+    "sources/research/investigationIssue476.md",
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Checked owner identity, main, priority inbox, notices, holds and open task branches after PR #483.",
+    "Rationale": "Complete the two remaining high-priority groups in issue order with no concurrent overlap.",
+    "Assumptions": "The host integration, benchmark and workload effects remain unverified. Earlier lead discovery is recorded separately.",
+    "Checks": "Reviewed issue scopes and existing comparisons. No local experiments started.",
+    "Risks": "External studies and implementation descriptions may not transfer. Distinguish documentation, measured results and proposals.",
+    "NextStep": "Recheck claims, investigate the scoped methods, archive reviews and propose controlled comparisons.",
+    "References": "#182, #183, #184, #185, #186, #187, #188, #474, #475, #476"
+  }
+}
