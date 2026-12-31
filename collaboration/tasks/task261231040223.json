@@ -1,0 +1,26 @@
+{
+  "TaskId": "Task261231040223",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "ef9e3ff7752dda1d1cef104983faf78019ecda58",
+  "Updated": "2026-12-31",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #416 co-evolving research coordination rules with held-out validation, #420 combining dependent read-only tools in one program, #421 remote PR checks across reruns and revisions. Topics coordinationCoEvolution, dependentReadOnlyBatch, remoteCheckRevision. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Paths": [
+    "sources/research/investigationIssue416.md",
+    "sources/research/investigationIssue420.md",
+    "sources/research/investigationIssue421.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Claim prepared.",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
