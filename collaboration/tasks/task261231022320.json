@@ -5,17 +5,18 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "2a08285feaebaf715a57cecadb99663ad630a87e",
   "Updated": "2026-12-31",
-  "Status": "Claimed",
-  "Scope": "Owner-authorized normal-priority investigations #207 lifecycle readiness/completion, #208 end-to-end tool-effect integrity, #209 actual build configuration provenance. Topics lifecycleCompletion, toolEffectIntegrity, buildProvenance. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests including repeats/fails and ≤1 follow-up within cap; exact usage unknown. Archive only, no trials, implementation, adoption, spending, deferred Q001/P001 or backlog edits until earlier writer merges.",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #207 lifecycle readiness/completion, #208 end-to-end tool-effect integrity, #209 actual build configuration provenance. Topics lifecycleCompletion, toolEffectIntegrity, buildProvenance. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests including repeats/fails and ≤1 follow-up within cap; exact usage unknown. Archive only, no trials, implementation, adoption, spending, deferred Q001/P001 or backlog edits until earlier writer merges. Prior writer merged; reserve proposed/unrun comparison refinements only.",
   "Paths": [
     "sources/research/investigationIssue207.md",
     "sources/research/investigationIssue208.md",
-    "sources/research/investigationIssue209.md"
+    "sources/research/investigationIssue209.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
+    "Completed": "Three bounded external reviews returned.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
