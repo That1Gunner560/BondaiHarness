@@ -661,3 +661,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E33 · Research lead 265
 
 **Status:** proposed/unrun. **Source:** [#265](../../sources/research/investigationIssue265.md). **Comparison:** Generic vs enforced execution for identical plans, then task-aware vs best fixed and matched shuffled modes with execution held fixed; measure compliance separately from held-out success and cost per resolved issue.
+
+### E10/E16 · Research lead 266
+
+**Status:** proposed/unrun. **Source:** [#266](../../sources/research/investigationIssue266.md). **Comparison:** Compare draft-blind shared premise preflight against sharing the same lookup directly, matched true/false/unknown premises; count erroneous common assumptions before planning and independent challenge.
+
+### E29/E30 · Research lead 267
+
+**Status:** proposed/unrun. **Source:** [#267](../../sources/research/investigationIssue267.md). **Comparison:** Compare duplicate versus shared acquisition, reconstruct typed support paths per request and retain changed constraints and independent corroboration; measure source reads, incorrect reuse and missed evidence.
+
+### E34 · Research lead 268
+
+**Status:** proposed/unrun. **Source:** [#268](../../sources/research/investigationIssue268.md). **Comparison:** Held-out paired forecast replay: compare current action-only price with reread-aware compositional forecast at declared future horizon; evaluate forecast calibration plus verified resolution and cost.
+
+### E04 · Research lead 269
+
+**Status:** proposed/unrun. **Source:** [#269](../../sources/research/investigationIssue269.md). **Comparison:** Replay unchanged versus narrowly revised retrieved memory on later trigger-positive tasks rather than judging only immediate retry; track recurrence, new regressions and cost.
+
+### E26/E31 · Research lead 270
+
+**Status:** proposed/unrun. **Source:** [#270](../../sources/research/investigationIssue270.md). **Comparison:** Compare single audit, requirement-group audits, and group plus cross-group audit under equal shared budget; detect seeded within- and cross-group specification faults.
+
+### E10 · Research lead 271
+
+**Status:** proposed/unrun. **Source:** [#271](../../sources/research/investigationIssue271.md). **Comparison:** Normal verification vs matched random and consequence-selected premise checks; count false assumptions that would alter the decision and validated outcomes.

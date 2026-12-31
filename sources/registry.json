@@ -1534,5 +1534,53 @@
     "path": "sources/research/investigationIssue265.md",
     "origin": "External methods note Task261231025820, https://github.com/That1Gunner560/BondaiHarness/issues/265; verification and limitations in note; no adoption.",
     "sha256": "1f6feae20981afdc9ac74e7708156c1fcdf05b67edb4f39239120e36f18325f9"
+  },
+  {
+    "id": "S261231030333N01",
+    "kind": "recommendation",
+    "title": "Issue 266 — Check the premise before the worker and critic inherit it",
+    "path": "sources/research/investigationIssue266.md",
+    "origin": "External methods note Task261231030333, https://github.com/That1Gunner560/BondaiHarness/issues/266; verification and limitations in note; no adoption.",
+    "sha256": "6e8566a9fb3e793c65260940b8a7c9880110ed9b7148e603718bea09bb1ced05"
+  },
+  {
+    "id": "S261231030333N02",
+    "kind": "recommendation",
+    "title": "Issue 267 — Share an evidence acquisition, not the conclusion it serves",
+    "path": "sources/research/investigationIssue267.md",
+    "origin": "External methods note Task261231030333, https://github.com/That1Gunner560/BondaiHarness/issues/267; verification and limitations in note; no adoption.",
+    "sha256": "a9343741eab608481fc012052407151a005dcdf6f876d11cd6501eb5350910c6"
+  },
+  {
+    "id": "S261231030333N03",
+    "kind": "recommendation",
+    "title": "Issue 268 — Price context by how many future calls will reread it",
+    "path": "sources/research/investigationIssue268.md",
+    "origin": "External methods note Task261231030333, https://github.com/That1Gunner560/BondaiHarness/issues/268; verification and limitations in note; no adoption.",
+    "sha256": "be1b69c794216bf92a18c8aa1570ee272737275b0c9f12464089ebda8cb69fcd"
+  },
+  {
+    "id": "S261231030333N04",
+    "kind": "recommendation",
+    "title": "Issue 269 — A successful retry is not evidence that a memory repair prevents recurrence",
+    "path": "sources/research/investigationIssue269.md",
+    "origin": "External methods note Task261231030333, https://github.com/That1Gunner560/BondaiHarness/issues/269; verification and limitations in note; no adoption.",
+    "sha256": "1be8fdc4c039b0775cc3e84ded51fb6ec8c9f59d2be9a04bd90e37855fa3f95b"
+  },
+  {
+    "id": "S261231030333N05",
+    "kind": "recommendation",
+    "title": "Issue 270 — Split specification audits by requirement group, then test what falls between groups",
+    "path": "sources/research/investigationIssue270.md",
+    "origin": "External methods note Task261231030333, https://github.com/That1Gunner560/BondaiHarness/issues/270; verification and limitations in note; no adoption.",
+    "sha256": "f374b359961bd3b421bb86abf2ca50fd7df6048a8181f5d7ae5691c9a5def497"
+  },
+  {
+    "id": "S261231030333N06",
+    "kind": "recommendation",
+    "title": "Issue 271 — Check the assumption that would change the edit",
+    "path": "sources/research/investigationIssue271.md",
+    "origin": "External methods note Task261231030333, https://github.com/That1Gunner560/BondaiHarness/issues/271; verification and limitations in note; no adoption.",
+    "sha256": "e65118292c8451cb08fca1ad926b14aa7d76d6c54a54a2fbaba9ca88810d6808"
   }
 ]
