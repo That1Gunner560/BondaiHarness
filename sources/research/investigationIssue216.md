@@ -1,5 +1,5 @@
 # #216: Flag changed results that passing tests never check
-Task261231022905 | Normal | Usefulness 5/10 (typical; new diagnostic on an existing adequacy experiment, not demonstrated fault reduction).
+Task261231022905 | Normal. Typical; new diagnostic on an existing adequacy experiment, not demonstrated fault reduction.
 Decision: Keep #52/E27's specification-based fault and property checks as the strength test. Add a candidate *diagnostic*, not a merge gate: distinguish “line ran” from “its result contributed to an executed check” on changed observable behavior. A missing link suggests where to review; a present link does not establish that the assertion could discriminate correct from incorrect output.
 
 Method | Assumption and limit | Integration and acceptance

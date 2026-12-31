@@ -1,5 +1,5 @@
 # #241 | Test header-once tool tables before compressing source code
-Task261231024220 · Normal · Usefulness 5/10. Research only; no measured Bonsai uplift.
+Task261231024220 · Normal. Research only; no measured Bonsai uplift.
 
 **Decision:** E05 should compare compact JSON against a table that sends shared keys once, but only for homogeneous, repetitive rows. This is the first candidate because it can be decoded and checked mechanically without changing the source or relying on earlier conversation. Do not change G0’s priority or adopt any codec. #46 already covers keeping original observations; #203 already covers checking edits against original bytes. This lead adds representation selection by the cost of the *whole successful task*.
 

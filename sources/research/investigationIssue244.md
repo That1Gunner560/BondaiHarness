@@ -1,4 +1,4 @@
-# #244 | Judge conformance before asking for a fix | 6/10
+# #244 | Judge conformance before asking for a fix
 
 **Decision:** Separate the question “Does this satisfy the stated requirement?” from “What should change?” in a candidate review interface. Freeze the first verdict before asking for explanations or repairs. Do not remove helpful hints from the subsequent repair stage. This is a proposed comparison, not a production rule.
 

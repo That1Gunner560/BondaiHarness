@@ -1,5 +1,5 @@
 # #247 · Use named edits to rescue failed patch application, not as the default
-Task261231024500 · Usefulness 6/10 (concrete routing decision, not a measured gain).
+Task261231024500. Concrete routing decision, not a measured gain.
 
 **Decision.** Keep exact text as baseline. If an applicable task names exactly one function and its first text patch failed mechanically (empty patch, ambiguous or unmatched text anchor), compare switching the *next attempt* to a revision-bound named-function rewrite against another text attempt. An ordinary failing behavior test is not a mechanical failure. Do not broaden the target or invent a refactor. If binding is missing, ambiguous, changed or unparseable, abstain and refresh the source. A valid AST alone never certifies behavior. Preserve non-target bytes and the independent behavior oracle. This changes retry selection, not the rename, coordinate, diagnostic-fix or migration gates of #16/#203/#211/#228.
 

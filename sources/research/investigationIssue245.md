@@ -11,7 +11,7 @@ Scout-method disposition: matched-opening verifier state binding is directly sup
 
 Smallest E29 fixture (proposed, unrun): “Enable verbose logging for the active profile only.” Two synthetic config snapshots swap the active profile, A or B. For each, prepare an independently labeled terminal state editing the active profile and one editing the inactive profile: four verdicts. Compare a single-opening admission check vs the paired check on (i) a gold grader that reads activeProfile and (ii) a deliberately stale grader that always expects A. Accept the diagnostic only if it retains (i) without a false rejection, rejects (ii) that passed the single-opening check, and the unchanged wording uniquely specifies both outcomes. No model runs needed. Failure to distinguish them, or changed semantics beyond the intended binding, blocks this fixture. No trial, spend, implementation or adoption.
 
-Usefulness: 5/10. One low-cost guard against a concrete benchmark construction error; narrow applicability and no measured Bonsai impact.
+One low-cost guard against a concrete benchmark construction error; narrow applicability and no measured Bonsai impact.
 
 researchStatus: experimentRequired
 stopReason: Matched-opening evidence supports one incremental benchmark decision; transfer requires a local fixture rather than additional reading.

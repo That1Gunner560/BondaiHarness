@@ -1,6 +1,6 @@
 # #229 | Judge delegated work against the current user-approved goal, not just its parent task
 
-[Lead #229](https://github.com/That1Gunner560/BondaiHarness/issues/229) · Task261231023610 · Normal priority. Bounded research decision: compare a cheap versioned goal-and-lineage check with a parent-only check in shadow; do **not** deploy a learned intent detector or hard stop. Usefulness: 5/10 (concrete test, overlaps existing controls, local value unmeasured).
+[Lead #229](https://github.com/That1Gunner560/BondaiHarness/issues/229) · Task261231023610 · Normal priority. Bounded research decision: compare a cheap versioned goal-and-lineage check with a parent-only check in shadow; do **not** deploy a learned intent detector or hard stop. Concrete test, overlaps existing controls, local value unmeasured.
 
 ## Distinguish three observations
 

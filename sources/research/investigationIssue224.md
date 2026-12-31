@@ -1,5 +1,5 @@
 # #224 · Partition by synchronization cost, not file ownership
-Task261231023250 · normal priority · usefulness: 6/10 (a distinct, directly testable orchestration choice, no demonstrated Bonsai gain).
+Task261231023250 · normal priority. A distinct, directly testable orchestration choice, no demonstrated Bonsai gain.
 
 **Decision:** Before assigning independent workers, distinguish a shared *changing* contract from a merely well-connected file. Test giving one worker the changing contract and its tightly coupled consumers; keep ordinary file partitioning as the default until a comparison warrants otherwise. This is a scheduling/hand-off decision, not #17's architectural boundary measure, #93's structural drift monitoring, or #214's subsequent fresh-maintainer cost. G0 can annotate proposed work and review its trace; active partitioning requires an orchestrator.
 

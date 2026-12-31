@@ -1,5 +1,5 @@
 # #225 | Stop diagnosis when the safe action is already determined
-Task261231023610. Normal. Usefulness: 5/10 (typical actionable design distinction; no measured Bonsai gain).
+Task261231023610. Normal. Typical actionable design distinction; no measured Bonsai gain.
 
 External decision: distinguish “which cause is true?” from “must we distinguish these causes to choose a safe next step?” [Javdani et al.](https://proceedings.mlr.press/v33/javdani14.html) treat active diagnosis as identifying one decision region containing every observation-compatible hypothesis. Regions may overlap. This is stronger than picking the likeliest cause but weaker than naming the exact cause. The authors demonstrate comparison learning and robot localization, not coding-agent repair. Do not import their guarantee into an open-world hypothesis list. A Bonsai manager could stop investigative probes only if every surviving cause permits the same independently checked, useful, reversible action. “Do nothing” must not trivially satisfy the rule. If coverage, probe validity, or safe action is unknown, abstain; the rule is not permission to execute the action.
 

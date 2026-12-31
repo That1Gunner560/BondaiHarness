@@ -1,5 +1,5 @@
 # #233 — Keep every retrieval receipt; share only the identical payload
-Task261231023900 · [lead #233](https://github.com/That1Gunner560/BondaiHarness/issues/233) · intake efbc3bcfaa6160beaadfb3297240650142b84bbb · usefulness 5/10 (concrete storage contract; no measured Bonsai impact).
+Task261231023900 · [lead #233](https://github.com/That1Gunner560/BondaiHarness/issues/233) · intake efbc3bcfaa6160beaadfb3297240650142b84bbb. Concrete storage contract; no measured Bonsai impact.
 
 The decision is what gets an identity: a retrieval, its bytes, and the interpretation of those bytes are different. Prototype separate receipt and payload IDs before proposing an archive format or data warehouse. #43 already governs validity, #54 consolidation, #66 historical visibility; this adds a representation contract, not a new validity or authorization rule.
 

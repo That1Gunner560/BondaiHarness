@@ -1,6 +1,6 @@
 # #210 | Interrupt recovery itself, then test whether the fix still works
 
-Task261231022605. Usefulness: **5/10**, a practical addition to an existing test, not a measured reliability gain.
+Task261231022605. A practical addition to an existing test, not a measured reliability gain.
 
 **Decision.** Extend a proposed bounded fake-receiver test with a second interruption *during the repair*. Score trustworthy recovery, safe unresolved holds, and false completion separately. A one-fault success rate can conceal a repair step that cannot itself resume. This changes test selection, not Bonsai's production retry policy.
 

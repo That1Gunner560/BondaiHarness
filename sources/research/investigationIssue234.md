@@ -1,5 +1,5 @@
 # #234 | Separate native session reattachment from full-history transfer
-Task261231023900 · [normal lead](https://github.com/That1Gunner560/BondaiHarness/issues/234) · Usefulness **5/10**. One actionable G1 adapter decision; the timing and persistence ideas have narrower or unverified applicability. No measured Bonsai benefit.
+Task261231023900 · [normal lead](https://github.com/That1Gunner560/BondaiHarness/issues/234). One actionable G1 adapter decision; the timing and persistence ideas have narrower or unverified applicability. No measured Bonsai benefit.
 
 **Decision.** Reattaching to a native session need not mean returning every past turn to the client. If G1 actually uses an adapter with a negotiated metadata-only response, test that mode for consumers needing identity/status only. Do not use metadata as a substitute for evidence of intended or completed work. A successful attachment proves neither that the model retained context nor that a tool action committed. G0 is not a native Codex adapter; nothing here changes G0 or establishes availability in the subscription backend.
 

@@ -148,6 +148,42 @@ class GovernanceTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'source digest'):
             g.run()
 
+    def test_exact_archive_replacements_only(self):
+        rows = g.ids(g.parse((self.root/g.LEDGERS[0]).read_bytes()), 'S')
+        self.assertEqual(len(g.RATING_REDACTIONS), 34)
+        for key, (path, original, replacement) in g.RATING_REDACTIONS.items():
+            with self.subTest(key=key):
+                row = rows[key]
+                self.assertEqual(row['path'], path)
+                self.assertEqual(row['sha256'], original)
+                self.assertNotEqual(original, replacement)
+                self.assertEqual(g.file_hash(path), replacement)
+                self.assertEqual(g.sources({key: row}, {path}), {path})
+                with patch.object(g, 'file_hash', return_value=original):
+                    with self.assertRaisesRegex(ValueError, 'digest mismatch'):
+                        g.sources({key: row}, {path})
+                with patch.object(g, 'file_hash', return_value='0'*64):
+                    with self.assertRaisesRegex(ValueError, 'digest mismatch'):
+                        g.sources({key: row}, {path})
+                for edited in (dict(row, sha256=replacement), dict(row, path=path+'.bak'),
+                               dict(row, kind='external')):
+                    with self.assertRaisesRegex(ValueError, 'redaction identity mismatch'):
+                        g.sources({key: edited}, {path})
+                other = dict(row, id='S000')
+                with self.assertRaisesRegex(ValueError, 'digest mismatch'):
+                    g.sources({other['id']: other}, {path})
+
+    def test_unlisted_research_file_rejects_modified_bytes(self):
+        rows = g.parse((self.root/g.LEDGERS[0]).read_bytes())
+        row = next(r for r in rows if r['path'].startswith('sources/research/') and
+                   r['kind'] == 'recommendation' and r['id'] not in g.RATING_REDACTIONS)
+        path = row['path']
+        self.assertEqual(g.sources({row['id']: row}, {path}), {path})
+        with (self.root/path).open('ab') as f:
+            f.write(b'Unexpected edit.')
+        with self.assertRaisesRegex(ValueError, 'digest mismatch'):
+            g.sources({row['id']: row}, {path})
+
     def test_unregistered_source(self):
         (self.root/'sources/new.txt').write_text('unlogged')
         with self.assertRaisesRegex(ValueError, 'unregistered source'):

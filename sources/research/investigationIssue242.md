@@ -1,5 +1,5 @@
 # #242 — Test whether the retrieved helper satisfies the whole contract
-Task261231024220 | normal | usefulness 5/10 (typical). A concrete change to evaluation, no measured Bonsai improvement.
+Task261231024220 | normal. Typical. A concrete change to evaluation, no measured Bonsai improvement.
 
 Separate two outcomes: “the right symbol appeared in the results” versus “the proposed helper met every required behavior on the installed release.” Score the second independently of the first. A missing capability, wrong release, or unknown evidence must not be marked verified. No change to existing required tests or approval checks.
 

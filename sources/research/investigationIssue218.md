@@ -1,5 +1,5 @@
 # #218 · Check the changed outcome, not just the changed lines
-Task261231022905 · normal · usefulness 6/10: distinct, inexpensive-to-test routing criterion, no Bonsai effect measured.
+Task261231022905 · normal. Distinct, inexpensive-to-test routing criterion, no Bonsai effect measured.
 
 **Decision for a trial, not adoption.** Classify each claim by where its truth can be observed, separately from the consequences of being wrong. A large diff is not necessarily risky; a one-line change can affect persistent state. Spend optional checks on changed outcomes not observed by a credible check, before paying for another opinion about the same text. An unavailable authoritative observation means “unknown,” not “passed.”
 
