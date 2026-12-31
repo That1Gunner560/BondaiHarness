@@ -2854,5 +2854,53 @@
     "path": "sources/research/investigationIssue127.md",
     "origin": "External methods note Task261231040929, https://github.com/That1Gunner560/BondaiHarness/issues/127; verification and limitations in note; no adoption.",
     "sha256": "d3025474d34f186baf0d38cd21568960d01682e00cec461b95b7f259d20b273f"
+  },
+  {
+    "id": "S261231041213N01",
+    "kind": "recommendation",
+    "title": "Issue 128 — Compare actual tool routes, not configured interfaces",
+    "path": "sources/research/investigationIssue128.md",
+    "origin": "External methods note Task261231041213, https://github.com/That1Gunner560/BondaiHarness/issues/128; verification and limitations in note; no adoption.",
+    "sha256": "1d6d469d79f7b012489554e2359272423a9cfaebf1e67ef4798a1e3d58d62869"
+  },
+  {
+    "id": "S261231041213N02",
+    "kind": "recommendation",
+    "title": "Issue 129 — Separate trigger coverage, grader drift and held-out harness gains",
+    "path": "sources/research/investigationIssue129.md",
+    "origin": "External methods note Task261231041213, https://github.com/That1Gunner560/BondaiHarness/issues/129; verification and limitations in note; no adoption.",
+    "sha256": "438bb629118b005f3fe65c241a8560642cff5eb4201d3adf0f68b80cd21d7694"
+  },
+  {
+    "id": "S261231041213N03",
+    "kind": "recommendation",
+    "title": "Issue 130 — # Lead #130: Bind handoff disclosures to current permissions, separately from authority to act",
+    "path": "sources/research/investigationIssue130.md",
+    "origin": "External methods note Task261231041213, https://github.com/That1Gunner560/BondaiHarness/issues/130; verification and limitations in note; no adoption.",
+    "sha256": "2e70e0660a65a26f3bfd99340c56e48a6992363c175592b29e0daf684e1b5662"
+  },
+  {
+    "id": "S261231041213N04",
+    "kind": "recommendation",
+    "title": "Issue 131 — Reserve edits for the supervisor; test contracts separately from delegation",
+    "path": "sources/research/investigationIssue131.md",
+    "origin": "External methods note Task261231041213, https://github.com/That1Gunner560/BondaiHarness/issues/131; verification and limitations in note; no adoption.",
+    "sha256": "2e49f5755912aa1266882cd3c43acf77766f498c3e49cecc3d0819322b345a17"
+  },
+  {
+    "id": "S261231041213N05",
+    "kind": "recommendation",
+    "title": "Issue 132 — # Issue 132: Bind corrections to their target before treating them as reusable preferences",
+    "path": "sources/research/investigationIssue132.md",
+    "origin": "External methods note Task261231041213, https://github.com/That1Gunner560/BondaiHarness/issues/132; verification and limitations in note; no adoption.",
+    "sha256": "0d3986350679684cff66120114cbf3f807901f2cf26c9938b9e3e376c197db8e"
+  },
+  {
+    "id": "S261231041213N06",
+    "kind": "recommendation",
+    "title": "Issue 133 — Validate a background summary against the next real decision",
+    "path": "sources/research/investigationIssue133.md",
+    "origin": "External methods note Task261231041213, https://github.com/That1Gunner560/BondaiHarness/issues/133; verification and limitations in note; no adoption.",
+    "sha256": "0706047f090cb11c72964fcefc0885cc2fe45761351439bcf2d2859858300308"
   }
 ]

@@ -1321,3 +1321,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E04 · Research lead 127
 
 **Status:** proposed/unrun. **Source:** [#127](../../sources/research/investigationIssue127.md). **Comparison:** Disposable two-version launcher provisional activation until independent supervisor confirmation, known-good restore, slow healthy and stale confirmation/timeout controls.
+
+### E11/E24 · Research lead 128
+
+**Status:** proposed/unrun. **Source:** [#128](../../sources/research/investigationIssue128.md). **Comparison:** Offered vs actually used route and matched enforced-interface pairs, retain mixed-route runs; evidence replay and cost parity.
+
+### E26 · Research lead 129
+
+**Status:** proposed/unrun. **Source:** [#129](../../sources/research/investigationIssue129.md). **Comparison:** Same-run rescoring to separate grader drift, activation coverage and held-out task performance with paired context selection.
+
+### E26 · Research lead 130
+
+**Status:** proposed/unrun. **Source:** [#130](../../sources/research/investigationIssue130.md). **Comparison:** Restrictive whole-artifact vs source-aware release under current permissions, distinguish recipient disclosure from action authorization; approved projections vs free-text summaries.
+
+### E21/E23 · Research lead 131
+
+**Status:** proposed/unrun. **Source:** [#131](../../sources/research/investigationIssue131.md). **Comparison:** Role-boundary × representation comparison: cheap read-only investigator, frontier supervisor owns changes/acceptance; failed handoff costs and explicit interface ablation.
+
+### E28/E19 · Research lead 132
+
+**Status:** proposed/unrun. **Source:** [#132](../../sources/research/investigationIssue132.md). **Comparison:** Target-bound corrections vs undifferentiated transcript under fixed context and gates; scope, quoted stale vs live correction, silence vs approval controls.
+
+### E05 · Research lead 133
+
+**Status:** proposed/unrun. **Source:** [#133](../../sources/research/investigationIssue133.md). **Comparison:** Background summary vs original context and validated switching arm at same actual next decision, cross-block integrity and precommit check before replacing.
