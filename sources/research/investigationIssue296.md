@@ -1,0 +1,29 @@
+# #296: Keep exact evidence-bearing terms when rewriting a repository search
+Task261231031416 · normal-priority bounded external methods review. No implementation or trial.
+
+**Decision to test.** Preserve discriminative literals (an exact symbol, error identifier, or version) when broadening a query. If a deterministic check finds the rewritten query dropped a protected literal, use the original query. Do not force every word to match the source: a typo or obsolete identifier can make an exact search worse. Never treat fetching a hit as evidence the worker used it. Unlike #59 (retrieval evaluator), #65 (evidence order) and #290 (retention vs distraction), this isolates information lost *before the first search*.
+
+**Evidence/applicability matrix.** “Proposed” below means an experiment design, not an observed Bonsai effect.
+
+| Mechanism | Evidence and relevant local comparison |
+|---|---|
+| Preserve exact terms across rewrites | [Kotte & Arora, GroundLM](https://aclanthology.org/2026.groundlm-1.62/) report less ranking harm with deterministic preservation checks and original-query fallback across multiple retrieval settings. They evaluated evidence exposure, not downstream answers. G0 host can compare original vs free rewrite vs guarded rewrite with identical search engine and budget; count evidence-bearing hit exposure and independently verified repair. |
+| Replay claims on cited evidence | [Lin et al., BLIP v2](https://arxiv.org/abs/2608.25210v2) test whether an input subset reproduces the answer. Host-side replay versus full input and an irrelevant equal-size subset distinguishes sufficiency, not correctness, necessity, or actual causal use. Independent truth check still required. |
+| Missing coupled facts | [Mohammadi et al., working-set study](https://arxiv.org/abs/2608.16630) report controlled supplied/withheld facts in coding harnesses; wrong work can replace the missing fact, and stale standards can mislead. Fixture with renamed symbol and required config fact: supplied versus withheld, measure edit correctness, not file reads. Ground-truth dependencies need curated fixtures. |
+| Acquisition vs adoption | Use the same worker with retrieved text versus controlled injection of the decisive fact; separately record retrieved, delivered and correctly used. The working-set study supports the distinction, not an automated causal attribution. |
+| Duplicate vs missing fact | [Controlled fact-verification study](https://aclanthology.org/2026.findings-emnlp.747/) addresses evidence aggregation; no result specific to coding is claimed. Same prefix followed by equal-length repeated fact, newly required fact, or irrelevant text; measure false decision flips versus justified repairs. Do not suppress legitimate independent corroboration. |
+| Structural navigation anchors | Seed not inspected: defer. Compare matched repeated runs with and without lightweight anchors; require reduced cost/variance without lost verified solutions. |
+| Discovery vs implementation embeddings | Seed not inspected: defer. Compare one embedding with separate discovery and fidelity ranking on independently labeled near-name/wrong-version distractors at matched index and query cost. Backend-dependent; don't infer a need for a second index. |
+| Test-trace localization | No specific source verified: defer. Compare text-only vs legitimate failing-test traces on available runnable fixtures, keeping tests and verification fixed; count localized defects and verified repairs, including absent/irrelevant traces. |
+| Sharing vs interpretation | No multi-agent primary result verified: defer. Cross delivery vs non-delivery with equivalent interpretation guidance, score independent correct use by receiver; a missing read receipt cannot attest failure to understand. |
+| Recursive session-history exclusion | Implementation issue pointer not inspected: defer. On synthetic clearly separated source/runtime roots compare ordinary search with explicit permitted source-root policy, measure spurious self-citations and genuine source recall. Not an authority to read session histories. |
+
+**Narrow comparator, proposed/unrun (E08/#59).** Freeze pre-resolution revisions, tasks and query budget. Stratify exact current anchors, obsolete anchors and paraphrase-only queries. Compare original, free rewrite, guarded rewrite plus original fallback; separately count fallback frequency, complete decisive-fact exposure, repair verification, wrong-version adoption, total latency/tokens. Keep the simpler original query unless guarded rewriting improves exposure and verified resolution or cost without unacceptable loss on stale-anchor controls. No thresholds or effect size established. G0 can specify a replay fixture; observing exact delivered context and downstream actions needs a suitable adapter. The remaining mechanisms are comparators or deferred leads, not extra runs.
+
+researchStatus: experimentRequired
+stopReason: Direct retrieval evidence supplies a distinct fallback comparison; local coding benefit is unmeasured and unsupported mechanisms remain explicitly deferred.
+budgetUsed: Four external primary-source page requests in one batch; no failures, repeats or follow-up. Three abstracts inspected for specific claims; fourth source used for topic only. Internal issue plus three adjacent report snippets checked separately, including one failed internal argument binding. Estimated allowance 4,000 tokens; actual unknown.
+remainingWork: Obtain separate authorization and anchor-labeled fixtures before any local comparison; no recommendation to deploy or to expand scope.
+experimentProposals: Proposed/unrun E08/#59 original vs free rewrite vs protected-anchor fallback at matched budget with stale anchors, delivered-fact and repair outcomes.
+followUpLeads: None requested.
+allocationRequests: None.

@@ -1774,5 +1774,101 @@
     "path": "sources/research/investigationIssue295.md",
     "origin": "External methods note Task261231031212, https://github.com/That1Gunner560/BondaiHarness/issues/295; verification and limitations in note; no adoption.",
     "sha256": "3926fb617adfd6a9e0d6e0efdb82a23e8157ff8d68724e096d4ad80ed7e2b8cf"
+  },
+  {
+    "id": "S261231031416N01",
+    "kind": "recommendation",
+    "title": "Issue 296 — Keep exact evidence-bearing terms when rewriting a repository search",
+    "path": "sources/research/investigationIssue296.md",
+    "origin": "External methods note Task261231031416, https://github.com/That1Gunner560/BondaiHarness/issues/296; verification and limitations in note; no adoption.",
+    "sha256": "c61f2b98ea905d00635fba2fb37fa19ab0155edc69e91ab49957c1360cef65af"
+  },
+  {
+    "id": "S261231031416N02",
+    "kind": "recommendation",
+    "title": "Issue 297 — Calibrate release decisions on near-tied candidates, not easy comparisons",
+    "path": "sources/research/investigationIssue297.md",
+    "origin": "External methods note Task261231031416, https://github.com/That1Gunner560/BondaiHarness/issues/297; verification and limitations in note; no adoption.",
+    "sha256": "17e3bc792cb96147a1d39f39c31a223818d73b0bd898b65db57dd60cece039a1"
+  },
+  {
+    "id": "S261231031416N03",
+    "kind": "recommendation",
+    "title": "Issue 298 — Retrieve the producer of a missing input before widening the tool menu",
+    "path": "sources/research/investigationIssue298.md",
+    "origin": "External methods note Task261231031416, https://github.com/That1Gunner560/BondaiHarness/issues/298; verification and limitations in note; no adoption.",
+    "sha256": "4da2cc9eec79f26924735ff796a7c1dc7a5226eb198cb0596cb390b9db00bf73"
+  },
+  {
+    "id": "S261231031416N04",
+    "kind": "recommendation",
+    "title": "Issue 299 — Bind workspace scope to the actual file open, not its pathname spelling",
+    "path": "sources/research/investigationIssue299.md",
+    "origin": "External methods note Task261231031416, https://github.com/That1Gunner560/BondaiHarness/issues/299; verification and limitations in note; no adoption.",
+    "sha256": "3bb4f05a1516e8f47b11f176e5dada610d778830ea99515651ea4a2167d32217"
+  },
+  {
+    "id": "S261231031416N05",
+    "kind": "recommendation",
+    "title": "Issue 300 — Freeze execution evidence before reading the builder’s success claim",
+    "path": "sources/research/investigationIssue300.md",
+    "origin": "External methods note Task261231031416, https://github.com/That1Gunner560/BondaiHarness/issues/300; verification and limitations in note; no adoption.",
+    "sha256": "396cec6e952f17f660a9694f8a99886348a031f95fd3f803820f0938b35cc3d9"
+  },
+  {
+    "id": "S261231031416N06",
+    "kind": "recommendation",
+    "title": "Issue 301 — Choose tests that teach the builder separately from tests that grade its patch",
+    "path": "sources/research/investigationIssue301.md",
+    "origin": "External methods note Task261231031416, https://github.com/That1Gunner560/BondaiHarness/issues/301; verification and limitations in note; no adoption.",
+    "sha256": "76a1e3b8f5e1146f28c5183e78bf09de5fb26301c827e2b45efad967227738a7"
+  },
+  {
+    "id": "S261231031617N01",
+    "kind": "recommendation",
+    "title": "Issue 302 — Route for the extra value of coordination, not the apparent difficulty of the task",
+    "path": "sources/research/investigationIssue302.md",
+    "origin": "External methods note Task261231031617, https://github.com/That1Gunner560/BondaiHarness/issues/302; verification and limitations in note; no adoption.",
+    "sha256": "07087d7109f00b61317ab2bb0ed614e5f53f8c38db7e6d821a007fcc119ae5be"
+  },
+  {
+    "id": "S261231031617N02",
+    "kind": "recommendation",
+    "title": "Issue 303 — Verify dependency closure from each workspace member, then exercise the candidate configuration",
+    "path": "sources/research/investigationIssue303.md",
+    "origin": "External methods note Task261231031617, https://github.com/That1Gunner560/BondaiHarness/issues/303; verification and limitations in note; no adoption.",
+    "sha256": "5a23d7b85a41c7730a3bdc5a7f6dc5ec9714309ed4c33a87d5a03daaa3da51c0"
+  },
+  {
+    "id": "S261231031617N03",
+    "kind": "recommendation",
+    "title": "Issue 304 — Let uncertainty choose the next optional check, never whether a patch passes",
+    "path": "sources/research/investigationIssue304.md",
+    "origin": "External methods note Task261231031617, https://github.com/That1Gunner560/BondaiHarness/issues/304; verification and limitations in note; no adoption.",
+    "sha256": "29e9fadc212ff514be5774d6a12485ddff6d09d7facfb0a2d57f00738fafee68"
+  },
+  {
+    "id": "S261231031617N04",
+    "kind": "recommendation",
+    "title": "Issue 305 — Transfer the skill-writing guide, not yesterday’s task-specific instructions",
+    "path": "sources/research/investigationIssue305.md",
+    "origin": "External methods note Task261231031617, https://github.com/That1Gunner560/BondaiHarness/issues/305; verification and limitations in note; no adoption.",
+    "sha256": "96efcf69f431d35b0fa221e0daa61b5ef93813ebe914c3d87d0227dfcce96382"
+  },
+  {
+    "id": "S261231031617N05",
+    "kind": "recommendation",
+    "title": "Issue 306 — A checked proof must cover the original obligation and the actual host effect",
+    "path": "sources/research/investigationIssue306.md",
+    "origin": "External methods note Task261231031617, https://github.com/That1Gunner560/BondaiHarness/issues/306; verification and limitations in note; no adoption.",
+    "sha256": "388a4e7850a922191d8b8007beda9f7a76ebf536eb2dc3aed8d0ead9e9de7773"
+  },
+  {
+    "id": "S261231031617N06",
+    "kind": "recommendation",
+    "title": "Issue 307 — Drain worker capacity before preempting productive work",
+    "path": "sources/research/investigationIssue307.md",
+    "origin": "External methods note Task261231031617, https://github.com/That1Gunner560/BondaiHarness/issues/307; verification and limitations in note; no adoption.",
+    "sha256": "abb1713178e0ba3fe9c112e432948d95eb306b88179fa7370f76c13ea9f58c60"
   }
 ]
