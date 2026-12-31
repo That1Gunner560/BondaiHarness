@@ -2398,5 +2398,101 @@
     "path": "sources/research/investigationIssue373.md",
     "origin": "External methods note Task261231034139, https://github.com/That1Gunner560/BondaiHarness/issues/373; verification and limitations in note; no adoption.",
     "sha256": "ddd93ea3d19532f5774d4fc0b9c41901782699f5ae72f2799d3257367d4f73f7"
+  },
+  {
+    "id": "S261231034407N01",
+    "kind": "recommendation",
+    "title": "Issue 374 — Freeze the analysis before revealing which treatment produced the result",
+    "path": "sources/research/investigationIssue374.md",
+    "origin": "External methods note Task261231034407, https://github.com/That1Gunner560/BondaiHarness/issues/374; verification and limitations in note; no adoption.",
+    "sha256": "df942b749e49eed7ddb2ae7dec45a11d63490631050496d75faa555e3dc9793c"
+  },
+  {
+    "id": "S261231034407N02",
+    "kind": "recommendation",
+    "title": "Issue 375 — Test the next decision at a real failure point without claiming the whole task was repaired",
+    "path": "sources/research/investigationIssue375.md",
+    "origin": "External methods note Task261231034407, https://github.com/That1Gunner560/BondaiHarness/issues/375; verification and limitations in note; no adoption.",
+    "sha256": "1f0ca7b439af4a2f229c486e05e6859c65c745116b75974941cef51e673d9510"
+  },
+  {
+    "id": "S261231034407N03",
+    "kind": "recommendation",
+    "title": "Issue 376 — Separate missed search results from missed screening decisions before declaring coverage",
+    "path": "sources/research/investigationIssue376.md",
+    "origin": "External methods note Task261231034407, https://github.com/That1Gunner560/BondaiHarness/issues/376; verification and limitations in note; no adoption.",
+    "sha256": "5074c965744bd4473447024c2539c04e6ed1457463010c1d84c68eb9cb05dc2c"
+  },
+  {
+    "id": "S261231034407N04",
+    "kind": "recommendation",
+    "title": "Issue 377 — Reuse a past procedure only when its decisive preconditions still hold",
+    "path": "sources/research/investigationIssue377.md",
+    "origin": "External methods note Task261231034407, https://github.com/That1Gunner560/BondaiHarness/issues/377; verification and limitations in note; no adoption.",
+    "sha256": "1e524c1da62eae926e1baf561270dcd7e0c8c3fb4f35470ff9200161951f71d9"
+  },
+  {
+    "id": "S261231034407N05",
+    "kind": "recommendation",
+    "title": "Issue 378 — Show peers what changed and how costly a handoff is, not the private reasons",
+    "path": "sources/research/investigationIssue378.md",
+    "origin": "External methods note Task261231034407, https://github.com/That1Gunner560/BondaiHarness/issues/378; verification and limitations in note; no adoption.",
+    "sha256": "870d106d93763a4db81a26832744472c9c8e5480d6313d9dc1b50bfa4b6c5761"
+  },
+  {
+    "id": "S261231034407N06",
+    "kind": "recommendation",
+    "title": "Issue 379 — Give progress reporting an evidence delta, not a second copy of the working conversation",
+    "path": "sources/research/investigationIssue379.md",
+    "origin": "External methods note Task261231034407, https://github.com/That1Gunner560/BondaiHarness/issues/379; verification and limitations in note; no adoption.",
+    "sha256": "66ef0122832a12b28c17e568fb551a6a70cbb56a4fe84385757bc405080c0fa7"
+  },
+  {
+    "id": "S261231034640N01",
+    "kind": "recommendation",
+    "title": "Issue 380 — A search snippet is not a fetched page, even when it is longer",
+    "path": "sources/research/investigationIssue380.md",
+    "origin": "External methods note Task261231034640, https://github.com/That1Gunner560/BondaiHarness/issues/380; verification and limitations in note; no adoption.",
+    "sha256": "1a45bb1d564296b3d34bcf74081668515c6a69bd94fa51f48aa61cb4c85f8e62"
+  },
+  {
+    "id": "S261231034640N02",
+    "kind": "recommendation",
+    "title": "Issue 381 — Follow empirical comparisons and correction notices, not every paper that cites the source",
+    "path": "sources/research/investigationIssue381.md",
+    "origin": "External methods note Task261231034640, https://github.com/That1Gunner560/BondaiHarness/issues/381; verification and limitations in note; no adoption.",
+    "sha256": "70cfa6e226720159669923cd48c05b560db1f50df28c5423b42d1647df18975a"
+  },
+  {
+    "id": "S261231034640N03",
+    "kind": "recommendation",
+    "title": "Issue 382 — Report what became false as well as what became true, without inventing why",
+    "path": "sources/research/investigationIssue382.md",
+    "origin": "External methods note Task261231034640, https://github.com/That1Gunner560/BondaiHarness/issues/382; verification and limitations in note; no adoption.",
+    "sha256": "c10cf2ebcbd63bfab10d9cc7d2333f0676b10eafb4b36b98ab8d37856845dcc3"
+  },
+  {
+    "id": "S261231034640N04",
+    "kind": "recommendation",
+    "title": "Issue 383 — Compare near-cutoff leads only when the comparison can change the next selection",
+    "path": "sources/research/investigationIssue383.md",
+    "origin": "External methods note Task261231034640, https://github.com/That1Gunner560/BondaiHarness/issues/383; verification and limitations in note; no adoption.",
+    "sha256": "99d2703c68deee05f0b4f7e62482f71fc8ea1b77a9e1f8f849aa008bf3027176"
+  },
+  {
+    "id": "S261231034640N05",
+    "kind": "recommendation",
+    "title": "Issue 384 — Price the switch from this history, not the successor model in isolation",
+    "path": "sources/research/investigationIssue384.md",
+    "origin": "External methods note Task261231034640, https://github.com/That1Gunner560/BondaiHarness/issues/384; verification and limitations in note; no adoption.",
+    "sha256": "3e88ce20ccdd75db72f0c2ad61e0a36390b0882acaf0e7e7bd16640fd29daea1"
+  },
+  {
+    "id": "S261231034640N06",
+    "kind": "recommendation",
+    "title": "Issue 385 — A short preview is not a bounded read, diff or file-handle lifetime",
+    "path": "sources/research/investigationIssue385.md",
+    "origin": "External methods note Task261231034640, https://github.com/That1Gunner560/BondaiHarness/issues/385; verification and limitations in note; no adoption.",
+    "sha256": "42ca5d9af5da23e2df360d740d13f35cd2103ca5dacc42395fa93e68c43fd49b"
   }
 ]
