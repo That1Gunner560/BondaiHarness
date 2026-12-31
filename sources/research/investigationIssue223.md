@@ -1,6 +1,6 @@
 # #223: Audit worker handoffs at a single committed revision
 
-[Normal lead #223](https://github.com/That1Gunner560/BondaiHarness/issues/223) · Task261231023250. Research only. **Usefulness: 5/10**: a specific acceptance test for an ownership error, not evidence the error is common or a distributed snapshot service is warranted.
+[Normal lead #223](https://github.com/That1Gunner560/BondaiHarness/issues/223) · Task261231023250. Research only. A specific acceptance test for an ownership error, not evidence the error is common or a distributed snapshot service is warranted.
 
 **Decision:** For the narrow question “who owned this task at this handoff?”, compare polling worker statuses independently with reading a projection of *one committed assignment revision* from the controller. Display unknown if the controller cannot establish that revision. A coherent but old answer is explicitly historical; it does not authorize new work. If the controller already exposes an atomic snapshot, use it as the baseline and test the consumer, not a new logging system. Unlike [#56](https://github.com/That1Gunner560/BondaiHarness/issues/56)'s event attribution and [#87](https://github.com/That1Gunner560/BondaiHarness/issues/87)'s replay, this asks whether a claimed joint observation could have occurred at all.
 

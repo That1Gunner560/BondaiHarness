@@ -1,5 +1,5 @@
 # #230 · Let receivers cap optional context before a producer fans out
-Task261231023610 · 5/10 usefulness (typical actionable result, not a measured gain).
+Task261231023610. Typical actionable result, not a measured gain.
 
 First test a manager-enforced admission rule: before dispatch, calculate each receiver’s residual input capacity after mandatory instructions, evidence and output/tool-return reserves. A producer offers optional packets by ID and conservative token length. Admit a packet only if it fits the receiver’s remaining allowance and the run’s shared allowance; otherwise defer it by immutable, authorized reference. Deduplicate offers and grants by receiver, call epoch and packet ID. A retry is not new credit. If mandatory evidence alone does not fit, split or replan rather than silently omit it. This controls when optional material enters; #77 controls who needs it, #61 covers run budgets, #54 consolidation, and #194 evidence coverage.
 

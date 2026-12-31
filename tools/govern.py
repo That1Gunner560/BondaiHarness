@@ -98,6 +98,149 @@ LEGACY_DECISIONS = {f'D{i:03}' for i in range(1,9)} | {
     'D575724158200N02', 'D575724158200N03'}
 
 
+# Exact, one-batch substitutions for already registered archive sources. The
+# original ledger digests remain immutable; for these IDs only the pinned
+# replacement bytes validate. There is no pattern match or dual-hash fallback.
+RATING_REDACTIONS = {
+    'S261231022320N03': (
+        'sources/research/investigationIssue209.md',
+        '2145e7e166705adf791f1e80316ce75c4b69ccac78e22afdd21d22e00dab317d',
+        'b9bff04aa39cf740ca237049bbeb7a37af36e63195b3a00d81fa93cf20805b3c'),
+    'S261231022605N01': (
+        'sources/research/investigationIssue210.md',
+        'a29a78ee24b7c38cf8ab863fc179c658e9fe95c1b88dcdfd3b61f7556e0b2310',
+        'c20fbc7377a651b1b0517757f2d88d1008854f7b8a5b9763784e006b3f8d779e'),
+    'S261231022605N02': (
+        'sources/research/investigationIssue211.md',
+        '9680cf1f2643e1734c33f8b9a219f58748c68e9caaed91ee19d398f3b31332ba',
+        '4e0bfe76b2539cbda55073d54ef0d3c4bb3fa081e5287a98f006f2c8811cab12'),
+    'S261231022905N01': (
+        'sources/research/investigationIssue213.md',
+        '6bd7acafab47b579c5fb37582771a7832d5ae4cfdbdd73f12775bf790fb0a4bc',
+        '0653b5f33beb13cdea42d41cdfd23bdfc737313c93c055a3dbb1825d40b845a0'),
+    'S261231022905N03': (
+        'sources/research/investigationIssue215.md',
+        '974a6f46aaaa417b4d615479e1d0bcce0e88ab3bf8e19372bbe6da88322b4575',
+        'e1cce94a17fc960ee0224aa9b09bb4ccca4e698ce56fb80142e73bebc47f8811'),
+    'S261231022905N04': (
+        'sources/research/investigationIssue216.md',
+        '50d6411d7d591e3665eccd86d5ac1110feaac2a9b713c880c5bab51044c05d58',
+        'c21e1a89c570524ef4fc83cdd8b43c7e118fb5f28889fd1b608af2e2543b5578'),
+    'S261231022905N06': (
+        'sources/research/investigationIssue218.md',
+        '3f76220abb4c781886398b3403cde2428cfa1b72a97a04adbbb324b7d03b19c2',
+        '67fbe1715703ecd1af30f57b544526fafb64b1d5b304d84cca31afbcfc8cf1c4'),
+    'S261231023250N01': (
+        'sources/research/investigationIssue219.md',
+        '5c0a8ad24cc70f62ae46b56d4907d9c688952e51461abbd76e31763dedb3fe21',
+        '8c72c4f390b097454a1dd957a3cb3d0b68a384228676f885717d9e21905bc184'),
+    'S261231023250N03': (
+        'sources/research/investigationIssue221.md',
+        '4a7cf02930b7e038043c3940bb6dce22e9020b6d935d50a98a29c61763868ed6',
+        '2b7abe962c31cca1cbabd793535dea821dc1fd0f44351ebfb9d1045948f1ddf5'),
+    'S261231023250N04': (
+        'sources/research/investigationIssue222.md',
+        '2012306703914d0f17def3712033c4faadd26538407901362c0c11ce3f0649b9',
+        'aa610ca6f6928799b9592ec3db757fccede915b5301d6830380a28e9d1d9b5d1'),
+    'S261231023250N05': (
+        'sources/research/investigationIssue223.md',
+        'efecebe78917ac825c75d409d085b00f4ac43ae550e0fa165a035a031094d8c6',
+        '76e81196c2106d90707aee2bf73b1ba9f1bf4c6fe6cf2964ba00926260c1bf41'),
+    'S261231023250N06': (
+        'sources/research/investigationIssue224.md',
+        'e6111d28c46393ee4335ea60aefb9a22aba804008e7456c738c1d015a3ee76db',
+        '1cdf717cd87575784c71c2b7db6cf075da3b77173510d78c0bff11533459a2b0'),
+    'S261231023610N01': (
+        'sources/research/investigationIssue225.md',
+        'd6eeaa4fbe514a28f4394d391ce320b1cf67ac33f0cf8c27e1dc19769133799c',
+        '608bc7320712bdc8b4b8a431f26b6dcd46457f5d39f6d79dfa1d2ab79b120c84'),
+    'S261231023610N02': (
+        'sources/research/investigationIssue226.md',
+        '8e26a7b22f5bd610836abe06a9a22941ad8f68864e5c540e1069e6a7739778b8',
+        '0832b5e3789c990c1f70d2b14a44712dbdcf7430fbc3b7e2720c0e51065f25fc'),
+    'S261231023610N03': (
+        'sources/research/investigationIssue227.md',
+        '1ae6e0257794eaf09e60e566d2caf83a9f0ba0fc955d74bdb0bfaaea71415fc5',
+        '0c875458732f424a51b0b3707b7d63b174d13ba7d5e81e9c4b176c4ef162b2d2'),
+    'S261231023610N04': (
+        'sources/research/investigationIssue228.md',
+        'b008ab2d4866bfdac39c564d337e371136b1363f03507352ca390b9c60f7b83c',
+        'e920fab8fcafe2459ec4fa2e0bded1678d7d9fe7d769441631250920309f14a6'),
+    'S261231023610N05': (
+        'sources/research/investigationIssue229.md',
+        'ebad049cd9404bf75ba4a8a41932b5708a4589db243ef305551ceb50ebc7066d',
+        'd16d82ea84ca22a55d66e5c72ac1e9c7506090a17576e0ba1aea9d7430f98455'),
+    'S261231023610N06': (
+        'sources/research/investigationIssue230.md',
+        '13be32d91f197e49053b2826246d560afb8a5c93f583b2ff144b5e54ce3ad407',
+        '17b91f43811f148afba803a7fd6c4018775d5b6ec49acba773aa89dbc1969dc0'),
+    'S261231023900N03': (
+        'sources/research/investigationIssue233.md',
+        '20d9554ee3007d40667d78f080f4ac2ea4d7866928a5e66813f6532c257180bb',
+        '4d833ea9f6c5b9cc2954208fc64e4a3de113bf71cc9a82affbd583fd825efe86'),
+    'S261231023900N04': (
+        'sources/research/investigationIssue234.md',
+        '6bf34a63b87b34ca5b440f23dd69283443e1b04064797b9f11bbe160f9b3aed7',
+        '54bcb201d1c447ee47a5fe7c400b2b6d8b89e57cf343196baba3c5fd02633433'),
+    'S261231023900N05': (
+        'sources/research/investigationIssue235.md',
+        'a9a02e0c5aa64f30581150819d5663fe06981d17864be26c483a0673173df036',
+        '84420c244d1c66b92d22e9b80ca4722a4313e430fc69443483a5651a26bc6cc3'),
+    'S261231023900N06': (
+        'sources/research/investigationIssue236.md',
+        'c9cae4b754d08348203ee24104234f039d3067940836b9ce92e59cd2cba6544a',
+        '89b56117b787c3a28d41b0167779629b28b1a34176d6b29018e254a53c9661ef'),
+    'S261231024220N01': (
+        'sources/research/investigationIssue237.md',
+        'ea212353ce44248570ae2c5e99be20acabc455690d5b35c6ddfffff0af35d328',
+        '1d151e0c9f9dd62683143eb523dfc613fa286fae5662171599479e88451b66c5'),
+    'S261231024220N02': (
+        'sources/research/investigationIssue238.md',
+        'abdb72d7a84cf3ae861c14b7b4df4695d42d5e031238339cb0e9ec666bc83d8a',
+        '74d97fab461eaa7aa98155a7251d56d6ae0f6fce49c3f6dfb3739737484e0053'),
+    'S261231024220N03': (
+        'sources/research/investigationIssue239.md',
+        '5a24662ba44e3aa5b57365c51096f4241a381be2900b756191e0fb6bae1261d3',
+        '7069c85aebcd689be2d8813cc89211bdfcb7286dfb7cfed9ff342ef2e4524b2b'),
+    'S261231024220N04': (
+        'sources/research/investigationIssue240.md',
+        'bb36185d59a125c5f6b5f167a6d88abbd80c1de2cabed1947b2e1f45bf3a4270',
+        '44bb29ea8288ba6aae6ad943860ac28c56fc897e58f78925d90decc29f59b8a3'),
+    'S261231024220N05': (
+        'sources/research/investigationIssue241.md',
+        'c16b38626e81feef65b3f847b0b275bb3b7eb34d0e2e5fa5fe772bc8271a118c',
+        '544b02445f648085927ca680309661dc039daf14ff2ac2a8b18c7d980a0cb91b'),
+    'S261231024220N06': (
+        'sources/research/investigationIssue242.md',
+        '4aacdb11be76b55e7d4a379053ea7984cdbebd7bbf0f0cfa02ad5e5ec8d62462',
+        '13d951bb63743746bed2e14b655d7e21e3606e301864d5c60284456ca5532470'),
+    'S261231024500N01': (
+        'sources/research/investigationIssue243.md',
+        'bfdc9cac850330bd6e6e4954d3d6d2fe70ff2246bd848369a74e3ccd3400146b',
+        '4edd8aa3010467ebae4ed90f8ce1ccf4f043a1ce43d6630bdb94898694aa7552'),
+    'S261231024500N02': (
+        'sources/research/investigationIssue244.md',
+        'b162be7a80ddd53b90c793934afef38b0620c6e7ec3fe1f27e732d340a964aad',
+        'd223133c7146514785a79aed7de7e764431568edbccb73b3c0b484acb7d85b38'),
+    'S261231024500N03': (
+        'sources/research/investigationIssue245.md',
+        '2c049c3cb069cdcdd93fa5b9f736d25a4888e0a221dc694e364063ed682fc49c',
+        '17d7d01b3ff6ddb85da528afda3e5627aed02e71be3eae98bc9c865e2c5a2f38'),
+    'S261231024500N04': (
+        'sources/research/investigationIssue246.md',
+        '845e661e946f7d1116e141b831e53c2991176b3f728f03ee2d1ed5ec632b972c',
+        '2d15189aaab70757ab1573037af9910ab5f576825fef11716e63e4475d855095'),
+    'S261231024500N05': (
+        'sources/research/investigationIssue247.md',
+        '1a5aa6ef6145831701cba9479e2721f8742d84683d1a40cf0a1d4b9253c554d5',
+        'aa6ca2908ef4a89157a1a0cf942bbf9de71060c3f32af18e2dcf1aecbfc70e35'),
+    'S261231024500N06': (
+        'sources/research/investigationIssue248.md',
+        '443daa9b82a69a067eceeaed8c0e9dd6291ccb5cd5cad3e767f2eed15872e15c',
+        '2ad68bd4f310f8d9f3a0520f0a93e797830a45e2c56cc62b8d1455f1ab52cd7d'),
+}
+
+
 def sources(rows, files):
     local = set()
     for key, row in rows.items():
@@ -105,13 +248,19 @@ def sources(rows, files):
         team.request_evidence(row)
         require(line(row['title']) and line(row['origin']), f'missing source detail {key}')
         path, kind = row['path'], row['kind']
+        expected = row['sha256']
+        if key in RATING_REDACTIONS:
+            original_path, original_digest, replacement_digest = RATING_REDACTIONS[key]
+            require(kind == 'recommendation' and path == original_path and expected == original_digest,
+                    f'redaction identity mismatch {key}')
+            expected = replacement_digest
         if kind == 'external':
             require(path.startswith('https://') and row['sha256'] is None, f'bad URL {key}')
             continue
         paths([path], files)
         require(kind in ('owner', 'reference', 'recommendation') and path.startswith('sources/')
                 and path not in local | RESERVED, f'bad source path {path}')
-        require(row['sha256'] == file_hash(path), f'source digest mismatch {key}')
+        require(expected == file_hash(path), f'source digest mismatch {key}')
         local.add(path)
     require(local == {p for p in files - RESERVED if p.startswith('sources/')},
             'unregistered source')

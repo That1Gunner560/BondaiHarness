@@ -5,7 +5,7 @@
   "Agent": "ChatGPT Dot",
   "BaseCommit": "7082dce09400e8398a144b4bb85bea902057efed",
   "Updated": "2026-12-31",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Owner requested a reviewable, narrowly scoped redaction proposal for chat-only usefulness ratings mistakenly included in current registered research reports. Prepare only, no adoption/merge until separate explicit review approval. Preserve original Git history, every immutable ledger row and registered original digest; proposed exact source-ID/path/old-and-new-digest exception only for rating annotation removals in the enumerated 34 research files. No broad bypass, no deletion of research, no raw private chat publication, no runtime changes. Topics archivalCorrection, sourceIntegrity. D006, D821604731592N01–N02. Do not edit parked governance-routing paths, do not alter historical commit objects.",
   "Paths": [
     "sources/research/investigationIssue209.md",
@@ -49,12 +49,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Prepared local rating-only replacements, exact integrity pins, tests and decision note for review; not adopted.",
+    "Rationale": "Keep numerical annotations out of current archived reports without losing research findings or replacing prior ledger evidence.",
+    "Assumptions": "Only the enumerated reports are in scope; old Git objects remain accessible.",
+    "Checks": "Compare source bytes to the pinned base, verify the complete path set and unchanged ledger prefixes, run base governance and regression tests.",
+    "Risks": "Older commits, copies and pull-request diffs continue to expose the original text. No history purge is proposed.",
+    "NextStep": "Await separate explicit owner approval before adoption or merge.",
+    "References": "docs/researchRatingRedaction.md; tools/govern.py; tests/testGovern.py; D006; D821604731592N01; D821604731592N02."
   }
 }

@@ -1,6 +1,6 @@
 # #215: Verify the harness branch, not just the tool result
 
-Task261231022905. Normal priority. Research only. Usefulness: 5/10 (actionable, but narrow; not measured performance). No code, experiment, adoption, or permissions change.
+Task261231022905. Normal priority. Research only. Actionable, but narrow; not measured performance. No code, experiment, adoption, or permissions change.
 
 **Decision:** For a model output that selects a consequential harness transition, specify the permitted next transition independently of the implementation. Test that transition with a fixed mock-model reply and a host-observed trace. A clean exit or valid reply alone is insufficient; an unexercised branch must not count as verified. This tests the harness *before* the next model request or tool is dispatched, rather than duplicating #57/#208's verification of tool results and effects, #63's benchmark-grader audit or #78's separation of reviewer capabilities.
 

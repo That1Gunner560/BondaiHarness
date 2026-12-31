@@ -1215,7 +1215,13 @@
     "S261231024500N03": "sources/research/investigationIssue245.md",
     "S261231024500N04": "sources/research/investigationIssue246.md",
     "S261231024500N05": "sources/research/investigationIssue247.md",
-    "S261231024500N06": "sources/research/investigationIssue248.md"
+    "S261231024500N06": "sources/research/investigationIssue248.md",
+    "S261231024800N01": "sources/research/investigationIssue249.md",
+    "S261231024800N02": "sources/research/investigationIssue250.md",
+    "S261231024800N03": "sources/research/investigationIssue251.md",
+    "S261231024800N04": "sources/research/investigationIssue252.md",
+    "S261231024800N05": "sources/research/investigationIssue253.md",
+    "S261231024800N06": "sources/research/investigationIssue254.md"
   },
   "files": {
     ".gitattributes": [
@@ -1591,6 +1597,18 @@
       "D821604731592N03",
       "D821604731592N04"
     ],
+    "collaboration/tasks/task261231024800.json": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "collaboration/tasks/task261231025150.json": [
+      "D006",
+      "D821604731592N01",
+      "D821604731592N02"
+    ],
     "collaboration/tasks/task297162547456.json": [
       "D297162547456N01",
       "D243359284510N02",
@@ -1766,6 +1784,11 @@
       "D821604731592N03",
       "D821604731592N04"
     ],
+    "docs/researchRatingRedaction.md": [
+      "D006",
+      "D821604731592N01",
+      "D821604731592N02"
+    ],
     "docs/teamUpdates.md": [
       "D007",
       "D575724158200N03",
@@ -1830,21 +1853,9 @@
       "D261226161928N01"
     ],
     "tests/testGovern.py": [
-      "D007",
-      "D575724158200N03",
-      "D001",
-      "D004",
-      "D005",
       "D006",
-      "D784848072419N01",
-      "D784848072419N02",
-      "D860017756807N02",
-      "D360865548426N01",
       "D821604731592N01",
-      "D821604731592N02",
-      "D821604731592N03",
-      "D821604731592N04",
-      "D261226161928N01"
+      "D821604731592N02"
     ],
     "tests/testResearchQueue.py": [
       "D243359284510N03",
@@ -1888,21 +1899,9 @@
       "D261226161928N01"
     ],
     "tools/govern.py": [
-      "D007",
-      "D575724158200N03",
-      "D001",
-      "D004",
-      "D005",
       "D006",
-      "D784848072419N01",
-      "D784848072419N02",
-      "D860017756807N02",
-      "D360865548426N01",
       "D821604731592N01",
-      "D821604731592N02",
-      "D821604731592N03",
-      "D821604731592N04",
-      "D261226161928N01"
+      "D821604731592N02"
     ],
     "tools/researchQueue.py": [
       "D243359284510N03",

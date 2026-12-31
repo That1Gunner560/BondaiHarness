@@ -1,5 +1,5 @@
 # #248 | Keep original patches; test recombination as a new candidate, not as a vote
-Task261231024500 | Normal | Usefulness 5/10 (typical: one bounded design decision, no measured Bonsai benefit).
+Task261231024500 | Normal. Typical: one bounded design decision, no measured Bonsai benefit.
 
 #71 asks when to generate or refine candidates; #240 prices verification against another attempt. Here the input is a fixed pool of patches against the same base: can a cheaper representation eliminate impossible combinations, or can a new combination beat its parents? Never transfer a parent's passing result to its child. G0 could record provenance only; later G1 orchestration would require stable base revisions, edit anchors, a build context and isolated verification; no model-backend change is intrinsically required.
 

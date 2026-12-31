@@ -1,5 +1,5 @@
 # #240: Price optional verification against another patch attempt
-Task261231024220 · Normal · usefulness 5/10 (typical: concrete comparison, little new mechanism, no measured gain).
+Task261231024220 · Normal. Typical: concrete comparison, little new mechanism, no measured gain.
 
 **Decision.** Don't credit a verifier for beating a single attempt if the same allowance could instead buy another attempt. Compare the final selected patch, not the best patch a hidden oracle could have selected. The verifier may reject a correct patch, detection without repair may merely increase abstention, and another attempt has no benefit unless a deployable selector can identify the better patch.
 

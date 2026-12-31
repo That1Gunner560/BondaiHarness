@@ -1,5 +1,5 @@
 # #236 | Count fixes and regressions separately after reviewer feedback
-Task261231023900. Usefulness: 5/10. A concrete improvement to evaluation, not evidence that Bonsai performs better. Research disposition: finish the bounded external decision; require a local comparator before changing feedback policy.
+Task261231023900. A concrete improvement to evaluation, not evidence that Bonsai performs better. Research disposition: finish the bounded external decision; require a local comparator before changing feedback policy.
 
 **Decision:** Final pass rate and an agent saying it accepted a correction cannot distinguish targeted repairs, collateral damage, and a successful second attempt unrelated to review. For a future evaluation only, retain initial artifact and independent check outcomes, then record initially failing checks fixed / initially failing checks, and initially passing checks broken / initially passing checks. Report numerators, denominators and unobservable cases; an empty denominator is N/A. A reviewer assertion is not ground truth.
 

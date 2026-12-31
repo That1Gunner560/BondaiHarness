@@ -1,5 +1,5 @@
 # #239 · Verify which budget actually governed a benchmark run
-Task261231024220 · Normal · Usefulness: 5/10. A concrete validity check, not a speedup or evidence of a current Bonsai defect.
+Task261231024220 · Normal. A concrete validity check, not a speedup or evidence of a current Bonsai defect.
 
 **Decision.** Compare the budget approved for each benchmark arm with the limit the runner actually resolved after defaults and overrides. Keep observed usage separate from both. [Harbor issue #4818](https://github.com/harbor-framework/harbor/issues/4818) reports that checking the global timeout missed a higher-precedence agent timeout. This is a first-party project issue report, not independently reproduced or proof that Bonsai has the same bug. A run that finishes in 20 seconds under either a 30-second or a 300-second cap illustrates why short elapsed time cannot certify the enforced cap.
 

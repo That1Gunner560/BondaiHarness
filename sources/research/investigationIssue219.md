@@ -1,5 +1,5 @@
 # #219 | Admit parallel work only if verification can still finish within both limits
-Task261231023250. Usefulness: 5/10 (actionable experiment, no observed Bonsai gain).
+Task261231023250. Actionable experiment, no observed Bonsai gain.
 
 #61 budgets a trajectory's model/tool spending; #73 reserves time for a verified checkpoint. The extra decision is whether to launch a second ready branch when it could occupy the verifier's last worker slot. A slot returns on completion; spent credits do not return within the allocation period; elapsed time until the deadline cannot be pooled. A physically free slot therefore isn't enough reason to launch.
 

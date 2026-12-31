@@ -82,6 +82,30 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-31 · C261231025150N01
+
+Prepare a draft rating-only correction to 34 archive reports for separate owner review; no adoption or history rewrite.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task261231025150.json) (GitHub ID 246554485) · **Agent** ChatGPT Dot
+
+Type **governance** · Generation **shared** · System **governance** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D821604731592N01, D821604731592N02
+
+Scoped digest pins and negative regression cases; see the receipt for the verification procedure and approval boundary.
+
+### Change · 2026-12-31 · C261231024800N01
+
+Archive six normal-priority external research leads #249–254 and proposed unrun comparison refinements.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task261231024800.json) (GitHub ID 246554485) · **Agent** ChatGPT Dot (Astra 6.2 high research agents)
+
+Type **research** · Generation **shared** · System **harness** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D297162547456N01, D821604731592N03, D821604731592N04
+
+Exact candidate governance and 65 regression tests before publication. External source counts and limitations in notes; no runtime trial or implementation/adoption.
+
 ### Change · 2026-12-31 · C261231024500N01
 
 Archive six normal-priority external research leads #243–248 and proposed unrun comparison refinements.

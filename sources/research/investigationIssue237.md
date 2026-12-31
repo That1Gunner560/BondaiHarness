@@ -1,5 +1,5 @@
 # #237: Replay the agent's own passing check on the unfixed code
-Task261231024220 | Normal | Usefulness 6/10: a concrete evidence label for G1, supported directly in repair agents but not yet measured in Bonsai.
+Task261231024220 | Normal. A concrete evidence label for G1, supported directly in repair agents but not yet measured in Bonsai.
 
 **Decision:** In a disputed repair, preserve the exact validation event, not just the final test or its green exit. Separate a check that distinguishes the fix from a useful regression check that also passed before the fix. Do not rerun every command or equate replay with semantic correctness. This adds attribution of an actual mid-trajectory command, not another spec-first oracle (#51), evaluator refutation (#63), invariant audit (#196), or assertion-dependency diagnostic (#216).
 

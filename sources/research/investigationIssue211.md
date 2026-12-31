@@ -1,5 +1,5 @@
 # #211 | A diagnostic can justify a probe without authorizing an edit
-Task261231022605. Normal priority. Usefulness: 5/10 (typical). This is a narrow routing decision for existing compiler/debugger integrations, not a measured improvement or a reason to build a debugger. Separately from minimizing a reproducer, ask what the evidence licenses *after* reproduction.
+Task261231022605. Normal priority. Typical. This is a narrow routing decision for existing compiler/debugger integrations, not a measured improvement or a reason to build a debugger. Separately from minimizing a reproducer, ask what the evidence licenses *after* reproduction.
 
 **Decision:** For a trial, distinguish an observation, a suggested repair, and an exact machine-applicable replacement. Preserve the original diagnostic. A tool flag is a producer's confidence claim, not proof that the program meets the user's requirement. Never promote a model paraphrase to an automatic edit. No source inspected establishes a reduction in speculative edits for Bonsai.
 

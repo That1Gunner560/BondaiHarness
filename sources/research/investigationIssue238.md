@@ -1,5 +1,5 @@
 # #238 | Resume successful siblings without publishing an incomplete step
-Task261231024220 · [normal lead #238](https://github.com/That1Gunner560/BondaiHarness/issues/238) · Usefulness: **5/10**. One concrete recovery contract, no measured improvement in Bonsai.
+Task261231024220 · [normal lead #238](https://github.com/That1Gunner560/BondaiHarness/issues/238). One concrete recovery contract, no measured improvement in Bonsai.
 
 **Decision.** Separate per-worker *prepared output* from the durable *completed group*. If two read-only workers share a pinned input and one fails, the surviving worker’s independently stored output may save recomputation on a retry of the same group. It must not release the downstream consumer or count as an accepted patch. This is narrower than reuse after arbitrary interruption: **resume an unfinished group** and **replay or fork a historical group** must be different operations. Thread ID alone is not sufficient identity.
 

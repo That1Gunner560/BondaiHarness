@@ -1,5 +1,5 @@
 # #222 · A slow span is not a causal bottleneck
-Task261231023250 | Normal | Usefulness: 5/10 (typical: a specific experiment gate, no measured Bonsai gain). Decision: use trace observations to nominate changes; reserve “caused an improvement” for a controlled intervention against a valid outcome. No recommendation to optimize G0 overhead now.
+Task261231023250 | Normal. Typical: a specific experiment gate, no measured Bonsai gain. Decision: use trace observations to nominate changes; reserve “caused an improvement” for a controlled intervention against a valid outcome. No recommendation to optimize G0 overhead now.
 
 #82 asks what constitutes a performance receipt; #204 defines the outcome from eligibility through verified completion including censored work; #206 separates change from rerun variance. #222 adds an identification test: could this particular controllable operation have changed that outcome, holding the workload and verified output fixed?
 

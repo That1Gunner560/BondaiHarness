@@ -18,4 +18,4 @@ remainingWork: Confirm adapter-specific edge-to-backtrace coverage only if a CMa
 experimentProposals: E22/E19 proposed refinement, two-configuration stale-branch comparison; unrun.
 followUpLeads: None queued.
 allocationRequests: None.
-Suggested realized usefulness: 5/10 (changes an attribution rule; applicability is build-system-specific, with no measured local gain).
+Changes an attribution rule; applicability is build-system-specific, with no measured local gain.

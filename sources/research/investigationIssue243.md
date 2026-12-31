@@ -1,5 +1,5 @@
 # #243: Give a busy supervisor a bounded turn
-Task261231024500. Usefulness 5/10: actionable new regression fixture, but narrowly applicable; actual Bonsai exposure and benefit unknown.
+Task261231024500. Actionable new regression fixture, but narrowly applicable; actual Bonsai exposure and benefit unknown.
 
 Decision: test a bounded drain of ready work before adding more timeout logic. A stream can always be ready, so “we await each event” is not a responsiveness guarantee. Yielding lets cancellation and verification handlers run; it does not promise either will run next.
 
