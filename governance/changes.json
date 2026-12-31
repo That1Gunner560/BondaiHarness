@@ -3004,5 +3004,71 @@
       "collaboration/tasks/task261231042039.json": "d1a18d1688442d904ab2edce9f185468a68e1a4d99422173151f239b37437025",
       "docs/experiments/backlog.md": "a5827bd5c2626d544c4bcfedbca0d016f14c1fd091564453762867944b0f32bf"
     }
+  },
+  {
+    "id": "C261231042316N01",
+    "date": "2026-12-31",
+    "summary": "Archive bounded high-priority research #152–157 and proposed/unrun local comparison refinements.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261231042316N01",
+      "S261231042316N02",
+      "S261231042316N03",
+      "S261231042316N04",
+      "S261231042316N05",
+      "S261231042316N06"
+    ],
+    "verification": "Source retrievals and limitations documented; local governance and unit suite, candidate diff check; CI and exact main readback pending.",
+    "files": {
+      "collaboration/tasks/task261231042316.json": "7f9fb6d10bb3c9a023af6ee7d090f1fba89189c4b07f4cfe4641a409a8d85e2c",
+      "docs/experiments/backlog.md": "7ff1ec70dd93a4b6e348e0abc19123b9b4bc0c5871f73bbea486b5955194a5a6"
+    }
+  },
+  {
+    "id": "C261231181445N01",
+    "date": "2026-12-31",
+    "summary": "Archive high-priority research #164–169 on rule changes, cache costs, revision tests, compaction, runtime evidence and tool effects. Link six proposed comparisons.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Codex (owner scout)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D609671560904N01",
+      "D821604731592N03"
+    ],
+    "sources": [
+      "S261231181445N01",
+      "S261231181445N02",
+      "S261231181445N03",
+      "S261231181445N04",
+      "S261231181445N05",
+      "S261231181445N06"
+    ],
+    "verification": "Connector snapshot and scoped diff, 9 queue tests, exact receipt and evidence digests, generated views checked locally. Full base, branch and regression checks delegated to the Governance workflow. No runtime tests apply to this research archive.",
+    "files": {
+      "collaboration/tasks/task261231181445.json": "6bd21565c6a6d09a9bf68e631ce09833e87af33a23363970263c390199d68f22",
+      "docs/experiments/backlog.md": "6506f4cd52e4e3678e6e3d389e069b93a236a7dd46b2dc60c33e981b7787eed3"
+    }
   }
 ]

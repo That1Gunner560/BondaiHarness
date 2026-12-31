@@ -1417,3 +1417,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E23/E29 · Research lead 151
 
 **Status:** proposed/unrun. **Source:** [#151](../../sources/research/investigationIssue151.md). **Comparison:** Eligible delayed-outcome intervention causal comparison vs matched ordinary routing; distinct predictor discrimination, intervention value and independent final outcome.
+
+### E29 · Research lead 152
+
+**Status:** proposed/unrun. **Source:** [#152](../../sources/research/investigationIssue152.md). **Comparison:** Task-level paired held-out confidence sequences vs fixed task count and disjoint pilot sizing, preserve seed clustering, maximum spend and valid adaptive sampling controls.
+
+### E26 · Research lead 153
+
+**Status:** proposed/unrun. **Source:** [#153](../../sources/research/investigationIssue153.md). **Comparison:** Scripted tests vs uniform legal histories vs uncovered reachable-order pairs, same action budget and independent semantic checks.
+
+### E26 · Research lead 154
+
+**Status:** proposed/unrun. **Source:** [#154](../../sources/research/investigationIssue154.md). **Comparison:** Independent observation provenance vs merely independent reviewers; audit joint errors and shared mistaken premises against independent truth.
+
+### E08 · Research lead 155
+
+**Status:** proposed/unrun. **Source:** [#155](../../sources/research/investigationIssue155.md). **Comparison:** Before-read required-slot gate vs fixed search budget; distinguish supported slots, recoverable gaps, blocked unknowns and counterevidence.
+
+### E04 · Research lead 156
+
+**Status:** proposed/unrun. **Source:** [#156](../../sources/research/investigationIssue156.md). **Comparison:** Checkpoint coverage before recovery scope; matched actual state, continuation/rollback/restart with independent receiver evidence; count lost work and downstream resolution.
+
+### E34 · Research lead 157
+
+**Status:** proposed/unrun. **Source:** [#157](../../sources/research/investigationIssue157.md). **Comparison:** Measure one physical attempt once per resource dimension; retry distinct, receipt duplicate not spend, shared verifier cost split only after reconciliation; compare meters and allocation.
+
+### E25/E31 · Research lead 164
+
+Proposed and unrun. [#164](../../sources/research/investigationIssue164.md) · Stage new enforcement and backfill separately. Compare a revision-bound dependency check with a full rescan across stale writers, revocation, late corrections and interrupted migration.
+
+### E06/E34 · Research lead 165
+
+Proposed and unrun. [#165](../../sources/research/investigationIssue165.md) · Compare fixed AB with balanced AB/BA under verified isolation and equal priming. Inject conflicting write totals, duplicate and retry receipts. Report unknown spend, order sensitivity and cost per verified task.
+
+### E19/E28 · Research lead 166
+
+Proposed and unrun. [#166](../../sources/research/investigationIssue166.md) · Use identical final requirements with early, additive, superseding and distracting histories. Vary disclosure milestone separately from user edits. Score stage-correct behavior, retained edits and avoidable rework.
+
+### E28/E19 · Research lead 167
+
+Proposed and unrun. [#167](../../sources/research/investigationIssue167.md) · Fork two full-history continuations and one compacted continuation. Cross rule availability with actual attempted actions. Test paired histories differing in one scoped decision, then compare progress and retained behavior.
+
+### E30/E31 · Research lead 168
+
+Proposed and unrun. [#168](../../sources/research/investigationIssue168.md) · Compare incremental checks with full ordered replay and independently labelled prefixes. Inject out-of-order verification, obsolete leases, missing instrumentation and corrupt witnesses. Count false passes and unknown duration.
+
+### E31/E30 · Research lead 169
+
+Proposed and unrun. [#169](../../sources/research/investigationIssue169.md) · Inject empty success, wrong-key edits and ambiguous timeouts. Verify effects before scoring repairs. Compare raw diagnostics, error location and independently admissible alternatives at the same call cap.

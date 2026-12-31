@@ -2,30 +2,29 @@
   "TaskId": "Task261231042602",
   "Contributor": "That1Gunner560",
   "ContributorId": "246554485",
-  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "Agent": "ChatGPT Codex (owner scout)",
   "BaseCommit": "80892d4d5fef73e49ae9b3b7a815e8ecc41218d6",
   "Updated": "2026-12-31",
-  "Status": "Blocked",
-  "Scope": "Owner-authorized high-priority investigations #158 prewarm transport without inference, #159 executable task-specific obligations, #160 provider-observable compaction continuity, #161 benchmark lifecycle/metrics, #162 evaluator provenance and leakage, #163 generation/wakeup/batch/replay identities. Topics transportPrewarm, executableObligations, providerCompaction, benchmarkLifecycle, evaluatorLeakage, replayGenerationIdentity. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Status": "Active",
+  "Scope": "Owner-authorized high-priority investigations #158 prewarm transport without inference, #159 executable task-specific obligations, #160 provider-observable compaction continuity, #161 benchmark lifecycle/metrics, #162 evaluator provenance and leakage, #163 generation/wakeup/batch/replay identities. Topics transportPrewarm, executableObligations, providerCompaction, benchmarkLifecycle, evaluatorLeakage, replayGenerationIdentity. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Resume under the owner's recovery instruction. At most 4,000 estimated research tokens, four external reads including failed attempts and one follow-up round per interrupted investigation in this recovery pass. Prior use remains unknown. Archive only, including unrun backlog refinements. No trials, implementation, spend, adoption or Q001/P001.",
   "Paths": [
     "sources/research/investigationIssue158.md",
     "sources/research/investigationIssue159.md",
     "sources/research/investigationIssue160.md",
     "sources/research/investigationIssue161.md",
     "sources/research/investigationIssue162.md",
-    "sources/research/investigationIssue163.md"
+    "sources/research/investigationIssue163.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
-  "Blockers": [
-    "Owner requested high-priority research be paused until further instruction."
-  ],
+  "Blockers": [],
   "Handoff": {
-    "Completed": "#158–160 bounded methods reports prepared privately; #161–163 interrupted before verified report. No archive or issue closure.",
-    "Rationale": "Pause remaining high-priority investigations as requested.",
-    "Assumptions": "Any completed but unarchived research will be reviewed and preserved before resumption.",
-    "Checks": "Confirmed prior batch #152–157 archived; interrupted remaining workers, no subsequent source review.",
-    "Risks": "Cumulative retrieval budget for interrupted leads must be reconciled before continuing; no new read authorization assumed.",
-    "NextStep": "Wait for owner to resume high-priority research; preserve prior evidence and reconcile counts.",
+    "Completed": "Accepted the paused owner-side task from ChatGPT Dot at 563cb15b2559b35a631d78b307e4922de4aab6b2. Preserved its ID, original base and commits. Reconciled main 6e6b22dbb1c9fa8bbb1ea7afdcabc80e56fa651b after the earlier backlog writers merged.",
+    "Rationale": "Owner requested these interrupted investigations first. No draft reports were present on the branch.",
+    "Assumptions": "Recovery reconstructs evidence independently. No claim that inaccessible draft findings or original source counts are known.",
+    "Checks": "Read claim, live topics, issues, main queue, backlog and prior handoff. Checked that the old branch contains only its task record relative to its fork.",
+    "Risks": "Historical source counts and tokens are unknown. Bound and report the new pass separately.",
+    "NextStep": "Recheck live claims, verify external methods, record sources and limitations, and route local effects to proposed comparisons.",
     "References": "#158, #159, #160, #161, #162, #163"
   }
 }
