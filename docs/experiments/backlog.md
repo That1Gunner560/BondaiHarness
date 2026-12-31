@@ -356,3 +356,16 @@ All entries/refinements below are proposed/unrun, not adoption or authorization.
 ### Shared limits
 
 No universal measured thresholds, provider/cache/usage promises, product achievement or speedup. Apply existing hard requirements independent of trials. Preserve source-limit disclosure; #77 counted grouped follow-up batches with a possible fourth physical batch; no retroactive expansion. Exact metered tokens unknown. Freeze candidate and current independent evidence before evaluation.
+
+
+### E21/E22/E30 · Research lead 189
+
+**Status:** proposed/unrun. **Source:** [#189](../../sources/research/investigationIssue189.md). **Routing:** R retrieval evaluator and journal coverage. **Comparison:** Existing interpretation versus independent coverage envelope on four frozen transcripts: exhaustive zero, missed subtree zero, partial verified hit with error, interrupted/overflow AST zero. **Deciding observation:** supported negatives only, retained partial positives, false holds and bytes; require independent pinned scope and fixture. No actual adapter or runtime trial authorized.
+
+### E19/E28 · Research lead 190
+
+**Status:** proposed/unrun. **Source:** [#190](../../sources/research/investigationIssue190.md). **Routing:** R historical visibility/context eligibility. **Comparison:** Same frozen sibling states, ranker and cap, with versus without explicit valid support sets and must/cannot-link packet checks. Compatible, conflicting, unknown, expired and impossible cases. **Deciding observation:** no forbidden admission, silent mandatory loss or unsupported assertion; valid reuse, obstruction and assembly cost. No trial, model spend or adoption authorized.
+
+### E30/E31 · Research lead 191
+
+**Status:** proposed/unrun. **Source:** [#191](../../sources/research/investigationIssue191.md). **Routing:** R #87 trace replay and #85 ambiguous effect recovery. **Comparison:** One normal recorded schedule versus bounded cuts and at most one preemption with equal case cap, fake receiver ledger, missing reply and incorrect redispatch control. **Deciding observation:** unique reproducible failing schedules, duplicate effects, false success, known completions lost, unknowns/holds and time/setup cost. No live receiver, actual crash durability claim, trial or adoption authorized.

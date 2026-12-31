@@ -5,7 +5,7 @@
   "Agent": "ChatGPT Dot (strongest available high-effort research agents)",
   "BaseCommit": "f70fad0595e8529c98583652e353d6767c3aaa23",
   "Updated": "2026-12-31",
-  "Status": "Active",
+  "Status": "Review",
   "Scope": "Owner explicitly authorized investigation of normal-priority research leads first (override normal priority ordering for this batch). Scoped external review of #189 missing evidence/negative claims, #190 branch-specific context eligibility and hard consistency, #191 deterministic crash/concurrency testing. Topics evidenceCompleteness, branchScope, inference, runtimeFaultRecovery. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation scout limits 4000 estimated research tokens, 4 source reads, 1 follow-up round; strongest available model at high effort, explicitly owner-authorized fallback; measured usage unknown. Archive bounded findings and proposed/unrun local test refinements only if necessary; no live experiment, runtime code, implementation, product adoption, spending or deferred Q001/P001 work. Include proposed/unrun refinements to existing comparison IDs where external research establishes a specific local discriminator.",
   "Paths": [
     "sources/research/investigationIssue189.md",
@@ -16,12 +16,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Astra 6.2 high launched successfully for #189–191; #189 external review returned.",
-    "Rationale": "Owner requested normal-priority first and Astra 6.3 high. Do not silently substitute.",
-    "Assumptions": "Existing research leads remain open; no model outcome or research source evidence established.",
-    "Checks": "Three exact-model launch attempts rejected before research, including one fresh turn without attached computer. No source reads, no runtime tests, no changes to main.",
-    "Risks": "No research results; another agent should not interpret this as an investigated or completed lead.",
-    "NextStep": "Run bounded investigations and archive verified findings.",
-    "References": "#189, #190, #191; D243359284510N02–N03 and D821604731592N01–N04."
+    "Completed": "Bounded external reviews for #189–191, three source notes and proposed/unrun refinements of existing E IDs.",
+    "Rationale": "Choose scope-aware negative claims, branch-valid support sets and deterministic counterfactual schedules; no adoption by archive.",
+    "Assumptions": "Current G1 baseline and adapter instrumentation remain unverified.",
+    "Checks": "Base and initial sealed candidate passed governance and all 65 regression tests. Re-seal final handoff and verify exact result before publishing. Source reads #189 4/4, #190 6/4, #191 5/4 including repeated retrievals; actual tokens unknown. No live harness tests.",
+    "Risks": "Reports are external evidence/inference, not measured Bonsai outcomes. Budget overrun on repeated retrievals disclosed.",
+    "NextStep": "Verify sealed candidate, merge eligible evidence and backlog proposals, verify main and close resolved external leads.",
+    "References": "#189–191; S261231020200N01–N03; E21/E22/E30, E19/E28, E30/E31."
   }
 }
