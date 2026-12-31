@@ -2839,5 +2839,38 @@
       "collaboration/tasks/task261231040517.json": "c59f88dbe2eaa6d22fd43a9d419098709c541d92f0b46941f10f170c15511b1c",
       "docs/experiments/backlog.md": "68ae56972ce9a9aac9c09cc21566f45a86a96b3455a0a5d84d43d2eb40a3032f"
     }
+  },
+  {
+    "id": "C261231040929N01",
+    "date": "2026-12-31",
+    "summary": "Archive bounded high-priority research #122–127 and proposed/unrun local comparison refinements.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261231040929N01",
+      "S261231040929N02",
+      "S261231040929N03",
+      "S261231040929N04",
+      "S261231040929N05",
+      "S261231040929N06"
+    ],
+    "verification": "Source retrievals and limitations documented; local governance and unit suite, candidate diff check; CI and exact main readback pending.",
+    "files": {
+      "collaboration/tasks/task261231040929.json": "08bc2d41f355ca617a4e7afd8df7ee0235d3cca864d62d5e2da577df594cbec1",
+      "docs/experiments/backlog.md": "7fa2265cf49a3c7f8833fa60b936ea80eb2af43fd8c072ef38945d413b8856b4"
+    }
   }
 ]
