@@ -124,3 +124,6 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261231020200N01** · recommendation · [Issue 189 — evidence coverage and negative claims](research/investigationIssue189.md)
 - **S261231020200N02** · recommendation · [Issue 190 — branch-scoped deductions and packet constraints](research/investigationIssue190.md)
 - **S261231020200N03** · recommendation · [Issue 191 — bounded deterministic recovery schedules](research/investigationIssue191.md)
+- **S261231021005N01** · recommendation · [Issue 192 — liveness and task progress deadlines](research/investigationIssue192.md)
+- **S261231021005N02** · recommendation · [Issue 193 — marginal reviewer yield](research/investigationIssue193.md)
+- **S261231021005N03** · recommendation · [Issue 194 — obligation-complete evidence selection](research/investigationIssue194.md)
