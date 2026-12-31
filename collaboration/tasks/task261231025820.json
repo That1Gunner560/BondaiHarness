@@ -5,20 +5,21 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "a2dce09d3ec2afe960542929250bd88162ff42d1",
   "Updated": "2026-12-31",
-  "Status": "Claimed",
-  "Scope": "Owner-authorized normal-priority investigations #260 risk-sensitive review allocation, #261 verification environment isolation, #262 source-bound code knowledge/executable docs, #263 artifact-exclusive coordination, #264 verifier evidence provenance, #265 model-specific planning modes. Topics reviewAllocation, verifierIsolation, executableDocs, artifactCoordination, evidenceInterpretation, planningModes. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no runtime trial, implementation, adoption, spend, deferred Q001/P001 or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #260 risk-sensitive review allocation, #261 verification environment isolation, #262 source-bound code knowledge/executable docs, #263 artifact-exclusive coordination, #264 verifier evidence provenance, #265 model-specific planning modes. Topics reviewAllocation, verifierIsolation, executableDocs, artifactCoordination, evidenceInterpretation, planningModes. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no runtime trial, implementation, adoption, spend, deferred Q001/P001 or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements. No subjective numerical ratings in archive.",
   "Paths": [
     "sources/research/investigationIssue260.md",
     "sources/research/investigationIssue261.md",
     "sources/research/investigationIssue262.md",
     "sources/research/investigationIssue263.md",
     "sources/research/investigationIssue264.md",
-    "sources/research/investigationIssue265.md"
+    "sources/research/investigationIssue265.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
+    "Completed": "Bounded external reviews returning.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
