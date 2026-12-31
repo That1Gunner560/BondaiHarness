@@ -685,3 +685,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E10 · Research lead 271
 
 **Status:** proposed/unrun. **Source:** [#271](../../sources/research/investigationIssue271.md). **Comparison:** Normal verification vs matched random and consequence-selected premise checks; count false assumptions that would alter the decision and validated outcomes.
+
+### E16 · Research lead 272
+
+**Status:** proposed/unrun. **Source:** [#272](../../sources/research/investigationIssue272.md). **Comparison:** Matched evidence order × assurance framing; reconstruct actual patch behavior before author rationale, then compare against requirements. Measure defect detection and false positives at fixed budget.
+
+### E10 · Research lead 273
+
+**Status:** proposed/unrun. **Source:** [#273](../../sources/research/investigationIssue273.md). **Comparison:** Compare unchanged tree, first correct patch and final patch with per-snapshot adjudication versus known minimal repair controls; measure post-correctness edits and time while preserving required verification.
+
+### E06 · Research lead 274
+
+**Status:** proposed/unrun. **Source:** [#274](../../sources/research/investigationIssue274.md). **Comparison:** Compare all alerts, subject-only coalescing and revision-sensitive deduplication; measure interruptions only after changed-evidence coverage and mandatory notices hold.
+
+### E16 · Research lead 275
+
+**Status:** proposed/unrun. **Source:** [#275](../../sources/research/investigationIssue275.md). **Comparison:** Fixed-order versus ranked cheap rejection predicates against identical exhaustive reference; distinguish skipped checks from passes, explain narrow failure and handle thresholds.
+
+### E10 · Research lead 276
+
+**Status:** proposed/unrun. **Source:** [#276](../../sources/research/investigationIssue276.md). **Comparison:** Compare ordinary assertions, boundary deltas and caller-outcome-confirmed deltas for undocumented contracts, exceptions and actual affected callers at matched review cost.
+
+### E11 · Research lead 277
+
+**Status:** proposed/unrun. **Source:** [#277](../../sources/research/investigationIssue277.md). **Comparison:** Prompt-only, schema-only and joint wording changes against strongest single-channel baseline; replay counterfactual actions, evaluate actual tool behavior and semantic validity, not just valid JSON.
+
+### E07 · Research lead 278
+
+**Status:** proposed/unrun. **Source:** [#278](../../sources/research/investigationIssue278.md). **Comparison:** Compare architecture-target witness against unchanged green baseline and independently valid alternative designs; reject no-op refactors without rejecting valid alternatives.
+
+### E30 · Research lead 279
+
+**Status:** proposed/unrun. **Source:** [#279](../../sources/research/investigationIssue279.md). **Comparison:** Observation-only versus recorded-but-hidden prediction versus prospective discrepancy routing; matched costs, required checks and attribution controls.
+
+### E08 · Research lead 280
+
+**Status:** proposed/unrun. **Source:** [#280](../../sources/research/investigationIssue280.md). **Comparison:** Compact-only, fixed larger chunks and late expansion; measure complete first-response evidence coverage at fixed budgets and retrieval cost.
+
+### E06/E16 · Research lead 281
+
+**Status:** proposed/unrun. **Source:** [#281](../../sources/research/investigationIssue281.md). **Comparison:** No cue vs fixed-time cue vs first-edit opportunity, with equal single-cue budget, unchanged mandatory gates and separate timely visibility and intent incorporation.
+
+### E14/E33 · Research lead 282
+
+**Status:** proposed/unrun. **Source:** [#282](../../sources/research/investigationIssue282.md). **Comparison:** Compare whole-snapshot, whole-record revision checks and owned-field intents applied against current state; serial reference, cross-field invariant and atomic commit.
+
+### E05 · Research lead 283
+
+**Status:** proposed/unrun. **Source:** [#283](../../sources/research/investigationIssue283.md). **Comparison:** Deterministic elision vs on-demand and host-gated exact recall, plus exposure duration ablation; compare verified success, tokens and recall cost.
