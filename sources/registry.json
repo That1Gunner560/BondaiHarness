@@ -2686,5 +2686,53 @@
     "path": "sources/research/investigationIssue409.md",
     "origin": "External methods note Task261231035658, https://github.com/That1Gunner560/BondaiHarness/issues/409; verification and limitations in note; no adoption.",
     "sha256": "2d82a301ed6b1fa82a58363ac44e0f63f6e1574abe2c1bffb40cd4d06453ef85"
+  },
+  {
+    "id": "S261231035938N01",
+    "kind": "recommendation",
+    "title": "Issue 410 — Retrieve the distinguishing fact for a known confusion pair",
+    "path": "sources/research/investigationIssue410.md",
+    "origin": "External methods note Task261231035938, https://github.com/That1Gunner560/BondaiHarness/issues/410; verification and limitations in note; no adoption.",
+    "sha256": "db7c497869e5d5c16615daab15558afe6e86110799eaff0984939dd99c5527ef"
+  },
+  {
+    "id": "S261231035938N02",
+    "kind": "recommendation",
+    "title": "Issue 411 — Vary the task framing, not its obligations",
+    "path": "sources/research/investigationIssue411.md",
+    "origin": "External methods note Task261231035938, https://github.com/That1Gunner560/BondaiHarness/issues/411; verification and limitations in note; no adoption.",
+    "sha256": "dcd23e875db46973a18cb9911c8bf7bf86a35decd700abd44d874de526bd0fa7"
+  },
+  {
+    "id": "S261231035938N03",
+    "kind": "recommendation",
+    "title": "Issue 412 — Request origin-side evidence only when the report stops at a boundary",
+    "path": "sources/research/investigationIssue412.md",
+    "origin": "External methods note Task261231035938, https://github.com/That1Gunner560/BondaiHarness/issues/412; verification and limitations in note; no adoption.",
+    "sha256": "a8e0e0fee0a416d7a3babd690dcccce7212a53470773db9aa23dc91d2d34c6fa"
+  },
+  {
+    "id": "S261231035938N04",
+    "kind": "recommendation",
+    "title": "Issue 413 — Count verified handoffs before investing in a reusable program",
+    "path": "sources/research/investigationIssue413.md",
+    "origin": "External methods note Task261231035938, https://github.com/That1Gunner560/BondaiHarness/issues/413; verification and limitations in note; no adoption.",
+    "sha256": "0242d4f9ba02f266e535ede6f24732d4f780bb7248c117dfa126ba31d3fb4d5e"
+  },
+  {
+    "id": "S261231035938N05",
+    "kind": "recommendation",
+    "title": "Issue 414 — Compare task-matched interfaces before choosing a protocol",
+    "path": "sources/research/investigationIssue414.md",
+    "origin": "External methods note Task261231035938, https://github.com/That1Gunner560/BondaiHarness/issues/414; verification and limitations in note; no adoption.",
+    "sha256": "702493d32fc06d386725d0b9a6719c7def1ff4d520c90ddef9108dcfc25cd52a"
+  },
+  {
+    "id": "S261231035938N06",
+    "kind": "recommendation",
+    "title": "Issue 415 — Report what the evidence can settle",
+    "path": "sources/research/investigationIssue415.md",
+    "origin": "External methods note Task261231035938, https://github.com/That1Gunner560/BondaiHarness/issues/415; verification and limitations in note; no adoption.",
+    "sha256": "25fbb27470df1c220e04a5c154908d7c484070f982353c5e55a02518e5f30459"
   }
 ]

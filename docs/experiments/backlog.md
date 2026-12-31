@@ -1237,3 +1237,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E06 · Research lead 409
 
 **Status:** proposed/unrun. **Source:** [#409](../../sources/research/investigationIssue409.md). **Comparison:** Evaluate task facts vs team/seat/epoch-scoped notes on teammate replacement, then graph/prose with matched content; reject stale partner/permission assumptions.
+
+### E08/E22 · Research lead 410
+
+**Status:** proposed/unrun. **Source:** [#410](../../sources/research/investigationIssue410.md). **Comparison:** Targeted rival examples and distinguishing rules versus same flat evidence, then test whether hypergraph yields additional net gain; reuse #59 strata.
+
+### E36 · Research lead 411
+
+**Status:** proposed/unrun. **Source:** [#411](../../sources/research/investigationIssue411.md). **Comparison:** Constraint-preserving task formulation diversity against one equally informed baseline, separate evidence enrichment and independent obligations.
+
+### E13 · Research lead 412
+
+**Status:** proposed/unrun. **Source:** [#412](../../sources/research/investigationIssue412.md). **Comparison:** Thin client error vs matched origin-side traceback retrieval, route by where the evidence stops; compare cost and independently verified fix.
+
+### E09 · Research lead 413
+
+**Status:** proposed/unrun. **Source:** [#413](../../sources/research/investigationIssue413.md). **Comparison:** Admission replay plus peer handoff and packaging comparison, count actual verified reuse and full build cost, not catalog publication.
+
+### E11/E24 · Research lead 414
+
+**Status:** proposed/unrun. **Source:** [#414](../../sources/research/investigationIssue414.md). **Comparison:** CLI vs MCP at matched documentation, capability and batching, measure total verified task cost/latency by workload and model.
+
+### E26 · Research lead 415
+
+**Status:** proposed/unrun. **Source:** [#415](../../sources/research/investigationIssue415.md). **Comparison:** Preserve original evaluator, verified pass/fail/unknown reporting, mask decisive receipts while retaining independent truth; test valid bounds and historical obligations.
