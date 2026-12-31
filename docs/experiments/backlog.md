@@ -356,3 +356,28 @@ All entries/refinements below are proposed/unrun, not adoption or authorization.
 ### Shared limits
 
 No universal measured thresholds, provider/cache/usage promises, product achievement or speedup. Apply existing hard requirements independent of trials. Preserve source-limit disclosure; #77 counted grouped follow-up batches with a possible fourth physical batch; no retroactive expansion. Exact metered tokens unknown. Freeze candidate and current independent evidence before evaluation.
+
+
+### E21/E22/E30 · Research lead 189
+
+**Status:** proposed/unrun. **Source:** [#189](../../sources/research/investigationIssue189.md). **Routing:** R retrieval evaluator and journal coverage. **Comparison:** Existing interpretation versus independent coverage envelope on four frozen transcripts: exhaustive zero, missed subtree zero, partial verified hit with error, interrupted/overflow AST zero. **Deciding observation:** supported negatives only, retained partial positives, false holds and bytes; require independent pinned scope and fixture. No actual adapter or runtime trial authorized.
+
+### E19/E28 · Research lead 190
+
+**Status:** proposed/unrun. **Source:** [#190](../../sources/research/investigationIssue190.md). **Routing:** R historical visibility/context eligibility. **Comparison:** Same frozen sibling states, ranker and cap, with versus without explicit valid support sets and must/cannot-link packet checks. Compatible, conflicting, unknown, expired and impossible cases. **Deciding observation:** no forbidden admission, silent mandatory loss or unsupported assertion; valid reuse, obstruction and assembly cost. No trial, model spend or adoption authorized.
+
+### E30/E31 · Research lead 191
+
+**Status:** proposed/unrun. **Source:** [#191](../../sources/research/investigationIssue191.md). **Routing:** R #87 trace replay and #85 ambiguous effect recovery. **Comparison:** One normal recorded schedule versus bounded cuts and at most one preemption with equal case cap, fake receiver ledger, missing reply and incorrect redispatch control. **Deciding observation:** unique reproducible failing schedules, duplicate effects, false success, known completions lost, unknowns/holds and time/setup cost. No live receiver, actual crash durability claim, trial or adoption authorized.
+
+### E04/E30 · Research lead 192
+
+**Status:** proposed/unrun. **Source:** [#192](../../sources/research/investigationIssue192.md). **Comparison:** global last-activity timeout versus per-obligation monotonic deadlines with bounded receiver reconciliation on synthetic duplicate heartbeat, queued progress, unrelated traffic, verified hold, stale epoch and opaque outcome cases. **Deciding observation:** fewer false alerts/missed gaps, bounded delay and no unauthorized duplicate effects; measure observer CPU/state and unnecessary restarts. No trial or implementation authorized.
+
+### E16 · Research lead 193
+
+**Status:** proposed/unrun. **Source:** [#193](../../sources/research/investigationIssue193.md). **Comparison:** matched frozen diffs and first review, blind repeat incumbent versus candidate reviewer at same comment/budget ceilings. Pool independently adjudicated novel findings on common denominator; report incremental confirmed serious defects, joint misses, false alarms, cost/latency. **Deciding observation:** paired gain under prespecified cost and protected checks. E26 role controls fixed. No trial or adoption.
+
+### E21 · Research lead 194
+
+**Status:** proposed/unrun. **Source:** [#194](../../sources/research/investigationIssue194.md). **Comparison:** fixed snapshots, candidate pool and budget: current ranker versus source quota versus obligation-witness bundle selection. Use independently labeled simultaneous requirements and separate oracle ceiling; record all-obligation success, false completeness, source coverage, tokens, latency, downstream correctness. **Deciding observation:** improved complete evidence at equal cost without worse false completeness or verified outcome. No trial or adoption.

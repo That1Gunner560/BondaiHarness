@@ -918,5 +918,53 @@
     "path": "sources/archive/bonsaiContextGraph.html",
     "origin": "ChatGPT, 2026-12-28. Complete Bonsai-Context-Graph.html from the owner-supplied Bonsai design materials, archived under the project naming convention with original bytes intact. Proposal only. The example is illustrative.",
     "sha256": "ee6c41825776448b1b4a3823783dbe89bc433fc11de223c35c536ba0de587726"
+  },
+  {
+    "id": "S261231020200N01",
+    "kind": "recommendation",
+    "title": "Issue 189 — evidence coverage and negative claims",
+    "path": "sources/research/investigationIssue189.md",
+    "origin": "External methods note for Task261231020200 and research lead https://github.com/That1Gunner560/BondaiHarness/issues/189; reviewed primary evidence, limits and budget counters in note. No private data or adoption.",
+    "sha256": "2737c731ea94b4db0bce0c86910402c3de0b44b39bdf70e0e40e3ce37e87685d"
+  },
+  {
+    "id": "S261231020200N02",
+    "kind": "recommendation",
+    "title": "Issue 190 — branch-scoped deductions and packet constraints",
+    "path": "sources/research/investigationIssue190.md",
+    "origin": "External methods note for Task261231020200 and research lead https://github.com/That1Gunner560/BondaiHarness/issues/190; reviewed primary evidence, limits and budget counters in note. No private data or adoption.",
+    "sha256": "63fb67f545e193437b4316549d282401a1688f1f44cd91e587dfc0305da3dab2"
+  },
+  {
+    "id": "S261231020200N03",
+    "kind": "recommendation",
+    "title": "Issue 191 — bounded deterministic recovery schedules",
+    "path": "sources/research/investigationIssue191.md",
+    "origin": "External methods note for Task261231020200 and research lead https://github.com/That1Gunner560/BondaiHarness/issues/191; reviewed primary evidence, limits and budget counters in note. No private data or adoption.",
+    "sha256": "d7e5e3cbac7aa0ec48900a5362d0e79be9802451b2ec246a9e4c50fe1deefaba"
+  },
+  {
+    "id": "S261231021005N01",
+    "kind": "recommendation",
+    "title": "Issue 192 — liveness and task progress deadlines",
+    "path": "sources/research/investigationIssue192.md",
+    "origin": "External methods note for Task261231021005 and https://github.com/That1Gunner560/BondaiHarness/issues/192; primary evidence, limits and research counters within note; no adoption.",
+    "sha256": "b541e9ee3dfdee77e386435d2137d5db4f6615621ea93a317ae77c34e929d8b0"
+  },
+  {
+    "id": "S261231021005N02",
+    "kind": "recommendation",
+    "title": "Issue 193 — marginal reviewer yield",
+    "path": "sources/research/investigationIssue193.md",
+    "origin": "External methods note for Task261231021005 and https://github.com/That1Gunner560/BondaiHarness/issues/193; primary evidence, limits and research counters within note; no adoption.",
+    "sha256": "75039d860640cedc5c82c8f1b8aa146046abc1203cab720f9a7b22f892655939"
+  },
+  {
+    "id": "S261231021005N03",
+    "kind": "recommendation",
+    "title": "Issue 194 — obligation-complete evidence selection",
+    "path": "sources/research/investigationIssue194.md",
+    "origin": "External methods note for Task261231021005 and https://github.com/That1Gunner560/BondaiHarness/issues/194; primary evidence, limits and research counters within note; no adoption.",
+    "sha256": "fd3399c6c2d375ce82ff663340a681c9a5986df0d87548b4100a68bead752374"
   }
 ]
