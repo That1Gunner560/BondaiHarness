@@ -1045,3 +1045,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E30 · Research lead 361
 
 **Status:** proposed/unrun. **Source:** [#361](../../sources/research/investigationIssue361.md). **Comparison:** Per-stream contract reducer vs universal append/overwrite, terminal snapshot versus delta-only output and terminal failure controls, independently witnessed completeness.
+
+### E27 · Research lead 362
+
+**Status:** proposed/unrun. **Source:** [#362](../../sources/research/investigationIssue362.md). **Comparison:** Stable mutant panel and kill-set preservation vs regenerated denominator and aggregate score; independently measure real-defect discovery and qualified compiler pruning.
+
+### E10 · Research lead 363
+
+**Status:** proposed/unrun. **Source:** [#363](../../sources/research/investigationIssue363.md). **Comparison:** Structural checks vs documented ordinary examples vs disagreement-targeted semantic pairs; independently label source/request/effect.
+
+### E26/E29 · Research lead 364
+
+**Status:** proposed/unrun. **Source:** [#364](../../sources/research/investigationIssue364.md). **Comparison:** Versioned false-pass witness augmentation and cross-version anchor replay, positive alternative repairs and selection-pressure controls.
+
+### E06 · Research lead 365
+
+**Status:** proposed/unrun. **Source:** [#365](../../sources/research/investigationIssue365.md). **Comparison:** Exhaustive mailbox search vs indexed and proven fresh reference lookup; reused-ID, interrupted-session and control-message fallbacks.
+
+### E30 · Research lead 366
+
+**Status:** proposed/unrun. **Source:** [#366](../../sources/research/investigationIssue366.md). **Comparison:** Cross stale derivation vs damaged transport/repeated restore, actual consumer parity and prerequisite-checked incremental transfer vs full permitted snapshot.
+
+### E30 · Research lead 367
+
+**Status:** proposed/unrun. **Source:** [#367](../../sources/research/investigationIssue367.md). **Comparison:** Selected-output producer and shaping-request reference, durable spill outcome replay vs actual writes/readback, source disposition with identical-answer controls.

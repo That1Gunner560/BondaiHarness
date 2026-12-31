@@ -2302,5 +2302,53 @@
     "path": "sources/research/investigationIssue361.md",
     "origin": "External methods note Task261231033640, https://github.com/That1Gunner560/BondaiHarness/issues/361; verification and limitations in note; no adoption.",
     "sha256": "6b5c874440babcb8f76e0c026db65ae5bc2fde4a6be28b753e86c8ecc0d6edf1"
+  },
+  {
+    "id": "S261231033912N01",
+    "kind": "recommendation",
+    "title": "Issue 362 — Compare replacement tests by the specific mutants they still kill, not just their score",
+    "path": "sources/research/investigationIssue362.md",
+    "origin": "External methods note Task261231033912, https://github.com/That1Gunner560/BondaiHarness/issues/362; verification and limitations in note; no adoption.",
+    "sha256": "29f51d604bfb7759a15f3d2462a1b90e8939ca074745f7ec6ccfff5f99a0228c"
+  },
+  {
+    "id": "S261231033912N02",
+    "kind": "recommendation",
+    "title": "Issue 363 — Challenge a documented constraint with a case the schema accepts",
+    "path": "sources/research/investigationIssue363.md",
+    "origin": "External methods note Task261231033912, https://github.com/That1Gunner560/BondaiHarness/issues/363; verification and limitations in note; no adoption.",
+    "sha256": "1685246326da0563c9fb9696d2200b064962138bf982ddb7da21b8bf21d23077"
+  },
+  {
+    "id": "S261231033912N03",
+    "kind": "recommendation",
+    "title": "Issue 364 — Version a benchmark when new evidence changes what a pass means",
+    "path": "sources/research/investigationIssue364.md",
+    "origin": "External methods note Task261231033912, https://github.com/That1Gunner560/BondaiHarness/issues/364; verification and limitations in note; no adoption.",
+    "sha256": "dad170a0202042bf43337cbe041b11396642cd6fe2f11ed158384f028fff4662"
+  },
+  {
+    "id": "S261231033912N04",
+    "kind": "recommendation",
+    "title": "Issue 365 — Skip mailbox history only when no older event could match the request",
+    "path": "sources/research/investigationIssue365.md",
+    "origin": "External methods note Task261231033912, https://github.com/That1Gunner560/BondaiHarness/issues/365; verification and limitations in note; no adoption.",
+    "sha256": "d6373c456b67fc166e5647130c87ebb591ad204cd713d596b5c7b7e0f3766889"
+  },
+  {
+    "id": "S261231033912N05",
+    "kind": "recommendation",
+    "title": "Issue 366 — An intact artifact can still be stale, and a fresh producer can still deliver damaged evidence",
+    "path": "sources/research/investigationIssue366.md",
+    "origin": "External methods note Task261231033912, https://github.com/That1Gunner560/BondaiHarness/issues/366; verification and limitations in note; no adoption.",
+    "sha256": "195b14e21c1c11868ed2a7be8f31bc08b4ef6f132f9831bbd4db4ec92ecc6781"
+  },
+  {
+    "id": "S261231033912N06",
+    "kind": "recommendation",
+    "title": "Issue 367 — Preserve the selected output's origin and the spill result replay actually observed",
+    "path": "sources/research/investigationIssue367.md",
+    "origin": "External methods note Task261231033912, https://github.com/That1Gunner560/BondaiHarness/issues/367; verification and limitations in note; no adoption.",
+    "sha256": "a5558834b3a879e98444e9dea4f24447377279f0c98d5fda561879843caec2e9"
   }
 ]
