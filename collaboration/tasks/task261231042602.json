@@ -5,7 +5,7 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "80892d4d5fef73e49ae9b3b7a815e8ecc41218d6",
   "Updated": "2026-12-31",
-  "Status": "Active",
+  "Status": "Blocked",
   "Scope": "Owner-authorized high-priority investigations #158 prewarm transport without inference, #159 executable task-specific obligations, #160 provider-observable compaction continuity, #161 benchmark lifecycle/metrics, #162 evaluator provenance and leakage, #163 generation/wakeup/batch/replay identities. Topics transportPrewarm, executableObligations, providerCompaction, benchmarkLifecycle, evaluatorLeakage, replayGenerationIdentity. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
   "Paths": [
     "sources/research/investigationIssue158.md",
@@ -16,14 +16,16 @@
     "sources/research/investigationIssue163.md"
   ],
   "DependsOn": [],
-  "Blockers": [],
+  "Blockers": [
+    "Owner requested high-priority research be paused until further instruction."
+  ],
   "Handoff": {
-    "Completed": "Claim prepared.",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "#158–160 bounded methods reports prepared privately; #161–163 interrupted before verified report. No archive or issue closure.",
+    "Rationale": "Pause remaining high-priority investigations as requested.",
+    "Assumptions": "Any completed but unarchived research will be reviewed and preserved before resumption.",
+    "Checks": "Confirmed prior batch #152–157 archived; interrupted remaining workers, no subsequent source review.",
+    "Risks": "Cumulative retrieval budget for interrupted leads must be reconciled before continuing; no new read authorization assumed.",
+    "NextStep": "Wait for owner to resume high-priority research; preserve prior evidence and reconcile counts.",
+    "References": "#158, #159, #160, #161, #162, #163"
   }
 }
