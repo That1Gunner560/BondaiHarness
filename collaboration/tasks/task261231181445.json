@@ -5,7 +5,7 @@
   "Agent": "ChatGPT Codex (owner scout)",
   "BaseCommit": "484da21e8aeda5a160b7c043b62779e462e13223",
   "Updated": "2026-12-31",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Owner-requested high-priority research #164–169. Compare versioned rule enforcement, cache accounting, revision timing, context fidelity, incomplete monitor evidence and tool effect checks. Topics policyVersions, cacheAccounting, requirementEvolution, compactionEvaluation, runtimeConformance, toolFailure. D006, D243359284510N02, D297162547456N01, D609671560904N01, D821604731592N03. Scope is evidence notes and proposed local comparisons only. Per investigation scout ceiling 4,000 estimated tokens, 4 external reads including failed opens, 1 follow-up round, actual tokens unknown. Prior discovery separate. No runtime edits, new spend, trials, adoption, Q001/P001, or concurrent work on #158–163.",
   "Paths": [
     "sources/research/investigationIssue164.md",
@@ -19,12 +19,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Checked open leads, published claims, notices, holds and recent archives. #158–163 have a separate blocked claim and unreconciled external reads.",
-    "Rationale": "Take the first six unclaimed high-priority questions in issue order.",
-    "Assumptions": "No verified local baseline or traces. Unverified mechanisms stay labelled.",
-    "Checks": "GitHub connector checked main, current issues, branch receipts, PRs, approval evidence and backlog.",
-    "Risks": "External results may not transfer to the harness.",
-    "NextStep": "Recheck overlap, verify bounded primary sources and archive findings with local comparisons.",
-    "References": "#164, #165, #166, #167, #168, #169"
+    "Completed": "Recorded six methods comparisons and linked proposed experiments. No harness change or trial.",
+    "Rationale": "Separate transferable controls from effects that only matched Bonsai runs can establish. Preserve the earlier paused claim separately.",
+    "Assumptions": "No implementation baseline, price, provider visibility or local effect is assumed.",
+    "Checks": "Connector snapshot and scoped diff, 9 queue tests, exact receipt and evidence digests, generated views checked locally. Full base, branch and regression checks delegated to the Governance workflow. No runtime tests apply to this research archive.",
+    "Risks": "Several pointers were inaccessible. Coverage and extrapolations are identified in each report.",
+    "NextStep": "Verify PR checks and main content before retiring the external questions. Keep all proposed trials unrun pending authorization.",
+    "References": "#164, #165, #166, #167, #168, #169. S261231181445N01, S261231181445N02, S261231181445N03, S261231181445N04, S261231181445N05, S261231181445N06"
   }
 }

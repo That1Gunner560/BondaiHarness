@@ -1441,3 +1441,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E34 · Research lead 157
 
 **Status:** proposed/unrun. **Source:** [#157](../../sources/research/investigationIssue157.md). **Comparison:** Measure one physical attempt once per resource dimension; retry distinct, receipt duplicate not spend, shared verifier cost split only after reconciliation; compare meters and allocation.
+
+### E25/E31 · Research lead 164
+
+Proposed and unrun. [#164](../../sources/research/investigationIssue164.md) · Stage new enforcement and backfill separately. Compare a revision-bound dependency check with a full rescan across stale writers, revocation, late corrections and interrupted migration.
+
+### E06/E34 · Research lead 165
+
+Proposed and unrun. [#165](../../sources/research/investigationIssue165.md) · Compare fixed AB with balanced AB/BA under verified isolation and equal priming. Inject conflicting write totals, duplicate and retry receipts. Report unknown spend, order sensitivity and cost per verified task.
+
+### E19/E28 · Research lead 166
+
+Proposed and unrun. [#166](../../sources/research/investigationIssue166.md) · Use identical final requirements with early, additive, superseding and distracting histories. Vary disclosure milestone separately from user edits. Score stage-correct behavior, retained edits and avoidable rework.
+
+### E28/E19 · Research lead 167
+
+Proposed and unrun. [#167](../../sources/research/investigationIssue167.md) · Fork two full-history continuations and one compacted continuation. Cross rule availability with actual attempted actions. Test paired histories differing in one scoped decision, then compare progress and retained behavior.
+
+### E30/E31 · Research lead 168
+
+Proposed and unrun. [#168](../../sources/research/investigationIssue168.md) · Compare incremental checks with full ordered replay and independently labelled prefixes. Inject out-of-order verification, obsolete leases, missing instrumentation and corrupt witnesses. Count false passes and unknown duration.
+
+### E31/E30 · Research lead 169
+
+Proposed and unrun. [#169](../../sources/research/investigationIssue169.md) · Inject empty success, wrong-key edits and ambiguous timeouts. Verify effects before scoring repairs. Compare raw diagnostics, error location and independently admissible alternatives at the same call cap.

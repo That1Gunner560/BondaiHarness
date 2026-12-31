@@ -3094,5 +3094,53 @@
     "path": "sources/research/investigationIssue157.md",
     "origin": "External methods note Task261231042316, https://github.com/That1Gunner560/BondaiHarness/issues/157; verification and limitations in note; no adoption.",
     "sha256": "aaf5b03ceee4887fea8706d78246531f87af6d771586b10ba3134bebf2380a8f"
+  },
+  {
+    "id": "S261231181445N01",
+    "kind": "recommendation",
+    "title": "Issue 164 — Apply revised rules without certifying unchecked history",
+    "path": "sources/research/investigationIssue164.md",
+    "origin": "Bounded external methods review, Task261231181445, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/164. Evidence, limitations and unrun comparison in note.",
+    "sha256": "62ea2573ad1807b1f949366c2e8c25d75a22c9e0eba35a20858942312258321b"
+  },
+  {
+    "id": "S261231181445N02",
+    "kind": "recommendation",
+    "title": "Issue 165 — Separate cache savings from warm-run carryover",
+    "path": "sources/research/investigationIssue165.md",
+    "origin": "Bounded external methods review, Task261231181445, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/165. Evidence, limitations and unrun comparison in note.",
+    "sha256": "5f35dfe9fe87eb6ea24ba63e82273486b9504b00ba22fc6dc8795716d22b4b7a"
+  },
+  {
+    "id": "S261231181445N03",
+    "kind": "recommendation",
+    "title": "Issue 166 — Isolate requirement changes from ordinary feature growth",
+    "path": "sources/research/investigationIssue166.md",
+    "origin": "Bounded external methods review, Task261231181445, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/166. Evidence, limitations and unrun comparison in note.",
+    "sha256": "2a4456a1fdcb93e9006068366eabe4bd4d0da6eb1a68e9f2504c2c04060c4ec1"
+  },
+  {
+    "id": "S261231181445N04",
+    "kind": "recommendation",
+    "title": "Issue 167 — Measure what the agent does after compaction",
+    "path": "sources/research/investigationIssue167.md",
+    "origin": "Bounded external methods review, Task261231181445, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/167. Evidence, limitations and unrun comparison in note.",
+    "sha256": "c57d0db212df5bc81e2352f50f9522e688315ac33cacf5dfeaa60cab9985fbea"
+  },
+  {
+    "id": "S261231181445N05",
+    "kind": "recommendation",
+    "title": "Issue 168 — Keep incomplete trace evidence distinct from a pass",
+    "path": "sources/research/investigationIssue168.md",
+    "origin": "Bounded external methods review, Task261231181445, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/168. Evidence, limitations and unrun comparison in note.",
+    "sha256": "d64de01034602ae48f6d3b79c6b06bf23ec21aaa24e873c69a0aa6842ea8dfb0"
+  },
+  {
+    "id": "S261231181445N06",
+    "kind": "recommendation",
+    "title": "Issue 169 — Check tool effects and give verifiable repair options",
+    "path": "sources/research/investigationIssue169.md",
+    "origin": "Bounded external methods review, Task261231181445, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/169. Evidence, limitations and unrun comparison in note.",
+    "sha256": "a790aa18740a028b69b751d95b7515a48cba47823111121681c5dae5617679f6"
   }
 ]

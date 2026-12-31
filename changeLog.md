@@ -82,6 +82,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-31 · C261231181445N01
+
+Archive high-priority research #164–169 on rule changes, cache costs, revision tests, compaction, runtime evidence and tool effects. Link six proposed comparisons.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task261231181445.json) (GitHub ID 246554485) · **Agent** ChatGPT Codex (owner scout)
+
+Type **research** · Generation **shared** · System **harness** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D297162547456N01, D609671560904N01, D821604731592N03
+
+Connector snapshot and scoped diff, 9 queue tests, exact receipt and evidence digests, generated views checked locally. Full base, branch and regression checks delegated to the Governance workflow. No runtime tests apply to this research archive.
+
 ### Change · 2026-12-31 · C261231042316N01
 
 Archive bounded high-priority research #152–157 and proposed/unrun local comparison refinements.
