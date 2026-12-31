@@ -1273,3 +1273,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E10/E26 · Research lead 421
 
 **Status:** proposed/unrun. **Source:** [#421](../../sources/research/investigationIssue421.md). **Comparison:** Aggregate green vs exact-head/name vs contract-aware check classification across changing heads/test-merge, reruns, superseded suites, missing/optional checks and skipped jobs.
+
+### E40 · Research lead 116
+
+**Status:** proposed/unrun. **Source:** [#116](../../sources/research/investigationIssue116.md). **Comparison:** Retire old policy only after delayed callbacks accounted for; compare generation retirement and late callback handoff separately from model upgrade screening.
+
+### E26/E33 · Research lead 117
+
+**Status:** proposed/unrun. **Source:** [#117](../../sources/research/investigationIssue117.md). **Comparison:** Paired model-by-harness matrix independent execution ledger, matched short/long task stages; distinguish execution delivery from incorrect result.
+
+### E14 · Research lead 118
+
+**Status:** proposed/unrun. **Source:** [#118](../../sources/research/investigationIssue118.md). **Comparison:** Operation-aware dispatch versus current edit path under stale, partial and missing-preimage cases; mixed operations, all-or-nothing publication vs best-effort undo.
+
+### E10/E30 · Research lead 119
+
+**Status:** proposed/unrun. **Source:** [#119](../../sources/research/investigationIssue119.md). **Comparison:** Match exact corrective witness to revision and current integration candidate, including cross-file correction and stale thread closure controls.
+
+### E05 · Research lead 120
+
+**Status:** proposed/unrun. **Source:** [#120](../../sources/research/investigationIssue120.md). **Comparison:** Lifetime compaction vs preserving cached prefix, charge summary construction, rereads and persistent memory over whole task; source-filtered rereading control.
+
+### E05 · Research lead 121
+
+**Status:** proposed/unrun. **Source:** [#121](../../sources/research/investigationIssue121.md). **Comparison:** Eager rewriting vs prefix-stable eager vs prefix-stable batched optional history updates; isolate prefix loss, cache residency, prefill and verified completion.
+
+### E30/E31 · Research lead 122
+
+**Status:** proposed/unrun. **Source:** [#122](../../sources/research/investigationIssue122.md). **Comparison:** Whole-turn discard and retry vs independently validated complete-frame salvage with history/usage gating, malformed and duplicate fragments, pending spend and effect controls.
+
+### E05 · Research lead 123
+
+**Status:** proposed/unrun. **Source:** [#123](../../sources/research/investigationIssue123.md). **Comparison:** Commit independently safe context pruning even when summarization abstains; preserve exact active pins and recoverable spans, bounded metadata ablation.
+
+### E06 · Research lead 124
+
+**Status:** proposed/unrun. **Source:** [#124](../../sources/research/investigationIssue124.md). **Comparison:** Request-scoped subprocess ownership at launch, separate process quiescence, output completion and workspace release, backend-specific controls.
+
+### E08 · Research lead 125
+
+**Status:** proposed/unrun. **Source:** [#125](../../sources/research/investigationIssue125.md). **Comparison:** Matched-budget exact verbatim selection vs compressed representation; use maps for navigation and reacquire original source before edits.
+
+### E10 · Research lead 126
+
+**Status:** proposed/unrun. **Source:** [#126](../../sources/research/investigationIssue126.md). **Comparison:** Pair stale green test freshness and cutoff worktree verification; ensure interrupted work is not treated as submitted and old pass not reused.
+
+### E04 · Research lead 127
+
+**Status:** proposed/unrun. **Source:** [#127](../../sources/research/investigationIssue127.md). **Comparison:** Disposable two-version launcher provisional activation until independent supervisor confirmation, known-good restore, slow healthy and stale confirmation/timeout controls.
