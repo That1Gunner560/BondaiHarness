@@ -5,19 +5,20 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "7082dce09400e8398a144b4bb85bea902057efed",
   "Updated": "2026-12-31",
-  "Status": "Claimed",
-  "Scope": "Owner-authorized normal-priority investigations #255 judge sensitivity/disagreement, #256 skill reuse/structure, #257 change propagation and merges, #258 optimization portfolio selection, #259 completeness frontier and in-flight state. Topics judgeSensitivity, skillReuse, semanticMerge, portfolioSelection, completenessFrontier. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only, no runtime trial, adoption, implementation, spend, deferred Q001/P001 or shared backlog edit until earlier writer merges. No subjective numerical ratings in shared artifacts.",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #255 judge sensitivity/disagreement, #256 skill reuse/structure, #257 change propagation and merges, #258 optimization portfolio selection, #259 completeness frontier and in-flight state. Topics judgeSensitivity, skillReuse, semanticMerge, portfolioSelection, completenessFrontier. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only, no runtime trial, adoption, implementation, spend, deferred Q001/P001 or shared backlog edit until earlier writer merges. No subjective numerical ratings in shared artifacts. Previous backlog writer merged; reserve proposed/unrun comparison refinements. Redaction proposal separate; ratings remain out of shared reports.",
   "Paths": [
     "sources/research/investigationIssue255.md",
     "sources/research/investigationIssue256.md",
     "sources/research/investigationIssue257.md",
     "sources/research/investigationIssue258.md",
-    "sources/research/investigationIssue259.md"
+    "sources/research/investigationIssue259.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
+    "Completed": "Five scoped external reviews returned.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
