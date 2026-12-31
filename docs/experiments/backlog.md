@@ -637,3 +637,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E30/E31 · Research lead 259
 
 **Status:** proposed/unrun. **Source:** [#259](../../sources/research/investigationIssue259.md). **Comparison:** last event/quiescence or count-only join vs declared IDs with producer closure and terminal receipts, delayed/duplicate/abort/missing/stale/cross-generation controls. **Deciding observation:** no false success, unresolved loss explicit, in-order completion, overhead. No trial/adoption.
+
+### E16 · Research lead 260
+
+**Status:** proposed/unrun. **Source:** [#260](../../sources/research/investigationIssue260.md). **Comparison:** Uniform vs risk-only vs risk-plus-random audit at matched review capacity; measure defects among unflagged changes, assurance and throughput.
+
+### E04/E30 · Research lead 261
+
+**Status:** proposed/unrun. **Source:** [#261](../../sources/research/investigationIssue261.md). **Comparison:** Same next task after fresh versus reused worker/workspace, with planted residue and expected state persistence. Check worker identity and workspace separately; unavailable observations are unverified.
+
+### E21/E22 · Research lead 262
+
+**Status:** proposed/unrun. **Source:** [#262](../../sources/research/investigationIssue262.md). **Comparison:** Snippet and version vs same with source/setup, execution mode and per-case observation; assess false runtime claims, true positives and abstentions, cost and latency.
+
+### E14/E33 · Research lead 263
+
+**Status:** proposed/unrun. **Source:** [#263](../../sources/research/investigationIssue263.md). **Comparison:** Compare revision-bound partial interface readiness against producer-complete gating with fixed-contract ablation; draft-only permission distinct from acceptance, validate at current revision.
+
+### E30/E31 · Research lead 264
+
+**Status:** proposed/unrun. **Source:** [#264](../../sources/research/investigationIssue264.md). **Comparison:** Frozen native receipt vs compacted summary vs restored receipt at matched evidence strength; measure unsupported completion assertions and retained valid checks.
+
+### E33 · Research lead 265
+
+**Status:** proposed/unrun. **Source:** [#265](../../sources/research/investigationIssue265.md). **Comparison:** Generic vs enforced execution for identical plans, then task-aware vs best fixed and matched shuffled modes with execution held fixed; measure compliance separately from held-out success and cost per resolved issue.

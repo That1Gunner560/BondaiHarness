@@ -1486,5 +1486,53 @@
     "path": "sources/research/investigationIssue259.md",
     "origin": "External methods note Task261231025400, https://github.com/That1Gunner560/BondaiHarness/issues/259; verification and limitations in note; no adoption.",
     "sha256": "8ac20e1219eac7aa61c6eb4a54822b24808163911b6d66ff4492af2bae214346"
+  },
+  {
+    "id": "S261231025820N01",
+    "kind": "recommendation",
+    "title": "Issue 260 — Reserve an independent audit sample when targeting optional review",
+    "path": "sources/research/investigationIssue260.md",
+    "origin": "External methods note Task261231025820, https://github.com/That1Gunner560/BondaiHarness/issues/260; verification and limitations in note; no adoption.",
+    "sha256": "99f4615f715e217be9aa22f3a03d9693726972fecf1458d1018b7b9a725bc2f9"
+  },
+  {
+    "id": "S261231025820N02",
+    "kind": "recommendation",
+    "title": "Issue 261 — A new shell is not a clean task",
+    "path": "sources/research/investigationIssue261.md",
+    "origin": "External methods note Task261231025820, https://github.com/That1Gunner560/BondaiHarness/issues/261; verification and limitations in note; no adoption.",
+    "sha256": "a5f510c3946568a26e0c84532ccef1d8a837d4087cafb016601834157993e4a5"
+  },
+  {
+    "id": "S261231025820N03",
+    "kind": "recommendation",
+    "title": "Issue 262 — Record what a documentation example actually tested",
+    "path": "sources/research/investigationIssue262.md",
+    "origin": "External methods note Task261231025820, https://github.com/That1Gunner560/BondaiHarness/issues/262; verification and limitations in note; no adoption.",
+    "sha256": "3827f992a74100d6fe2b50b2956cd169c32bb50838c12d1c5c95694d9a3588ac"
+  },
+  {
+    "id": "S261231025820N04",
+    "kind": "recommendation",
+    "title": "Issue 263 — A consumer can draft against a partial interface without accepting it",
+    "path": "sources/research/investigationIssue263.md",
+    "origin": "External methods note Task261231025820, https://github.com/That1Gunner560/BondaiHarness/issues/263; verification and limitations in note; no adoption.",
+    "sha256": "21460daba87ffa3aebe743bbf60dd57266eab0a511eddb0337a341b6fc7ac5e6"
+  },
+  {
+    "id": "S261231025820N05",
+    "kind": "recommendation",
+    "title": "Issue 264 — Don't let a compacted handoff turn a passing check into a completed task",
+    "path": "sources/research/investigationIssue264.md",
+    "origin": "External methods note Task261231025820, https://github.com/That1Gunner560/BondaiHarness/issues/264; verification and limitations in note; no adoption.",
+    "sha256": "b15e0eb971668caedad518c4df0d4e6f0ae904efcde7537d8dfdffce5afd32e6"
+  },
+  {
+    "id": "S261231025820N06",
+    "kind": "recommendation",
+    "title": "Issue 265 — Separate picking a plan from following it",
+    "path": "sources/research/investigationIssue265.md",
+    "origin": "External methods note Task261231025820, https://github.com/That1Gunner560/BondaiHarness/issues/265; verification and limitations in note; no adoption.",
+    "sha256": "1f6feae20981afdc9ac74e7708156c1fcdf05b67edb4f39239120e36f18325f9"
   }
 ]
