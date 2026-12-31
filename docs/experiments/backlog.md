@@ -1165,3 +1165,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E16 · Research lead 391
 
 **Status:** proposed/unrun. **Source:** [#391](../../sources/research/investigationIssue391.md). **Comparison:** Diagnostic information vs formatting and evidence vs confidence cues; independent reviewer decisions and optional timing.
+
+### E06 · Research lead 392
+
+**Status:** proposed/unrun. **Source:** [#392](../../sources/research/investigationIssue392.md). **Comparison:** PARTIAL/budgetLimited: source pointers unverified. Hypothetical independent event, metadata, aggregate and sparse-job comparisons only; no supported method decision; keep lead open.
+
+### E04 · Research lead 393
+
+**Status:** proposed/unrun. **Source:** [#393](../../sources/research/investigationIssue393.md). **Comparison:** Verbatim failure record vs structured non-executable receipt, repeat and justified-retry guard; measure wasted and incorrectly suppressed retries.
+
+### E10 · Research lead 394
+
+**Status:** proposed/unrun. **Source:** [#394](../../sources/research/investigationIssue394.md). **Comparison:** Repository-only vs stale/wrong-scope vs fresh scoped deployment evidence; settled, staged, emergency and unavailable flags with independent retirement oracle.
+
+### E03 · Research lead 395
+
+**Status:** proposed/unrun. **Source:** [#395](../../sources/research/investigationIssue395.md). **Comparison:** Exact consumer-visible manifest membership vs declared-output correctness; isolated views and clean-build controls, retired producers and unowned-file preservation.
+
+### E10/E27 · Research lead 396
+
+**Status:** proposed/unrun. **Source:** [#396](../../sources/research/investigationIssue396.md). **Comparison:** Same-build screenshot/diagnostic feedback vs executable localization and independent final verification; distinguish narrowed hypothesis from certified fix.
+
+### E06 · Research lead 397
+
+**Status:** proposed/unrun. **Source:** [#397](../../sources/research/investigationIssue397.md). **Comparison:** Explicit input ownership vs shared subprocess input, daemon scope and output-batching controls separately; verify actual input/termination behavior.
