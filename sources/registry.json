@@ -3190,5 +3190,53 @@
     "path": "sources/research/investigationIssue163.md",
     "origin": "Bounded external methods review, Task261231042602, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/163. Evidence, limitations and unrun comparison in note.",
     "sha256": "70f92b706060f8d5bafb08ae095addba3f6df1e6968559572274ce41391b09e2"
+  },
+  {
+    "id": "S261231190240N01",
+    "kind": "recommendation",
+    "title": "Issue 170 — Shorten tool descriptions without changing what a call means",
+    "path": "sources/research/investigationIssue170.md",
+    "origin": "Bounded external methods review, Task261231190240, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/170. Evidence, limitations and unrun comparison in note.",
+    "sha256": "9fdf19fbf6cfc7360b6c84670a4791b37115f1f4109b8ae38d3cf3e1d6607e94"
+  },
+  {
+    "id": "S261231190240N02",
+    "kind": "recommendation",
+    "title": "Issue 171 — Keep useful test inputs when the expected answer is suspect",
+    "path": "sources/research/investigationIssue171.md",
+    "origin": "Bounded external methods review, Task261231190240, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/171. Evidence, limitations and unrun comparison in note.",
+    "sha256": "285d1da97554f8758f67e3b34c1f8a64f27d1703f24b80d050a61f998217e6a5"
+  },
+  {
+    "id": "S261231190240N03",
+    "kind": "recommendation",
+    "title": "Issue 172 — Check whether a recorded run can support a different decision",
+    "path": "sources/research/investigationIssue172.md",
+    "origin": "Bounded external methods review, Task261231190240, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/172. Evidence, limitations and unrun comparison in note.",
+    "sha256": "851f091309ab09dec5b3099d1054721253352737226246631dd236e2f2296776"
+  },
+  {
+    "id": "S261231190240N04",
+    "kind": "recommendation",
+    "title": "Issue 173 — Query verified session facts before rebuilding context",
+    "path": "sources/research/investigationIssue173.md",
+    "origin": "Bounded external methods review, Task261231190240, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/173. Evidence, limitations and unrun comparison in note.",
+    "sha256": "3e7408323818027eba3d28cbabf081e7d46fff0624386c221239fa8aa6c63404"
+  },
+  {
+    "id": "S261231190240N05",
+    "kind": "recommendation",
+    "title": "Issue 174 — Stop a losing evaluation without overstating the winner",
+    "path": "sources/research/investigationIssue174.md",
+    "origin": "Bounded external methods review, Task261231190240, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/174. Evidence, limitations and unrun comparison in note.",
+    "sha256": "b9a24f7334835982f533f8c62005682c8f0a1789e0626509b64b5ec199e530a7"
+  },
+  {
+    "id": "S261231190240N06",
+    "kind": "recommendation",
+    "title": "Issue 175 — Escalate a blocked dependency while useful work continues",
+    "path": "sources/research/investigationIssue175.md",
+    "origin": "Bounded external methods review, Task261231190240, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/175. Evidence, limitations and unrun comparison in note.",
+    "sha256": "ab0fc2e441a788c4ee298309ce197fffa2a727a8e385b7460802cdf5a25ff9ea"
   }
 ]
