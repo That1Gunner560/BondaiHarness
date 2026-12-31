@@ -2254,5 +2254,53 @@
     "path": "sources/research/investigationIssue355.md",
     "origin": "External methods note Task261231033425, https://github.com/That1Gunner560/BondaiHarness/issues/355; verification and limitations in note; no adoption.",
     "sha256": "d6d94bd56cf421a393448443d839775dee994565b7c1400067a5bb29b08fccb5"
+  },
+  {
+    "id": "S261231033640N01",
+    "kind": "recommendation",
+    "title": "Issue 356 — Make an evaluator rewrite disagree on a small legal dataset before calling it wrong",
+    "path": "sources/research/investigationIssue356.md",
+    "origin": "External methods note Task261231033640, https://github.com/That1Gunner560/BondaiHarness/issues/356; verification and limitations in note; no adoption.",
+    "sha256": "22940241621c20f794f4af67813b60e82b7806127ca7b094fbb9611dbb3df4b7"
+  },
+  {
+    "id": "S261231033640N02",
+    "kind": "recommendation",
+    "title": "Issue 357 — Check which run a number belongs to, not just whether the number exists",
+    "path": "sources/research/investigationIssue357.md",
+    "origin": "External methods note Task261231033640, https://github.com/That1Gunner560/BondaiHarness/issues/357; verification and limitations in note; no adoption.",
+    "sha256": "8fa6d71d6dcde84d6232856abfb4f7c0c82d93d5c4aaf6ef0c336786da24d0d8"
+  },
+  {
+    "id": "S261231033640N03",
+    "kind": "recommendation",
+    "title": "Issue 358 — Predict the value of another attempt, not just whether the current patch is wrong",
+    "path": "sources/research/investigationIssue358.md",
+    "origin": "External methods note Task261231033640, https://github.com/That1Gunner560/BondaiHarness/issues/358; verification and limitations in note; no adoption.",
+    "sha256": "317cb1e6a4e97b874479747e41659042df9ca2fd051053f8a581cbf079cb3f7c"
+  },
+  {
+    "id": "S261231033640N04",
+    "kind": "recommendation",
+    "title": "Issue 359 — Use dependency matches to find reusable proofs, not to declare a new version verified",
+    "path": "sources/research/investigationIssue359.md",
+    "origin": "External methods note Task261231033640, https://github.com/That1Gunner560/BondaiHarness/issues/359; verification and limitations in note; no adoption.",
+    "sha256": "edcba4b58b077ef3149a4c9b74e4e4bfa483e1df342a2d7cc4d27a5145c6fecc"
+  },
+  {
+    "id": "S261231033640N05",
+    "kind": "recommendation",
+    "title": "Issue 360 — Resolve the skill winner before staging, and verify resources from the consumer's workspace",
+    "path": "sources/research/investigationIssue360.md",
+    "origin": "External methods note Task261231033640, https://github.com/That1Gunner560/BondaiHarness/issues/360; verification and limitations in note; no adoption.",
+    "sha256": "8a0e5319092a2f8c1272a0e9783e87fd85c478d986cd8a4e172af4fd7c482e94"
+  },
+  {
+    "id": "S261231033640N06",
+    "kind": "recommendation",
+    "title": "Issue 361 — Distinguish final tool-argument snapshots from output that exists only in deltas",
+    "path": "sources/research/investigationIssue361.md",
+    "origin": "External methods note Task261231033640, https://github.com/That1Gunner560/BondaiHarness/issues/361; verification and limitations in note; no adoption.",
+    "sha256": "6b5c874440babcb8f76e0c026db65ae5bc2fde4a6be28b753e86c8ecc0d6edf1"
   }
 ]
