@@ -757,3 +757,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E10 · Research lead 289
 
 **Status:** proposed/unrun. **Source:** [#289](../../sources/research/investigationIssue289.md). **Comparison:** Unchanged vs final-hunk vs trajectory-group minimization at matched validation budget, retain original passing patch; separate blinded review-render comparison.
+
+### E05 · Research lead 290
+
+**Status:** proposed/unrun. **Source:** [#290](../../sources/research/investigationIssue290.md). **Comparison:** Matched retained/missing task evidence and semantic interference or lexical density at controlled token length; measure verified success separately from displacement.
+
+### E01/E34 · Research lead 291
+
+**Status:** proposed/unrun. **Source:** [#291](../../sources/research/investigationIssue291.md). **Comparison:** Cross enforced cap with live, static/placebo and silent budget feedback, stratify time and tokens, compare resolution and cost.
+
+### E06 · Research lead 292
+
+**Status:** proposed/unrun. **Source:** [#292](../../sources/research/investigationIssue292.md). **Comparison:** Replay completion marker vs explicit session action readiness, delayed worker results, controlled gaps and batched delivery; validate current application permission.
+
+### E30 · Research lead 293
+
+**Status:** proposed/unrun. **Source:** [#293](../../sources/research/investigationIssue293.md). **Comparison:** Compare current-state projection vs independently reconciled registry, immutable historical observations and explicit activation controls.
+
+### E04 · Research lead 294
+
+**Status:** proposed/unrun. **Source:** [#294](../../sources/research/investigationIssue294.md). **Comparison:** Fixed macro and primitive baselines versus macro-to-micro recovery, crossed with executor-specific versus substitute selection; compare actual executor success and cost.
+
+### E29 · Research lead 295
+
+**Status:** proposed/unrun. **Source:** [#295](../../sources/research/investigationIssue295.md). **Comparison:** Matched-cost random/curated screens against absolute-budget full-reference decisions, random audit of rejections, paired repeat subset; measure wrong advancement/rejection.
+
+### E08 · Research lead 296
+
+**Status:** proposed/unrun. **Source:** [#296](../../sources/research/investigationIssue296.md). **Comparison:** Original query versus free rewrite versus protected-anchor fallback, same budget, stale anchors and delivered evidence plus repair outcomes.
+
+### E16/E29 · Research lead 297
+
+**Status:** proposed/unrun. **Source:** [#297](../../sources/research/investigationIssue297.md). **Comparison:** Raw, gold-only, pooled and per-configuration corrected release decisions near and away from margin; equivalent-scale sensitivity at matched budget.
+
+### E33 · Research lead 298
+
+**Status:** proposed/unrun. **Source:** [#298](../../sources/research/investigationIssue298.md). **Comparison:** Equal-query model-selected versus deficit-directed producer discovery with live prerequisite preflight; unknown controls and independent verification.
+
+### E26 · Research lead 299
+
+**Status:** proposed/unrun. **Source:** [#299](../../sources/research/investigationIssue299.md). **Comparison:** Defensive path-scope comparison against permitted and denied object catalogue; kernel enforcement at actual open, legitimate access parity and backend capability.
+
+### E10 · Research lead 300
+
+**Status:** proposed/unrun. **Source:** [#300](../../sources/research/investigationIssue300.md). **Comparison:** Freeze host execution evidence before builder claims; matched joint, prompt-blind, isolated extractors and swapped claims to assess false success.
+
+### E10 · Research lead 301
+
+**Status:** proposed/unrun. **Source:** [#301](../../sources/research/investigationIssue301.md). **Comparison:** Separate test feedback that teaches builder from independent held-out grading; compare feedback revisions versus equal-cost fresh sampling.
