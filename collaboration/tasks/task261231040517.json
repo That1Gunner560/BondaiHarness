@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261231040517",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "36e103408a18a012e3783554d139ae965268bb69",
+  "Updated": "2026-12-31",
+  "Status": "Active",
+  "Scope": "Owner-authorized investigation of research leads, normal-priority pass completed first. High-priority #116 policy upgrades and replacement safety, #117 model/harness interaction residuals, #118 transaction rollback guarantees, #119 revision-bound integration/review evidence, #120 compaction/persistent memory economics, #121 cache-aware batching and prefix-stable rewrite. Topics policyUpgradeSafety, modelHarnessInteraction, transactionRollback, revisionBoundReview, compactionEconomics, prefixCacheBatching. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Paths": [
+    "sources/research/investigationIssue116.md",
+    "sources/research/investigationIssue117.md",
+    "sources/research/investigationIssue118.md",
+    "sources/research/investigationIssue119.md",
+    "sources/research/investigationIssue120.md",
+    "sources/research/investigationIssue121.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Claim prepared.",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
