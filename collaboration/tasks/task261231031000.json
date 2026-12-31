@@ -6,19 +6,20 @@
   "BaseCommit": "61e74e2aa347ff751dcd63a6a4951b7c29e02eed",
   "Updated": "2026-12-31",
   "Status": "Active",
-  "Scope": "Owner-authorized normal-priority investigations #284 observation fidelity and verification-action handoff, #285 sandbox idle resource release and restore, #286 causally measured repository retrieval tools, #287 efficient isolated verifiers, #288 state migration and cross-repository recovery, #289 minimizing trajectories and patches. Topics observationFidelity, sandboxIdleRestore, retrievalCausality, verifierInfrastructure, stateMigration, trajectoryMinimization. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Scope": "Owner-authorized normal-priority investigations #284 observation fidelity and verification-action handoff, #285 sandbox idle resource release and restore, #286 causally measured repository retrieval tools, #287 efficient isolated verifiers, #288 state migration and cross-repository recovery, #289 minimizing trajectories and patches. Topics observationFidelity, sandboxIdleRestore, retrievalCausality, verifierInfrastructure, stateMigration, trajectoryMinimization. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue284.md",
     "sources/research/investigationIssue285.md",
     "sources/research/investigationIssue286.md",
     "sources/research/investigationIssue287.md",
     "sources/research/investigationIssue288.md",
-    "sources/research/investigationIssue289.md"
+    "sources/research/investigationIssue289.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Claim prepared.",
+    "Completed": "Bounded external reviews returning.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
