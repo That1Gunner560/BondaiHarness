@@ -6,19 +6,20 @@
   "BaseCommit": "aa5bdb1130bb073729a8bb38d35160f1f88bbc96",
   "Updated": "2026-12-31",
   "Status": "Active",
-  "Scope": "Owner-authorized normal-priority investigations #386 router vs random/direct dispatch, #387 corrective vs normal maintenance, #388 sparse search evaluation, #389 compressed supervision identity and expert correction, #390 unique throughput/fanout, #391 user verification presentation. Topics routingFeasibility, maintenanceClassification, sparseSearch, supervisionFidelity, uniqueThroughput, verificationPresentation. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Scope": "Owner-authorized normal-priority investigations #386 router vs random/direct dispatch, #387 corrective vs normal maintenance, #388 sparse search evaluation, #389 compressed supervision identity and expert correction, #390 unique throughput/fanout, #391 user verification presentation. Topics routingFeasibility, maintenanceClassification, sparseSearch, supervisionFidelity, uniqueThroughput, verificationPresentation. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue386.md",
     "sources/research/investigationIssue387.md",
     "sources/research/investigationIssue388.md",
     "sources/research/investigationIssue389.md",
     "sources/research/investigationIssue390.md",
-    "sources/research/investigationIssue391.md"
+    "sources/research/investigationIssue391.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Claim prepared.",
+    "Completed": "Bounded external reviews returning.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
