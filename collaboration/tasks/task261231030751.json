@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261231030751",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "cac1d7363b05ebf347293eda30deea06fafc87ec",
+  "Updated": "2026-12-31",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #278 architectural behavior-preserving verification, #279 executable uncertainty and effects, #280 source expansion and scan coalescing, #281 optional user steering, #282 field-scoped ownership and configuration concurrency, #283 transient exact recovery/cost of recall. Topics architectureVerification, localizedUncertainty, scanCoalescing, optionalSteering, fieldOwnership, contextRecall. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Paths": [
+    "sources/research/investigationIssue278.md",
+    "sources/research/investigationIssue279.md",
+    "sources/research/investigationIssue280.md",
+    "sources/research/investigationIssue281.md",
+    "sources/research/investigationIssue282.md",
+    "sources/research/investigationIssue283.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Claim prepared.",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
