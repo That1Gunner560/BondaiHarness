@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261231023900",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "fcbd47ea50574c376bc68ab6d9f3a591dc1d0ebc",
+  "Updated": "2026-12-31",
+  "Status": "Claimed",
+  "Scope": "Owner-authorized normal-priority investigations #231 safe internal concurrency, #232 verified evidence publication/action boundaries, #233 schema/content-addressed evolution, #234 resumption/checkpointing, #235 compatible generation regions, #236 feedback effect measurement. Topics internalConcurrency, evidencePublication, schemaEvolution, resumption, generationRegions, feedbackEffect. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests including repeats/fails, ≤1 follow-up within cap; actual unknown. Archive only, no trial, implementation, adoption/spending, deferred Q001/P001 or shared backlog edit until prior writer merged.",
+  "Paths": [
+    "sources/research/investigationIssue231.md",
+    "sources/research/investigationIssue232.md",
+    "sources/research/investigationIssue233.md",
+    "sources/research/investigationIssue234.md",
+    "sources/research/investigationIssue235.md",
+    "sources/research/investigationIssue236.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
