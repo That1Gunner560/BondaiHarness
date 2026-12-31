@@ -5,20 +5,21 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "565ac4eff433a13021e7355a500f23af11e0bf57",
   "Updated": "2026-12-31",
-  "Status": "Claimed",
-  "Scope": "Owner-authorized normal-priority investigations #243 scheduler responsiveness/deadlocks, #244 feedback delivery/remediation, #245 faithful benchmark tasks, #246 serialization/ingestion, #247 semantic/AST vs plain-text edits, #248 candidate representation/combination. Topics scheduler, feedbackDelivery, benchmarkConstruction, serialization, semanticEdits, candidateCombination. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no runtime trial, adoption, implementation or spend, deferred Q001/P001, backlog edit only after prior writer merges.",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #243 scheduler responsiveness/deadlocks, #244 feedback delivery/remediation, #245 faithful benchmark tasks, #246 serialization/ingestion, #247 semantic/AST vs plain-text edits, #248 candidate representation/combination. Topics scheduler, feedbackDelivery, benchmarkConstruction, serialization, semanticEdits, candidateCombination. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no runtime trial, adoption, implementation or spend, deferred Q001/P001, backlog edit only after prior writer merges. Previous writer merged; reserve proposed/unrun local refinements.",
   "Paths": [
     "sources/research/investigationIssue243.md",
     "sources/research/investigationIssue244.md",
     "sources/research/investigationIssue245.md",
     "sources/research/investigationIssue246.md",
     "sources/research/investigationIssue247.md",
-    "sources/research/investigationIssue248.md"
+    "sources/research/investigationIssue248.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
+    "Completed": "Bounded external reviews returning.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
