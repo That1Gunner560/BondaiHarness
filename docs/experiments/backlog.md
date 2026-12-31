@@ -1117,3 +1117,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E05 · Research lead 379
 
 **Status:** proposed/unrun. **Source:** [#379](../../sources/research/investigationIssue379.md). **Comparison:** Deterministic status-event renderer vs isolated delta summarizer vs full worker history at same cadence; measure reporting cost separately from worker cache reuse and factual fidelity.
+
+### E08 · Research lead 380
+
+**Status:** proposed/unrun. **Source:** [#380](../../sources/research/investigationIssue380.md). **Comparison:** Typed acquisition-kind vs length heuristic vs always-fetch, matched lengths and incomplete extraction; measure claim fidelity and redundant retrieval.
+
+### E08 · Research lead 381
+
+**Status:** proposed/unrun. **Source:** [#381](../../sources/research/investigationIssue381.md). **Comparison:** Rerun search vs forward citation refresh vs bounded typed-edge and correction notice review at equal budget, adjudicated material changes and uncited new results.
+
+### E10/E26 · Research lead 382
+
+**Status:** proposed/unrun. **Source:** [#382](../../sources/research/investigationIssue382.md). **Comparison:** Frozen evidence, ordinary vs polarity-aware change reports, matched-scope discrepancy flags and observed versus inferred rationale.
+
+### E20 · Research lead 383
+
+**Status:** proposed/unrun. **Source:** [#383](../../sources/research/investigationIssue383.md). **Comparison:** Absolute only vs second absolute review vs sparse boundary comparisons at fixed slots and full cost; ties and missing-comparison controls.
+
+### E23 · Research lead 384
+
+**Status:** proposed/unrun. **Source:** [#384](../../sources/research/investigationIssue384.md). **Comparison:** Directional producer–receiver matrix against matched no-switch checkpoints, history ablation and total remaining-session switch cost.
+
+### E10/E03 · Research lead 385
+
+**Status:** proposed/unrun. **Source:** [#385](../../sources/research/investigationIssue385.md). **Comparison:** Downstream truncation vs producer-bounded reads/diffs; independently vary preview ownership and post-close consumer compatibility, measure resource cleanup and coverage.
+
+### E23 · Research lead 386
+
+**Status:** proposed/unrun. **Source:** [#386](../../sources/research/investigationIssue386.md). **Comparison:** Direct dispatch and cost-matched two-model random mixture vs learned routing; separate cascade ceiling, repeated specialization and decision-sensitive proxy audit.
+
+### E07 · Research lead 387
+
+**Status:** proposed/unrun. **Source:** [#387](../../sources/research/investigationIssue387.md). **Comparison:** Raw churn vs revisit vs intent-only vs origin-linked corrective attribution, blinded labels, censoring and forward work controls.
+
+### E29 · Research lead 388
+
+**Status:** proposed/unrun. **Source:** [#388](../../sources/research/investigationIssue388.md). **Comparison:** Sparse independent vs shared-core search feedback, no/random/paired shortlist confirmation, frozen vs regenerated pool effects at matched cost.
+
+### E30/E05 · Research lead 389
+
+**Status:** proposed/unrun. **Source:** [#389](../../sources/research/investigationIssue389.md). **Comparison:** Equal-information supervision views, recovered facts and selected/delivered revision; matched chat vs anchored correction with stale-target controls.
+
+### E06 · Research lead 390
+
+**Status:** proposed/unrun. **Source:** [#390](../../sources/research/investigationIssue390.md). **Comparison:** Raw input/output rates vs verified distinct lineage, setup/standing/mutation work rather than flat subscriber cost, shared and missing lineage controls.
+
+### E16 · Research lead 391
+
+**Status:** proposed/unrun. **Source:** [#391](../../sources/research/investigationIssue391.md). **Comparison:** Diagnostic information vs formatting and evidence vs confidence cues; independent reviewer decisions and optional timing.

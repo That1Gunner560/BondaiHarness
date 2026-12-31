@@ -1,0 +1,21 @@
+# #384: Price the switch from this history, not the successor model in isolation
+
+Task261231034640 · bounded methods review, no trial or adoption.
+
+**Decision.** Test a stay-or-switch rule conditioned on the current producer, prospective receiver and recent session state. Model B being better on fresh tasks does not show that B should take over A’s unfinished repair. Conversely, an upward switch can be worth its additional cost if it rescues an otherwise unsolved task. Treat quality compatibility and cache economics as separate quantities.
+
+**What the sources establish.** [Parashar et al., Whose turn is it?](https://arxiv.org/abs/2610.19292) compared turn-boundary routers on stateful spreadsheet tasks at matched offload rates. Supplying session history improved pass rate relative to omitting history. Their cache analysis estimated that downward switches recouped switching cost within two model calls, unlike upward switches under their assumptions. This is not a universal break-even or a measurement of Bonsai subscription usage. [Khraishi et al., Evaluating Performance Drift](https://arxiv.org/abs/2603.03111) crossed prefix authors and final-turn receivers on QA and instruction following, with no-switch references and episode-paired uncertainty. Switching could improve or degrade outcomes; a single symmetric penalty cannot represent that result. Neither study establishes directional compatibility on repository patches or specifies an optimal Bonsai policy.
+
+**Distinct from existing work.** [#48 / E23](https://github.com/That1Gunner560/BondaiHarness/issues/48) already proposes cascades, cold restart and checkpoint escalation, including multi-turn underperformance. Retain these comparators. New factors are a matched author-by-receiver matrix on inherited state, routing history versus last request at the same dispatch frequency, and direction-specific measured cache costs instead of a generic switch fee.
+
+**Proposed E23 companion (unrun).** At prespecified checkpoints in held-out maintenance tasks, freeze each authorized transcript, workspace, permissions and remaining budget. For each producer A or B, branch the identical checkpoint to itself and to the other receiver. The A→B minus A→A comparison identifies the decision to switch on A’s actual prefix; reverse it independently for B→A. Also compare A→B with B→B on matched task IDs to estimate total inherited-trajectory differences, not a pure author effect because workspaces may differ. To isolate representation effects, add a small controlled subset with the identical verified workspace and equivalent factual histories, varying only the rendering/authorship where feasible. Do not discard failed or incomplete prefixes. Verify final patches independently and pair uncertainty by task, not by individual tool call.
+
+Compare fixed executor, checkpoint cold restart, last-request routing, and history-aware switch-or-stay at matched switch/offload rate and identical mandatory gates. Stratify by direction, prefix length, forecast remaining calls and actual cache availability. Measure billable uncached/cached input, output, router cost, retries, latency and verified resolutions for the *rest of the session*, not just the first continuation. If cache telemetry or a comparable cost unit is unavailable, report the quality matrix and cost sensitivity separately; do not claim savings. Freeze the learned threshold before held-out testing. Prefer the simpler rule unless the history-aware policy improves verified outcomes at comparable cost or lowers total cost without a material quality regression. No model calls or local fixtures executed.
+
+researchStatus: experimentRequired
+stopReason: Both seed methods and their applicability limits identified; local economic and task-level transfer remain unmeasured.
+budgetUsed: Two external abstract retrievals in one round, no follow-up or failed request; internal issue and prior report checked separately. Estimated allowance 4,000 tokens, actual usage unknown.
+remainingWork: Separately authorize a frozen-checkpoint comparison and establish backend cache/cost observability.
+experimentProposals: E23/#48 directional producer–receiver matrix, matched no-switch branches, history ablation and full remaining-session switch-cost accounting; proposed/unrun.
+followUpLeads: None requested.
+allocationRequests: None.
