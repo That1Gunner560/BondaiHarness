@@ -497,3 +497,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E06/E07 · Research lead 224
 
 **Status:** proposed/unrun. **Source:** [#224](../../sources/research/investigationIssue224.md). **Comparison:** ordinary per-file partition vs changing contract and tightly coupled consumers assigned together, stable import negative control, same workers/task/budget. **Deciding observation:** independent verified integration, cross-worker rework/synchronization, idle time and no loss of protected behavior. No architectural refactor/trial/adoption.
+
+### E13/E08 · Research lead 225
+
+**Status:** proposed/unrun. **Source:** [#225](../../sources/research/investigationIssue225.md). **Comparison:** full cause discrimination vs bounded decision-region stopping on frozen complete hypothesis fixtures, independent safe action oracle; probe-filter ablation separately. **Deciding observation:** identical verified safe useful action, wrong-release and false stop, diagnostic cost; abstain for incomplete coverage. No trial/adoption.
+
+### E10 · Research lead 226
+
+**Status:** proposed/unrun. **Source:** [#226](../../sources/research/investigationIssue226.md). **Comparison:** clean verifier vs checked repair/replay on versioned derivation with changed middle, valid and invalid suffix, changed premise/specification. **Deciding observation:** no unsound acceptance/verdict mismatch, steps and replay overhead; opaque verifiers fully rerun. No trial/adoption.
+
+### E19 · Research lead 227
+
+**Status:** proposed/unrun. **Source:** [#227](../../sources/research/investigationIssue227.md). **Comparison:** full replan vs support-scoped invalidation vs same plus decision-local version coherence/refresh on frozen traces. Include mixed reads, valid alternatives, true crossings, within-bound change and uncertain cross-resource coverage. **Deciding observation:** no false acceptance; avoid needless restart, cost and recovery states. No trial/adoption.
+
+### E12/E21 · Research lead 228
+
+**Status:** proposed/unrun. **Source:** [#228](../../sources/research/investigationIssue228.md). **Comparison:** matched exact-version migration task, generic editing vs upstream applicable rule vs rule plus independent adoption/retirement validation at affected binding; preserve intentional compatibility. **Deciding observation:** correct resolved target version and usage, superseded usage removed where required, wrong arguments or behavior rejected, cost. No trial/adoption.
+
+### E25/E31 · Research lead 229
+
+**Status:** proposed/unrun shadow comparison. **Source:** [#229](../../sources/research/investigationIssue229.md). **Comparison:** parent-only vs versioned approved root+parent vs full lineage on frozen delegated cases including valid scope changes, exploratory detours and sustained drift. **Deciding observation:** missed drift, false holds, overhead and independent current authorization fixed. No learned detector adoption or trial.
+
+### E05 · Research lead 230
+
+**Status:** proposed/unrun. **Source:** [#230](../../sources/research/investigationIssue230.md). **Comparison:** present fanout vs per-receiver/shared optional packet allowance and deferred immutable authorized reference; mandatory evidence remains pinned. Retry/removal dedup and inadequate receiver headroom controls. **Deciding observation:** no mandatory loss or unauthorized material, token overflow/recovery calls, total cost and verified outcome. Ordering separate arm. No trial/adoption.
+
+### E30/E31 · Research lead 231
+
+**Status:** proposed/unrun. **Source:** [#231](../../sources/research/investigationIssue231.md). **Comparison:** serialized observations vs union of separately authorized immutable-snapshot receipts under two workers, conflicting observations and last-slot ownership control. **Deciding observation:** preserve both observations without granting authority, no capacity breach/early completion; cost. No trial/adoption.
+
+### E30/E31 · Research lead 232
+
+**Status:** proposed/unrun. **Source:** [#232](../../sources/research/investigationIssue232.md). **Comparison:** strict serial check before draft vs isolated draft during checks and exact-revision verification plus separate authorization before release; failed, stale, missing and containment controls. **Deciding observation:** no unverified or unauthorized external release, correctness and elapsed work. No live writes/trial/adoption.
+
+### E19/E28 · Research lead 233
+
+**Status:** proposed/unrun. **Source:** [#233](../../sources/research/investigationIssue233.md). **Comparison:** independent complete retrieval records/full scan versus immutable receipt IDs, scoped shared payload, version-aware conservative pruning on two-version fixture. **Deciding observation:** exact authorized receipt identities, no conflation, false negatives or authority leakage, bytes/lookup cost. No trial/adoption.
+
+### E04 · Research lead 234
+
+**Status:** proposed/unrun. **Source:** [#234](../../sources/research/investigationIssue234.md). **Comparison:** existing full-history response vs negotiated metadata-only reattachment *only if supported*, same native session, held context/effect unknown control. **Deciding observation:** exact identity/status, full evidence when required, no inferred context retention or completed effect, transport bytes and latency. No live use/trial/adoption.
+
+### E03 · Research lead 235
+
+**Status:** proposed/unrun. **Source:** [#235](../../sources/research/investigationIssue235.md). **Comparison:** ordinary model loop vs terminal receipt-only or guarded fusion, only where verified result settles response; stale/partial/observation-dependent and handoff controls. **Deciding observation:** no lost required evidence/duplicate effects, all-attempt verified success before turns and costs. No hosted control or trial/adoption implied.
+
+### E16 · Research lead 236
+
+**Status:** proposed/unrun. **Source:** [#236](../../sources/research/investigationIssue236.md). **Comparison:** identical initial snapshot and checks, neutral repeat vs feedback-assisted repeat, independent check on resulting artifacts; split fixed initial failures and new failures among initially passing. **Deciding observation:** paired targeted fix and collateral harm rates, denominators, abstentions and cost. No trial/adoption.
