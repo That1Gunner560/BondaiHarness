@@ -1870,5 +1870,53 @@
     "path": "sources/research/investigationIssue307.md",
     "origin": "External methods note Task261231031617, https://github.com/That1Gunner560/BondaiHarness/issues/307; verification and limitations in note; no adoption.",
     "sha256": "abb1713178e0ba3fe9c112e432948d95eb306b88179fa7370f76c13ea9f58c60"
+  },
+  {
+    "id": "S261231031847N01",
+    "kind": "recommendation",
+    "title": "Issue 308 — Test a rare intervention where it would fire in either arm, then check the final patch",
+    "path": "sources/research/investigationIssue308.md",
+    "origin": "External methods note Task261231031847, https://github.com/That1Gunner560/BondaiHarness/issues/308; verification and limitations in note; no adoption.",
+    "sha256": "59b449200a5c3261d9fefd6c807e22e1e1cf9b8ce22319fa9ac7ba8f1caee196"
+  },
+  {
+    "id": "S261231031847N02",
+    "kind": "recommendation",
+    "title": "Issue 309 — Test the configuration that reaches the changed behavior, not just the default build",
+    "path": "sources/research/investigationIssue309.md",
+    "origin": "External methods note Task261231031847, https://github.com/That1Gunner560/BondaiHarness/issues/309; verification and limitations in note; no adoption.",
+    "sha256": "69355b998f130cf4ad0c873ecce75f1df052db04157a4daab9e73f85fc8abcfa"
+  },
+  {
+    "id": "S261231031847N03",
+    "kind": "recommendation",
+    "title": "Issue 310 — Check that the measuring instrument did not change the run",
+    "path": "sources/research/investigationIssue310.md",
+    "origin": "External methods note Task261231031847, https://github.com/That1Gunner560/BondaiHarness/issues/310; verification and limitations in note; no adoption.",
+    "sha256": "96303a0790a4ce5e777f6ccea9bd1e8161b0a1b8002838adeb994c82d29da7d4"
+  },
+  {
+    "id": "S261231031847N04",
+    "kind": "recommendation",
+    "title": "Issue 311 — Retain artifacts by avoided rebuild work, not by hit count",
+    "path": "sources/research/investigationIssue311.md",
+    "origin": "External methods note Task261231031847, https://github.com/That1Gunner560/BondaiHarness/issues/311; verification and limitations in note; no adoption.",
+    "sha256": "a4e05504ee088f826c5d35c4a0aeef121fd54125ab8bfd0321dce4ce3a52ac25"
+  },
+  {
+    "id": "S261231031847N05",
+    "kind": "recommendation",
+    "title": "Issue 312 — Restore missing evidence at the decision that needed it",
+    "path": "sources/research/investigationIssue312.md",
+    "origin": "External methods note Task261231031847, https://github.com/That1Gunner560/BondaiHarness/issues/312; verification and limitations in note; no adoption.",
+    "sha256": "807550392435a8fa56a092210a5f7fec9519c020224d27d52f91cc068c2023a8"
+  },
+  {
+    "id": "S261231031847N06",
+    "kind": "recommendation",
+    "title": "Issue 313 — Capture hang evidence before teardown, and verify the resource the test actually used",
+    "path": "sources/research/investigationIssue313.md",
+    "origin": "External methods note Task261231031847, https://github.com/That1Gunner560/BondaiHarness/issues/313; verification and limitations in note; no adoption.",
+    "sha256": "cc81d388206bed5ee4e27eff1e1269672d73e4588c8d7adefcf9490a9c649487"
   }
 ]
