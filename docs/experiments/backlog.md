@@ -1345,3 +1345,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E05 · Research lead 133
 
 **Status:** proposed/unrun. **Source:** [#133](../../sources/research/investigationIssue133.md). **Comparison:** Background summary vs original context and validated switching arm at same actual next decision, cross-block integrity and precommit check before replacing.
+
+### E09 · Research lead 134
+
+**Status:** proposed/unrun. **Source:** [#134](../../sources/research/investigationIssue134.md). **Comparison:** Retrieve copied skill families by similarity, separately inspect fix eligibility and variant behavior; no inherited fix assumptions.
+
+### E26 · Research lead 135
+
+**Status:** proposed/unrun. **Source:** [#135](../../sources/research/investigationIssue135.md). **Comparison:** No-effect guard-completeness test: an allow decision with errored mandatory forbid versus independent evidence all required predicates evaluated before dispatch.
+
+### E03/E39 · Research lead 136
+
+**Status:** proposed/unrun. **Source:** [#136](../../sources/research/investigationIssue136.md). **Comparison:** Negative lookup dependency controls; invalidate cached result when previously absent overriding input appears, compare snapshot with positive-only dependencies.
+
+### E05 · Research lead 137
+
+**Status:** proposed/unrun. **Source:** [#137](../../sources/research/investigationIssue137.md). **Comparison:** Bind cache formatting and options to actual receiving backend at each retry, failover contract and cache-priced timing controls.
+
+### E30 · Research lead 138
+
+**Status:** proposed/unrun. **Source:** [#138](../../sources/research/investigationIssue138.md). **Comparison:** Synthetic paired provider-boundary replay: validate outgoing request after middleware instead of only preassembly, verify tool/results integrity.
+
+### E09 · Research lead 139
+
+**Status:** proposed/unrun. **Source:** [#139](../../sources/research/investigationIssue139.md). **Comparison:** First-turn tool manifest gate and isolated compatible negotiation vs configured registry list, compare actually exposed required tools and valid optional fallbacks.
+
+### E04/E33 · Research lead 140
+
+**Status:** proposed/unrun. **Source:** [#140](../../sources/research/investigationIssue140.md). **Comparison:** Pin-all vs switch-all vs history-gated migration, validate already-executed prefix against candidate workflow before continued use.
+
+### E05 · Research lead 141
+
+**Status:** proposed/unrun. **Source:** [#141](../../sources/research/investigationIssue141.md). **Comparison:** No fold vs explicit closure vs detector-nominated folds with identical closure gate, restore receipts and folded-token volume; late evidence controls.
+
+### E20/E38 · Research lead 142
+
+**Status:** proposed/unrun. **Source:** [#142](../../sources/research/investigationIssue142.md). **Comparison:** Requirement-gated vs benchmark-only harness selection on frozen candidates and paired holdouts; separate induced workload from fixed task gains.
+
+### E30 · Research lead 143
+
+**Status:** proposed/unrun. **Source:** [#143](../../sources/research/investigationIssue143.md). **Comparison:** Synthetic poll/submit transition replay; retire completed handles, one-shot validation inputs and retry envelope information vs size.
+
+### E09/E03 · Research lead 144
+
+**Status:** proposed/unrun. **Source:** [#144](../../sources/research/investigationIssue144.md). **Comparison:** Validate complete replacement plugin catalog before retiring old working catalog; invalid addition, failed replacement and concurrent read controls.
+
+### E28/E08 · Research lead 145
+
+**Status:** proposed/unrun. **Source:** [#145](../../sources/research/investigationIssue145.md). **Comparison:** Observed tool-result reuse rank signal vs matched prefix-only baseline, retain freshness/first use and pinned evidence; quantify verified outcome and token benefit.
