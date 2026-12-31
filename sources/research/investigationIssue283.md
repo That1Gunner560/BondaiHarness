@@ -1,0 +1,21 @@
+# #283: Make exact recall earn its cost against deterministic elision
+Task261231030751 · Normal priority. Research only; no implementation or trial.
+
+**Decision.** Do not equate the ability to recover an old observation with evidence that a general-purpose recall tool pays off. Keep cheap elision as the comparator. Test a narrowly scoped alternative: the host offers an authorized, revision-bound detail for one decision when a predeclared signal indicates it is needed. Retire it from subsequent model input, not from the evidence store. This is an inference for evaluation, not an adopted policy.
+
+**What changes relative to #54/E05.** [#54](https://github.com/That1Gunner560/BondaiHarness/issues/54) already covers typed episode consolidation and optional gated recall. The new decision is whether the exact-detail read path earns its incremental cost after the *same deterministic elision*, and whether an apparent win depends on who initiates recall or how long the detail remains in context.
+
+- [Fan et al., harness component study, v1](https://arxiv.org/html/2609.20804v1): matched execution-loop variants distinguish rule-based elision of old tool observations from elision with external storage and a model-callable recall tool. Across their model and window settings the recall tool was seldom used and did not improve accuracy overall; staged elision before summarization was efficient. This does not show restoration is never necessary, or isolate the benefit of permanent retention for auditing.
+- [Chen et al., REM, v1](https://arxiv.org/html/2610.27377v1): a phase-organized prior experience stays available, but costlier implementation detail enters after a struggle signal and leaves after one exposure. On SWE-ContextBench Lite the authors report better resolution at lower cost for the full system; their ablations favor gating and short residency, not merely exposing the whole trajectory. This is prior-task experience rather than exact within-task observations. Neither the full-system gain nor its trigger transfers directly to Bonsai.
+
+**E05 companion, proposed/unrun.** Freeze task, model, context budget, initial elision, eligible record, evidence obligations and checker. Stratify held-out cases before replay: old exact detail needed, not needed, or superseded. Compare baseline elision with ordinary authorized source reread, on-demand exact recall, and the same detail exposed by a prespecified host gate. Within the gated arm compare one-decision residency versus persistence. Use identical authorized revision-bound bytes whenever retrieved; if missing or stale, abstain or reread the current source. A run that used obsolete text successfully is not valid evidence. Record verified resolution, false/missed gates, duplicate requests, input tokens on all later calls, storage/lookup and reconstruction cost, and unavailable observations. Do not select a winner by recall-use rate. Retain the simpler comparator unless extra recovery lowers end-to-end cost at prespecified noninferior correctness or improves correctness at comparable cost.
+
+**Applicability.** A host controlling prompt assembly can test residency; if hosted conversation state cannot omit a prior tool output, label that arm unsupported rather than saying it was evicted. A local adapter must likewise verify its next actual input. Keep mandatory instructions, permissions, unresolved obligations and receipts independently available. No claims about Bonsai's current implementation, prevalence of needed details, or optimal trigger.
+
+researchStatus: experimentRequired
+stopReason: Both seed mechanisms and a distinct comparison against deterministic elision were identified; transfer depends on a local matched test.
+budgetUsed: Four external retrievals (two abstracts, then two full-text HTML pages in one follow-up; no retries). One internal issue and targeted #54 report checked separately. Estimated ceiling 4,000 tokens; actual usage unknown.
+remainingWork: Prespecify cohorts and correctness margin, verify controllable residency, and obtain separate authorization before testing.
+experimentProposals: E05 matched baseline, on-demand and host-gated recall, with gated exposure-duration ablation; proposed/unrun.
+followUpLeads: None.
+allocationRequests: None.
