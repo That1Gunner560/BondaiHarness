@@ -2014,5 +2014,101 @@
     "path": "sources/research/investigationIssue325.md",
     "origin": "External methods note Task261231032254, https://github.com/That1Gunner560/BondaiHarness/issues/325; verification and limitations in note; no adoption.",
     "sha256": "32868e2878f39f89e878cdb2a9ad86e34c265d975a7eac4d4d247deba2d2a338"
+  },
+  {
+    "id": "S261231032458N01",
+    "kind": "recommendation",
+    "title": "Issue 326 — Preserve evidence from the run that made the patch, not just the patch",
+    "path": "sources/research/investigationIssue326.md",
+    "origin": "External methods note Task261231032458, https://github.com/That1Gunner560/BondaiHarness/issues/326; verification and limitations in note; no adoption.",
+    "sha256": "7c76bd9bac6edea45a483bdef4b6ce7abf06cbc665f4e2bc68e7a6cd3a1db91f"
+  },
+  {
+    "id": "S261231032458N02",
+    "kind": "recommendation",
+    "title": "Issue 327 — Skip idle time without inventing causal order",
+    "path": "sources/research/investigationIssue327.md",
+    "origin": "External methods note Task261231032458, https://github.com/That1Gunner560/BondaiHarness/issues/327; verification and limitations in note; no adoption.",
+    "sha256": "c632ff42156e56e0abecb1e9ab73066d80e68f2686491dec614bf12c31687831"
+  },
+  {
+    "id": "S261231032458N03",
+    "kind": "recommendation",
+    "title": "Issue 328 — Keep omitted source content out of every durable destination",
+    "path": "sources/research/investigationIssue328.md",
+    "origin": "External methods note Task261231032458, https://github.com/That1Gunner560/BondaiHarness/issues/328; verification and limitations in note; no adoption.",
+    "sha256": "ba3b2a6b952dd019b085e3bbcf74636508a7c8ed5676b01df802ed2db05ac7d2"
+  },
+  {
+    "id": "S261231032458N04",
+    "kind": "recommendation",
+    "title": "Issue 329 — Count verified contributions that arrive before the decision they can change",
+    "path": "sources/research/investigationIssue329.md",
+    "origin": "External methods note Task261231032458, https://github.com/That1Gunner560/BondaiHarness/issues/329; verification and limitations in note; no adoption.",
+    "sha256": "6f9f59a621dc4343a89c811afd56745b2515ee9f71740861b3eece932e86d5e2"
+  },
+  {
+    "id": "S261231032458N05",
+    "kind": "recommendation",
+    "title": "Issue 330 — Separate a changing task mix from a real loss of verified throughput",
+    "path": "sources/research/investigationIssue330.md",
+    "origin": "External methods note Task261231032458, https://github.com/That1Gunner560/BondaiHarness/issues/330; verification and limitations in note; no adoption.",
+    "sha256": "28d028db78414f8f80c0988d5f32e9d82cd709055877e6ab2925016b35e0e88c"
+  },
+  {
+    "id": "S261231032458N06",
+    "kind": "recommendation",
+    "title": "Issue 331 — Preserve each command's outcome before reducing a pipeline to one status",
+    "path": "sources/research/investigationIssue331.md",
+    "origin": "External methods note Task261231032458, https://github.com/That1Gunner560/BondaiHarness/issues/331; verification and limitations in note; no adoption.",
+    "sha256": "5cef7df82e04d23211408c1a301bf000b5519eaf533b4d2564413e749d0a259c"
+  },
+  {
+    "id": "S261231032705N01",
+    "kind": "recommendation",
+    "title": "Issue 332 — Index tool calls as evidence before adding a graph",
+    "path": "sources/research/investigationIssue332.md",
+    "origin": "External methods note Task261231032705, https://github.com/That1Gunner560/BondaiHarness/issues/332; verification and limitations in note; no adoption.",
+    "sha256": "517417dcc6731c31bb66b9d5f92ea87d232d4cdfbd0a007586dfb59bbbaba0e6"
+  },
+  {
+    "id": "S261231032705N02",
+    "kind": "recommendation",
+    "title": "Issue 333 — Check that a restored value still identifies the same thing, not merely the same number",
+    "path": "sources/research/investigationIssue333.md",
+    "origin": "External methods note Task261231032705, https://github.com/That1Gunner560/BondaiHarness/issues/333; verification and limitations in note; no adoption.",
+    "sha256": "2e12326a4e1e365564e485598e6f74824706b8e2007f91bb3ee693dc4001f995"
+  },
+  {
+    "id": "S261231032705N03",
+    "kind": "recommendation",
+    "title": "Issue 334 — Coalesce pending work, but preserve a new wake that arrives during processing",
+    "path": "sources/research/investigationIssue334.md",
+    "origin": "External methods note Task261231032705, https://github.com/That1Gunner560/BondaiHarness/issues/334; verification and limitations in note; no adoption.",
+    "sha256": "269fd9563531505ef13420f58735cde3b500a5d72ca2f0c8e7d348f539b96716"
+  },
+  {
+    "id": "S261231032705N04",
+    "kind": "recommendation",
+    "title": "Issue 335 — Finding a likely culprit does not measure what fixing it would change",
+    "path": "sources/research/investigationIssue335.md",
+    "origin": "External methods note Task261231032705, https://github.com/That1Gunner560/BondaiHarness/issues/335; verification and limitations in note; no adoption.",
+    "sha256": "da9e1117f6f7eedefc76ad55bea8b7765a9eea167a679160284fbd0c2d42957c"
+  },
+  {
+    "id": "S261231032705N05",
+    "kind": "recommendation",
+    "title": "Issue 336 — Recover the resolving commit without assigning the whole branch to the task",
+    "path": "sources/research/investigationIssue336.md",
+    "origin": "External methods note Task261231032705, https://github.com/That1Gunner560/BondaiHarness/issues/336; verification and limitations in note; no adoption.",
+    "sha256": "7655a5fce75f57e46cbd691dc6e32a57be41aceaf4af21e877b27ccbeb6d3e7d"
+  },
+  {
+    "id": "S261231032705N06",
+    "kind": "recommendation",
+    "title": "Issue 337 — A verified solution is not evidence that no better or missing solution exists",
+    "path": "sources/research/investigationIssue337.md",
+    "origin": "External methods note Task261231032705, https://github.com/That1Gunner560/BondaiHarness/issues/337; verification and limitations in note; no adoption.",
+    "sha256": "94c417f716a23117c4fd6fa7821cd0e56d21eb7c228b5d161edae25d83b8bc67"
   }
 ]

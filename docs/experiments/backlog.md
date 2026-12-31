@@ -901,3 +901,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E30 · Research lead 325
 
 **Status:** proposed/unrun. **Source:** [#325](../../sources/research/investigationIssue325.md). **Comparison:** Deletion vs relationship-preserving sanitization against synthetic reference on bad/fixed/alternate failure revisions; separate fidelity and privacy gates.
+
+### E30 · Research lead 326
+
+**Status:** proposed/unrun. **Source:** [#326](../../sources/research/investigationIssue326.md). **Comparison:** Patch/transcript vs monolithic capture vs per-output authorized evidence retention for identical final patches; witness the actual original run separately.
+
+### E30 · Research lead 327
+
+**Status:** proposed/unrun. **Source:** [#327](../../sources/research/investigationIssue327.md). **Comparison:** Flow-only vs hold-aware jumps vs naive idle skips, independent causal-edge and deadline verdict checks; separate tie-break from causality.
+
+### E26 · Research lead 328
+
+**Status:** proposed/unrun. **Source:** [#328](../../sources/research/investigationIssue328.md). **Comparison:** Output-only filtering vs producer minimization/provenance-aware durable write checks, non-destructive ownership and instruction-scope controls.
+
+### E06 · Research lead 329
+
+**Status:** proposed/unrun. **Source:** [#329](../../sources/research/investigationIssue329.md). **Comparison:** Raw activity vs distinct verified outcomes vs those available at relevant decision for standalone and deterministic offload; real cost/deadline sensitivity.
+
+### E38 · Research lead 330
+
+**Status:** proposed/unrun. **Source:** [#330](../../sources/research/investigationIssue330.md). **Comparison:** Paired queue-level mix adjustment, new-family and utilization comparison with standardized numerator/denominator and common support.
+
+### E30 · Research lead 331
+
+**Status:** proposed/unrun. **Source:** [#331](../../sources/research/investigationIssue331.md). **Comparison:** Preserve individual pipeline outcomes, typed wake/cancellation versus scalar status, independent event ledger and backend capability.
+
+### E08 · Research lead 332
+
+**Status:** proposed/unrun. **Source:** [#332](../../sources/research/investigationIssue332.md). **Comparison:** Candidate-unit atomic tool-call evidence vs flat windows at fixed scoring/budget; separate typed-edge ranking, dedup and index-time metadata ablations.
+
+### E30 · Research lead 333
+
+**Status:** proposed/unrun. **Source:** [#333](../../sources/research/investigationIssue333.md). **Comparison:** Semantic consumer parity across durable restart and independently versioned schema/instance migration, type/identity/unit and lossy migration controls.
+
+### E06 · Research lead 334
+
+**Status:** proposed/unrun. **Source:** [#334](../../sources/research/investigationIssue334.md). **Comparison:** Broad recheck vs key dedup vs dirty-while-processing follow-up vs failed-predicate routing against exhaustive state oracle.
+
+### E06/E04 · Research lead 335
+
+**Status:** proposed/unrun. **Source:** [#335](../../sources/research/investigationIssue335.md). **Comparison:** Culprit localization versus causal effect magnitude under matched checkpoint branches, interval coverage and silent-case audits.
+
+### E30 · Research lead 336
+
+**Status:** proposed/unrun. **Source:** [#336](../../sources/research/investigationIssue336.md). **Comparison:** Time/text vs resolving-anchor vs anchor-plus-validated-chain on masked held-out histories; measure anchor/edge validity, abstention and cost separately.
+
+### E29 · Research lead 337
+
+**Status:** proposed/unrun. **Source:** [#337](../../sources/research/investigationIssue337.md). **Comparison:** Sampled best vs verified finite bounds, authored versus oracle trajectory costs, candidate-only vs residual coverage stopping; distinguish solution, optimality and completeness.

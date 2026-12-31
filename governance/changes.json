@@ -2281,5 +2281,71 @@
       "collaboration/tasks/task261231032254.json": "812531c7d14fcd0c9b5e0f29803dbd88a77a883f1b1b3165876e17f88f7ccfe8",
       "docs/experiments/backlog.md": "92819edf819b82cdf1c44665438a282bece371687f49584e10e2eea4463be0df"
     }
+  },
+  {
+    "id": "C261231032458N01",
+    "date": "2026-12-31",
+    "summary": "Archive bounded normal-priority research #326–331 and proposed/unrun local comparison refinements.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261231032458N01",
+      "S261231032458N02",
+      "S261231032458N03",
+      "S261231032458N04",
+      "S261231032458N05",
+      "S261231032458N06"
+    ],
+    "verification": "Source retrievals and limitations documented; local governance and unit suite, candidate diff check; CI and exact main readback pending.",
+    "files": {
+      "collaboration/tasks/task261231032458.json": "8ec12f587a7440e90a9c04b5cdf07d4c389230c24198d891a7e9ebd025e77bff",
+      "docs/experiments/backlog.md": "9117e26fbb77a78986bf3547df73d42768c9509892769382e405a8cd7e2c8d27"
+    }
+  },
+  {
+    "id": "C261231032705N01",
+    "date": "2026-12-31",
+    "summary": "Archive bounded normal-priority research #332–337 and proposed/unrun local comparison refinements.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261231032705N01",
+      "S261231032705N02",
+      "S261231032705N03",
+      "S261231032705N04",
+      "S261231032705N05",
+      "S261231032705N06"
+    ],
+    "verification": "Source retrievals and limitations documented; local governance and unit suite, candidate diff check; CI and exact main readback pending.",
+    "files": {
+      "collaboration/tasks/task261231032705.json": "53052adbdbcda94a50a358cee12bf9e51790acb1aeeb2a0fdb49010902313d43",
+      "docs/experiments/backlog.md": "31d44ef6ea7bfd8d2ddb7b90f8aaf01e0ddf17f2d0defae0a9c1a14cddb88375"
+    }
   }
 ]

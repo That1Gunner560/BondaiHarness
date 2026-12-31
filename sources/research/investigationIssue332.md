@@ -1,0 +1,20 @@
+# #332: Index tool calls as evidence before adding a graph
+Task261231032705. Bounded external methods review; no implementation, trial or adoption.
+
+**Decision.** First compare source-aligned argument/result candidates against token windows, without changing the ranker. Score whether *all* evidence required to act fits the delivered budget. Do not initially credit graph propagation, lossy deduplication or index-time summaries for a gain caused by better candidate boundaries. Unlike #280’s post-ranking expansion, this changes which evidence can be selected in the first place.
+
+**Evidence and transfer.** [Wang et al., v4](https://arxiv.org/abs/2609.25913) tested 2,000 queries grounded in held-out execution histories. With matched dense scoring and a 2,048-token budget, provenance units beat 512-token windows by 19.07 percentage points on full support. With candidates and seed scores fixed, typed graph propagation added 4.55 points, mostly when multiple events supplied the evidence. This measures retrieval, not correct edits. Preserve call identity, revision, source offsets and original permissions; never combine one call’s arguments with a neighboring call’s output. An oversized record is a budget miss unless authorized excerpts still contain all required spans; “atomic” identity need not mean copying unlimited bytes.
+
+[LAM](https://arxiv.org/abs/2609.32256) bounds retrieval-score perturbation from substituting a deduplicated record; it does not guarantee top-k membership or unchanged action. Its measured patch-evidence retention was high but not perfect. Test dedup independently on near-ties, repeated calls with different return codes, and rare distinguishing tokens. Keep separate provenance even for shared payloads; do not erase source evidence just because embeddings are close. Its predicted scheduling gains depended on prefix preservation and are not a hosted-API latency estimate.
+
+[SAADI](https://arxiv.org/abs/2612.23014) accumulates entity and prefix state during indexing to score *original* chunks at query time. The authors report improvement across several long-document tasks, with up-front model calls. Useful candidate for stable, repeatedly queried sources; not evidence that summaries should replace records. Charge ingestion plus invalidation after revisions, not just retrieval. Distinguish append-only reuse from edits requiring upstream state recomputation. Neither a summary nor an edge overrides source scope.
+
+**Proposed E08/#59 companion, unrun.** Freeze authorized event streams, exact support spans, scoring model and delivery budget. Compare best flat-window control selected on development data against provenance candidates on untouched tasks; only then add typed edges with shuffled-edge control. Report full support, wrong call associations, omitted oversized records, and independently checked decisions, split by single/multi-event evidence. On separate matched arms add score-bounded dedup or index-time state, one at a time; charge build, update, repeated query and final verification cost. Reject a cheaper index if evidence completeness falls on consequential cases. Host-side records and indices are plausible on either backend; evaluate provider-specific costs rather than assuming access to cache scheduling.
+
+researchStatus: experimentRequired
+stopReason: Three primary abstracts support separable candidate, dedup and amortization comparisons; Bonsai effect remains unmeasured.
+budgetUsed: Three external abstract retrievals in one initial batch, zero follow-ups; issue #332 and adjacent #280 method inspected internally. Estimated token ceiling 4,000; actual usage unknown.
+remainingWork: Obtain permission for a held-out trace fixture and run comparisons before setting chunk sizes or replacement thresholds.
+experimentProposals: Proposed/unrun E08/#59 candidate-unit versus flat-window comparison at fixed scoring and budget; separate typed-edge, dedup and index-time state ablations.
+followUpLeads: None.
+allocationRequests: None.
