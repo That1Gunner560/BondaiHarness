@@ -6,19 +6,20 @@
   "BaseCommit": "9c525af85033d6ad1f7ffff69f44de2b4f12db9a",
   "Updated": "2026-12-31",
   "Status": "Active",
-  "Scope": "Owner-authorized high-priority investigations #134 skill lineage portability, #135 safe effect-boundary authorization gates, #136 cache snapshot identities, #137 provider transport and cache, #138 deterministic provider assembly/result middleware, #139 registry readiness and staging. Topics skillPortability, effectAuthorization, snapshotIdentity, transportCache, providerAssembly, registryReadiness. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Scope": "Owner-authorized high-priority investigations #134 skill lineage portability, #135 safe effect-boundary authorization gates, #136 cache snapshot identities, #137 provider transport and cache, #138 deterministic provider assembly/result middleware, #139 registry readiness and staging. Topics skillPortability, effectAuthorization, snapshotIdentity, transportCache, providerAssembly, registryReadiness. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
   "Paths": [
     "sources/research/investigationIssue134.md",
     "sources/research/investigationIssue135.md",
     "sources/research/investigationIssue136.md",
     "sources/research/investigationIssue137.md",
     "sources/research/investigationIssue138.md",
-    "sources/research/investigationIssue139.md"
+    "sources/research/investigationIssue139.md",
+    "docs/experiments/backlog.md"
   ],
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Claim prepared.",
+    "Completed": "Bounded external reviews returning.",
     "Rationale": "",
     "Assumptions": "",
     "Checks": "",
