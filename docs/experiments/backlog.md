@@ -521,3 +521,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E05 · Research lead 230
 
 **Status:** proposed/unrun. **Source:** [#230](../../sources/research/investigationIssue230.md). **Comparison:** present fanout vs per-receiver/shared optional packet allowance and deferred immutable authorized reference; mandatory evidence remains pinned. Retry/removal dedup and inadequate receiver headroom controls. **Deciding observation:** no mandatory loss or unauthorized material, token overflow/recovery calls, total cost and verified outcome. Ordering separate arm. No trial/adoption.
+
+### E30/E31 · Research lead 231
+
+**Status:** proposed/unrun. **Source:** [#231](../../sources/research/investigationIssue231.md). **Comparison:** serialized observations vs union of separately authorized immutable-snapshot receipts under two workers, conflicting observations and last-slot ownership control. **Deciding observation:** preserve both observations without granting authority, no capacity breach/early completion; cost. No trial/adoption.
+
+### E30/E31 · Research lead 232
+
+**Status:** proposed/unrun. **Source:** [#232](../../sources/research/investigationIssue232.md). **Comparison:** strict serial check before draft vs isolated draft during checks and exact-revision verification plus separate authorization before release; failed, stale, missing and containment controls. **Deciding observation:** no unverified or unauthorized external release, correctness and elapsed work. No live writes/trial/adoption.
+
+### E19/E28 · Research lead 233
+
+**Status:** proposed/unrun. **Source:** [#233](../../sources/research/investigationIssue233.md). **Comparison:** independent complete retrieval records/full scan versus immutable receipt IDs, scoped shared payload, version-aware conservative pruning on two-version fixture. **Deciding observation:** exact authorized receipt identities, no conflation, false negatives or authority leakage, bytes/lookup cost. No trial/adoption.
+
+### E04 · Research lead 234
+
+**Status:** proposed/unrun. **Source:** [#234](../../sources/research/investigationIssue234.md). **Comparison:** existing full-history response vs negotiated metadata-only reattachment *only if supported*, same native session, held context/effect unknown control. **Deciding observation:** exact identity/status, full evidence when required, no inferred context retention or completed effect, transport bytes and latency. No live use/trial/adoption.
+
+### E03 · Research lead 235
+
+**Status:** proposed/unrun. **Source:** [#235](../../sources/research/investigationIssue235.md). **Comparison:** ordinary model loop vs terminal receipt-only or guarded fusion, only where verified result settles response; stale/partial/observation-dependent and handoff controls. **Deciding observation:** no lost required evidence/duplicate effects, all-attempt verified success before turns and costs. No hosted control or trial/adoption implied.
+
+### E16 · Research lead 236
+
+**Status:** proposed/unrun. **Source:** [#236](../../sources/research/investigationIssue236.md). **Comparison:** identical initial snapshot and checks, neutral repeat vs feedback-assisted repeat, independent check on resulting artifacts; split fixed initial failures and new failures among initially passing. **Deciding observation:** paired targeted fix and collateral harm rates, denominators, abstentions and cost. No trial/adoption.

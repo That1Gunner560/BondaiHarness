@@ -1254,5 +1254,53 @@
     "path": "sources/research/investigationIssue230.md",
     "origin": "External methods note Task261231023610, https://github.com/That1Gunner560/BondaiHarness/issues/230; verification and limitations in note; no adoption.",
     "sha256": "13be32d91f197e49053b2826246d560afb8a5c93f583b2ff144b5e54ce3ad407"
+  },
+  {
+    "id": "S261231023900N01",
+    "kind": "recommendation",
+    "title": "Issue 231 — Merge observations, not ownership decisions",
+    "path": "sources/research/investigationIssue231.md",
+    "origin": "External methods note Task261231023900, https://github.com/That1Gunner560/BondaiHarness/issues/231; verification and limitations in note; no adoption.",
+    "sha256": "95c0fd803d98be7d6e371a44705bd1d7ebe2036254442615a56f9aa9bcf7545f"
+  },
+  {
+    "id": "S261231023900N02",
+    "kind": "recommendation",
+    "title": "Issue 232 — Isolate drafts and gate verified release",
+    "path": "sources/research/investigationIssue232.md",
+    "origin": "External methods note Task261231023900, https://github.com/That1Gunner560/BondaiHarness/issues/232; verification and limitations in note; no adoption.",
+    "sha256": "4d6dd1a758c1173dc266db384b8232d18d2e8fd0fb4470a48d636d677e7ee53d"
+  },
+  {
+    "id": "S261231023900N03",
+    "kind": "recommendation",
+    "title": "Issue 233 — Separate receipt and payload identity",
+    "path": "sources/research/investigationIssue233.md",
+    "origin": "External methods note Task261231023900, https://github.com/That1Gunner560/BondaiHarness/issues/233; verification and limitations in note; no adoption.",
+    "sha256": "20d9554ee3007d40667d78f080f4ac2ea4d7866928a5e66813f6532c257180bb"
+  },
+  {
+    "id": "S261231023900N04",
+    "kind": "recommendation",
+    "title": "Issue 234 — Native session reattachment without full history",
+    "path": "sources/research/investigationIssue234.md",
+    "origin": "External methods note Task261231023900, https://github.com/That1Gunner560/BondaiHarness/issues/234; verification and limitations in note; no adoption.",
+    "sha256": "6bf34a63b87b34ca5b440f23dd69283443e1b04064797b9f11bbe160f9b3aed7"
+  },
+  {
+    "id": "S261231023900N05",
+    "kind": "recommendation",
+    "title": "Issue 235 — Skip model turn only when decision settled",
+    "path": "sources/research/investigationIssue235.md",
+    "origin": "External methods note Task261231023900, https://github.com/That1Gunner560/BondaiHarness/issues/235; verification and limitations in note; no adoption.",
+    "sha256": "a9a02e0c5aa64f30581150819d5663fe06981d17864be26c483a0673173df036"
+  },
+  {
+    "id": "S261231023900N06",
+    "kind": "recommendation",
+    "title": "Issue 236 — Count reviewer fixes and regressions separately",
+    "path": "sources/research/investigationIssue236.md",
+    "origin": "External methods note Task261231023900, https://github.com/That1Gunner560/BondaiHarness/issues/236; verification and limitations in note; no adoption.",
+    "sha256": "c9cae4b754d08348203ee24104234f039d3067940836b9ce92e59cd2cba6544a"
   }
 ]

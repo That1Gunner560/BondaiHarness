@@ -1754,5 +1754,38 @@
       "collaboration/tasks/task261231023610.json": "7cdb2fc84f6dbfb2a11db99b7fb6383cbc7c6dcfb87722538320fe204ce682c5",
       "docs/experiments/backlog.md": "88eeebfba728f0794e0ef3c3a23d34da9e9344c53fbe54ae662673dff4a65a66"
     }
+  },
+  {
+    "id": "C261231023900N01",
+    "date": "2026-12-31",
+    "summary": "Archive six normal-priority research leads #231–236 and proposed/unrun comparator refinements.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261231023900N01",
+      "S261231023900N02",
+      "S261231023900N03",
+      "S261231023900N04",
+      "S261231023900N05",
+      "S261231023900N06"
+    ],
+    "verification": "Exact candidate current-base governance and all 65 regression tests before publication. No runtime trial, adoption, implementation or spend.",
+    "files": {
+      "collaboration/tasks/task261231023900.json": "992415642adaa6302ae9f111dd0e077bc6eb2d1b0c0f52262347caccd2375849",
+      "docs/experiments/backlog.md": "05af887219289566e240feda4a1016eba76d00c449cb6b923d93c49fcca77bf0"
+    }
   }
 ]
