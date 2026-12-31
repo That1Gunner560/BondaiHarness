@@ -1155,7 +1155,10 @@
     "S261226224400N06": "sources/research/investigationIssue102.md",
     "S261226233100N01": "sources/research/optimizationSynthesis20261227.md",
     "S482675039214N01": "sources/archive/bonsaiContextGraph.md",
-    "S482675039214N02": "sources/archive/bonsaiContextGraph.html"
+    "S482675039214N02": "sources/archive/bonsaiContextGraph.html",
+    "S261231020200N01": "sources/research/investigationIssue189.md",
+    "S261231020200N02": "sources/research/investigationIssue190.md",
+    "S261231020200N03": "sources/research/investigationIssue191.md"
   },
   "files": {
     ".gitattributes": [
@@ -1433,6 +1436,13 @@
       "D821604731592N01",
       "D821604731592N03"
     ],
+    "collaboration/tasks/task261231020200.json": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
     "collaboration/tasks/task297162547456.json": [
       "D297162547456N01",
       "D243359284510N02",
@@ -1560,8 +1570,9 @@
       "D261226161928N01"
     ],
     "docs/experiments/backlog.md": [
+      "D006",
+      "D243359284510N02",
       "D297162547456N01",
-      "D821604731592N01",
       "D821604731592N03",
       "D821604731592N04"
     ],

@@ -121,3 +121,6 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261226233100N01** · recommendation · [Bonsai optimization synthesis — eight falsifiable cross-topic hypotheses](research/optimizationSynthesis20261227.md)
 - **S482675039214N01** · recommendation · [Bonsai Adaptive Context Graph · feature specification (Markdown)](archive/bonsaiContextGraph.md)
 - **S482675039214N02** · recommendation · [Bonsai Adaptive Context Graph · interactive design walkthrough (HTML)](archive/bonsaiContextGraph.html)
+- **S261231020200N01** · recommendation · [Issue 189 — evidence coverage and negative claims](research/investigationIssue189.md)
+- **S261231020200N02** · recommendation · [Issue 190 — branch-scoped deductions and packet constraints](research/investigationIssue190.md)
+- **S261231020200N03** · recommendation · [Issue 191 — bounded deterministic recovery schedules](research/investigationIssue191.md)
