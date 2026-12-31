@@ -1417,3 +1417,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E23/E29 · Research lead 151
 
 **Status:** proposed/unrun. **Source:** [#151](../../sources/research/investigationIssue151.md). **Comparison:** Eligible delayed-outcome intervention causal comparison vs matched ordinary routing; distinct predictor discrimination, intervention value and independent final outcome.
+
+### E29 · Research lead 152
+
+**Status:** proposed/unrun. **Source:** [#152](../../sources/research/investigationIssue152.md). **Comparison:** Task-level paired held-out confidence sequences vs fixed task count and disjoint pilot sizing, preserve seed clustering, maximum spend and valid adaptive sampling controls.
+
+### E26 · Research lead 153
+
+**Status:** proposed/unrun. **Source:** [#153](../../sources/research/investigationIssue153.md). **Comparison:** Scripted tests vs uniform legal histories vs uncovered reachable-order pairs, same action budget and independent semantic checks.
+
+### E26 · Research lead 154
+
+**Status:** proposed/unrun. **Source:** [#154](../../sources/research/investigationIssue154.md). **Comparison:** Independent observation provenance vs merely independent reviewers; audit joint errors and shared mistaken premises against independent truth.
+
+### E08 · Research lead 155
+
+**Status:** proposed/unrun. **Source:** [#155](../../sources/research/investigationIssue155.md). **Comparison:** Before-read required-slot gate vs fixed search budget; distinguish supported slots, recoverable gaps, blocked unknowns and counterevidence.
+
+### E04 · Research lead 156
+
+**Status:** proposed/unrun. **Source:** [#156](../../sources/research/investigationIssue156.md). **Comparison:** Checkpoint coverage before recovery scope; matched actual state, continuation/rollback/restart with independent receiver evidence; count lost work and downstream resolution.
+
+### E34 · Research lead 157
+
+**Status:** proposed/unrun. **Source:** [#157](../../sources/research/investigationIssue157.md). **Comparison:** Measure one physical attempt once per resource dimension; retry distinct, receipt duplicate not spend, shared verifier cost split only after reconciliation; compare meters and allocation.

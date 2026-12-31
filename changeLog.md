@@ -82,6 +82,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-31 · C261231042316N01
+
+Archive bounded high-priority research #152–157 and proposed/unrun local comparison refinements.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task261231042316.json) (GitHub ID 246554485) · **Agent** ChatGPT Dot (Astra 6.2 high research agents)
+
+Type **research** · Generation **shared** · System **harness** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D297162547456N01, D821604731592N03, D821604731592N04
+
+Source retrievals and limitations documented; local governance and unit suite, candidate diff check; CI and exact main readback pending.
+
 ### Change · 2026-12-31 · C261231042039N01
 
 Archive bounded high-priority research #146–151 and proposed/unrun local comparison refinements.
