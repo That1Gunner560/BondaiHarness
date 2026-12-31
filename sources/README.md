@@ -130,3 +130,6 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261231021215N01** · recommendation · [Issue 195 — Failure witness reduction with stable fingerprints](research/investigationIssue195.md)
 - **S261231021215N02** · recommendation · [Issue 196 — Invariant reachability, necessity and independence](research/investigationIssue196.md)
 - **S261231021215N03** · recommendation · [Issue 197 — Document versions and watcher freshness (partial)](research/investigationIssue197.md)
+- **S261231021420N01** · recommendation · [Issue 198 — Measure successor rediscovery](research/investigationIssue198.md)
+- **S261231021420N02** · recommendation · [Issue 199 — Separate bindings from call paths](research/investigationIssue199.md)
+- **S261231021420N03** · recommendation · [Issue 200 — Share in-flight reads without sharing completion authority](research/investigationIssue200.md)

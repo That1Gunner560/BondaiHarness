@@ -990,5 +990,29 @@
     "path": "sources/research/investigationIssue197.md",
     "origin": "External methods note Task261231021215, https://github.com/That1Gunner560/BondaiHarness/issues/197; verification and limitations in note; no adoption.",
     "sha256": "6556f97aec332918f0f6efe173615904b08b1868fa569b2c57603f26bf0337a8"
+  },
+  {
+    "id": "S261231021420N01",
+    "kind": "recommendation",
+    "title": "Issue 198 — Measure successor rediscovery",
+    "path": "sources/research/investigationIssue198.md",
+    "origin": "External methods note Task261231021420, https://github.com/That1Gunner560/BondaiHarness/issues/198; verification and limitations in note; no adoption.",
+    "sha256": "cbe52202fff61a2d0bf02cae51b0a22eb8a1b03cec005c6e295032d837c268fa"
+  },
+  {
+    "id": "S261231021420N02",
+    "kind": "recommendation",
+    "title": "Issue 199 — Separate bindings from call paths",
+    "path": "sources/research/investigationIssue199.md",
+    "origin": "External methods note Task261231021420, https://github.com/That1Gunner560/BondaiHarness/issues/199; verification and limitations in note; no adoption.",
+    "sha256": "cbac868d1450145a3f73a446986ce97216400320fd3ab19fd3441ba2a1f2528b"
+  },
+  {
+    "id": "S261231021420N03",
+    "kind": "recommendation",
+    "title": "Issue 200 — Share in-flight reads without sharing completion authority",
+    "path": "sources/research/investigationIssue200.md",
+    "origin": "External methods note Task261231021420, https://github.com/That1Gunner560/BondaiHarness/issues/200; verification and limitations in note; no adoption.",
+    "sha256": "ddb78a27cdc33ee8ea6ae7abf92673df132e526a5c3fcdcdf3d54258b65568ae"
   }
 ]
