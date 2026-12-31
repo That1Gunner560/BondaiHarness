@@ -187,3 +187,8 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261231024800N04** · recommendation · [Issue 252 — Exact local spans before extra outlines](research/investigationIssue252.md)
 - **S261231024800N05** · recommendation · [Issue 253 — Separate tool information from operations](research/investigationIssue253.md)
 - **S261231024800N06** · recommendation · [Issue 254 — Validate cited witness support](research/investigationIssue254.md)
+- **S261231025400N01** · recommendation · [Issue 255 — Separate judge drift from artifact changes](research/investigationIssue255.md)
+- **S261231025400N02** · recommendation · [Issue 256 — Qualify a skill fast path](research/investigationIssue256.md)
+- **S261231025400N03** · recommendation · [Issue 257 — Intent-conditioned companion edits](research/investigationIssue257.md)
+- **S261231025400N04** · recommendation · [Issue 258 — Prerequisite-aware portfolio selection](research/investigationIssue258.md)
+- **S261231025400N05** · recommendation · [Issue 259 — Account for announced in-flight evidence](research/investigationIssue259.md)

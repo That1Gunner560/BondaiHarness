@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261231025400",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "7082dce09400e8398a144b4bb85bea902057efed",
+  "Updated": "2026-12-31",
+  "Status": "Review",
+  "Scope": "Owner-authorized normal-priority investigations #255 judge sensitivity/disagreement, #256 skill reuse/structure, #257 change propagation and merges, #258 optimization portfolio selection, #259 completeness frontier and in-flight state. Topics judgeSensitivity, skillReuse, semanticMerge, portfolioSelection, completenessFrontier. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only, no runtime trial, adoption, implementation, spend, deferred Q001/P001 or shared backlog edit until earlier writer merges. No subjective numerical ratings in shared artifacts. Previous backlog writer merged; reserve proposed/unrun comparison refinements. Redaction proposal separate; ratings remain out of shared reports.",
+  "Paths": [
+    "sources/research/investigationIssue255.md",
+    "sources/research/investigationIssue256.md",
+    "sources/research/investigationIssue257.md",
+    "sources/research/investigationIssue258.md",
+    "sources/research/investigationIssue259.md",
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Five scoped literature decisions complete, source budgets and gaps preserved; unrun local refinements only.",
+    "Rationale": "Archive external methods for separately authorized local comparisons; do not imply efficacy or adoption.",
+    "Assumptions": "Actual Bonsai implementation, baseline and trace availability remain unverified.",
+    "Checks": "Exact sealed candidate governance and all 65 regression tests before publication; no runtime trial, implementation, spending or adoption.",
+    "Risks": "Preliminary external support; remaining source gaps are explicit.",
+    "NextStep": "Verify candidate, merge archive, close only resolved questions after exact main readback; leave partial issues open.",
+    "References": "#255, #256, #257, #258, #259; S261231025400N01, S261231025400N02, S261231025400N03, S261231025400N04, S261231025400N05"
+  }
+}

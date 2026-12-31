@@ -1446,5 +1446,45 @@
     "path": "sources/research/investigationIssue254.md",
     "origin": "External methods note Task261231024800, https://github.com/That1Gunner560/BondaiHarness/issues/254; verification and limitations in note; no adoption.",
     "sha256": "cad399bca711bf950d3638e34c0abf93f42a87e2de6aefbd001bd172b5156d32"
+  },
+  {
+    "id": "S261231025400N01",
+    "kind": "recommendation",
+    "title": "Issue 255 — Separate judge drift from artifact changes",
+    "path": "sources/research/investigationIssue255.md",
+    "origin": "External methods note Task261231025400, https://github.com/That1Gunner560/BondaiHarness/issues/255; verification and limitations in note; no adoption.",
+    "sha256": "8cd30532cd87594d0c2e55f58515b0e176f317ea8bbd842c8109ac0f366ebd44"
+  },
+  {
+    "id": "S261231025400N02",
+    "kind": "recommendation",
+    "title": "Issue 256 — Qualify a skill fast path",
+    "path": "sources/research/investigationIssue256.md",
+    "origin": "External methods note Task261231025400, https://github.com/That1Gunner560/BondaiHarness/issues/256; verification and limitations in note; no adoption.",
+    "sha256": "bbe3e98c22b42c68cb4387c59cdfd5bdc8c30b11b927c8cda193d0e1da068cf5"
+  },
+  {
+    "id": "S261231025400N03",
+    "kind": "recommendation",
+    "title": "Issue 257 — Intent-conditioned companion edits",
+    "path": "sources/research/investigationIssue257.md",
+    "origin": "External methods note Task261231025400, https://github.com/That1Gunner560/BondaiHarness/issues/257; verification and limitations in note; no adoption.",
+    "sha256": "c07c4eb7a84f0611f6fe906a0b6cbc4d6be11aff93644d68c58a0d16459788c3"
+  },
+  {
+    "id": "S261231025400N04",
+    "kind": "recommendation",
+    "title": "Issue 258 — Prerequisite-aware portfolio selection",
+    "path": "sources/research/investigationIssue258.md",
+    "origin": "External methods note Task261231025400, https://github.com/That1Gunner560/BondaiHarness/issues/258; verification and limitations in note; no adoption.",
+    "sha256": "a62decfc3ba0bb857cbff3dbf3981c338a2eec219b8c63292a0c24a5788dc890"
+  },
+  {
+    "id": "S261231025400N05",
+    "kind": "recommendation",
+    "title": "Issue 259 — Account for announced in-flight evidence",
+    "path": "sources/research/investigationIssue259.md",
+    "origin": "External methods note Task261231025400, https://github.com/That1Gunner560/BondaiHarness/issues/259; verification and limitations in note; no adoption.",
+    "sha256": "8ac20e1219eac7aa61c6eb4a54822b24808163911b6d66ff4492af2bae214346"
   }
 ]
