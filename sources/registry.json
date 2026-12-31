@@ -2302,5 +2302,101 @@
     "path": "sources/research/investigationIssue361.md",
     "origin": "External methods note Task261231033640, https://github.com/That1Gunner560/BondaiHarness/issues/361; verification and limitations in note; no adoption.",
     "sha256": "6b5c874440babcb8f76e0c026db65ae5bc2fde4a6be28b753e86c8ecc0d6edf1"
+  },
+  {
+    "id": "S261231033912N01",
+    "kind": "recommendation",
+    "title": "Issue 362 — Compare replacement tests by the specific mutants they still kill, not just their score",
+    "path": "sources/research/investigationIssue362.md",
+    "origin": "External methods note Task261231033912, https://github.com/That1Gunner560/BondaiHarness/issues/362; verification and limitations in note; no adoption.",
+    "sha256": "29f51d604bfb7759a15f3d2462a1b90e8939ca074745f7ec6ccfff5f99a0228c"
+  },
+  {
+    "id": "S261231033912N02",
+    "kind": "recommendation",
+    "title": "Issue 363 — Challenge a documented constraint with a case the schema accepts",
+    "path": "sources/research/investigationIssue363.md",
+    "origin": "External methods note Task261231033912, https://github.com/That1Gunner560/BondaiHarness/issues/363; verification and limitations in note; no adoption.",
+    "sha256": "1685246326da0563c9fb9696d2200b064962138bf982ddb7da21b8bf21d23077"
+  },
+  {
+    "id": "S261231033912N03",
+    "kind": "recommendation",
+    "title": "Issue 364 — Version a benchmark when new evidence changes what a pass means",
+    "path": "sources/research/investigationIssue364.md",
+    "origin": "External methods note Task261231033912, https://github.com/That1Gunner560/BondaiHarness/issues/364; verification and limitations in note; no adoption.",
+    "sha256": "dad170a0202042bf43337cbe041b11396642cd6fe2f11ed158384f028fff4662"
+  },
+  {
+    "id": "S261231033912N04",
+    "kind": "recommendation",
+    "title": "Issue 365 — Skip mailbox history only when no older event could match the request",
+    "path": "sources/research/investigationIssue365.md",
+    "origin": "External methods note Task261231033912, https://github.com/That1Gunner560/BondaiHarness/issues/365; verification and limitations in note; no adoption.",
+    "sha256": "d6373c456b67fc166e5647130c87ebb591ad204cd713d596b5c7b7e0f3766889"
+  },
+  {
+    "id": "S261231033912N05",
+    "kind": "recommendation",
+    "title": "Issue 366 — An intact artifact can still be stale, and a fresh producer can still deliver damaged evidence",
+    "path": "sources/research/investigationIssue366.md",
+    "origin": "External methods note Task261231033912, https://github.com/That1Gunner560/BondaiHarness/issues/366; verification and limitations in note; no adoption.",
+    "sha256": "195b14e21c1c11868ed2a7be8f31bc08b4ef6f132f9831bbd4db4ec92ecc6781"
+  },
+  {
+    "id": "S261231033912N06",
+    "kind": "recommendation",
+    "title": "Issue 367 — Preserve the selected output's origin and the spill result replay actually observed",
+    "path": "sources/research/investigationIssue367.md",
+    "origin": "External methods note Task261231033912, https://github.com/That1Gunner560/BondaiHarness/issues/367; verification and limitations in note; no adoption.",
+    "sha256": "a5558834b3a879e98444e9dea4f24447377279f0c98d5fda561879843caec2e9"
+  },
+  {
+    "id": "S261231034139N01",
+    "kind": "recommendation",
+    "title": "Issue 368 — A confirmed optional defect need not be the best next repair",
+    "path": "sources/research/investigationIssue368.md",
+    "origin": "External methods note Task261231034139, https://github.com/That1Gunner560/BondaiHarness/issues/368; verification and limitations in note; no adoption.",
+    "sha256": "2d093cf235f72ac65fbe197de53e41ab700b6ef8bbc45c907a3b18311c0e3528"
+  },
+  {
+    "id": "S261231034139N02",
+    "kind": "recommendation",
+    "title": "Issue 369 — Count how many real deployments repay a cheap-tier optimizer search",
+    "path": "sources/research/investigationIssue369.md",
+    "origin": "External methods note Task261231034139, https://github.com/That1Gunner560/BondaiHarness/issues/369; verification and limitations in note; no adoption.",
+    "sha256": "633870aec631a42a4347ac0511cf3c0a3bb03ee2828519d699414c9c5a37239c"
+  },
+  {
+    "id": "S261231034139N03",
+    "kind": "recommendation",
+    "title": "Issue 370 — Challenge an infeasibility verdict with a known valid plan",
+    "path": "sources/research/investigationIssue370.md",
+    "origin": "External methods note Task261231034139, https://github.com/That1Gunner560/BondaiHarness/issues/370; verification and limitations in note; no adoption.",
+    "sha256": "6d936a332e4f3d1e927ba0b73a99b7313be750a8c0c6cbf19ccc10bc1f69a47e"
+  },
+  {
+    "id": "S261231034139N04",
+    "kind": "recommendation",
+    "title": "Issue 371 — Report the selected winner’s held-out gain separately from its strongest screening result",
+    "path": "sources/research/investigationIssue371.md",
+    "origin": "External methods note Task261231034139, https://github.com/That1Gunner560/BondaiHarness/issues/371; verification and limitations in note; no adoption.",
+    "sha256": "b9f0e27f58d3717016b41ffb7ae4cb0aed075b330db17d04fadcb74a7e3de3e7"
+  },
+  {
+    "id": "S261231034139N05",
+    "kind": "recommendation",
+    "title": "Issue 372 — Age task relevance by intervening work; check freshness against the source",
+    "path": "sources/research/investigationIssue372.md",
+    "origin": "External methods note Task261231034139, https://github.com/That1Gunner560/BondaiHarness/issues/372; verification and limitations in note; no adoption.",
+    "sha256": "f35b85330d4eab8493ab0e0879cdc405ff66450538050c8df24ec9b7a8c5b35e"
+  },
+  {
+    "id": "S261231034139N06",
+    "kind": "recommendation",
+    "title": "Issue 373 — Reconcile what changed without assuming every collaborator saw the update",
+    "path": "sources/research/investigationIssue373.md",
+    "origin": "External methods note Task261231034139, https://github.com/That1Gunner560/BondaiHarness/issues/373; verification and limitations in note; no adoption.",
+    "sha256": "ddd93ea3d19532f5774d4fc0b9c41901782699f5ae72f2799d3257367d4f73f7"
   }
 ]

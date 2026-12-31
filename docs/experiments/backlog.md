@@ -1045,3 +1045,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E30 · Research lead 361
 
 **Status:** proposed/unrun. **Source:** [#361](../../sources/research/investigationIssue361.md). **Comparison:** Per-stream contract reducer vs universal append/overwrite, terminal snapshot versus delta-only output and terminal failure controls, independently witnessed completeness.
+
+### E27 · Research lead 362
+
+**Status:** proposed/unrun. **Source:** [#362](../../sources/research/investigationIssue362.md). **Comparison:** Stable mutant panel and kill-set preservation vs regenerated denominator and aggregate score; independently measure real-defect discovery and qualified compiler pruning.
+
+### E10 · Research lead 363
+
+**Status:** proposed/unrun. **Source:** [#363](../../sources/research/investigationIssue363.md). **Comparison:** Structural checks vs documented ordinary examples vs disagreement-targeted semantic pairs; independently label source/request/effect.
+
+### E26/E29 · Research lead 364
+
+**Status:** proposed/unrun. **Source:** [#364](../../sources/research/investigationIssue364.md). **Comparison:** Versioned false-pass witness augmentation and cross-version anchor replay, positive alternative repairs and selection-pressure controls.
+
+### E06 · Research lead 365
+
+**Status:** proposed/unrun. **Source:** [#365](../../sources/research/investigationIssue365.md). **Comparison:** Exhaustive mailbox search vs indexed and proven fresh reference lookup; reused-ID, interrupted-session and control-message fallbacks.
+
+### E30 · Research lead 366
+
+**Status:** proposed/unrun. **Source:** [#366](../../sources/research/investigationIssue366.md). **Comparison:** Cross stale derivation vs damaged transport/repeated restore, actual consumer parity and prerequisite-checked incremental transfer vs full permitted snapshot.
+
+### E30 · Research lead 367
+
+**Status:** proposed/unrun. **Source:** [#367](../../sources/research/investigationIssue367.md). **Comparison:** Selected-output producer and shaping-request reference, durable spill outcome replay vs actual writes/readback, source disposition with identical-answer controls.
+
+### E14/E29 · Research lead 368
+
+**Status:** proposed/unrun. **Source:** [#368](../../sources/research/investigationIssue368.md). **Comparison:** Confidence-first, FIFO, cheapest-confirmed and benefit/cost ordering with matched evidence, defer, mandatory gates and opportunity controls.
+
+### E20 · Research lead 369
+
+**Status:** proposed/unrun. **Source:** [#369](../../sources/research/investigationIssue369.md). **Comparison:** Separate proposer, fitness-execution and deployment tiers against unchanged executor at matched total budget, held-out break-even task volume.
+
+### E26 · Research lead 370
+
+**Status:** proposed/unrun. **Source:** [#370](../../sources/research/investigationIssue370.md). **Comparison:** Status/solver agreement vs known feasible witnesses and aligned obligation coverage; independent compensating discrepancy and changed-state controls.
+
+### E29 · Research lead 371
+
+**Status:** proposed/unrun. **Source:** [#371](../../sources/research/investigationIssue371.md). **Comparison:** Screen winner optimism vs independent confirmation and conditional correction, separate differential-cost certificate against bounded-domain oracle.
+
+### E28 · Research lead 372
+
+**Status:** proposed/unrun. **Source:** [#372](../../sources/research/investigationIssue372.md). **Comparison:** Wall-time vs task-interaction relevance decay with separate source freshness, matched retriever/model masking strata.
+
+### E06 · Research lead 373
+
+**Status:** proposed/unrun. **Source:** [#373](../../sources/research/investigationIssue373.md). **Comparison:** Gold evidence versus recipient-scoped reconciliation and selective/broadcast repair, as-of nondelivery and unaffected-worker controls.

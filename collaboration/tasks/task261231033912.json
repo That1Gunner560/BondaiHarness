@@ -1,0 +1,30 @@
+{
+  "TaskId": "Task261231033912",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "3294d44a4e1d03fc11b6d7442adda9afc2533ede",
+  "Updated": "2026-12-31",
+  "Status": "Review",
+  "Scope": "Owner-authorized normal-priority investigations #362 stable mutant denominators, #363 semantic contract probes, #364 benchmark maintenance quality, #365 wakeup/session ownership, #366 artifact semantic freshness and transport fidelity, #367 selection/computation lineage. Topics mutationDenominators, contractBehavior, benchmarkMaintenance, sessionOwnership, artifactFreshness, transferLineage. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts. Prior writer merged; reserve proposed/unrun refinements.",
+  "Paths": [
+    "sources/research/investigationIssue362.md",
+    "sources/research/investigationIssue363.md",
+    "sources/research/investigationIssue364.md",
+    "sources/research/investigationIssue365.md",
+    "sources/research/investigationIssue366.md",
+    "sources/research/investigationIssue367.md",
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Bounded external methods notes and proposed/unrun backlog refinements. No experiment, adoption or implementation.",
+    "Rationale": "Archive external methods for separately authorized local comparisons; do not imply efficacy or adoption.",
+    "Assumptions": "Actual Bonsai implementation, baseline and trace availability remain unverified.",
+    "Checks": "Source retrievals and limitations documented; local governance and unit suite, candidate diff check; CI and exact main readback pending.",
+    "Risks": "Preliminary external support; remaining source gaps are explicit.",
+    "NextStep": "Verify candidate, merge archive, close only resolved questions after exact main readback; leave partial issues open.",
+    "References": "#362, #363, #364, #365, #366, #367; S261231033912N01, S261231033912N02, S261231033912N03, S261231033912N04, S261231033912N05, S261231033912N06"
+  }
+}
