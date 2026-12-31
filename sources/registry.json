@@ -3142,5 +3142,53 @@
     "path": "sources/research/investigationIssue169.md",
     "origin": "Bounded external methods review, Task261231181445, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/169. Evidence, limitations and unrun comparison in note.",
     "sha256": "a790aa18740a028b69b751d95b7515a48cba47823111121681c5dae5617679f6"
+  },
+  {
+    "id": "S261231042602N01",
+    "kind": "recommendation",
+    "title": "Issue 158 — Prewarm a known request while the last tool finishes",
+    "path": "sources/research/investigationIssue158.md",
+    "origin": "Bounded external methods review, Task261231042602, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/158. Evidence, limitations and unrun comparison in note.",
+    "sha256": "e163ff302f93a9c0559513dda93d31be1053a655092f04806a65246856b97176"
+  },
+  {
+    "id": "S261231042602N02",
+    "kind": "recommendation",
+    "title": "Issue 159 — Compile task obligations and check the compiler independently",
+    "path": "sources/research/investigationIssue159.md",
+    "origin": "Bounded external methods review, Task261231042602, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/159. Evidence, limitations and unrun comparison in note.",
+    "sha256": "6aff15c1d833d700704189faa274144596726ba4051945b0ccb302b87dfeae3a"
+  },
+  {
+    "id": "S261231042602N03",
+    "kind": "recommendation",
+    "title": "Issue 160 — Record compaction events and restore the right continuation state",
+    "path": "sources/research/investigationIssue160.md",
+    "origin": "Bounded external methods review, Task261231042602, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/160. Evidence, limitations and unrun comparison in note.",
+    "sha256": "793d1a7f2fdab8b0bac68aa327fdade2dbd67d5e25235a1c351b7978ce7b69b3"
+  },
+  {
+    "id": "S261231042602N04",
+    "kind": "recommendation",
+    "title": "Issue 161 — Make benchmark totals reproducible across retries and late corrections",
+    "path": "sources/research/investigationIssue161.md",
+    "origin": "Bounded external methods review, Task261231042602, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/161. Evidence, limitations and unrun comparison in note.",
+    "sha256": "1eab5a4cf3f29c4d457fe1daa2f13c44e2c7d4a9eac852b7ad59b2e2e951bc68"
+  },
+  {
+    "id": "S261231042602N05",
+    "kind": "recommendation",
+    "title": "Issue 162 — Separate grading drift from benchmark familiarity",
+    "path": "sources/research/investigationIssue162.md",
+    "origin": "Bounded external methods review, Task261231042602, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/162. Evidence, limitations and unrun comparison in note.",
+    "sha256": "f7809e60cc3222f8aa5450edad4c6125bf38342e497eb04d7f9dbef324a51475"
+  },
+  {
+    "id": "S261231042602N06",
+    "kind": "recommendation",
+    "title": "Issue 163 — Replay the decisions a scheduler actually observed",
+    "path": "sources/research/investigationIssue163.md",
+    "origin": "Bounded external methods review, Task261231042602, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/163. Evidence, limitations and unrun comparison in note.",
+    "sha256": "70f92b706060f8d5bafb08ae095addba3f6df1e6968559572274ce41391b09e2"
   }
 ]

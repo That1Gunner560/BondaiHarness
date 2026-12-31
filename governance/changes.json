@@ -3070,5 +3070,38 @@
       "collaboration/tasks/task261231181445.json": "6bd21565c6a6d09a9bf68e631ce09833e87af33a23363970263c390199d68f22",
       "docs/experiments/backlog.md": "6506f4cd52e4e3678e6e3d389e069b93a236a7dd46b2dc60c33e981b7787eed3"
     }
+  },
+  {
+    "id": "C261231042602N01",
+    "date": "2026-12-31",
+    "summary": "Complete interrupted high-priority research #158–163 on request warmup, policy checks, compaction, benchmark accounting, grader controls and causal replay. Link six proposed comparisons.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Codex (owner scout)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D609671560904N01",
+      "D821604731592N03"
+    ],
+    "sources": [
+      "S261231042602N01",
+      "S261231042602N02",
+      "S261231042602N03",
+      "S261231042602N04",
+      "S261231042602N05",
+      "S261231042602N06"
+    ],
+    "verification": "Nine local queue tests, source digests, original ledger prefixes, generated views, branch identity and scoped diff. Full base, branch and regression checks run in Governance CI. No runtime trial applies to this archive.",
+    "files": {
+      "collaboration/tasks/task261231042602.json": "5066298ef278b158704b6c75657dc26e055200706d2c124dd42869991b0048c4",
+      "docs/experiments/backlog.md": "ea267d89baa8f2e386ae057f2c2302e96a39668daa46b7d9e05b3f838e27fefa"
+    }
   }
 ]

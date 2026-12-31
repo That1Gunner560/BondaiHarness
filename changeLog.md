@@ -82,6 +82,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-31 · C261231042602N01
+
+Complete interrupted high-priority research #158–163 on request warmup, policy checks, compaction, benchmark accounting, grader controls and causal replay. Link six proposed comparisons.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task261231042602.json) (GitHub ID 246554485) · **Agent** ChatGPT Codex (owner scout)
+
+Type **research** · Generation **shared** · System **harness** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D297162547456N01, D609671560904N01, D821604731592N03
+
+Nine local queue tests, source digests, original ledger prefixes, generated views, branch identity and scoped diff. Full base, branch and regression checks run in Governance CI. No runtime trial applies to this archive.
+
 ### Change · 2026-12-31 · C261231181445N01
 
 Archive high-priority research #164–169 on rule changes, cache costs, revision tests, compaction, runtime evidence and tool effects. Link six proposed comparisons.

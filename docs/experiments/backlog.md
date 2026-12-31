@@ -1465,3 +1465,27 @@ Proposed and unrun. [#168](../../sources/research/investigationIssue168.md) · C
 ### E31/E30 · Research lead 169
 
 Proposed and unrun. [#169](../../sources/research/investigationIssue169.md) · Inject empty success, wrong-key edits and ambiguous timeouts. Verify effects before scoring repairs. Compare raw diagnostics, error location and independently admissible alternatives at the same call cap.
+
+### E06 · Research lead 158
+
+Proposed and unrun. [#158](../../sources/research/investigationIssue158.md) · Compare fresh connection, reused connection and reused connection with non-generating warmup. Hold final inputs constant. Inject a lost continuation and a changed tool policy. Measure ready-to-first-event time, full-task latency and abandoned work.
+
+### E15/E25 · Research lead 159
+
+Proposed and unrun. [#159](../../sources/research/investigationIssue159.md) · Compare full and specialized rule checks with independently labelled cases. Mutate guard dependencies, preconditions, outputs, receipt subject and rule versions. Count both errors and include invalidation cost.
+
+### E05/E28 · Research lead 160
+
+Proposed and unrun. [#160](../../sources/research/investigationIssue160.md) · Compare automatic, triggered and standalone compaction against a feasible uncompressed continuation. Change effort and output format separately, add then revoke a tool, and inject interrupted and completion-only updates. Check the next action and usage.
+
+### E29/E34 · Research lead 161
+
+Proposed and unrun. [#161](../../sources/research/investigationIssue161.md) · Replay the same multi-span ledger with dynamic samples, retries, a many-to-many join and a late correction. Verify both exact A/A equality and independent known totals. Drop opposite outcomes equally to expose selection bias.
+
+### E26/E27 · Research lead 162
+
+Proposed and unrun. [#162](../../sources/research/investigationIssue162.md) · Hold a candidate fixed while varying only wrapper normalization and verify grader provenance invalidation. Separately compare prompt-only localization with cue-redacted and matched fresh tasks. Keep patch success distinct.
+
+### E30/E34 · Research lead 163
+
+Proposed and unrun. [#163](../../sources/research/investigationIssue163.md) · Replay identical completion order with one versus two observable batches. Inject delayed wakeups, reordered tasks, dismissal, configuration drift and crash recovery. Check emitted tool calls, contiguous publication and overlapping-window totals.
