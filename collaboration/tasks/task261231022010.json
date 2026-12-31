@@ -1,0 +1,26 @@
+{
+  "TaskId": "Task261231022010",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "a791f645503f307b8905ec5026b9afb43ba2c5c3",
+  "Updated": "2026-12-31",
+  "Status": "Claimed",
+  "Scope": "Owner-authorized normal-priority investigations #204 latency measurement with censored/hidden waits, #205 retry loops/typed recovery, #206 replication/variance. Topics latencyMeasurement, retryRecovery, experimentVariance. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation ≤4000 estimated tokens, ≤4 total external requests including repeat/failed, ≤1 follow-up within cap; actual unknown. Archive only, no live trial, implementation, adoption, spending, deferred Q001/P001, or backlog edit until prior writer completes.",
+  "Paths": [
+    "sources/research/investigationIssue204.md",
+    "sources/research/investigationIssue205.md",
+    "sources/research/investigationIssue206.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
