@@ -1158,5 +1158,53 @@
     "path": "sources/research/investigationIssue218.md",
     "origin": "External methods note Task261231022905, https://github.com/That1Gunner560/BondaiHarness/issues/218; verification and limitations in note; no adoption.",
     "sha256": "3f76220abb4c781886398b3403cde2428cfa1b72a97a04adbbb324b7d03b19c2"
+  },
+  {
+    "id": "S261231023250N01",
+    "kind": "recommendation",
+    "title": "Issue 219 — Joint worker-slot credit and deadline feasibility",
+    "path": "sources/research/investigationIssue219.md",
+    "origin": "External methods note Task261231023250, https://github.com/That1Gunner560/BondaiHarness/issues/219; verification and limitations in note; no adoption.",
+    "sha256": "5c0a8ad24cc70f62ae46b56d4907d9c688952e51461abbd76e31763dedb3fe21"
+  },
+  {
+    "id": "S261231023250N02",
+    "kind": "recommendation",
+    "title": "Issue 220 — Ready-check before parallel compensation",
+    "path": "sources/research/investigationIssue220.md",
+    "origin": "External methods note Task261231023250, https://github.com/That1Gunner560/BondaiHarness/issues/220; verification and limitations in note; no adoption.",
+    "sha256": "e776f4d105396eba2475ab7a01e8f002e4515d860208a65d4af39c131a0421aa"
+  },
+  {
+    "id": "S261231023250N03",
+    "kind": "recommendation",
+    "title": "Issue 221 — Break planning deadlocks without discarding dependencies",
+    "path": "sources/research/investigationIssue221.md",
+    "origin": "External methods note Task261231023250, https://github.com/That1Gunner560/BondaiHarness/issues/221; verification and limitations in note; no adoption.",
+    "sha256": "4a7cf02930b7e038043c3940bb6dce22e9020b6d935d50a98a29c61763868ed6"
+  },
+  {
+    "id": "S261231023250N04",
+    "kind": "recommendation",
+    "title": "Issue 222 — Causal performance profiling",
+    "path": "sources/research/investigationIssue222.md",
+    "origin": "External methods note Task261231023250, https://github.com/That1Gunner560/BondaiHarness/issues/222; verification and limitations in note; no adoption.",
+    "sha256": "2012306703914d0f17def3712033c4faadd26538407901362c0c11ce3f0649b9"
+  },
+  {
+    "id": "S261231023250N05",
+    "kind": "recommendation",
+    "title": "Issue 223 — Coherent handoff snapshot",
+    "path": "sources/research/investigationIssue223.md",
+    "origin": "External methods note Task261231023250, https://github.com/That1Gunner560/BondaiHarness/issues/223; verification and limitations in note; no adoption.",
+    "sha256": "efecebe78917ac825c75d409d085b00f4ac43ae550e0fa165a035a031094d8c6"
+  },
+  {
+    "id": "S261231023250N06",
+    "kind": "recommendation",
+    "title": "Issue 224 — Partition by changing contracts and synchronization cost",
+    "path": "sources/research/investigationIssue224.md",
+    "origin": "External methods note Task261231023250, https://github.com/That1Gunner560/BondaiHarness/issues/224; verification and limitations in note; no adoption.",
+    "sha256": "e6111d28c46393ee4335ea60aefb9a22aba804008e7456c738c1d015a3ee76db"
   }
 ]

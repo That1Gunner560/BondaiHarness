@@ -473,3 +473,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E10 · Research lead 218
 
 **Status:** proposed/unrun. **Source:** [#218](../../sources/research/investigationIssue218.md). **Comparison:** matched optional checks routed by diff size or by changed outcome truth source and consequence, identical mandatory verification. **Deciding observation:** new independently verified outcomes, false confidence, omissions and costs at equal budget; unknown stays unknown, no authority expansion. No trial/adoption.
+
+### E34 · Research lead 219
+
+**Status:** proposed/unrun. **Source:** [#219](../../sources/research/investigationIssue219.md). **Comparison:** FIFO with hard budget/deadline reserve vs verifier-slot reservation and joint-feasibility replanning on held-out branched DAGs with contested final slot and correlated shocks. **Deciding observation:** fully verified workflows within both limits, zero breaches, p95 wait/planner cost. No trial/adoption.
+
+### E06 · Research lead 220
+
+**Status:** proposed/unrun. **Source:** [#220](../../sources/research/investigationIssue220.md). **Comparison:** fixed cap, eager and actual-readiness-gated compensation on immediate result, true block, racing release and opaque wait. **Deciding observation:** no double admission, dependent overlap or resource cap violation; progress and overhead. No trial/adoption.
+
+### E14/E33 · Research lead 221
+
+**Status:** proposed/unrun. **Source:** [#221](../../sources/research/investigationIssue221.md). **Comparison:** ordinary cycle hold vs compatible set/interface envelope and one reversible scoped assumption on small synthetic cycle, with explicit discharge before integration; independently check valid witness. **Deciding observation:** no unsatisfied dependencies or false integration, progress under fixed budget. No refactor/trial/adoption.
+
+### E38 · Research lead 222
+
+**Status:** proposed/unrun. **Source:** [#222](../../sources/research/investigationIssue222.md). **Comparison:** fixed-graph parallel slow-span negative control vs serial controllable stage positive control, paired unchanged reruns and same verified outcome. **Deciding observation:** attributable change vs duration rank, hidden work and cost; no G0 latency optimization or provider control implied. No trial/adoption.
+
+### E30 · Research lead 223
+
+**Status:** proposed/unrun. **Source:** [#223](../../sources/research/investigationIssue223.md). **Comparison:** independent worker polls vs single committed assignment revision for ownership handoff, stale/opaque controls. **Deciding observation:** no impossible joint ownership/history or stale authorization; report unknown if revision unavailable. No trial/adoption.
+
+### E06/E07 · Research lead 224
+
+**Status:** proposed/unrun. **Source:** [#224](../../sources/research/investigationIssue224.md). **Comparison:** ordinary per-file partition vs changing contract and tightly coupled consumers assigned together, stable import negative control, same workers/task/budget. **Deciding observation:** independent verified integration, cross-worker rework/synchronization, idle time and no loss of protected behavior. No architectural refactor/trial/adoption.
