@@ -3136,5 +3136,38 @@
       "collaboration/tasks/task261231190240.json": "aee97cfae74c99c0244371a64f900c170658ef3c47a391e93678ac23dec89016",
       "docs/experiments/backlog.md": "8fef7f9d01eb1522064794ee04635a5cabdf3f92519343e26a59bd880346d48f"
     }
+  },
+  {
+    "id": "C261231193039N01",
+    "date": "2026-12-31",
+    "summary": "Archive high-priority research #176–181 on budget admission, oversight, delegation, memory eligibility, shared effects and trace comparison. Link six proposed experiments.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Codex (owner scout)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D609671560904N01",
+      "D821604731592N03"
+    ],
+    "sources": [
+      "S261231193039N01",
+      "S261231193039N02",
+      "S261231193039N03",
+      "S261231193039N04",
+      "S261231193039N05",
+      "S261231193039N06"
+    ],
+    "verification": "Nine local queue tests passed. Scoped verification covers ledger prefixes, generated views, evidence digests, arithmetic, linked backlog items and branch identity. Full base, branch and regression checks run in Governance CI. No runtime trials apply to this research archive.",
+    "files": {
+      "collaboration/tasks/task261231193039.json": "d158272f5d4219fe212dbfadf2427942e2364c12de4064ea02829597c195345b",
+      "docs/experiments/backlog.md": "ca87ab10e6d38ec8148b02af66a14ebf5ec2a39a39610528e355f3328ea37128"
+    }
   }
 ]

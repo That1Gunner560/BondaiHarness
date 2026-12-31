@@ -1,0 +1,30 @@
+{
+  "TaskId": "Task261231193039",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Codex (owner scout)",
+  "BaseCommit": "5f0df3f24b7c123f19a981aadb81dd90b31a123b",
+  "Updated": "2026-12-31",
+  "Status": "Review",
+  "Scope": "Owner-requested next high-priority investigations #176–181. Compare budget admission during worker changes, independent verifier audits, delegation and coordinator capacity, memory eligibility, role and transaction checks, and workflow divergence. Topics leaseAccounting, independentOversight, delegationValue, memoryEligibility, roleContracts, traceLocalization. D006, D243359284510N02, D297162547456N01, D609671560904N01, D821604731592N03. Per investigation scout cap 4,000 estimated research tokens, four external reads including failed attempts and one follow-up round, actual tokens unknown. Prior discovery separately recorded. Research and proposed comparisons only. No implementation, trial, adoption, spending, Q001 or P001.",
+  "Paths": [
+    "sources/research/investigationIssue176.md",
+    "sources/research/investigationIssue177.md",
+    "sources/research/investigationIssue178.md",
+    "sources/research/investigationIssue179.md",
+    "sources/research/investigationIssue180.md",
+    "sources/research/investigationIssue181.md",
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Recorded six bounded reviews and linked controlled comparisons for #176–181. No changes to implementation, product policy or spending.",
+    "Rationale": "Separate evidence-backed methods from unmeasured transfer. Identify failure fixtures for budget reuse, evidence dependence, memory scope and trace fidelity.",
+    "Assumptions": "No verified worker limit, source separation, provider usage or local effect size is assumed.",
+    "Checks": "Nine local queue tests passed. Scoped verification covers ledger prefixes, generated views, evidence digests, arithmetic, linked backlog items and branch identity. Full base, branch and regression checks run in Governance CI. No runtime trials apply to this research archive.",
+    "Risks": "Some pointers were unavailable or partial. Scope and evidence limits are recorded in each note.",
+    "NextStep": "Verify repository checks and read back evidence on main before retiring the six external questions. Retain the proposed comparisons as unrun.",
+    "References": "#176, #177, #178, #179, #180, #181. S261231193039N01, S261231193039N02, S261231193039N03, S261231193039N04, S261231193039N05, S261231193039N06"
+  }
+}
