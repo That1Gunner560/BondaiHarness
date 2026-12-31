@@ -1,0 +1,30 @@
+{
+  "TaskId": "Task261231190240",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Codex (owner scout)",
+  "BaseCommit": "d87279225f213a41f5cc9fc264715168f75f7d13",
+  "Updated": "2026-12-31",
+  "Status": "Claimed",
+  "Scope": "Owner-requested next high-priority leads #170 compact schemas, #171 oracle independence, #172 causal replay, #173 session queries and catalog maintenance, #174 bounded optimization and multiplicity, #175 feasibility and escalation. Topics toolSchemas, testOracles, causalReplay, sessionIndex, sequentialSearch, goalFeasibility. D006, D243359284510N02, D297162547456N01, D609671560904N01, D821604731592N03. Per investigation scout cap 4,000 estimated research tokens, four external reads including failed attempts and one follow-up round, actual tokens unknown. Separate earlier discovery. Archive and link proposed comparisons only. No runtime edits, spending, adoption, experiments or deferred Q001/P001.",
+  "Paths": [
+    "sources/research/investigationIssue170.md",
+    "sources/research/investigationIssue171.md",
+    "sources/research/investigationIssue172.md",
+    "sources/research/investigationIssue173.md",
+    "sources/research/investigationIssue174.md",
+    "sources/research/investigationIssue175.md",
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Verified identity, current main, priority queue, holds, task branches, open PRs and backlog after PR #481.",
+    "Rationale": "Take the next six unclaimed high-priority leads in issue order and isolate testable local questions.",
+    "Assumptions": "Provider support, comparison baseline and local performance remain unverified.",
+    "Checks": "Reviewed inbox and claims for duplicate or overlapping work. No trial started.",
+    "Risks": "External results may not transfer. Preserve unverified mechanisms as proposals.",
+    "NextStep": "Recheck claims, verify bounded sources, archive and link unrun comparisons.",
+    "References": "#170, #171, #172, #173, #174, #175"
+  }
+}
