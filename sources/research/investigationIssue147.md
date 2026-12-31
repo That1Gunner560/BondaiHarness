@@ -1,0 +1,22 @@
+# Stop invalidation at unchanged evidence; replay dependencies in read order
+Bonsai issue #147, Task261231042039 · Owner-side scoped methods review. No trial, implementation, adoption or spending.
+
+Decision: Test one host-owned, deterministic context-index projection, not model judgments or verification results. Record which inputs the projection actually read, in order. After an edit, revalidate that trace against one current snapshot. At the first changed input, abandon the old suffix and run the projection anew, recording its replacement trace, even if the output stays identical. Only stop propagation to downstream consumers when their full observable input is exactly unchanged and no other required input changed. A digest of equivalent-looking prose or an unchanged filename is insufficient. An ordering edge enforces readiness only; anything the consumer reads is a value dependency too. Keep authorization, revocation, snapshot provenance and fresh verification independent: equality of bytes never proves permission or that a check just ran.
+
+Evidence and contrast:
+- [Bazel Skyframe, evaluation and incrementality](https://bazel.build/reference/skyframe): functions obtain inputs through the evaluation environment; unregistered reads break incremental correctness. Its bottom-up algorithm can reinstate downstream values when a recalculated producer returns the same value. This tests equality after recomputation, not a prediction that an edit is harmless.
+- [rustc development guide, incremental compilation, query DAG](https://rustc-dev-guide.rust-lang.org/queries/incremental-compilation.html): records the order of dynamic query reads. A changed branch selector can render the previously accessed branch irrelevant or invalid. This argues against validating a previously observed set of dependencies in arbitrary order.
+- [Ninja manual, Build dependencies and Validations](https://ninja-build.org/manual.html): order-only edges constrain scheduling without causing a rebuild from changes alone; implicitly read files still invalidate. Separate validation obligations can remain scheduled regardless of the corresponding output's dirtiness.
+- Unlike #43's typed evidence applicability, #62's pure-tool cache, and #86's immutable build artifacts, this proposal changes the *propagation and replay algorithm* between deterministic derived records. It does not change what qualifies as fresh evidence. No separate trial of model-side caching warranted.
+
+Applicability and limits: Local or hosted routes can use this only where the host controls and tracks every read, including absence, configuration and schema. Provider-internal state, opaque tools, untracked I/O, missing history, and permissions changes fall back to fresh authorized evaluation. Provenance visible to a consumer is part of equality. Rechecking, fingerprinting, storing ordered traces and updating edges can cost more than recomputing cheap data. No measured Bonsai savings. Other scout pointers, including lockfile, embedding, durability and history-expiry specializations, were not verified in this pass.
+
+Unrun comparator: On immutable synthetic snapshots compare full fresh evaluation, eager transitive invalidation, and ordered replay plus equal-output cutoff. Reorder whitespace while preserving parsed output; flip a branch selector while deleting its former target; switch branches that yield identical output then edit only the new branch; change a genuine consumed value; change an ordering-only prerequisite, then make it a consumed value; inject an untracked input and revoke access. Match fresh-output bytes, new dependency trace where applicable, and deny/fallback outcomes. Reject any stale result, forbidden old-branch read, or skipped mandatory check. Report total dependency reads, bytes, recomputed nodes and elapsed time including bookkeeping; compare both high-fanout and cheap low-reuse cases.
+
+researchStatus: experimentRequired
+stopReason: External evidence supports a bounded replay/cutoff design; safety and net benefit in Bonsai require a controlled local comparison.
+budgetUsed: Four external retrieval requests across three primary documents, including one follow-up. Internal issue and three related report openings checked. Estimated token ceiling 4,000; actual usage unknown.
+remainingWork: Run the proposed comparison only under separate trial authority.
+experimentProposals: Ordered dependency replay and output-equality cutoff versus eager invalidation and full fresh evaluation.
+followUpLeads: None proposed.
+allocationRequests: None.

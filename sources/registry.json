@@ -2998,5 +2998,101 @@
     "path": "sources/research/investigationIssue145.md",
     "origin": "External methods note Task261231041736, https://github.com/That1Gunner560/BondaiHarness/issues/145; verification and limitations in note; no adoption.",
     "sha256": "b58981e1305e59905e000c6fa9a0b3d8ac7ffd5631baa030a4c01490d10e9b84"
+  },
+  {
+    "id": "S261231042039N01",
+    "kind": "recommendation",
+    "title": "Issue 146 — # Issue 146: Read-your-writes at worker handoffs",
+    "path": "sources/research/investigationIssue146.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/146; verification and limitations in note; no adoption.",
+    "sha256": "48a818295c55e06e356d3ed44e353a3fb4e3f52b2924276606a6f47e28b37a70"
+  },
+  {
+    "id": "S261231042039N02",
+    "kind": "recommendation",
+    "title": "Issue 147 — # Stop invalidation at unchanged evidence; replay dependencies in read order",
+    "path": "sources/research/investigationIssue147.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/147; verification and limitations in note; no adoption.",
+    "sha256": "d7d9f9f8b77a8b8af73105b44df66614641ef1ad2cd57a8f3f946a8f9f4e6e33"
+  },
+  {
+    "id": "S261231042039N03",
+    "kind": "recommendation",
+    "title": "Issue 148 — When an empty index response can count as evidence",
+    "path": "sources/research/investigationIssue148.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/148; verification and limitations in note; no adoption.",
+    "sha256": "d4ce445797f0ea3411ac18493459df914412d2d82a8b6a56baeef786cde9289e"
+  },
+  {
+    "id": "S261231042039N04",
+    "kind": "recommendation",
+    "title": "Issue 149 — Cancel narrow requests; fence stale publications at the commit boundary",
+    "path": "sources/research/investigationIssue149.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/149; verification and limitations in note; no adoption.",
+    "sha256": "ec57abe776b3bcafb5a86ee0e245b1966fe6e150d9c9c9c6a300322f061145db"
+  },
+  {
+    "id": "S261231042039N05",
+    "kind": "recommendation",
+    "title": "Issue 150 — Bind integration evidence to the predecessor and the exact candidate",
+    "path": "sources/research/investigationIssue150.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/150; verification and limitations in note; no adoption.",
+    "sha256": "84bb85950a304b324f1c2095108b47c114a3967c0511e7cff6905c7c2943dcbd"
+  },
+  {
+    "id": "S261231042039N06",
+    "kind": "recommendation",
+    "title": "Issue 151 — Evaluate optional routing by its effect, not by its trigger",
+    "path": "sources/research/investigationIssue151.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/151; verification and limitations in note; no adoption.",
+    "sha256": "5470ed5fc670328e20fb32e3b89fff45279e2c1720275619a1acdca3ae9c6e8e"
+  },
+  {
+    "id": "S261231042316N01",
+    "kind": "recommendation",
+    "title": "Issue 152 — Stop benchmark screens on task-level evidence, not repeated seeds",
+    "path": "sources/research/investigationIssue152.md",
+    "origin": "External methods note Task261231042316, https://github.com/That1Gunner560/BondaiHarness/issues/152; verification and limitations in note; no adoption.",
+    "sha256": "a7f7d0fa034d47bdacbd366cb662df0f73ba1284b89cb0b8d736939809d49827"
+  },
+  {
+    "id": "S261231042316N02",
+    "kind": "recommendation",
+    "title": "Issue 153 — Count reachable event orders, not just transitions",
+    "path": "sources/research/investigationIssue153.md",
+    "origin": "External methods note Task261231042316, https://github.com/That1Gunner560/BondaiHarness/issues/153; verification and limitations in note; no adoption.",
+    "sha256": "457d322902d8460007b597da1294d78ebfcce20d98a343428d69db42577d7f12"
+  },
+  {
+    "id": "S261231042316N03",
+    "kind": "recommendation",
+    "title": "Issue 154 — Audit shared evidence, not just separate reviewers",
+    "path": "sources/research/investigationIssue154.md",
+    "origin": "External methods note Task261231042316, https://github.com/That1Gunner560/BondaiHarness/issues/154; verification and limitations in note; no adoption.",
+    "sha256": "6899e6e515727e1b9a8f8438450898601b81d6a019f7f0fd4794d2ccb2eb79ff"
+  },
+  {
+    "id": "S261231042316N04",
+    "kind": "recommendation",
+    "title": "Issue 155 — A missing fact is not always a search problem",
+    "path": "sources/research/investigationIssue155.md",
+    "origin": "External methods note Task261231042316, https://github.com/That1Gunner560/BondaiHarness/issues/155; verification and limitations in note; no adoption.",
+    "sha256": "e1fb1a01cd885ac96e7f44c686db146fac0a52dc9f0ddbf03af779d74c201dd5"
+  },
+  {
+    "id": "S261231042316N05",
+    "kind": "recommendation",
+    "title": "Issue 156 — # #156 · Checkpoint coverage before recovery scope",
+    "path": "sources/research/investigationIssue156.md",
+    "origin": "External methods note Task261231042316, https://github.com/That1Gunner560/BondaiHarness/issues/156; verification and limitations in note; no adoption.",
+    "sha256": "20d1379600ed66f71c520a267d9636a51c43efe2405a4b13e31abb882dd790ca"
+  },
+  {
+    "id": "S261231042316N06",
+    "kind": "recommendation",
+    "title": "Issue 157 — Separate measured usage from attributed task cost",
+    "path": "sources/research/investigationIssue157.md",
+    "origin": "External methods note Task261231042316, https://github.com/That1Gunner560/BondaiHarness/issues/157; verification and limitations in note; no adoption.",
+    "sha256": "aaf5b03ceee4887fea8706d78246531f87af6d771586b10ba3134bebf2380a8f"
   }
 ]

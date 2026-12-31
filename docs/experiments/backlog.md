@@ -1393,3 +1393,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E28/E08 · Research lead 145
 
 **Status:** proposed/unrun. **Source:** [#145](../../sources/research/investigationIssue145.md). **Comparison:** Observed tool-result reuse rank signal vs matched prefix-only baseline, retain freshness/first use and pinned evidence; quantify verified outcome and token benefit.
+
+### E06/E30 · Research lead 146
+
+**Status:** proposed/unrun. **Source:** [#146](../../sources/research/investigationIssue146.md). **Comparison:** Pinned checkout vs per-family derived index readiness manifest for dependent workers, verify observed writes and transferred revision; only gate where index asynchronous.
+
+### E03/E39 · Research lead 147
+
+**Status:** proposed/unrun. **Source:** [#147](../../sources/research/investigationIssue147.md). **Comparison:** Ordered dependency replay vs eager invalidation/full recomputation; replace dependency trace even on equal bytes, stop only after observed inputs and output equality hold.
+
+### E08 · Research lead 148
+
+**Status:** proposed/unrun. **Source:** [#148](../../sources/research/investigationIssue148.md). **Comparison:** Receipt freshness vs per-record completeness and independent enumeration; missed events, degraded backend and delayed convergence controls.
+
+### E06 · Research lead 149
+
+**Status:** proposed/unrun. **Source:** [#149](../../sources/research/investigationIssue149.md). **Comparison:** Atomic generation gate at publication vs highest-seen gate, revoked-before-first-replacement-write and direction-specific cancellation.
+
+### E10 · Research lead 150
+
+**Status:** proposed/unrun. **Source:** [#150](../../sources/research/investigationIssue150.md). **Comparison:** Bind acceptance evidence to accepted predecessor, ordered patch revisions and exact integration candidate; detect regressions hidden by green worker branch.
+
+### E23/E29 · Research lead 151
+
+**Status:** proposed/unrun. **Source:** [#151](../../sources/research/investigationIssue151.md). **Comparison:** Eligible delayed-outcome intervention causal comparison vs matched ordinary routing; distinct predictor discrimination, intervention value and independent final outcome.
+
+### E29 · Research lead 152
+
+**Status:** proposed/unrun. **Source:** [#152](../../sources/research/investigationIssue152.md). **Comparison:** Task-level paired held-out confidence sequences vs fixed task count and disjoint pilot sizing, preserve seed clustering, maximum spend and valid adaptive sampling controls.
+
+### E26 · Research lead 153
+
+**Status:** proposed/unrun. **Source:** [#153](../../sources/research/investigationIssue153.md). **Comparison:** Scripted tests vs uniform legal histories vs uncovered reachable-order pairs, same action budget and independent semantic checks.
+
+### E26 · Research lead 154
+
+**Status:** proposed/unrun. **Source:** [#154](../../sources/research/investigationIssue154.md). **Comparison:** Independent observation provenance vs merely independent reviewers; audit joint errors and shared mistaken premises against independent truth.
+
+### E08 · Research lead 155
+
+**Status:** proposed/unrun. **Source:** [#155](../../sources/research/investigationIssue155.md). **Comparison:** Before-read required-slot gate vs fixed search budget; distinguish supported slots, recoverable gaps, blocked unknowns and counterevidence.
+
+### E04 · Research lead 156
+
+**Status:** proposed/unrun. **Source:** [#156](../../sources/research/investigationIssue156.md). **Comparison:** Checkpoint coverage before recovery scope; matched actual state, continuation/rollback/restart with independent receiver evidence; count lost work and downstream resolution.
+
+### E34 · Research lead 157
+
+**Status:** proposed/unrun. **Source:** [#157](../../sources/research/investigationIssue157.md). **Comparison:** Measure one physical attempt once per resource dimension; retry distinct, receipt duplicate not spend, shared verifier cost split only after reconciliation; compare meters and allocation.
