@@ -1678,5 +1678,101 @@
     "path": "sources/research/investigationIssue283.md",
     "origin": "External methods note Task261231030751, https://github.com/That1Gunner560/BondaiHarness/issues/283; verification and limitations in note; no adoption.",
     "sha256": "cf6cbcdb2cbd0575b1418cdf28e1039ad5a26a077c232d85d9502bfe9665b434"
+  },
+  {
+    "id": "S261231031000N01",
+    "kind": "recommendation",
+    "title": "Issue 284 — Check what each receiver parsed before blaming a failed action",
+    "path": "sources/research/investigationIssue284.md",
+    "origin": "External methods note Task261231031000, https://github.com/That1Gunner560/BondaiHarness/issues/284; verification and limitations in note; no adoption.",
+    "sha256": "bc72f068e8eca96311cdce6cc6fd1b44614b8496a537d0c3b1183df1880b6b2b"
+  },
+  {
+    "id": "S261231031000N02",
+    "kind": "recommendation",
+    "title": "Issue 285 — Reclaim an idle sandbox only when the next task restores correctly",
+    "path": "sources/research/investigationIssue285.md",
+    "origin": "External methods note Task261231031000, https://github.com/That1Gunner560/BondaiHarness/issues/285; verification and limitations in note; no adoption.",
+    "sha256": "b11044c8076bf7bc6094778fdab31afa157fdfe58c87b2fcc033d380d7d659a6"
+  },
+  {
+    "id": "S261231031000N03",
+    "kind": "recommendation",
+    "title": "Issue 286 — Give repository retrieval a placebo before crediting it for better repairs",
+    "path": "sources/research/investigationIssue286.md",
+    "origin": "External methods note Task261231031000, https://github.com/That1Gunner560/BondaiHarness/issues/286; verification and limitations in note; no adoption.",
+    "sha256": "1edb577f56762c9733ebb0fd7c472e1f8d313cfca3ce02a2cc8d899bc93d401e"
+  },
+  {
+    "id": "S261231031000N04",
+    "kind": "recommendation",
+    "title": "Issue 287 — Reuse verifier setup only when individual verdicts survive the move",
+    "path": "sources/research/investigationIssue287.md",
+    "origin": "External methods note Task261231031000, https://github.com/That1Gunner560/BondaiHarness/issues/287; verification and limitations in note; no adoption.",
+    "sha256": "1555ba74b9e83d4da799d8ee034d99239363dd207b89ca7320f09e71f98816cc"
+  },
+  {
+    "id": "S261231031000N05",
+    "kind": "recommendation",
+    "title": "Issue 288 — Resume the omitted repository without redoing the verified one",
+    "path": "sources/research/investigationIssue288.md",
+    "origin": "External methods note Task261231031000, https://github.com/That1Gunner560/BondaiHarness/issues/288; verification and limitations in note; no adoption.",
+    "sha256": "52894223ce0b8961005fc437f813767329e5d4702bbd4aa80a3e4f239c550b02"
+  },
+  {
+    "id": "S261231031000N06",
+    "kind": "recommendation",
+    "title": "Issue 289 — Remove abandoned edits without losing the original passing patch",
+    "path": "sources/research/investigationIssue289.md",
+    "origin": "External methods note Task261231031000, https://github.com/That1Gunner560/BondaiHarness/issues/289; verification and limitations in note; no adoption.",
+    "sha256": "485ddba55a94b522199a063d2169e0f2c743420bc3566bcbb344859665cf2c41"
+  },
+  {
+    "id": "S261231031212N01",
+    "kind": "recommendation",
+    "title": "Issue 290 — Separate missing evidence from distraction before shrinking context",
+    "path": "sources/research/investigationIssue290.md",
+    "origin": "External methods note Task261231031212, https://github.com/That1Gunner560/BondaiHarness/issues/290; verification and limitations in note; no adoption.",
+    "sha256": "728b7bd3e62d2cca3c25c30477b25016da9044661249dfabd51923af69dd8b67"
+  },
+  {
+    "id": "S261231031212N02",
+    "kind": "recommendation",
+    "title": "Issue 291 — Test the budget meter against a placebo, not just a silent cap",
+    "path": "sources/research/investigationIssue291.md",
+    "origin": "External methods note Task261231031212, https://github.com/That1Gunner560/BondaiHarness/issues/291; verification and limitations in note; no adoption.",
+    "sha256": "d9b8e29f42f1bec6e1acb8df4670bd40d2926b54153fef8f07780b762b013656"
+  },
+  {
+    "id": "S261231031212N03",
+    "kind": "recommendation",
+    "title": "Issue 292 — A finished replay is not a ready session",
+    "path": "sources/research/investigationIssue292.md",
+    "origin": "External methods note Task261231031212, https://github.com/That1Gunner560/BondaiHarness/issues/292; verification and limitations in note; no adoption.",
+    "sha256": "82c4c896a13c5f4fbb9dcc5f6fcc7d3df2135b0ee2fd7b857b064712817b07fa"
+  },
+  {
+    "id": "S261231031212N04",
+    "kind": "recommendation",
+    "title": "Issue 293 — Show current file contents without rewriting what the agent saw earlier",
+    "path": "sources/research/investigationIssue293.md",
+    "origin": "External methods note Task261231031212, https://github.com/That1Gunner560/BondaiHarness/issues/293; verification and limitations in note; no adoption.",
+    "sha256": "80b541da5c94bc7e5ae314f5ee182a3cc77a25ddbc11b877af7a6b8b193e360a"
+  },
+  {
+    "id": "S261231031212N05",
+    "kind": "recommendation",
+    "title": "Issue 294 — Choose macro recovery for the executor that must finish it",
+    "path": "sources/research/investigationIssue294.md",
+    "origin": "External methods note Task261231031212, https://github.com/That1Gunner560/BondaiHarness/issues/294; verification and limitations in note; no adoption.",
+    "sha256": "0de65f240a0767203d028cb0786014d6a6179826b5a5c124403cee4867c23e84"
+  },
+  {
+    "id": "S261231031212N06",
+    "kind": "recommendation",
+    "title": "Issue 295 — Calibrate cheap benchmark screens on decisions they reverse, not scores they approximate",
+    "path": "sources/research/investigationIssue295.md",
+    "origin": "External methods note Task261231031212, https://github.com/That1Gunner560/BondaiHarness/issues/295; verification and limitations in note; no adoption.",
+    "sha256": "3926fb617adfd6a9e0d6e0efdb82a23e8157ff8d68724e096d4ad80ed7e2b8cf"
   }
 ]

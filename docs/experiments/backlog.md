@@ -733,3 +733,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E05 · Research lead 283
 
 **Status:** proposed/unrun. **Source:** [#283](../../sources/research/investigationIssue283.md). **Comparison:** Deterministic elision vs on-demand and host-gated exact recall, plus exposure duration ablation; compare verified success, tokens and recall cost.
+
+### E10 · Research lead 284
+
+**Status:** proposed/unrun. **Source:** [#284](../../sources/research/investigationIssue284.md). **Comparison:** Ordinary logs vs receiver-contract trace with independent post-state oracle; validate what each receiver parsed and attribute failures.
+
+### E06 · Research lead 285
+
+**Status:** proposed/unrun. **Source:** [#285](../../sources/research/investigationIssue285.md). **Comparison:** Keep-warm vs rebuild vs quiescent checkpoint/release/resume; first-correct-command parity, reclaimed capacity, restore tails.
+
+### E08 · Research lead 286
+
+**Status:** proposed/unrun. **Source:** [#286](../../sources/research/investigationIssue286.md). **Comparison:** Faithful retrieval vs native-only vs matched placebo tool; distinguish information value, distraction, adoption and actual repair.
+
+### E26/E31 · Research lead 287
+
+**Status:** proposed/unrun. **Source:** [#287](../../sources/research/investigationIssue287.md). **Comparison:** Fresh vs same-base fork and historical vs maintained task reconstruction; compare paired per-candidate verdicts, nested environment blocks, setup cost.
+
+### E04 · Research lead 288
+
+**Status:** proposed/unrun. **Source:** [#288](../../sources/research/investigationIssue288.md). **Comparison:** Omission, attempted failure, stale verified state and switched focus strata; selective resume versus full restart, joint verified success and repeated work.
+
+### E10 · Research lead 289
+
+**Status:** proposed/unrun. **Source:** [#289](../../sources/research/investigationIssue289.md). **Comparison:** Unchanged vs final-hunk vs trajectory-group minimization at matched validation budget, retain original passing patch; separate blinded review-render comparison.
+
+### E05 · Research lead 290
+
+**Status:** proposed/unrun. **Source:** [#290](../../sources/research/investigationIssue290.md). **Comparison:** Matched retained/missing task evidence and semantic interference or lexical density at controlled token length; measure verified success separately from displacement.
+
+### E01/E34 · Research lead 291
+
+**Status:** proposed/unrun. **Source:** [#291](../../sources/research/investigationIssue291.md). **Comparison:** Cross enforced cap with live, static/placebo and silent budget feedback, stratify time and tokens, compare resolution and cost.
+
+### E06 · Research lead 292
+
+**Status:** proposed/unrun. **Source:** [#292](../../sources/research/investigationIssue292.md). **Comparison:** Replay completion marker vs explicit session action readiness, delayed worker results, controlled gaps and batched delivery; validate current application permission.
+
+### E30 · Research lead 293
+
+**Status:** proposed/unrun. **Source:** [#293](../../sources/research/investigationIssue293.md). **Comparison:** Compare current-state projection vs independently reconciled registry, immutable historical observations and explicit activation controls.
+
+### E04 · Research lead 294
+
+**Status:** proposed/unrun. **Source:** [#294](../../sources/research/investigationIssue294.md). **Comparison:** Fixed macro and primitive baselines versus macro-to-micro recovery, crossed with executor-specific versus substitute selection; compare actual executor success and cost.
+
+### E29 · Research lead 295
+
+**Status:** proposed/unrun. **Source:** [#295](../../sources/research/investigationIssue295.md). **Comparison:** Matched-cost random/curated screens against absolute-budget full-reference decisions, random audit of rejections, paired repeat subset; measure wrong advancement/rejection.
