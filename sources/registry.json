@@ -1038,5 +1038,77 @@
     "path": "sources/research/investigationIssue203.md",
     "origin": "External methods note Task261231021700, https://github.com/That1Gunner560/BondaiHarness/issues/203; verification and limitations in note; no adoption.",
     "sha256": "d5551d93bcf2942b0e8fc3e78f3a75d0102a92aa8576fbc954ec6b3cf3a9b223"
+  },
+  {
+    "id": "S261231022010N01",
+    "kind": "recommendation",
+    "title": "Issue 204 — Measure eligibility-to-valid-result latency",
+    "path": "sources/research/investigationIssue204.md",
+    "origin": "External methods note Task261231022010, https://github.com/That1Gunner560/BondaiHarness/issues/204; verification and limitations in note; no adoption.",
+    "sha256": "93e041f1b44be3e3ff8ea955c874ecdf47ad70233fcd9708298420c858279735"
+  },
+  {
+    "id": "S261231022010N02",
+    "kind": "recommendation",
+    "title": "Issue 205 — Retry the correct recovery unit",
+    "path": "sources/research/investigationIssue205.md",
+    "origin": "External methods note Task261231022010, https://github.com/That1Gunner560/BondaiHarness/issues/205; verification and limitations in note; no adoption.",
+    "sha256": "67e8b0a311e1441942934a594ec31d29e0069268da9bdec6090eafe007ece104"
+  },
+  {
+    "id": "S261231022010N03",
+    "kind": "recommendation",
+    "title": "Issue 206 — Replication and variance controls",
+    "path": "sources/research/investigationIssue206.md",
+    "origin": "External methods note Task261231022010, https://github.com/That1Gunner560/BondaiHarness/issues/206; verification and limitations in note; no adoption.",
+    "sha256": "c8406be8e79028547211abc3917a59e3d36db4493e03cc810c348edf58a3d2ea"
+  },
+  {
+    "id": "S261231022320N01",
+    "kind": "recommendation",
+    "title": "Issue 207 — Separate readiness and required completion",
+    "path": "sources/research/investigationIssue207.md",
+    "origin": "External methods note Task261231022320, https://github.com/That1Gunner560/BondaiHarness/issues/207; verification and limitations in note; no adoption.",
+    "sha256": "8351b7ec5ee42e0564c528b393a285c9527e9aab1924c88515923e11541ba92d"
+  },
+  {
+    "id": "S261231022320N02",
+    "kind": "recommendation",
+    "title": "Issue 208 — Distinguish delivered reply and verified effect",
+    "path": "sources/research/investigationIssue208.md",
+    "origin": "External methods note Task261231022320, https://github.com/That1Gunner560/BondaiHarness/issues/208; verification and limitations in note; no adoption.",
+    "sha256": "0adfe2c5cdc9c6d541bf5fe996e8b36f3060c1a9f3e6f2106325c80a3093df21"
+  },
+  {
+    "id": "S261231022320N03",
+    "kind": "recommendation",
+    "title": "Issue 209 — Configured build dependency provenance",
+    "path": "sources/research/investigationIssue209.md",
+    "origin": "External methods note Task261231022320, https://github.com/That1Gunner560/BondaiHarness/issues/209; verification and limitations in note; no adoption.",
+    "sha256": "2145e7e166705adf791f1e80316ce75c4b69ccac78e22afdd21d22e00dab317d"
+  },
+  {
+    "id": "S261231022605N01",
+    "kind": "recommendation",
+    "title": "Issue 210 — Interrupt the recovery step itself",
+    "path": "sources/research/investigationIssue210.md",
+    "origin": "External methods note Task261231022605, https://github.com/That1Gunner560/BondaiHarness/issues/210; verification and limitations in note; no adoption.",
+    "sha256": "a29a78ee24b7c38cf8ab863fc179c658e9fe95c1b88dcdfd3b61f7556e0b2310"
+  },
+  {
+    "id": "S261231022605N02",
+    "kind": "recommendation",
+    "title": "Issue 211 — Distinguish a diagnostic from an authorized edit",
+    "path": "sources/research/investigationIssue211.md",
+    "origin": "External methods note Task261231022605, https://github.com/That1Gunner560/BondaiHarness/issues/211; verification and limitations in note; no adoption.",
+    "sha256": "9680cf1f2643e1734c33f8b9a219f58748c68e9caaed91ee19d398f3b31332ba"
+  },
+  {
+    "id": "S261231022605N03",
+    "kind": "recommendation",
+    "title": "Issue 212 — Test gains against shifted task distributions",
+    "path": "sources/research/investigationIssue212.md",
+    "origin": "External methods note Task261231022605, https://github.com/That1Gunner560/BondaiHarness/issues/212; verification and limitations in note; no adoption.",
+    "sha256": "e199ce4eb0e84f06da06add44c43ac90f1fc8d42e87fd4754ae7b6af65e03259"
   }
 ]

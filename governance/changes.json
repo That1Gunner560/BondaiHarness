@@ -1565,5 +1565,95 @@
       "collaboration/tasks/task261231021700.json": "080d9356335d85d6c664d43884dfef612e1d031bdbe929d6f89e9eaf7a4f2d49",
       "docs/experiments/backlog.md": "25e95d71f7b319b12c6d06f08143cb1d084cc9bf1beaaf1bdc40394542bad617"
     }
+  },
+  {
+    "id": "C261231022010N01",
+    "date": "2026-12-31",
+    "summary": "Archive normal-priority research #204–206 and unrun comparison refinements.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261231022010N01",
+      "S261231022010N02",
+      "S261231022010N03"
+    ],
+    "verification": "Prior base verified; exact candidate governance and 65 regression tests before publication. No live trial, implementation, spend or adoption.",
+    "files": {
+      "collaboration/tasks/task261231022010.json": "7318258a973a106aeddfb0d7c3cfc94daa556d87563934afd0fdd4bb19fdd2c9",
+      "docs/experiments/backlog.md": "6deb505c8f3a87f04e7698d488cad67cba971ff728dc39097ffdba7d1ab14a60"
+    }
+  },
+  {
+    "id": "C261231022320N01",
+    "date": "2026-12-31",
+    "summary": "Archive normal-priority research #207–209 and proposed unrun refinements.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261231022320N01",
+      "S261231022320N02",
+      "S261231022320N03"
+    ],
+    "verification": "Exact sealed candidate governance and 65 regression tests before publication; no runtime trial or adoption.",
+    "files": {
+      "collaboration/tasks/task261231022320.json": "92845dc05281239be05b67210d376ef6f46ffd218c5249ffa4c546ab62fec63f",
+      "docs/experiments/backlog.md": "4c573dd0c8b5b76c366d8d4a4f4c00a7aa550efb97f8fad1165612b59c10aeea"
+    }
+  },
+  {
+    "id": "C261231022605N01",
+    "date": "2026-12-31",
+    "summary": "Archive normal-priority research #210–212 and bounded unrun comparison refinements.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261231022605N01",
+      "S261231022605N02",
+      "S261231022605N03"
+    ],
+    "verification": "Candidate exact tree, governance and 65 regression tests checked before publication; no runtime trial, adoption or implementation.",
+    "files": {
+      "collaboration/tasks/task261231022605.json": "27476b9450788174b22c6871fb2e61bfa7931c936527348c01a4b60b8b2687af",
+      "docs/experiments/backlog.md": "07dbd7027fa503275322a1f103d507b40167b94257acb40e119995df9032adbd"
+    }
   }
 ]

@@ -5,7 +5,7 @@
   "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
   "BaseCommit": "80f6231dcc7880189d7aeb3ccd8a772e6db4d742",
   "Updated": "2026-12-31",
-  "Status": "Active",
+  "Status": "Review",
   "Scope": "Owner-authorized normal-priority investigations #210 recovery effectiveness and fault injection, #211 diagnostic evidence/certified fix routes, #212 benchmark population coverage/sample bias. Topics recoveryEffectiveness, diagnosticEvidence, sampleBias. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per question ≤4000 estimated tokens, ≤4 total external requests including repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, implementation, adoption, spending or deferred Q001/P001; backlog edits only after prior writer merges. Prior writer archived; reserve proposed/unrun comparison refinements.",
   "Paths": [
     "sources/research/investigationIssue210.md",
@@ -16,12 +16,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "All three external reports returned.",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Three external decisions resolved; source retrieval counters and limitations recorded. No live experiments.",
+    "Rationale": "Archive external methods for separately authorized local comparisons; do not imply efficacy or adoption.",
+    "Assumptions": "Actual Bonsai implementation, baseline and trace availability remain unverified.",
+    "Checks": "Candidate exact tree, governance and 65 regression tests checked before publication; no runtime trial, adoption or implementation.",
+    "Risks": "Preliminary external support; remaining source gaps are explicit.",
+    "NextStep": "Verify candidate, merge archive, close only resolved questions after exact main readback; leave partial issues open.",
+    "References": "#210, #211, #212; S261231022605N01, S261231022605N02, S261231022605N03"
   }
 }

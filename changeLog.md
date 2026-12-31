@@ -82,6 +82,42 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-31 · C261231022605N01
+
+Archive normal-priority research #210–212 and bounded unrun comparison refinements.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task261231022605.json) (GitHub ID 246554485) · **Agent** ChatGPT Dot (Astra 6.2 high research agents)
+
+Type **research** · Generation **shared** · System **harness** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D297162547456N01, D821604731592N03, D821604731592N04
+
+Candidate exact tree, governance and 65 regression tests checked before publication; no runtime trial, adoption or implementation.
+
+### Change · 2026-12-31 · C261231022320N01
+
+Archive normal-priority research #207–209 and proposed unrun refinements.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task261231022320.json) (GitHub ID 246554485) · **Agent** ChatGPT Dot (Astra 6.2 high research agents)
+
+Type **research** · Generation **shared** · System **harness** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D297162547456N01, D821604731592N03, D821604731592N04
+
+Exact sealed candidate governance and 65 regression tests before publication; no runtime trial or adoption.
+
+### Change · 2026-12-31 · C261231022010N01
+
+Archive normal-priority research #204–206 and unrun comparison refinements.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task261231022010.json) (GitHub ID 246554485) · **Agent** ChatGPT Dot (Astra 6.2 high research agents)
+
+Type **research** · Generation **shared** · System **harness** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D297162547456N01, D821604731592N03, D821604731592N04
+
+Prior base verified; exact candidate governance and 65 regression tests before publication. No live trial, implementation, spend or adoption.
+
 ### Change · 2026-12-31 · C261231021700N01
 
 Archive normal-priority external research leads 201–203 and unrun comparison refinements.
