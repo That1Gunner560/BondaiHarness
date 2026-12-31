@@ -1086,5 +1086,29 @@
     "path": "sources/research/investigationIssue209.md",
     "origin": "External methods note Task261231022320, https://github.com/That1Gunner560/BondaiHarness/issues/209; verification and limitations in note; no adoption.",
     "sha256": "2145e7e166705adf791f1e80316ce75c4b69ccac78e22afdd21d22e00dab317d"
+  },
+  {
+    "id": "S261231022605N01",
+    "kind": "recommendation",
+    "title": "Issue 210 — Interrupt the recovery step itself",
+    "path": "sources/research/investigationIssue210.md",
+    "origin": "External methods note Task261231022605, https://github.com/That1Gunner560/BondaiHarness/issues/210; verification and limitations in note; no adoption.",
+    "sha256": "a29a78ee24b7c38cf8ab863fc179c658e9fe95c1b88dcdfd3b61f7556e0b2310"
+  },
+  {
+    "id": "S261231022605N02",
+    "kind": "recommendation",
+    "title": "Issue 211 — Distinguish a diagnostic from an authorized edit",
+    "path": "sources/research/investigationIssue211.md",
+    "origin": "External methods note Task261231022605, https://github.com/That1Gunner560/BondaiHarness/issues/211; verification and limitations in note; no adoption.",
+    "sha256": "9680cf1f2643e1734c33f8b9a219f58748c68e9caaed91ee19d398f3b31332ba"
+  },
+  {
+    "id": "S261231022605N03",
+    "kind": "recommendation",
+    "title": "Issue 212 — Test gains against shifted task distributions",
+    "path": "sources/research/investigationIssue212.md",
+    "origin": "External methods note Task261231022605, https://github.com/That1Gunner560/BondaiHarness/issues/212; verification and limitations in note; no adoption.",
+    "sha256": "e199ce4eb0e84f06da06add44c43ac90f1fc8d42e87fd4754ae7b6af65e03259"
   }
 ]

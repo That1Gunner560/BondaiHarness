@@ -437,3 +437,15 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E22/E19 · Research lead 209
 
 **Status:** proposed/unrun. **Source:** [#209](../../sources/research/investigationIssue209.md). **Comparison:** source-only dependency union versus configuration-specific edges for two flag values of one tiny preset target. **Deciding observation:** no stale/inactive branches marked active, required active targets retained, extraction cost; no unsupported origin or configured-to-executed inference. No trial/adoption.
+
+### E04/E30 · Research lead 210
+
+**Status:** proposed/unrun. **Source:** [#210](../../sources/research/investigationIssue210.md). **Comparison:** same fake receiver lost-acknowledgment first cut, versus additional cut during reconciliation receipt persistence, current/candidate only if available. Include clean and unavailable receiver controls. **Deciding observation:** unique reproducible additional failures, exact single effect, no false success, verified recovery or explicit unknown hold. Reuse #191 if already covers exact two-stage cut. No trial/adoption.
+
+### E12/E13 · Research lead 211
+
+**Status:** proposed/unrun. **Source:** [#211](../../sources/research/investigationIssue211.md). **Comparison:** plain diagnostic text and ordinary edits vs typed producer applicability and exact current original replacement, fixed independent checks. Include placeholders, stale/conflicting multipart spans and compiling-but-wrong behavior. **Deciding observation:** no ineligible, stale or partial automatic edit; verified solve rate over all attempts, rework and cost. No implementation or trial authorized.
+
+### E29 · Research lead 212
+
+**Status:** proposed/unrun. **Source:** [#212](../../sources/research/investigationIssue212.md). **Comparison:** frozen stratified-random and history-selected screens, raw and weighted estimates of baseline-to-candidate change, held-out configuration pairs and target-task audit at equal cost. **Deciding observation:** signed error, false promotion, long-task coverage and wall incidence; unsupported slices and sparse history inconclusive. Keep locked independent confirmation. No trial/adoption.

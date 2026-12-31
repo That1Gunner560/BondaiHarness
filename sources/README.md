@@ -142,3 +142,6 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261231022320N01** · recommendation · [Issue 207 — Separate readiness and required completion](research/investigationIssue207.md)
 - **S261231022320N02** · recommendation · [Issue 208 — Distinguish delivered reply and verified effect](research/investigationIssue208.md)
 - **S261231022320N03** · recommendation · [Issue 209 — Configured build dependency provenance](research/investigationIssue209.md)
+- **S261231022605N01** · recommendation · [Issue 210 — Interrupt the recovery step itself](research/investigationIssue210.md)
+- **S261231022605N02** · recommendation · [Issue 211 — Distinguish a diagnostic from an authorized edit](research/investigationIssue211.md)
+- **S261231022605N03** · recommendation · [Issue 212 — Test gains against shifted task distributions](research/investigationIssue212.md)

@@ -1625,5 +1625,35 @@
       "collaboration/tasks/task261231022320.json": "92845dc05281239be05b67210d376ef6f46ffd218c5249ffa4c546ab62fec63f",
       "docs/experiments/backlog.md": "4c573dd0c8b5b76c366d8d4a4f4c00a7aa550efb97f8fad1165612b59c10aeea"
     }
+  },
+  {
+    "id": "C261231022605N01",
+    "date": "2026-12-31",
+    "summary": "Archive normal-priority research #210–212 and bounded unrun comparison refinements.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261231022605N01",
+      "S261231022605N02",
+      "S261231022605N03"
+    ],
+    "verification": "Candidate exact tree, governance and 65 regression tests checked before publication; no runtime trial, adoption or implementation.",
+    "files": {
+      "collaboration/tasks/task261231022605.json": "27476b9450788174b22c6871fb2e61bfa7931c936527348c01a4b60b8b2687af",
+      "docs/experiments/backlog.md": "07dbd7027fa503275322a1f103d507b40167b94257acb40e119995df9032adbd"
+    }
   }
 ]

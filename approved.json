@@ -1176,7 +1176,10 @@
     "S261231022010N03": "sources/research/investigationIssue206.md",
     "S261231022320N01": "sources/research/investigationIssue207.md",
     "S261231022320N02": "sources/research/investigationIssue208.md",
-    "S261231022320N03": "sources/research/investigationIssue209.md"
+    "S261231022320N03": "sources/research/investigationIssue209.md",
+    "S261231022605N01": "sources/research/investigationIssue210.md",
+    "S261231022605N02": "sources/research/investigationIssue211.md",
+    "S261231022605N03": "sources/research/investigationIssue212.md"
   },
   "files": {
     ".gitattributes": [
@@ -1497,6 +1500,13 @@
       "D821604731592N04"
     ],
     "collaboration/tasks/task261231022320.json": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "collaboration/tasks/task261231022605.json": [
       "D006",
       "D243359284510N02",
       "D297162547456N01",
