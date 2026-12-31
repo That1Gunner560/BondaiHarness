@@ -3286,5 +3286,85 @@
     "path": "sources/research/investigationIssue181.md",
     "origin": "Bounded external methods review, Task261231193039, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/181. Evidence, limitations and unrun comparison in note.",
     "sha256": "9114abc2e8cd927fcade80314e59d414ba6876b0ef239fd9587cf041ec34a245"
+  },
+  {
+    "id": "S261231194316N01",
+    "kind": "recommendation",
+    "title": "Issue 182 — Measure whether another step helps from the same starting point",
+    "path": "sources/research/investigationIssue182.md",
+    "origin": "Bounded external methods review, Task261231194316, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/182. Evidence, limitations and unrun comparison in note.",
+    "sha256": "971c1d9e8343ea5c070e479dad761f22683cd8d67f2efa5da8feded99fb25eae"
+  },
+  {
+    "id": "S261231194316N02",
+    "kind": "recommendation",
+    "title": "Issue 183 — Make a routing portfolio earn back its development cost",
+    "path": "sources/research/investigationIssue183.md",
+    "origin": "Bounded external methods review, Task261231194316, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/183. Evidence, limitations and unrun comparison in note.",
+    "sha256": "79dea3aaec4e112be7b0825b9508d57cc13971938fc8720a86d80b11a13d1139"
+  },
+  {
+    "id": "S261231194316N03",
+    "kind": "recommendation",
+    "title": "Issue 184 — Reuse verified harness behavior without hiding adapter differences",
+    "path": "sources/research/investigationIssue184.md",
+    "origin": "Bounded external methods review, Task261231194316, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/184. Evidence, limitations and unrun comparison in note.",
+    "sha256": "64b6d0fe3033bf03d03c03479b7c8c56217deeebd4e6702f61cd9771116ecb81"
+  },
+  {
+    "id": "S261231194316N04",
+    "kind": "recommendation",
+    "title": "Issue 185 — Separate where work is split from how much context survives",
+    "path": "sources/research/investigationIssue185.md",
+    "origin": "Bounded external methods review, Task261231194316, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/185. Evidence, limitations and unrun comparison in note.",
+    "sha256": "b16faeaaa2644d11b752db731b8bdc2634456f3ea7fadd9f8ef2980b335dda09"
+  },
+  {
+    "id": "S261231194316N05",
+    "kind": "recommendation",
+    "title": "Issue 186 — Preserve visual evidence for questions that arrive after compaction",
+    "path": "sources/research/investigationIssue186.md",
+    "origin": "Bounded external methods review, Task261231194316, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/186. Evidence, limitations and unrun comparison in note.",
+    "sha256": "421445077eca9a06f7383850791521655891ed43d7b3dd88c1978e2202a8ff59"
+  },
+  {
+    "id": "S261231194316N06",
+    "kind": "recommendation",
+    "title": "Issue 187 — Measure recovery after a procedure changes and price optional reviews",
+    "path": "sources/research/investigationIssue187.md",
+    "origin": "Bounded external methods review, Task261231194316, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/187. Evidence, limitations and unrun comparison in note.",
+    "sha256": "2b7a333cbea3032a000237356dff922eb986021fca71bac4996f3962eaaa0e62"
+  },
+  {
+    "id": "S261231194316N07",
+    "kind": "recommendation",
+    "title": "Issue 188 — Find the first failing stage before rewriting a skill",
+    "path": "sources/research/investigationIssue188.md",
+    "origin": "Bounded external methods review, Task261231194316, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/188. Evidence, limitations and unrun comparison in note.",
+    "sha256": "32b092f68c0d7e8fb15abd7573cbc79ff43e2eed85b284e9e4725f3b102271e4"
+  },
+  {
+    "id": "S261231194316N08",
+    "kind": "recommendation",
+    "title": "Issue 474 — Make task-seeded ranking explainable within a hard context budget",
+    "path": "sources/research/investigationIssue474.md",
+    "origin": "Bounded external methods review, Task261231194316, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/474. Evidence, limitations and unrun comparison in note.",
+    "sha256": "84c76df7b0f1889995064a00465835fbaa61e34b0f8e494acb935692cc844937"
+  },
+  {
+    "id": "S261231194316N09",
+    "kind": "recommendation",
+    "title": "Issue 475 — Use statement dependencies when a symbol leaves the decisive evidence out",
+    "path": "sources/research/investigationIssue475.md",
+    "origin": "Bounded external methods review, Task261231194316, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/475. Evidence, limitations and unrun comparison in note.",
+    "sha256": "a37968e8633e70d584fb6b0e8519a7e64499ec392aa0993bca8b776644b8c57d"
+  },
+  {
+    "id": "S261231194316N10",
+    "kind": "recommendation",
+    "title": "Issue 476 — Keep project facts traceable across late corrections and source withdrawal",
+    "path": "sources/research/investigationIssue476.md",
+    "origin": "Bounded external methods review, Task261231194316, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/476. Evidence, limitations and unrun comparison in note.",
+    "sha256": "9d5aba5403e35b70ab935e5d6594d7acc95a433c38e9029c7c46039ddde6c194"
   }
 ]
