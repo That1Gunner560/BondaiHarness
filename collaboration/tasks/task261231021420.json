@@ -1,0 +1,27 @@
+{
+  "TaskId": "Task261231021420",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "cf39d200102ccd7e43f7bad66629451d705c2383",
+  "Updated": "2026-12-31",
+  "Status": "Review",
+  "Scope": "Owner-authorized normal-priority investigations #198 handoff evidence and transfer design, #199 graph navigation paths/references, #200 same-snapshot tool reads and asynchronous obligations. Topics handoffEvidence, graphNavigation, toolOrchestration. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per investigation ≤4000 estimated tokens, ≤4 total external retrievals including repeats/failures, ≤1 follow-up within cap; actual unknown. Archive only, no trial, implementation, adoption, spend, deferred Q001/P001, or backlog edit until current writer completes. Prior backlog writer merged; reserve the small proposed/unrun refinements for #198–200.",
+  "Paths": [
+    "sources/research/investigationIssue198.md",
+    "sources/research/investigationIssue199.md",
+    "sources/research/investigationIssue200.md",
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Three scoped external research questions resolved; four requested external retrievals each, including one follow-up within cap; exact token count unknown.",
+    "Rationale": "Archive external methods for separately authorized local comparisons; do not imply efficacy or adoption.",
+    "Assumptions": "Actual Bonsai implementation, baseline and trace availability remain unverified.",
+    "Checks": "Base governance and 65 regression tests previously verified; exact candidate to verify before publication. Four external retrievals per lead; no live trials, adoption or implementation.",
+    "Risks": "Preliminary external support; remaining source gaps are explicit.",
+    "NextStep": "Verify candidate, merge archive, close only resolved questions after exact main readback; leave partial issues open.",
+    "References": "#198, #199, #200; S261231021420N01, S261231021420N02, S261231021420N03"
+  }
+}

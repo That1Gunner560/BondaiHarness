@@ -966,5 +966,77 @@
     "path": "sources/research/investigationIssue194.md",
     "origin": "External methods note for Task261231021005 and https://github.com/That1Gunner560/BondaiHarness/issues/194; primary evidence, limits and research counters within note; no adoption.",
     "sha256": "fd3399c6c2d375ce82ff663340a681c9a5986df0d87548b4100a68bead752374"
+  },
+  {
+    "id": "S261231021215N01",
+    "kind": "recommendation",
+    "title": "Issue 195 — Failure witness reduction with stable fingerprints",
+    "path": "sources/research/investigationIssue195.md",
+    "origin": "External methods note Task261231021215, https://github.com/That1Gunner560/BondaiHarness/issues/195; verification and limitations in note; no adoption.",
+    "sha256": "97ff3167bd75621503eb85cdcb529843e0206c600aab312a33fe08e64d63bf02"
+  },
+  {
+    "id": "S261231021215N02",
+    "kind": "recommendation",
+    "title": "Issue 196 — Invariant reachability, necessity and independence",
+    "path": "sources/research/investigationIssue196.md",
+    "origin": "External methods note Task261231021215, https://github.com/That1Gunner560/BondaiHarness/issues/196; verification and limitations in note; no adoption.",
+    "sha256": "3183b0aa95d3ca2bbe40b8550adb6901da0f1e5f580d214fd34b0ef164981eb3"
+  },
+  {
+    "id": "S261231021215N03",
+    "kind": "recommendation",
+    "title": "Issue 197 — Document versions and watcher freshness (partial)",
+    "path": "sources/research/investigationIssue197.md",
+    "origin": "External methods note Task261231021215, https://github.com/That1Gunner560/BondaiHarness/issues/197; verification and limitations in note; no adoption.",
+    "sha256": "6556f97aec332918f0f6efe173615904b08b1868fa569b2c57603f26bf0337a8"
+  },
+  {
+    "id": "S261231021420N01",
+    "kind": "recommendation",
+    "title": "Issue 198 — Measure successor rediscovery",
+    "path": "sources/research/investigationIssue198.md",
+    "origin": "External methods note Task261231021420, https://github.com/That1Gunner560/BondaiHarness/issues/198; verification and limitations in note; no adoption.",
+    "sha256": "cbe52202fff61a2d0bf02cae51b0a22eb8a1b03cec005c6e295032d837c268fa"
+  },
+  {
+    "id": "S261231021420N02",
+    "kind": "recommendation",
+    "title": "Issue 199 — Separate bindings from call paths",
+    "path": "sources/research/investigationIssue199.md",
+    "origin": "External methods note Task261231021420, https://github.com/That1Gunner560/BondaiHarness/issues/199; verification and limitations in note; no adoption.",
+    "sha256": "cbac868d1450145a3f73a446986ce97216400320fd3ab19fd3441ba2a1f2528b"
+  },
+  {
+    "id": "S261231021420N03",
+    "kind": "recommendation",
+    "title": "Issue 200 — Share in-flight reads without sharing completion authority",
+    "path": "sources/research/investigationIssue200.md",
+    "origin": "External methods note Task261231021420, https://github.com/That1Gunner560/BondaiHarness/issues/200; verification and limitations in note; no adoption.",
+    "sha256": "ddb78a27cdc33ee8ea6ae7abf92673df132e526a5c3fcdcdf3d54258b65568ae"
+  },
+  {
+    "id": "S261231021700N01",
+    "kind": "recommendation",
+    "title": "Issue 201 — Route one retrieval recovery",
+    "path": "sources/research/investigationIssue201.md",
+    "origin": "External methods note Task261231021700, https://github.com/That1Gunner560/BondaiHarness/issues/201; verification and limitations in note; no adoption.",
+    "sha256": "2b612a70ce0d35ec5e88f82ad614ee27133e4887f3d40a332cfd3fd6cb8bf9f6"
+  },
+  {
+    "id": "S261231021700N02",
+    "kind": "recommendation",
+    "title": "Issue 202 — Preserve contested facts and invariant decisions",
+    "path": "sources/research/investigationIssue202.md",
+    "origin": "External methods note Task261231021700, https://github.com/That1Gunner560/BondaiHarness/issues/202; verification and limitations in note; no adoption.",
+    "sha256": "e9471d3455ac182a14f3f0b7df4a21820143d0ea9fb8ee8522fc149714b69622"
+  },
+  {
+    "id": "S261231021700N03",
+    "kind": "recommendation",
+    "title": "Issue 203 — Verify original byte spans for transformed edit views",
+    "path": "sources/research/investigationIssue203.md",
+    "origin": "External methods note Task261231021700, https://github.com/That1Gunner560/BondaiHarness/issues/203; verification and limitations in note; no adoption.",
+    "sha256": "d5551d93bcf2942b0e8fc3e78f3a75d0102a92aa8576fbc954ec6b3cf3a9b223"
   }
 ]
