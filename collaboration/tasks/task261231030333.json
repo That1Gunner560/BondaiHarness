@@ -16,5 +16,14 @@
     "sources/research/investigationIssue271.md"
   ],
   "DependsOn": [],
-  "Blockers": []
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Claim prepared.",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
 }
