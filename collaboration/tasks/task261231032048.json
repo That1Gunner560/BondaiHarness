@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261231032048",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "90129c70f0ae663a1d3579a4dfc726285c1ab9b7",
+  "Updated": "2026-12-31",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #314 flaky symptom/test failure management, #315 performance prediction/workload calibration, #316 compact representation fidelity, #317 instrumentation and trace correlation, #318 claim-relevant reproducibility, #319 concurrent merge replay and speculative effects. Topics flakySymptoms, workloadCalibration, compactFidelity, traceCorrelation, reproducibility, mergeReplay. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Paths": [
+    "sources/research/investigationIssue314.md",
+    "sources/research/investigationIssue315.md",
+    "sources/research/investigationIssue316.md",
+    "sources/research/investigationIssue317.md",
+    "sources/research/investigationIssue318.md",
+    "sources/research/investigationIssue319.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Claim prepared.",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
