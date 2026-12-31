@@ -1537,3 +1537,43 @@ Proposed and unrun. [#180](../../sources/research/investigationIssue180.md) · R
 ### E30/E20 · Research lead 181
 
 Proposed and unrun. [#181](../../sources/research/investigationIssue181.md) · Contrast one reference path with all allowed prefixes. Compare random and longest-compatible successful traces, then rank repeated divergences by affected tasks. Include legal reordering, missing events and invalidated receipts.
+
+### E01/E06 · Research lead 182
+
+Proposed and unrun. [#182](../../sources/research/investigationIssue182.md) · Compare immediate answers and fixed continuations at a frozen checkpoint. Count rescues and damage versus an error-only selector. Independently vary cache priming with identical final requests and repeated controls.
+
+### E20/E23 · Research lead 183
+
+Proposed and unrun. [#183](../../sources/research/investigationIssue183.md) · Select branch count and router together inside development folds. Compare with a fixed branch on unseen families. Include failed search, maintenance, routing and fallback in break-even volume before the next refresh.
+
+### E20/E40 · Research lead 184
+
+Proposed and unrun. [#184](../../sources/research/investigationIssue184.md) · Compare native and adapted executions of one action script before testing variants. Independently vary reward, data and feature coverage. Challenge a regression-derived monitor with a stale receipt and legal reordered checks.
+
+### E05/E28 · Research lead 185
+
+Proposed and unrun. [#185](../../sources/research/investigationIssue185.md) · Compare no split, balanced cuts and trace-guided segmentation. Hold eligible cut points fixed while matching achieved retention across compactors. Measure pending-state errors and rescues on separate preservation and mixed panels.
+
+### E05/E28 · Research lead 186
+
+Proposed and unrun. [#186](../../sources/research/investigationIssue186.md) · Hide follow-up questions until after compaction. Compare captions, retrievable originals and a bounded active image set against a feasible full reference. Include changed revisions, missing details and expired access.
+
+### E04/E16 · Research lead 187
+
+Proposed and unrun. [#187](../../sources/research/investigationIssue187.md) · Separate fact updates, prerequisite changes and nonbinding annotations. Measure time to sustained compliant behavior. Test optional checkpoint placement at a fixed procedure, including diagnosis, interruption and redo costs.
+
+### E09 · Research lead 188
+
+Proposed and unrun. [#188](../../sources/research/investigationIssue188.md) · Compare natural and information-matched tool and workflow listings with an assigned-route diagnostic. Track discovery, selection, actual invocation, adherence and verified outcomes separately, including no-op and stale-evidence cases.
+
+### E22/E08 · Research lead 474
+
+Proposed and unrun. [#474](../../sources/research/investigationIssue474.md) · Use the same seeds, fallback, revision and serialized cap for direct retrieval, one hop and personalized PageRank, plus a file-map control. Check all-required coverage and path validity on two-hop, ambiguous hub, seedless and disconnected cases alongside indexing and query cost.
+
+### E22/E08 · Research lead 475
+
+Proposed and unrun. [#475](../../sources/research/investigationIssue475.md) · Compare file excerpts, symbol windows and on-demand statement slices at a fixed cap on a distant guard, reaching definitions, callback and simple lookup. Score complete evidence and false links, then edit the guard and measure rebuild latency and stale results. Isolate reranking.
+
+### E19/E28 · Research lead 476
+
+Proposed and unrun. [#476](../../sources/research/investigationIssue476.md) · Replay late supersession, an independent fact, conflicting writes, duplicates and withdrawal against a version table, event replay and incremental projection. Compare effective and known-at answers, support and conflict flags, exposure after deletion, write cost and lag.

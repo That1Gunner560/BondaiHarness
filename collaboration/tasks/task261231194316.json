@@ -1,0 +1,34 @@
+{
+  "TaskId": "Task261231194316",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Codex (owner scout)",
+  "BaseCommit": "42edb41bb54b3b60f26ef313c35b8f56884bf6d5",
+  "Updated": "2026-12-31",
+  "Status": "Review",
+  "Scope": "Owner-requested continuation of the high-priority queue. #182–188 prefix and cache effects, routing amortization, reusable harnesses, compaction boundaries, visual evidence, procedural recovery and skill diagnosis. #474–476 seed ranking, statement-level context and temporal facts. Topics prefixEffects, portfolioCost, adapterParity, workflowSegmentation, multimodalContext, procedureDrift, skillDiagnosis, graphRanking, statementContext, temporalGraph. D006, D243359284510N02, D297162547456N01, D609671560904N01, D821604731592N03. Per investigation owner scout ceiling 4,000 estimated research tokens, four external reads including unsuccessful access and one follow-up round. Actual tokens unknown. Archive bounded reviews and link unrun comparisons only. No code adoption, trial, spending, Q001 or P001.",
+  "Paths": [
+    "sources/research/investigationIssue182.md",
+    "sources/research/investigationIssue183.md",
+    "sources/research/investigationIssue184.md",
+    "sources/research/investigationIssue185.md",
+    "sources/research/investigationIssue186.md",
+    "sources/research/investigationIssue187.md",
+    "sources/research/investigationIssue188.md",
+    "sources/research/investigationIssue474.md",
+    "sources/research/investigationIssue475.md",
+    "sources/research/investigationIssue476.md",
+    "docs/experiments/backlog.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Recorded ten bounded reviews and linked controlled comparisons for #182–188 and #474–476. No changes to implementation, product policy or spending.",
+    "Rationale": "Isolate the value of extra computation, harness changes and retained evidence. Compare graph retrieval and reconciliation against simpler controls before selecting a design.",
+    "Assumptions": "External systems and benchmarks are comparators. Baselines, workload, model access and trial authorization are separate prerequisites.",
+    "Checks": "Nine local queue tests passed. Scoped verification covers ledger prefixes, generated views, evidence digests, linked backlog items and branch identity. Full base, branch and regression checks run in Governance CI. No runtime trials apply to this research archive.",
+    "Risks": "Unavailable primary materials, moving project documentation and benchmark differences constrain transfer. Timing, quality, deletion and concurrency guarantees remain unverified locally.",
+    "NextStep": "Verify repository checks and read back evidence on main before retiring the ten external questions. Retain the proposed comparisons as unrun.",
+    "References": "#182, #183, #184, #185, #186, #187, #188, #474, #475, #476. S261231194316N01, S261231194316N02, S261231194316N03, S261231194316N04, S261231194316N05, S261231194316N06, S261231194316N07, S261231194316N08, S261231194316N09, S261231194316N10"
+  }
+}

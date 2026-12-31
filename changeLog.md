@@ -82,6 +82,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-31 · C261231194316N01
+
+Archive high-priority research #182–188 and #474–476 on continuation, routing, adapters, context, procedures, skills and graph evidence. Link ten unrun comparisons.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task261231194316.json) (GitHub ID 246554485) · **Agent** ChatGPT Codex (owner scout)
+
+Type **research** · Generation **shared** · System **harness** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D297162547456N01, D609671560904N01, D821604731592N03
+
+Nine local queue tests passed. Scoped verification covers ledger prefixes, generated views, evidence digests, linked backlog items and branch identity. Full base, branch and regression checks run in Governance CI. No runtime trials apply to this research archive.
+
 ### Change · 2026-12-31 · C261231193039N01
 
 Archive high-priority research #176–181 on budget admission, oversight, delegation, memory eligibility, shared effects and trace comparison. Link six proposed experiments.

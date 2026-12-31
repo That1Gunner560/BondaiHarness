@@ -3169,5 +3169,42 @@
       "collaboration/tasks/task261231193039.json": "d158272f5d4219fe212dbfadf2427942e2364c12de4064ea02829597c195345b",
       "docs/experiments/backlog.md": "ca87ab10e6d38ec8148b02af66a14ebf5ec2a39a39610528e355f3328ea37128"
     }
+  },
+  {
+    "id": "C261231194316N01",
+    "date": "2026-12-31",
+    "summary": "Archive high-priority research #182–188 and #474–476 on continuation, routing, adapters, context, procedures, skills and graph evidence. Link ten unrun comparisons.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Codex (owner scout)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D609671560904N01",
+      "D821604731592N03"
+    ],
+    "sources": [
+      "S261231194316N01",
+      "S261231194316N02",
+      "S261231194316N03",
+      "S261231194316N04",
+      "S261231194316N05",
+      "S261231194316N06",
+      "S261231194316N07",
+      "S261231194316N08",
+      "S261231194316N09",
+      "S261231194316N10"
+    ],
+    "verification": "Nine local queue tests passed. Scoped verification covers ledger prefixes, generated views, evidence digests, linked backlog items and branch identity. Full base, branch and regression checks run in Governance CI. No runtime trials apply to this research archive.",
+    "files": {
+      "collaboration/tasks/task261231194316.json": "269028e19ca4ddcb9ff429620af32e9bc64f61bed62dc20d8e60002b3b7d5225",
+      "docs/experiments/backlog.md": "e35d97722d40c3d637d06b1c6c24cc92a836903ab915f0c4f647432cca7cda14"
+    }
   }
 ]
