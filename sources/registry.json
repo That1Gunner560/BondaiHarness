@@ -2806,5 +2806,101 @@
     "path": "sources/research/investigationIssue121.md",
     "origin": "External methods note Task261231040517, https://github.com/That1Gunner560/BondaiHarness/issues/121; verification and limitations in note; no adoption.",
     "sha256": "4242c8ddc42e245be22d51934d371b8d27eaa27e89fbd27d65c14cff821093fc"
+  },
+  {
+    "id": "S261231040929N01",
+    "kind": "recommendation",
+    "title": "Issue 122 — Incomplete output: separate record salvage from turn commitment",
+    "path": "sources/research/investigationIssue122.md",
+    "origin": "External methods note Task261231040929, https://github.com/That1Gunner560/BondaiHarness/issues/122; verification and limitations in note; no adoption.",
+    "sha256": "0a5a60c3da1e58ba3cbb35ca6d1dc62c284c18a29f4f9157f2448db593d1e2ea"
+  },
+  {
+    "id": "S261231040929N02",
+    "kind": "recommendation",
+    "title": "Issue 123 — Commit safe pruning independently of summarization",
+    "path": "sources/research/investigationIssue123.md",
+    "origin": "External methods note Task261231040929, https://github.com/That1Gunner560/BondaiHarness/issues/123; verification and limitations in note; no adoption.",
+    "sha256": "fae866113f5337d384c3e0df0e8211bb09029cd026e834268b8049d0c53c98f5"
+  },
+  {
+    "id": "S261231040929N03",
+    "kind": "recommendation",
+    "title": "Issue 124 — Own the subprocess before it can run; release the workspace only after quiescence",
+    "path": "sources/research/investigationIssue124.md",
+    "origin": "External methods note Task261231040929, https://github.com/That1Gunner560/BondaiHarness/issues/124; verification and limitations in note; no adoption.",
+    "sha256": "84f3b2cb1d553ada5147f0e49b727320d1dd116e73ef4ee95267df5ca1b4b21c"
+  },
+  {
+    "id": "S261231040929N04",
+    "kind": "recommendation",
+    "title": "Issue 125 — Preserve editable evidence; compare selection with transformation",
+    "path": "sources/research/investigationIssue125.md",
+    "origin": "External methods note Task261231040929, https://github.com/That1Gunner560/BondaiHarness/issues/125; verification and limitations in note; no adoption.",
+    "sha256": "04d08f17d955383d4ecc5e04943f866f2980e533fbf5ab992965fb7e2b389ecd"
+  },
+  {
+    "id": "S261231040929N05",
+    "kind": "recommendation",
+    "title": "Issue 126 — # #126 · Green tests after a behavior change; repository evidence at interruption",
+    "path": "sources/research/investigationIssue126.md",
+    "origin": "External methods note Task261231040929, https://github.com/That1Gunner560/BondaiHarness/issues/126; verification and limitations in note; no adoption.",
+    "sha256": "5c2b5fd625b229bdaeabf6abcee6b9ff30224f4f925b6c19beb171bd22024659"
+  },
+  {
+    "id": "S261231040929N06",
+    "kind": "recommendation",
+    "title": "Issue 127 — # Issue 127: Make a harness version provisional until an independent supervisor confirms it",
+    "path": "sources/research/investigationIssue127.md",
+    "origin": "External methods note Task261231040929, https://github.com/That1Gunner560/BondaiHarness/issues/127; verification and limitations in note; no adoption.",
+    "sha256": "d3025474d34f186baf0d38cd21568960d01682e00cec461b95b7f259d20b273f"
+  },
+  {
+    "id": "S261231041213N01",
+    "kind": "recommendation",
+    "title": "Issue 128 — Compare actual tool routes, not configured interfaces",
+    "path": "sources/research/investigationIssue128.md",
+    "origin": "External methods note Task261231041213, https://github.com/That1Gunner560/BondaiHarness/issues/128; verification and limitations in note; no adoption.",
+    "sha256": "1d6d469d79f7b012489554e2359272423a9cfaebf1e67ef4798a1e3d58d62869"
+  },
+  {
+    "id": "S261231041213N02",
+    "kind": "recommendation",
+    "title": "Issue 129 — Separate trigger coverage, grader drift and held-out harness gains",
+    "path": "sources/research/investigationIssue129.md",
+    "origin": "External methods note Task261231041213, https://github.com/That1Gunner560/BondaiHarness/issues/129; verification and limitations in note; no adoption.",
+    "sha256": "438bb629118b005f3fe65c241a8560642cff5eb4201d3adf0f68b80cd21d7694"
+  },
+  {
+    "id": "S261231041213N03",
+    "kind": "recommendation",
+    "title": "Issue 130 — # Lead #130: Bind handoff disclosures to current permissions, separately from authority to act",
+    "path": "sources/research/investigationIssue130.md",
+    "origin": "External methods note Task261231041213, https://github.com/That1Gunner560/BondaiHarness/issues/130; verification and limitations in note; no adoption.",
+    "sha256": "2e70e0660a65a26f3bfd99340c56e48a6992363c175592b29e0daf684e1b5662"
+  },
+  {
+    "id": "S261231041213N04",
+    "kind": "recommendation",
+    "title": "Issue 131 — Reserve edits for the supervisor; test contracts separately from delegation",
+    "path": "sources/research/investigationIssue131.md",
+    "origin": "External methods note Task261231041213, https://github.com/That1Gunner560/BondaiHarness/issues/131; verification and limitations in note; no adoption.",
+    "sha256": "2e49f5755912aa1266882cd3c43acf77766f498c3e49cecc3d0819322b345a17"
+  },
+  {
+    "id": "S261231041213N05",
+    "kind": "recommendation",
+    "title": "Issue 132 — # Issue 132: Bind corrections to their target before treating them as reusable preferences",
+    "path": "sources/research/investigationIssue132.md",
+    "origin": "External methods note Task261231041213, https://github.com/That1Gunner560/BondaiHarness/issues/132; verification and limitations in note; no adoption.",
+    "sha256": "0d3986350679684cff66120114cbf3f807901f2cf26c9938b9e3e376c197db8e"
+  },
+  {
+    "id": "S261231041213N06",
+    "kind": "recommendation",
+    "title": "Issue 133 — Validate a background summary against the next real decision",
+    "path": "sources/research/investigationIssue133.md",
+    "origin": "External methods note Task261231041213, https://github.com/That1Gunner560/BondaiHarness/issues/133; verification and limitations in note; no adoption.",
+    "sha256": "0706047f090cb11c72964fcefc0885cc2fe45761351439bcf2d2859858300308"
   }
 ]
