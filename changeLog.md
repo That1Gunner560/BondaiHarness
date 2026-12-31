@@ -82,6 +82,30 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2026-12-31 · C261231040223N01
+
+Archive bounded normal-priority research #416–421 and proposed/unrun local comparison refinements.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task261231040223.json) (GitHub ID 246554485) · **Agent** ChatGPT Dot (Astra 6.2 high research agents)
+
+Type **research** · Generation **shared** · System **harness** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D297162547456N01, D821604731592N03, D821604731592N04
+
+Source retrievals and limitations documented; local governance and unit suite, candidate diff check; CI and exact main readback pending.
+
+### Change · 2026-12-31 · C261231035938N01
+
+Archive bounded normal-priority research #410–415 and proposed/unrun local comparison refinements.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task261231035938.json) (GitHub ID 246554485) · **Agent** ChatGPT Dot (Astra 6.2 high research agents)
+
+Type **research** · Generation **shared** · System **harness** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D243359284510N02, D297162547456N01, D821604731592N03, D821604731592N04
+
+Source retrievals and limitations documented; local governance and unit suite, candidate diff check; CI and exact main readback pending.
+
 ### Change · 2026-12-31 · C261231035658N01
 
 Archive bounded normal-priority research #404–409 and proposed/unrun local comparison refinements.
