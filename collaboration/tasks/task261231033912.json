@@ -1,0 +1,29 @@
+{
+  "TaskId": "Task261231033912",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+  "BaseCommit": "3294d44a4e1d03fc11b6d7442adda9afc2533ede",
+  "Updated": "2026-12-31",
+  "Status": "Active",
+  "Scope": "Owner-authorized normal-priority investigations #362 stable mutant denominators, #363 semantic contract probes, #364 benchmark maintenance quality, #365 wakeup/session ownership, #366 artifact semantic freshness and transport fidelity, #367 selection/computation lineage. Topics mutationDenominators, contractBehavior, benchmarkMaintenance, sessionOwnership, artifactFreshness, transferLineage. D243359284510N02–N03, D297162547456N01, D609671560904N01, D821604731592N01–N04. Per lead ≤4000 estimated tokens, ≤4 external requests incl repeats/fails, ≤1 follow-up within cap, actual unknown. Archive only; no trial, adoption, implementation, spend, deferred Q001/P001, or backlog edit until prior writer merges. Subjective scores excluded from shared artifacts.",
+  "Paths": [
+    "sources/research/investigationIssue362.md",
+    "sources/research/investigationIssue363.md",
+    "sources/research/investigationIssue364.md",
+    "sources/research/investigationIssue365.md",
+    "sources/research/investigationIssue366.md",
+    "sources/research/investigationIssue367.md"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Claim prepared.",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
