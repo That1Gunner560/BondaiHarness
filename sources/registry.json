@@ -2110,5 +2110,53 @@
     "path": "sources/research/investigationIssue337.md",
     "origin": "External methods note Task261231032705, https://github.com/That1Gunner560/BondaiHarness/issues/337; verification and limitations in note; no adoption.",
     "sha256": "94c417f716a23117c4fd6fa7821cd0e56d21eb7c228b5d161edae25d83b8bc67"
+  },
+  {
+    "id": "S261231032933N01",
+    "kind": "recommendation",
+    "title": "Issue 338 — Shuffle the links, not the evidence, before crediting the context graph",
+    "path": "sources/research/investigationIssue338.md",
+    "origin": "External methods note Task261231032933, https://github.com/That1Gunner560/BondaiHarness/issues/338; verification and limitations in note; no adoption.",
+    "sha256": "9e426efa1c7e71e429117b24a17fde2f9e5e1e443003a8d07b0b02db38be5fe4"
+  },
+  {
+    "id": "S261231032933N02",
+    "kind": "recommendation",
+    "title": "Issue 339 — Test the missing skill failure mode with an independently resolved fixture",
+    "path": "sources/research/investigationIssue339.md",
+    "origin": "External methods note Task261231032933, https://github.com/That1Gunner560/BondaiHarness/issues/339; verification and limitations in note; no adoption.",
+    "sha256": "9cb3a690303aa34c8c249325b394e042437a305538fccdfd6d38a0a7622f954a"
+  },
+  {
+    "id": "S261231032933N03",
+    "kind": "recommendation",
+    "title": "Issue 340 — Replace the failed workflow without treating its conclusions as reusable facts",
+    "path": "sources/research/investigationIssue340.md",
+    "origin": "External methods note Task261231032933, https://github.com/That1Gunner560/BondaiHarness/issues/340; verification and limitations in note; no adoption.",
+    "sha256": "27010278a5c6f040dafbe0b7fc0a975bddc22fa8339146894e9faa09c8b00dcb"
+  },
+  {
+    "id": "S261231032933N04",
+    "kind": "recommendation",
+    "title": "Issue 341 — Reconstruct live tool availability instead of replaying a stale tool cache",
+    "path": "sources/research/investigationIssue341.md",
+    "origin": "External methods note Task261231032933, https://github.com/That1Gunner560/BondaiHarness/issues/341; verification and limitations in note; no adoption.",
+    "sha256": "a0bb18a42b28998cd47aac0536f6884d7a61aab7edf3d68bab90c357e669f77b"
+  },
+  {
+    "id": "S261231032933N05",
+    "kind": "recommendation",
+    "title": "Issue 342 — Schedule synthesis when independently valid findings outrun integration",
+    "path": "sources/research/investigationIssue342.md",
+    "origin": "External methods note Task261231032933, https://github.com/That1Gunner560/BondaiHarness/issues/342; verification and limitations in note; no adoption.",
+    "sha256": "812289a7160b122c55feae8c526abb73a263a00f090a6e6f2baa59f7cec46f58"
+  },
+  {
+    "id": "S261231032933N06",
+    "kind": "recommendation",
+    "title": "Issue 343 — Test the skill description even when the agent never opens the skill",
+    "path": "sources/research/investigationIssue343.md",
+    "origin": "External methods note Task261231032933, https://github.com/That1Gunner560/BondaiHarness/issues/343; verification and limitations in note; no adoption.",
+    "sha256": "f86ec49ed0c815fff1e25cd88ff2333a25d341a25be0d72c7791492f4631d88e"
   }
 ]

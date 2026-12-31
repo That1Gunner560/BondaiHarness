@@ -1,0 +1,19 @@
+# #340: Replace the failed workflow without treating its conclusions as reusable facts
+
+Task261231032933 · bounded normal-priority methods research. No trial, implementation, or adoption.
+
+**Decision.** Treat a workflow revision and an evidence revision as separate changes. If a receipt establishes the right fact but the outgoing handoff omitted it, try repairing that handoff before generating a new workflow. If the trace shows an unsuitable strategy, propose a replacement bounded plan. Neither route inherits the prior run’s completion verdict, authority, unchecked model conclusions, or assumed workspace state. Only explicitly reviewed observations whose source revision, scope and prerequisites still hold are eligible for reuse.
+
+**Primary evidence.** [Hu et al., Code as Orchestration, v1, §§3–4 and Appendices D–F](https://arxiv.org/html/2612.03504v1) model coordination as executable scripts and maintain reviewed findings separately across revisions. Their illustrated recovery changes worker connections after a verifier found but failed to bind evidence to the candidate, and retains a previously established exclusion. On a 50-question BrowseComp comparison, moving from one to three allowed rounds corrected eight outcomes but lost four previously correct outcomes. That is not an isolated test of fact retention: execution conditions differed, and more rounds permit more work. Nor is a research-answer benchmark evidence of patch correctness. Model approval sometimes disagreed with the benchmark judgment. Preserve independent verification.
+
+**Scope versus prior work.** [#53](https://github.com/That1Gunner560/BondaiHarness/issues/53) tests whether recurring traces merit a typed workflow; [#69](https://github.com/That1Gunner560/BondaiHarness/issues/69) routes typed failures; [#64](https://github.com/That1Gunner560/BondaiHarness/issues/64) compares memory from failed attempts against fresh retry. This question crosses two independently selectable operations: replace a failed control strategy and keep reviewed observations. Most valuable where rediscovery is expensive and the host can bind an observation to its original revision. Avoid arbitrary generated shell execution: proposed plans use already authorized operations only, within the original permissions, cost and retry limits.
+
+**Proposed local comparison, unrun.** Start all arms at identical failed checkpoints. Cross original vs diagnosis-revised plan with no imported evidence vs a small reviewed receipt set; include a cheap handoff-only correction when the trace already contains the missing result. Equalize total model/tool budget including diagnosis, review and regeneration. Stratify transient failure, wrong strategy, omitted binding, and true-but-now-stale observations. Measure independent terminal patch correctness, false reliance on stale evidence, repeated reads, latency and total cost per verified resolution. Compare against the original-plan retry; retain the simple route if regeneration or a persistent store adds no net benefit. Never copy contested findings as verified or promote a passed check to overall completion.
+
+researchStatus: experimentRequired
+stopReason: The primary paper demonstrates the desired separation but does not isolate its benefit for coding tasks; a matched comparison is specified.
+budgetUsed: Four external requests total (abstract and HTML; one follow-up round containing two within-paper finds, one without matches); issue and three related report excerpts separately checked. Estimated allowance 4,000 tokens, actual usage unknown.
+remainingWork: Only an independently authorized local trial can determine net benefit and safe reuse conditions.
+experimentProposals: E04/E33 proposed/unrun crossed plan-revision and reviewed-evidence reuse at matched recovery cost, plus cheap handoff-only correction and stale-evidence controls.
+followUpLeads: None requested.
+allocationRequests: None.

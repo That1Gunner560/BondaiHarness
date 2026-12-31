@@ -949,3 +949,27 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E29 · Research lead 337
 
 **Status:** proposed/unrun. **Source:** [#337](../../sources/research/investigationIssue337.md). **Comparison:** Sampled best vs verified finite bounds, authored versus oracle trajectory costs, candidate-only vs residual coverage stopping; distinguish solution, optimality and completeness.
+
+### E22/E08 · Research lead 338
+
+**Status:** proposed/unrun. **Source:** [#338](../../sources/research/investigationIssue338.md). **Comparison:** Same evidence pool flat, inferred, verified and shuffled links; independently perturb representation and scoring-statistics effects.
+
+### E09 · Research lead 339
+
+**Status:** proposed/unrun. **Source:** [#339](../../sources/research/investigationIssue339.md). **Comparison:** Uncovered failure-mode vs random skill invocation test selection crossed final-only, fixed trace and runtime-resolved checks; held-out and legal-order controls.
+
+### E04/E33 · Research lead 340
+
+**Status:** proposed/unrun. **Source:** [#340](../../sources/research/investigationIssue340.md). **Comparison:** Cross plan revision and independently reviewed evidence reuse at matched recovery cost; cheap handoff-only correction and stale evidence controls.
+
+### E03 · Research lead 341
+
+**Status:** proposed/unrun. **Source:** [#341](../../sources/research/investigationIssue341.md). **Comparison:** Fresh tool lookup vs TTL reuse vs scoped definitions with session rebind and gateway-aware invalidation of negative cache.
+
+### E06 · Research lead 342
+
+**Status:** proposed/unrun. **Source:** [#342](../../sources/research/investigationIssue342.md). **Comparison:** Fixed exploration vs frequency-matched periodic synthesis vs deficit-triggered synthesis; false passes, true task age and independent directions.
+
+### E09 · Research lead 343
+
+**Status:** proposed/unrun. **Source:** [#343](../../sources/research/investigationIssue343.md). **Comparison:** Catalog absent vs neutral description vs dormant real description, then matched body/format/length across prerequisites; verified actual skill behavior.
