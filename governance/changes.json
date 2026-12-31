@@ -1820,5 +1820,71 @@
       "collaboration/tasks/task261231024220.json": "a86b419c61f92676c8d9dc958d0f13c3fcb92bce545d257c7f5b6d421878ddf5",
       "docs/experiments/backlog.md": "5130df45832069db433bec6805b6a99457990a71ec7996c065c3b410637e9319"
     }
+  },
+  {
+    "id": "C261231024500N01",
+    "date": "2026-12-31",
+    "summary": "Archive six normal-priority external research leads #243–248 and proposed unrun comparison refinements.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261231024500N01",
+      "S261231024500N02",
+      "S261231024500N03",
+      "S261231024500N04",
+      "S261231024500N05",
+      "S261231024500N06"
+    ],
+    "verification": "Exact current-base sealed candidate governance and 65 regression tests checked before publication. No runtime trials, adoption, implementation or spend.",
+    "files": {
+      "collaboration/tasks/task261231024500.json": "7c3e5ad790ca45c86fc052645436b9d3be47389bcbe730ecc45bf16b86c477ed",
+      "docs/experiments/backlog.md": "6fc8625b9e0f26ce92d620212ef47974b8fdda2dbbd26596df96399608e15650"
+    }
+  },
+  {
+    "id": "C261231024800N01",
+    "date": "2026-12-31",
+    "summary": "Archive six normal-priority external research leads #249–254 and proposed unrun comparison refinements.",
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Dot (Astra 6.2 high research agents)",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "harness"
+    },
+    "decisions": [
+      "D006",
+      "D243359284510N02",
+      "D297162547456N01",
+      "D821604731592N03",
+      "D821604731592N04"
+    ],
+    "sources": [
+      "S261231024800N01",
+      "S261231024800N02",
+      "S261231024800N03",
+      "S261231024800N04",
+      "S261231024800N05",
+      "S261231024800N06"
+    ],
+    "verification": "Exact candidate governance and 65 regression tests before publication. External source counts and limitations in notes; no runtime trial or implementation/adoption.",
+    "files": {
+      "collaboration/tasks/task261231024800.json": "fb02822b9fc9bea95cb06b752e3c5d836e91e5f09f2b6c0698f43679765161a7",
+      "docs/experiments/backlog.md": "0a98fe6ca72817eac91eac8ecfd67e1667a22395f9335dc222073b1ef8a3067a"
+    }
   }
 ]
