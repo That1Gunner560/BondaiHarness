@@ -1369,3 +1369,51 @@ No universal measured thresholds, provider/cache/usage promises, product achieve
 ### E09 · Research lead 139
 
 **Status:** proposed/unrun. **Source:** [#139](../../sources/research/investigationIssue139.md). **Comparison:** First-turn tool manifest gate and isolated compatible negotiation vs configured registry list, compare actually exposed required tools and valid optional fallbacks.
+
+### E04/E33 · Research lead 140
+
+**Status:** proposed/unrun. **Source:** [#140](../../sources/research/investigationIssue140.md). **Comparison:** Pin-all vs switch-all vs history-gated migration, validate already-executed prefix against candidate workflow before continued use.
+
+### E05 · Research lead 141
+
+**Status:** proposed/unrun. **Source:** [#141](../../sources/research/investigationIssue141.md). **Comparison:** No fold vs explicit closure vs detector-nominated folds with identical closure gate, restore receipts and folded-token volume; late evidence controls.
+
+### E20/E38 · Research lead 142
+
+**Status:** proposed/unrun. **Source:** [#142](../../sources/research/investigationIssue142.md). **Comparison:** Requirement-gated vs benchmark-only harness selection on frozen candidates and paired holdouts; separate induced workload from fixed task gains.
+
+### E30 · Research lead 143
+
+**Status:** proposed/unrun. **Source:** [#143](../../sources/research/investigationIssue143.md). **Comparison:** Synthetic poll/submit transition replay; retire completed handles, one-shot validation inputs and retry envelope information vs size.
+
+### E09/E03 · Research lead 144
+
+**Status:** proposed/unrun. **Source:** [#144](../../sources/research/investigationIssue144.md). **Comparison:** Validate complete replacement plugin catalog before retiring old working catalog; invalid addition, failed replacement and concurrent read controls.
+
+### E28/E08 · Research lead 145
+
+**Status:** proposed/unrun. **Source:** [#145](../../sources/research/investigationIssue145.md). **Comparison:** Observed tool-result reuse rank signal vs matched prefix-only baseline, retain freshness/first use and pinned evidence; quantify verified outcome and token benefit.
+
+### E06/E30 · Research lead 146
+
+**Status:** proposed/unrun. **Source:** [#146](../../sources/research/investigationIssue146.md). **Comparison:** Pinned checkout vs per-family derived index readiness manifest for dependent workers, verify observed writes and transferred revision; only gate where index asynchronous.
+
+### E03/E39 · Research lead 147
+
+**Status:** proposed/unrun. **Source:** [#147](../../sources/research/investigationIssue147.md). **Comparison:** Ordered dependency replay vs eager invalidation/full recomputation; replace dependency trace even on equal bytes, stop only after observed inputs and output equality hold.
+
+### E08 · Research lead 148
+
+**Status:** proposed/unrun. **Source:** [#148](../../sources/research/investigationIssue148.md). **Comparison:** Receipt freshness vs per-record completeness and independent enumeration; missed events, degraded backend and delayed convergence controls.
+
+### E06 · Research lead 149
+
+**Status:** proposed/unrun. **Source:** [#149](../../sources/research/investigationIssue149.md). **Comparison:** Atomic generation gate at publication vs highest-seen gate, revoked-before-first-replacement-write and direction-specific cancellation.
+
+### E10 · Research lead 150
+
+**Status:** proposed/unrun. **Source:** [#150](../../sources/research/investigationIssue150.md). **Comparison:** Bind acceptance evidence to accepted predecessor, ordered patch revisions and exact integration candidate; detect regressions hidden by green worker branch.
+
+### E23/E29 · Research lead 151
+
+**Status:** proposed/unrun. **Source:** [#151](../../sources/research/investigationIssue151.md). **Comparison:** Eligible delayed-outcome intervention causal comparison vs matched ordinary routing; distinct predictor discrimination, intervention value and independent final outcome.

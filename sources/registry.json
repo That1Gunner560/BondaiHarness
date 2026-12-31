@@ -2950,5 +2950,101 @@
     "path": "sources/research/investigationIssue139.md",
     "origin": "External methods note Task261231041451, https://github.com/That1Gunner560/BondaiHarness/issues/139; verification and limitations in note; no adoption.",
     "sha256": "606cf3059a9f3c94b89d397eed59c79afda1b8c51162bc2c77b17d7fe43c9be3"
+  },
+  {
+    "id": "S261231041736N01",
+    "kind": "recommendation",
+    "title": "Issue 140 — Check a run's history before migrating its workflow",
+    "path": "sources/research/investigationIssue140.md",
+    "origin": "External methods note Task261231041736, https://github.com/That1Gunner560/BondaiHarness/issues/140; verification and limitations in note; no adoption.",
+    "sha256": "66d1e2527ac21f7c7c993fe9cf010109e4054c267a98741d2a0956a312d35342"
+  },
+  {
+    "id": "S261231041736N02",
+    "kind": "recommendation",
+    "title": "Issue 141 — Detect phase changes to nominate a fold, not to authorize deletion",
+    "path": "sources/research/investigationIssue141.md",
+    "origin": "External methods note Task261231041736, https://github.com/That1Gunner560/BondaiHarness/issues/141; verification and limitations in note; no adoption.",
+    "sha256": "27ab3c888e3f440868b10aa6ce97c35e63c57eb8f7653c61088bac76edfcc3ec"
+  },
+  {
+    "id": "S261231041736N03",
+    "kind": "recommendation",
+    "title": "Issue 142 — Require evidence of the user need, and distinguish newly attempted work from better execution",
+    "path": "sources/research/investigationIssue142.md",
+    "origin": "External methods note Task261231041736, https://github.com/That1Gunner560/BondaiHarness/issues/142; verification and limitations in note; no adoption.",
+    "sha256": "79e7d72f3ed732e094e022a49e4dd5801d2599af814d8518ab76ff48777f5f86"
+  },
+  {
+    "id": "S261231041736N04",
+    "kind": "recommendation",
+    "title": "Issue 143 — Bound validation feedback and retire completed poll handles",
+    "path": "sources/research/investigationIssue143.md",
+    "origin": "External methods note Task261231041736, https://github.com/That1Gunner560/BondaiHarness/issues/143; verification and limitations in note; no adoption.",
+    "sha256": "0c1219cd6816c2f5dafe2c835e9a7424eb80d507dd313902cc4e6f0739165d72"
+  },
+  {
+    "id": "S261231041736N05",
+    "kind": "recommendation",
+    "title": "Issue 144 — Validate a replacement catalog before retiring working plugins",
+    "path": "sources/research/investigationIssue144.md",
+    "origin": "External methods note Task261231041736, https://github.com/That1Gunner560/BondaiHarness/issues/144; verification and limitations in note; no adoption.",
+    "sha256": "6466881f95f3a025ff2f2028d0e63751908e0fe16660eda252a4050b02d31323"
+  },
+  {
+    "id": "S261231041736N06",
+    "kind": "recommendation",
+    "title": "Issue 145 — Select tool results using observed reuse, not reuse alone",
+    "path": "sources/research/investigationIssue145.md",
+    "origin": "External methods note Task261231041736, https://github.com/That1Gunner560/BondaiHarness/issues/145; verification and limitations in note; no adoption.",
+    "sha256": "b58981e1305e59905e000c6fa9a0b3d8ac7ffd5631baa030a4c01490d10e9b84"
+  },
+  {
+    "id": "S261231042039N01",
+    "kind": "recommendation",
+    "title": "Issue 146 — # Issue 146: Read-your-writes at worker handoffs",
+    "path": "sources/research/investigationIssue146.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/146; verification and limitations in note; no adoption.",
+    "sha256": "48a818295c55e06e356d3ed44e353a3fb4e3f52b2924276606a6f47e28b37a70"
+  },
+  {
+    "id": "S261231042039N02",
+    "kind": "recommendation",
+    "title": "Issue 147 — # Stop invalidation at unchanged evidence; replay dependencies in read order",
+    "path": "sources/research/investigationIssue147.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/147; verification and limitations in note; no adoption.",
+    "sha256": "d7d9f9f8b77a8b8af73105b44df66614641ef1ad2cd57a8f3f946a8f9f4e6e33"
+  },
+  {
+    "id": "S261231042039N03",
+    "kind": "recommendation",
+    "title": "Issue 148 — When an empty index response can count as evidence",
+    "path": "sources/research/investigationIssue148.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/148; verification and limitations in note; no adoption.",
+    "sha256": "d4ce445797f0ea3411ac18493459df914412d2d82a8b6a56baeef786cde9289e"
+  },
+  {
+    "id": "S261231042039N04",
+    "kind": "recommendation",
+    "title": "Issue 149 — Cancel narrow requests; fence stale publications at the commit boundary",
+    "path": "sources/research/investigationIssue149.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/149; verification and limitations in note; no adoption.",
+    "sha256": "ec57abe776b3bcafb5a86ee0e245b1966fe6e150d9c9c9c6a300322f061145db"
+  },
+  {
+    "id": "S261231042039N05",
+    "kind": "recommendation",
+    "title": "Issue 150 — Bind integration evidence to the predecessor and the exact candidate",
+    "path": "sources/research/investigationIssue150.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/150; verification and limitations in note; no adoption.",
+    "sha256": "84bb85950a304b324f1c2095108b47c114a3967c0511e7cff6905c7c2943dcbd"
+  },
+  {
+    "id": "S261231042039N06",
+    "kind": "recommendation",
+    "title": "Issue 151 — Evaluate optional routing by its effect, not by its trigger",
+    "path": "sources/research/investigationIssue151.md",
+    "origin": "External methods note Task261231042039, https://github.com/That1Gunner560/BondaiHarness/issues/151; verification and limitations in note; no adoption.",
+    "sha256": "5470ed5fc670328e20fb32e3b89fff45279e2c1720275619a1acdca3ae9c6e8e"
   }
 ]
