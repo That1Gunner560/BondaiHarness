@@ -3574,5 +3574,157 @@
     "path": "https://github.com/That1Gunner560/The-Archive/blob/7347052cda67208ffecec1ca0df51620fb0d67a7/notes/aiResearch/research-review-receipt-line-coverage-gate-pilot-20270101.md",
     "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
     "sha256": null
+  },
+  {
+    "id": "S270101105737N01",
+    "kind": "recommendation",
+    "title": "Batch-six bounded pilot evidence and proposed follow-ups",
+    "path": "sources/research/offlinePilotFollowUpsBatch620270101.md",
+    "origin": "Dot synthesis, 2027-01-01 UTC. Derivative proposals grounded in 18 pinned Archive notes with methods and limitations. No private chat or raw session traces.",
+    "sha256": "564305d88f183dfbbc1c1298f628aca0504087c1654e6bb24a0007740ba6ff80"
+  },
+  {
+    "id": "S270101105737N02",
+    "kind": "external",
+    "title": "Reusable procedure transfer",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-reusable-procedure-transfer-coding-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N03",
+    "kind": "external",
+    "title": "Optional instruction representations",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-optional-instruction-representation-coding-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N04",
+    "kind": "external",
+    "title": "Independent obligation-inventory reconciliation",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-independent-obligation-inventory-reconciliation-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N05",
+    "kind": "external",
+    "title": "Retrospective diagnostic-test order selection",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-retrospective-diagnostic-order-selection-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N06",
+    "kind": "external",
+    "title": "Live model-switch checkpoint pilot",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/6c401222c5693ef14e67e3201e838d8cf494a34e/notes/aiResearch/research-live-model-switch-checkpoint-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N07",
+    "kind": "external",
+    "title": "Authorized dependency-closed tool frontier",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-authorized-tool-frontier-reachability-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N08",
+    "kind": "external",
+    "title": "Affected-reference instruction freshness",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-affected-reference-instruction-freshness-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N09",
+    "kind": "external",
+    "title": "Cheap configuration benchmark screening",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-benchmark-screen-selection-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N10",
+    "kind": "external",
+    "title": "Source-first clarification materiality gate",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-clarification-materiality-gate-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N11",
+    "kind": "external",
+    "title": "Revisioned plan-delta representation",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-revisioned-plan-delta-representation-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N12",
+    "kind": "external",
+    "title": "Budget feedback with protected closure reserve",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-budget-feedback-protected-reserve-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N13",
+    "kind": "external",
+    "title": "Guarded immutable read prefetch",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-guarded-immutable-prefetch-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N14",
+    "kind": "external",
+    "title": "Bounded candidate portfolio vs single refinement",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-bounded-candidate-portfolio-vs-refinement-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N15",
+    "kind": "external",
+    "title": "Directional footprint merge preflight",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-directional-footprint-merge-preflight-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N16",
+    "kind": "external",
+    "title": "Repeated matched performance receipts",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-matched-repeated-performance-receipts-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N17",
+    "kind": "external",
+    "title": "Validated stage-specific setup reuse",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-validated-stage-setup-cache-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N18",
+    "kind": "external",
+    "title": "Severity-stratified repeated version sentinels",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-version-regression-sentinel-screen-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101105737N19",
+    "kind": "external",
+    "title": "Local stack and toolchain maintenance proxy",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-local-stack-toolchain-maintenance-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
   }
 ]

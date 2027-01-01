@@ -5,8 +5,8 @@
   "Agent": "Dot",
   "BaseCommit": "520b36cea1e1be8b7ab8758133f1151ef2b1d79d",
   "Updated": "2027-01-01",
-  "Status": "Claimed",
-  "Scope": "Archive batch-six standalone pilot evidence for the remaining 18 experiment families and append only distinct warranted proposed/unrun refinements under existing E IDs. Topics experimentBacklog, toolSelection, instructionFreshness, clarification, budgetReserve, parallelConflicts, benchmarkVerification, versionCompatibility, modelEscalation. D006, D297162547456N01, D821604731592N01\u2013N02, D270101071203N01. No product, implementation, governance, approval, lead inbox, budget, default or parked task changes. Q001/P001 deferred, P002 existing accessible authorized redacted traces only. No live G1 trial or subjective ratings; preserve prior bytes and reserve affected generated evidence routes.",
+  "Status": "Review",
+  "Scope": "Archive batch-six standalone pilot evidence for the remaining 18 experiment families and append only distinct warranted proposed/unrun refinements under existing E IDs. Topics experimentBacklog, toolSelection, instructionFreshness, clarification, budgetReserve, parallelConflicts, benchmarkVerification, versionCompatibility, modelEscalation. D006, D297162547456N01, D821604731592N01–N02, D270101071203N01. No product, implementation, governance, approval, lead inbox, budget, default or parked task changes. Q001/P001 deferred, P002 existing accessible authorized redacted traces only. No live G1 trial or subjective ratings; preserve prior bytes and reserve affected generated evidence routes.",
   "Paths": [
     "docs/experiments/backlog.md",
     "sources/research/offlinePilotFollowUpsBatch620270101.md",
@@ -48,5 +48,14 @@
     "repoGraph/topics/verification.md"
   ],
   "DependsOn": [],
-  "Blockers": []
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Six distinct proposed/unrun refinements under existing E25, E32, E34, E37, E38 and E40, 17 completed batch-six standalone pilots and E23 route-arm evidence with adaptive escalation incomplete (prospective gate did not trigger), without duplicating existing comparisons. 41 of 42 families completed standalone pilots; zero untouched.",
+    "Rationale": "Measured cosmetic alerts, idealized alternative completeness, conservative bounds, unreliable declared footprints, timing-receipt cost and ordinary sentinel misses motivate isolated matched comparisons. Other findings support existing comparison scope, inconclusive or negative evidence, or conditional questions only.",
+    "Assumptions": "Bounded standalone observations are not G1, actual model-usage or provider-change evidence. Q001/P001 deferred; P002 existing accessible authorized redacted trace only. No product, trial, default, budget, authority or lead-inbox change.",
+    "Checks": "Prior sealed local candidate passed graph build/check, navigation audit, governance base/branch/submitter and coordinate checks and 70/70 regression tests. Recheck the exact corrected candidate and CI before merge.",
+    "Risks": "Authored fixtures/proxy costs, correlated groups and small matched-agent arms limit generalization. No actual token or provider telemetry, user burden, released version, or deployment inferred. No independent final acceptance waived.",
+    "NextStep": "Verify corrected experiment-status evidence and exact remote PR scope and CI before eligible merge. E23 requires actual trigger-bearing eligible model routes; existing comparison remains open. Separate authorized trial plans required.",
+    "References": "S270101105737N01–N19; D006, D297162547456N01, D821604731592N01–N02, D270101071203N01; pinned 17 Archive notes at 9c7fd7416ee7ebc579416f3afe871bb8d2b88578; corrected E23 note at 6c401222c5693ef14e67e3201e838d8cf494a34e."
+  }
 }

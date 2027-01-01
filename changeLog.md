@@ -94,6 +94,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2027-01-01 · C270101105737N01
+
+Record 17 completed standalone batch-six pilots and E23 incomplete adaptive escalation evidence (18 notes); six distinct proposed/unrun refinements under existing E25, E32, E34, E37, E38 and E40. Preserve limits and nonpromising/inconclusive observations without duplicate proposals.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task270101105737.json) (GitHub ID 246554485) · **Agent** Dot
+
+Type **research** · Generation **shared** · System **experimentBacklog** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D297162547456N01, D821604731592N01, D821604731592N02, D270101071203N01
+
+Pinned 17 Archive notes and corrected E23 note; current main/claim verified. Prior sealed local graph build/check (359 entries, 16 regions, 51 scoped notices), navigation audit, governance base/branch/submitter and coordinate checks and 70/70 regression tests passed; exact corrected candidate recheck and remote CI required. No live G1 or product changes.
+
 ### Change · 2027-01-01 · C270101103640N01
 
 Record two distinct proposed/unrun refinements for invariant ownership under divergent changes and contract-informed early seam samples. Preserve negative E13 and E16 evidence without duplicate comparisons.

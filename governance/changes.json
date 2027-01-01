@@ -3561,5 +3561,78 @@
       "Generation": "shared",
       "System": "experimentBacklog"
     }
+  },
+  {
+    "id": "C270101105737N01",
+    "date": "2027-01-01",
+    "summary": "Record 17 completed standalone batch-six pilots and E23 incomplete adaptive escalation evidence (18 notes); six distinct proposed/unrun refinements under existing E25, E32, E34, E37, E38 and E40. Preserve limits and nonpromising/inconclusive observations without duplicate proposals.",
+    "decisions": [
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
+    ],
+    "sources": [
+      "S270101105737N01",
+      "S270101105737N02",
+      "S270101105737N03",
+      "S270101105737N04",
+      "S270101105737N05",
+      "S270101105737N06",
+      "S270101105737N07",
+      "S270101105737N08",
+      "S270101105737N09",
+      "S270101105737N10",
+      "S270101105737N11",
+      "S270101105737N12",
+      "S270101105737N13",
+      "S270101105737N14",
+      "S270101105737N15",
+      "S270101105737N16",
+      "S270101105737N17",
+      "S270101105737N18",
+      "S270101105737N19"
+    ],
+    "verification": "Pinned 17 Archive notes and corrected E23 note; current main/claim verified. Prior sealed local graph build/check (359 entries, 16 regions, 51 scoped notices), navigation audit, governance base/branch/submitter and coordinate checks and 70/70 regression tests passed; exact corrected candidate recheck and remote CI required. No live G1 or product changes.",
+    "files": {
+      "collaboration/tasks/task270101105737.json": "651188082963a5122c3691eea989f8faef10b679918e1d32cf85d8f1b040363e",
+      "docs/experiments/backlog.md": "427d0150bc84fdbe312e540865a208856cb299fea8271685e4f7706504d6ee42",
+      "repoGraph/graph.jsonl": "44885eeb6733330e4d36658b6037638b06ec51872ad123df3018cd27d01830d3",
+      "repoGraph/index.md": "29441a0fa36077d4bc2916d6a61fa3a54f59bc5cf756c005e9978da92b053611",
+      "repoGraph/regions/agents.jsonl": "49a2b939213c30944b803b502002a6194d8ad9c5786a0d346cf732246e9243cc",
+      "repoGraph/regions/architecture.jsonl": "39a776a69c94035f45b2b9360ed36f63b5f43979b45a20e80a17f9db9568d396",
+      "repoGraph/regions/compaction.jsonl": "4f183ee334f475f496108c66ea5c0e2d290443b7e6fb572da160485e8182eaec",
+      "repoGraph/regions/context.jsonl": "211f62d706e95c61da7d334e4d47b9eb684b165631f3d96e06a8a54f0b8f16d0",
+      "repoGraph/regions/coordination.jsonl": "90ab2065a502b901b522a02a56edae4c798c00d8b60d36cf5421eb31a1a88c50",
+      "repoGraph/regions/efficiency.jsonl": "6a0df466223f558fe585aa0f3f22483fed498a1dded26927b3ae98e5ffe993aa",
+      "repoGraph/regions/evaluation.jsonl": "c12e08bde15126aaaac46d5d80e75fd2ba2f0cde3d332b7bf37ff9e99255d9be",
+      "repoGraph/regions/experiments.jsonl": "fad40dc0d8fb70f3022ddb13268475bd2090014dd88171486ad6d330973d335b",
+      "repoGraph/regions/governance.jsonl": "64edf6ad7d630e6b90fe8f019b124bfddc87c1a8f126d187a01544e3face7291",
+      "repoGraph/regions/memory.jsonl": "323b49147cd745a0508677ee6c31ed5f9a8e4311a54159ee5c9e651739c5eb69",
+      "repoGraph/regions/prompting.jsonl": "9381fda65add24655810ce5349c144c1b1ff3d6fb7f21d307525cb670f930a2f",
+      "repoGraph/regions/reasoning.jsonl": "4eec9a8b92424e7d04df9b94ae8bea8dd389466d85564f8b1bd35b65d8139898",
+      "repoGraph/regions/recovery.jsonl": "960abab4cb527d3cb219ba636a2557bd1f7b355e1734bc19a6ab57e6960f177c",
+      "repoGraph/regions/research.jsonl": "b84681149b5825513b2bd81c735f97c857e942b91335d0db7f2d3225c462a720",
+      "repoGraph/regions/retrieval.jsonl": "c52b2ab1fca852ea6fdebd4ec52f44952475aa303e7fd0aef14a3c7a68cf719d",
+      "repoGraph/regions/verification.jsonl": "3ec0d9261a37d400b16de3d725aaf4739aae9e58af1c14ef3279ad2b4a4cd5e5",
+      "repoGraph/report.md": "fecf1f0cf12c2de87c8f6b36e57ce9c9b37765e969dd50050c264698c907befb",
+      "repoGraph/routes/index.md": "ff9a340e893bb409c86a21e59b67060eb991b8807d50b9d85e210521c7a6b37e",
+      "repoGraph/topics/agents.md": "c483639685467df73b483d7892edfeb3425dd7ba0d4f41d026b6adcdcf05cb21",
+      "repoGraph/topics/architecture.md": "e6cea090362bafb7ad6cf1c467b30defaa7de3307aef05185b701e41deddbabd",
+      "repoGraph/topics/coordination.md": "01afb61cb17b151bebe5a58096759acd91a9d0f9e3cc92ff0276a8b49bfc99d1",
+      "repoGraph/topics/experiments.md": "0b016c1c4ebc4829f268d09b31a325e5344e405f203074d81e569d303ea4ffdb",
+      "repoGraph/topics/reasoning.md": "07edeff9b0a2b27d8003b06f39a88ac3f49d96e816cebfbb6858bcf00a0c1e5e",
+      "repoGraph/topics/recovery.md": "d52c0b71cc2fbb0102ebfdac3e799bc6cdb3dff3416a8a9ec8840eddf0fa0785",
+      "repoGraph/topics/research.md": "a62704a506736129dbc48f88fd6fd8c9c4abcc93a84f890e5629fb026ee0775e"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "experimentBacklog"
+    }
   }
 ]
