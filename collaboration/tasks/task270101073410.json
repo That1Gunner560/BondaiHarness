@@ -1,0 +1,35 @@
+{
+  "TaskId": "Task270101073410",
+  "Contributor": "That1Gunner560",
+  "ContributorId": "246554485",
+  "Agent": "Dot",
+  "BaseCommit": "26d39eb710cb8662bf889c43ff925849fa954155",
+  "Updated": "2027-01-01",
+  "Status": "Claimed",
+  "Scope": "Owner explicitly directs scouting and lead workflow to be opt-in, never automatic. Replace conflicting default scout/deep intake and recurring queue/read/report/allocation triggers with explicit scout or specifically requested lead operations; general research uses Tool Belt directly. Preserve lead priority/history and manual scope/budget/experiment authorization, notices, holds, approval and source integrity, no changes to harness runtime or open issues/parked proposals. Parked Task181027694846, Task261226162839 and Task261231025150 have overlap but no active writers; owner instruction supersedes only current research-trigger rule; do not merge or edit parked branches. Topics optInScouting, researchLeadIntake, researchCoordination. Test and update active decisions/validators.",
+  "Paths": [
+    "AGENTS.md",
+    "README.md",
+    "collaboration/workflow.md",
+    "contributorGuide.md",
+    "docs/autonomousProgress.md",
+    "docs/repoGraph.md",
+    "docs/researchPriority.md",
+    "docs/researchProtocol.md",
+    "governance/researchPolicy.json",
+    "sources/owner/optInScoutingRequest.txt",
+    "tests/testGovern.py",
+    "tools/govern.py"
+  ],
+  "DependsOn": [],
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "",
+    "Rationale": "",
+    "Assumptions": "",
+    "Checks": "",
+    "Risks": "",
+    "NextStep": "",
+    "References": ""
+  }
+}
