@@ -3326,5 +3326,65 @@
       "Generation": "shared",
       "System": "researchCoordination"
     }
+  },
+  {
+    "id": "C270101094225N01",
+    "date": "2027-01-01",
+    "summary": "Record six warranted follow-up refinements in existing experiment families with pinned offline evidence and refreshed graph views, leaving experiments unrun.",
+    "decisions": [
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
+    ],
+    "sources": [
+      "S270101094225N01",
+      "S270101094225N02",
+      "S270101094225N03",
+      "S270101094225N04",
+      "S270101094225N05",
+      "S270101094225N06",
+      "S270101094225N07"
+    ],
+    "verification": "Pinned evidence inspection, six deduplicated unrun comparisons, scoped graph build/check and navigation audit, governance seal/base and branch/attribution checks, regression suite, scope and append-only history diff; remote CI required. No live trials or defaults changed.",
+    "files": {
+      "collaboration/tasks/task270101094225.json": "734725bd81dbbc7d114ee3c0a4dec668b6b7e98bc3018be8e99d23d62f4a6422",
+      "docs/experiments/backlog.md": "f45f7507510c7b35b3714dbad25ff29730cfbb6a7cad83f447dc2bcdea686291",
+      "repoGraph/graph.jsonl": "0766d75a89fe3c7931f4e1fc30f6eb5369eff4056402637773552bc1afe2c20d",
+      "repoGraph/index.md": "f894cfc0f222e0dd40558b27c2cb40c31b08c4a0c520b1f407d5c6b305682fcd",
+      "repoGraph/regions/agents.jsonl": "01b3e6cdcda705c5ad17fc4d9c2a03d83c7688b0553dafcc894eddc15fce7e61",
+      "repoGraph/regions/architecture.jsonl": "876d36c87c38bcf8615ce56ac9b93eb0f1947e905a3cd2cf1237ec9b5e7c4780",
+      "repoGraph/regions/compaction.jsonl": "80b6cc638908e07803d04c8e9cf71bbc0b68ea17ee063a1e35d9476632069ea4",
+      "repoGraph/regions/context.jsonl": "0f268a8b80cf4a5b9d3dca8c7e233a442af53760d1d515d53c4707bd650a5e17",
+      "repoGraph/regions/coordination.jsonl": "f48cf154de993064723c77a8437771c2080d56669d69a3a0874b358aac15eae3",
+      "repoGraph/regions/efficiency.jsonl": "32ec3ac0cdca53fd5d8343a0f95d7051b58d7cea6d4cd731ea21fb98dce05b23",
+      "repoGraph/regions/evaluation.jsonl": "c4705337b6f3b28464b5bacc1079f64990e0a6d70e5ff3a968a0b3c823429403",
+      "repoGraph/regions/experiments.jsonl": "98f0ac27bb2c9b78826df5c04cf4d0d96b1d50d974934e0599c985a1ec8257a9",
+      "repoGraph/regions/governance.jsonl": "230d7c4a821144293175892c2ba93e2ca94bceb7ee998fdafdd0cbfc6da32c08",
+      "repoGraph/regions/memory.jsonl": "e55e02b956b7cd05729bb16bf4caff2d0854da63e36884939a2099753285d5a1",
+      "repoGraph/regions/prompting.jsonl": "196c1856b2266e10d0f6b6181224263fdf68bd45cc87ee6195a3131a5114683a",
+      "repoGraph/regions/reasoning.jsonl": "8ba13f1b6ed886bb77ae5965ec19d3fa789f18c8912ae81592fd76b45a67be0f",
+      "repoGraph/regions/recovery.jsonl": "531225aca5e34ffaae12cf7142e79b05f3785754e65b65afba34cffd19939525",
+      "repoGraph/regions/research.jsonl": "992c60f87739e065925d8b25a3b18a43d9a1cbdc2e3f756f60ce09227e2c7a68",
+      "repoGraph/regions/retrieval.jsonl": "96ff1ebaeadefaaba338958c0c50d9f9348542efd2504989745c49c219862ffc",
+      "repoGraph/regions/verification.jsonl": "c6f8f0a62852dce607dc16ff7a1d3c7e3bd3c19172b83882990aa7ac97319c12",
+      "repoGraph/report.md": "4c5b18dbc83558431c4aab8011791faf596af1555821ae468b649e516e1482f3",
+      "repoGraph/routes/index.md": "9f0ac958f3edc5abb06febe903f951cb314e070f0c41027b1416ff0a539f8e62",
+      "repoGraph/topics/agents.md": "8cdebd7fb41e74a97ad1aea0227ef9f94f7c472414e52babb35102e08f6f4b51",
+      "repoGraph/topics/architecture.md": "6259542be7da2abdd0e0b76364f647b9b34b736abad69be4ba4d1e7f934477c4",
+      "repoGraph/topics/coordination.md": "c96f8e5e10328459a031e44beddc4b05c675faa53b2b28c415e52dfb6b2f342c",
+      "repoGraph/topics/experiments.md": "00127887723fe63835fdae87ba9506a75a8aa0cef6ae878db6d93acc9eca6df1",
+      "repoGraph/topics/reasoning.md": "1dcb17ea956af1191da3d049053df7ba714eb6c6f1c85fe3d01499178b328621",
+      "repoGraph/topics/research.md": "aebf841cdbbe05c6c60ffbccd32747ba2e58b80d5a9818cd7938f48fab00ab5d"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "experimentBacklog"
+    }
   }
 ]

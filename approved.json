@@ -1607,7 +1607,14 @@
     "S270101071203N01": "sources/owner/repoGraphAdoptionRequest.txt",
     "S270101071203N02": "https://github.com/That1Gunner560/Tool-Belt/tree/5d909cab00074ee7f27102086ae611ff931bf689/tools/repo-organization/kit",
     "S270101073410N01": "sources/owner/optInScoutingRequest.txt",
-    "S270101073410N02": "https://github.com/That1Gunner560/Tool-Belt/blob/main/tools/research/SKILL.md"
+    "S270101073410N02": "https://github.com/That1Gunner560/Tool-Belt/blob/main/tools/research/SKILL.md",
+    "S270101094225N01": "sources/research/offlinePilotFollowUps20270101.md",
+    "S270101094225N02": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/knowledgeGraphs/kg-combined-context-mechanisms-pilot-20270101.md",
+    "S270101094225N03": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/knowledgeGraphs/kg-explicit-obligation-targeted-expansion-pilot-20270101.md",
+    "S270101094225N04": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/aiResearch/research-cause-aware-stall-observer-pilot-20270101.md",
+    "S270101094225N05": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/aiResearch/research-local-parallel-admission-pilot-20270101.md",
+    "S270101094225N06": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/aiResearch/research-selective-tool-effect-validation-pilot-20270101.md",
+    "S270101094225N07": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/prompting/prompt-reasoning-effort-ceiling-pilot-20270101.md"
   },
   "files": {
     ".gitattributes": [
@@ -2278,6 +2285,13 @@
       "D609671560904N01",
       "D297162547456N01"
     ],
+    "collaboration/tasks/task270101094225.json": [
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
+    ],
     "collaboration/tasks/task297162547456.json": [
       "D297162547456N01",
       "D243359284510N02",
@@ -2381,10 +2395,10 @@
     ],
     "docs/experiments/backlog.md": [
       "D006",
-      "D243359284510N02",
       "D297162547456N01",
-      "D609671560904N01",
-      "D821604731592N03"
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "docs/experiments/trialTemplate.md": [
       "D297162547456N01",
@@ -2469,114 +2483,158 @@
       "D297162547456N01"
     ],
     "repoGraph/graph.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/index.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/agents.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/architecture.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/compaction.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/context.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/coordination.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/efficiency.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/evaluation.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/experiments.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/governance.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/memory.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/prompting.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/reasoning.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/recovery.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/research.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/retrieval.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/regions/verification.jsonl": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/report.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/routes/index.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/topics/agents.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/topics/architecture.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/topics/compaction.md": [
       "D270101071203N01",
@@ -2589,9 +2647,11 @@
       "D006"
     ],
     "repoGraph/topics/coordination.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/topics/efficiency.md": [
       "D270101071203N01",
@@ -2604,9 +2664,11 @@
       "D006"
     ],
     "repoGraph/topics/experiments.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/topics/governance.md": [
       "D270101071203N01",
@@ -2624,9 +2686,11 @@
       "D006"
     ],
     "repoGraph/topics/reasoning.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/topics/recovery.md": [
       "D270101071203N01",
@@ -2634,9 +2698,11 @@
       "D006"
     ],
     "repoGraph/topics/research.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/topics/retrieval.md": [
       "D270101071203N01",

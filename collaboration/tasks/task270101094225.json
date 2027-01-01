@@ -5,7 +5,7 @@
   "Agent": "Dot",
   "BaseCommit": "cf7f5ce5368c9618dd5312a941887a06bf0422f0",
   "Updated": "2027-01-01",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Record only distinct unrun follow-up comparisons warranted by completed offline experiment results; consolidate overlapping existing families and cite pinned general evidence. Topics experimentBacklog, evidenceSelection, contextReuse, stallRecovery, coordination, verification. D006, D297162547456N01, D821604731592N01–N02, D270101071203N01. Keep Q001/P001 deferred and P002 scope; no live trials, G1 measurements, implementation, lead inbox operations, budget or adoption. Reserve affected generated evidence views; preserve unrelated history.",
   "Paths": [
     "docs/experiments/backlog.md",
@@ -50,12 +50,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Added six linked unrun refinements to existing experiment families and a concise source report with pinned Archive evidence. Regenerated scoped graph views.",
+    "Rationale": "Observed offline and bounded-agent pilots warrant narrower discriminating comparisons. Preserve all existing experiment IDs/statuses rather than duplicate the backlog.",
+    "Assumptions": "Fixture and bounded-agent results are not live Bonsai inference/usage or deployment evidence. Q001/P001 remain deferred; P002 is limited to authorized existing trace measurement. Future trials require independent frozen acceptance and separately authorized scope/cap.",
+    "Checks": "Verified source bytes and current pinned Archive originals; staged graph build/check and navigation audit; governance seal/base, branch and attribution checks, existing regression suite, full scope/history diff. Local base tree matches live main; remote CI and live overlap refresh required before merge.",
+    "Risks": "Synthetic graph interaction may be fixture-specific; lexical/implicit coverage, valid-lease delays, opaque receipts, pressure crossover and effort ceiling require holdout tests. Known scoped graph notices link to unindexed governance paths; no authority inferred.",
+    "NextStep": "Review exact scoped candidate, refresh remote base/claims, verify CI and merge if eligible. Keep all proposed follow-up comparisons unrun until separate trial gate.",
+    "References": "S270101094225N01–N07; D006, D297162547456N01, D821604731592N01–N02, D270101071203N01; Archive commit c2dbd337f8394f344dbd6c68735bcfedf9943e9e."
   }
 }

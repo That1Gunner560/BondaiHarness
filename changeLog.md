@@ -94,6 +94,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2027-01-01 · C270101094225N01
+
+Record six warranted follow-up refinements in existing experiment families with pinned offline evidence and refreshed graph views, leaving experiments unrun.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task270101094225.json) (GitHub ID 246554485) · **Agent** Dot
+
+Type **research** · Generation **shared** · System **experimentBacklog** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D297162547456N01, D821604731592N01, D821604731592N02, D270101071203N01
+
+Pinned evidence inspection, six deduplicated unrun comparisons, scoped graph build/check and navigation audit, governance seal/base and branch/attribution checks, regression suite, scope and append-only history diff; remote CI required. No live trials or defaults changed.
+
 ### Change · 2027-01-01 · C270101073410N01
 
 Make scouting and lead operations opt-in and require the current Tool Belt Smart Research protocol for authorized research.
