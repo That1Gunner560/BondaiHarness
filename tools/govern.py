@@ -268,15 +268,17 @@ def validate_research_policy(policy, registry):
                      'deepProfileRequiresContributorOptIn checkResearchQueueOnEveryRepoInteraction leadIssuePrefix '
                      'deepAutoApproveAdditionalResearchRequests deepAutoApprovalContributorId')
     owners = [m['ContributorId'] for m in registry['Members'] if m['Role'] == 'Owner']
-    require(type(policy['schemaVersion']) is int and policy['schemaVersion'] == 2
-            and policy['ownerContributorId'] in owners and policy['defaultProfile'] == 'scout',
+    require(type(policy['schemaVersion']) is int and policy['schemaVersion'] == 3
+            and policy['ownerContributorId'] in owners and policy['defaultProfile'] == 'none',
             'invalid research policy identity or default')
     require(policy['deepProfileRequiresContributorOptIn'] is True
-            and policy['checkResearchQueueOnEveryRepoInteraction'] is True
+            and policy['checkResearchQueueOnEveryRepoInteraction'] is False
             and policy['leadIssuePrefix'] == '[researchLead]', 'invalid research intake policy')
     delegate = policy['deepAutoApprovalContributorId']
     require(type(policy['deepAutoApproveAdditionalResearchRequests']) is bool,
             'additional research auto-approval must be a boolean')
+    require(policy['deepAutoApproveAdditionalResearchRequests'] is False,
+            'automatic research allocation approval disabled')
     require(isinstance(delegate, str) and re.fullmatch('[1-9][0-9]*', delegate)
             and delegate not in owners, 'invalid deep allocation delegate identity')
 

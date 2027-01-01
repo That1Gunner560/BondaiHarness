@@ -1,0 +1,2 @@
+You can still include the scout/lead stuff but it shouldn’t be automatic, only if the user requests scouting specifically
+Also have the repo specifically tell the agent to use the toolbelt smart research protocol in case it isn’t already instructed to do so client side

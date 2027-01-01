@@ -1022,5 +1022,48 @@
     "checks": [
       "tests/testRepoGraph.py"
     ]
+  },
+  {
+    "id": "D270101073410N01",
+    "date": "2027-01-01",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "replace",
+    "title": "Use Tool Belt research and opt-in scouting only",
+    "requirement": "For all authorized research retrieve and apply the current Tool Belt Smart Research protocol directly regardless of client instructions; use scoped graph discovery and verify originals. Scouting, lead intake, creation, investigation, routing, closure, follow-up checking, posting and additional allocation require a specifically requested operation within explicit scope; no default profile, mandatory routine queue checks, automatic continuation or delegated self-approval. Retain optional bounded profiles, priority, deduplication, durable evidence/lead history, ordinary authorization, holds, notices, source integrity, task claims and local experiment gates. Preserve parked proposals without adopting them.",
+    "evidence": [
+      {
+        "source": "S270101073410N01",
+        "quote": "You can still include the scout/lead stuff but it shouldn’t be automatic, only if the user requests scouting specifically"
+      },
+      {
+        "source": "S270101073410N01",
+        "quote": "Also have the repo specifically tell the agent to use the toolbelt smart research protocol in case it isn’t already instructed to do so client side"
+      }
+    ],
+    "replaces": [
+      "D243359284510N02",
+      "D243359284510N03",
+      "D994120099885N02",
+      "D860017756807N02",
+      "D360865548426N01",
+      "D821604731592N03",
+      "D270101071203N02"
+    ],
+    "required_files": [
+      "AGENTS.md",
+      "README.md",
+      "collaboration/workflow.md",
+      "contributorGuide.md",
+      "docs/autonomousProgress.md",
+      "docs/repoGraph.md",
+      "docs/researchPriority.md",
+      "docs/researchProtocol.md",
+      "governance/researchPolicy.json",
+      "tools/govern.py"
+    ],
+    "checks": [
+      "tests/testGovern.py"
+    ]
   }
 ]

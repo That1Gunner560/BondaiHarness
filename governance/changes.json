@@ -3284,5 +3284,47 @@
       "Generation": "shared",
       "System": "dataNavigation"
     }
+  },
+  {
+    "id": "C270101073410N01",
+    "date": "2027-01-01",
+    "summary": "Make scouting and lead operations opt-in and require the current Tool Belt Smart Research protocol for authorized research.",
+    "decisions": [
+      "D270101073410N01",
+      "D609671560904N01",
+      "D297162547456N01"
+    ],
+    "sources": [
+      "S270101073410N01",
+      "S270101073410N02"
+    ],
+    "verification": "Governance seal and branch check, validator regression suite, static trigger audit, source preservation and diff check.",
+    "files": {
+      "AGENTS.md": "60f78e24175a57d1a1aacb94dcf08af9a16a00f9c25f342e8f43b40d7d2df4a2",
+      "README.md": "dbb585bf77897dd8e2e0f99dcd8203d6079b131f6c2ef5c05f6beb9764242ed3",
+      "collaboration/tasks/task270101073410.json": "92e68471076c5c362b5fc7798c993cebcfeaf24c72be39ff7b739f76c18f4aef",
+      "collaboration/workflow.md": "872188c813ab7dc8c549d0139af805736c33108dfd43423c6396f02e872ec896",
+      "contributorGuide.md": "65d823fc044ba9338c30a9484f220c809ff8c9a0752325e7a20d2fcae0fe7423",
+      "docs/autonomousProgress.md": "ab0a60d6dc15a52f0afa642d8a9238295aed4d8f6c1e202c14bf237a6fb84a27",
+      "docs/repoGraph.md": "d32c9c335b0bae1c970b2105ec4f785d057f8729c361b2d44499353591f80744",
+      "docs/researchPriority.md": "400f329401a531721623fa16437ef6f5aae77d38280a8f3914715dd8d0eb5c06",
+      "docs/researchProtocol.md": "b3627b666f13a6bf8375131952c483f4e80c31f4800611699169438280074c2a",
+      "governance/researchPolicy.json": "de91439a492bcae156aa8a54eb73e65a1a010eec19fe313cbc7e4a72b74a445d",
+      "tests/testGovern.py": "742bf9718c940abf278709086fae23f94bdeedc89165f55cc47e68465e5fc8dd",
+      "tools/govern.py": "cef18e880efebdca4f5f396c074a576f598abc5a0d3c5cc4d845e87270f1da9b"
+    },
+    "Notice": {
+      "WhatChanged": "Use current Tool Belt Smart Research for all authorized research; scouting and lead coordination are explicit-request only.",
+      "Why": "Eliminate redundant research protocol and automatic queue/continuation overhead.",
+      "Action": "Read AGENTS.md; do not inspect lead inbox or queue allocations on ordinary interactions; apply optional lead workflow only when specifically requested."
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Dot",
+      "ChangeType": "governance",
+      "Generation": "shared",
+      "System": "researchCoordination"
+    }
   }
 ]

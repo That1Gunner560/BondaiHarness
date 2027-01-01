@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "ownerContributorId": "246554485",
-  "defaultProfile": "scout",
+  "defaultProfile": "none",
   "profiles": {
     "scout": {
       "researchBudgetTokens": 4000,
@@ -15,8 +15,8 @@
     }
   },
   "deepProfileRequiresContributorOptIn": true,
-  "checkResearchQueueOnEveryRepoInteraction": true,
+  "checkResearchQueueOnEveryRepoInteraction": false,
   "leadIssuePrefix": "[researchLead]",
-  "deepAutoApproveAdditionalResearchRequests": true,
+  "deepAutoApproveAdditionalResearchRequests": false,
   "deepAutoApprovalContributorId": "58309536"
 }

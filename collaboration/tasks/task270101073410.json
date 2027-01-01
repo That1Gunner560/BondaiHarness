@@ -5,7 +5,7 @@
   "Agent": "Dot",
   "BaseCommit": "26d39eb710cb8662bf889c43ff925849fa954155",
   "Updated": "2027-01-01",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Owner explicitly directs scouting and lead workflow to be opt-in, never automatic. Replace conflicting default scout/deep intake and recurring queue/read/report/allocation triggers with explicit scout or specifically requested lead operations; general research uses Tool Belt directly. Preserve lead priority/history and manual scope/budget/experiment authorization, notices, holds, approval and source integrity, no changes to harness runtime or open issues/parked proposals. Parked Task181027694846, Task261226162839 and Task261231025150 have overlap but no active writers; owner instruction supersedes only current research-trigger rule; do not merge or edit parked branches. Topics optInScouting, researchLeadIntake, researchCoordination. Test and update active decisions/validators.",
   "Paths": [
     "AGENTS.md",
@@ -24,12 +24,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Replaced automatic research coordination with explicitly requested scout/lead workflows; AGENTS.md mandates current Tool Belt research protocol.",
+    "Rationale": "Remove duplicate research methodology and unnecessary inbox checks while preserving scoped evidence and authority.",
+    "Assumptions": "Explicit lead-specific requests remain allowed; no user request means no scouting, lead operations or allocation automation. Parked drafts untouched.",
+    "Checks": "Governance seal/base, candidate regression tests, branch overlap inspection, exact diff and whitespace checks; remote CI required.",
+    "Risks": "Parked routing, research-notification and redaction drafts must reconcile changed instructions or validator on later authorized adoption.",
+    "NextStep": "Merge only after verification, current main and absence of active overlapping writers. Do not investigate leads or run trials.",
+    "References": "Owner requests S270101073410N01, Tool Belt S270101073410N02, D270101073410N01; Task181027694846, Task261226162839, Task261231025150 parked."
   }
 }

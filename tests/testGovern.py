@@ -55,12 +55,18 @@ class GovernanceTests(unittest.TestCase):
         self.assertLess(policy['profiles']['scout']['researchBudgetTokens'],
                         policy['profiles']['deep']['researchBudgetTokens'])
 
-    def test_deep_auto_allocation_toggle_accepts_both_states(self):
+    def test_research_workflows_require_explicit_request(self):
         registry = json.loads((self.root/'governance/contributors.json').read_bytes())
         policy = json.loads((self.root/'governance/researchPolicy.json').read_bytes())
-        for enabled in (True, False):
-            policy['deepAutoApproveAdditionalResearchRequests'] = enabled
-            g.validate_research_policy(policy, registry)
+        g.validate_research_policy(policy, registry)
+        for field, invalid, message in (
+            ('defaultProfile', 'scout', 'invalid research policy identity or default'),
+            ('defaultProfile', 'deep', 'invalid research policy identity or default'),
+            ('checkResearchQueueOnEveryRepoInteraction', True, 'invalid research intake policy'),
+            ('deepAutoApproveAdditionalResearchRequests', True, 'automatic research allocation approval disabled'),
+        ):
+            with self.subTest(field=field, invalid=invalid), self.assertRaisesRegex(ValueError, message):
+                g.validate_research_policy(dict(policy, **{field: invalid}), registry)
 
     def test_deep_auto_allocation_rejects_non_boolean(self):
         registry = json.loads((self.root/'governance/contributors.json').read_bytes())

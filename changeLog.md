@@ -8,6 +8,12 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2027-01-01 · C270101073410N01
+
+Use current Tool Belt Smart Research for all authorized research; scouting and lead coordination are explicit-request only. Eliminate redundant research protocol and automatic queue/continuation overhead.
+
+**Next step** — Read AGENTS.md; do not inspect lead inbox or queue allocations on ordinary interactions; apply optional lead workflow only when specifically requested.
+
 ### 2027-01-01 · C270101071203N01
 
 Research and experiment evidence now has scoped graph routes and source-ID retrieval. Reduce context overhead without duplicating or changing canonical evidence or permissions.
@@ -87,6 +93,18 @@ A shared contributor guide and per-user update check are now available. Both age
 **Next step** — Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login.
 
 ## Work history
+
+### Change · 2027-01-01 · C270101073410N01
+
+Make scouting and lead operations opt-in and require the current Tool Belt Smart Research protocol for authorized research.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task270101073410.json) (GitHub ID 246554485) · **Agent** Dot
+
+Type **governance** · Generation **shared** · System **researchCoordination** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D270101073410N01, D609671560904N01, D297162547456N01
+
+Governance seal and branch check, validator regression suite, static trigger audit, source preservation and diff check.
 
 ### Change · 2027-01-01 · C270101071203N01
 
