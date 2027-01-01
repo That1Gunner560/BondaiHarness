@@ -1689,7 +1689,10 @@
     "S270101195135N03": "https://github.com/That1Gunner560/The-Archive/tree/aebb8fcb9a9785bd381e14d96ac31c79e5ba92ce/tests/granular-pilots/2027-01-01-batch9",
     "S270101202320N01": "sources/research/offlinePilotGranularBatch1020270101.md",
     "S270101202320N02": "sources/research/granularQueueDispositionBatch1020270101.md",
-    "S270101202320N03": "https://github.com/That1Gunner560/The-Archive/tree/b4061691add7b887b89c97ae34ed6cb52f34ada4/tests/granular-pilots/2027-01-01-batch10"
+    "S270101202320N03": "https://github.com/That1Gunner560/The-Archive/tree/b4061691add7b887b89c97ae34ed6cb52f34ada4/tests/granular-pilots/2027-01-01-batch10",
+    "S270101205353N01": "sources/research/offlinePilotGranularBatch1120270101.md",
+    "S270101205353N02": "sources/research/granularQueueDispositionBatch1120270101.md",
+    "S270101205353N03": "https://github.com/That1Gunner560/The-Archive/tree/89ca90e37668c48e6fc8ec9939add274e7598b41/tests/granular-pilots/2027-01-01-batch11"
   },
   "files": {
     ".gitattributes": [
@@ -2417,6 +2420,13 @@
       "D270101071203N01"
     ],
     "collaboration/tasks/task270101202320.json": [
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
+    ],
+    "collaboration/tasks/task270101205353.json": [
       "D006",
       "D297162547456N01",
       "D821604731592N01",

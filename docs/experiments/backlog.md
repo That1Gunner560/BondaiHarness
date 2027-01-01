@@ -1660,3 +1660,10 @@ Completed 108 further bounded standalone pilots (#75–#182), 181 total. Of 291 
 [Verified pilot evidence](../../sources/research/offlinePilotGranularBatch1020270101.md) (S270101202320N01) · [Remaining entries and residual conditions](../../sources/research/granularQueueDispositionBatch1020270101.md) (S270101202320N02) · [Scoped task](../../collaboration/tasks/task270101202320.json).
 
 Completed 73 bounded standalone comparisons (#183–#255), 254 total. 67 prior entries received direct bounded evidence. 87 entries in 47 prior campaign groups remain, with distinct residual conditions in the disposition. Prior dispositions and official trial states remain in force. E23 is held. E01/E02 require actual accounting. Q001/P001 remain deferred. P002 permits existing accessible authorized redacted traces only.
+
+
+## Granular standalone continuation (2027-01-01, batch 11)
+
+[Verified pilot evidence](../../sources/research/offlinePilotGranularBatch1120270101.md) (S270101205353N01) · [Remaining entries and residual conditions](../../sources/research/granularQueueDispositionBatch1120270101.md) (S270101205353N02) · [Scoped task](../../collaboration/tasks/task270101205353.json).
+
+Completed 28 bounded standalone comparisons (#256–#283), 282 total. 29 prior entries received direct bounded evidence. 58 entries in 36 prior campaign groups remain, with distinct residual conditions in the disposition. Prior dispositions and official trial states remain in force. E23 is held. E01/E02 require actual accounting. Q001/P001 remain deferred. P002 permits existing accessible authorized redacted traces only.
