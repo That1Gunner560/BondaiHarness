@@ -94,6 +94,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2027-01-01 · C270101111606N01
+
+Archive 15 bounded batch-seven comparisons; preserve scope and queued statuses, with E23 incomplete and deferred under the current higher-tier model hold.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task270101111606.json) (GitHub ID 246554485) · **Agent** Dot
+
+Type **research** · Generation **shared** · System **experimentBacklog** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D297162547456N01, D821604731592N01, D821604731592N02, D270101071203N01
+
+Pinned all 15 Archive note paths. Verify append-only prefixes, graph build/check and navigation audit, governance base/branch/submitter and coordinate checks, exact candidate regression tests and matching remote workflow before merge. No live G1 or product tests apply.
+
 ### Change · 2027-01-01 · C270101105737N01
 
 Record 17 completed standalone batch-six pilots and E23 incomplete adaptive escalation evidence (18 notes); six distinct proposed/unrun refinements under existing E25, E32, E34, E37, E38 and E40. Preserve limits and nonpromising/inconclusive observations without duplicate proposals.

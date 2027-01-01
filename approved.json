@@ -1648,7 +1648,23 @@
     "S270101105737N16": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-matched-repeated-performance-receipts-pilot-20270101.md",
     "S270101105737N17": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-validated-stage-setup-cache-pilot-20270101.md",
     "S270101105737N18": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-version-regression-sentinel-screen-pilot-20270101.md",
-    "S270101105737N19": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-local-stack-toolchain-maintenance-pilot-20270101.md"
+    "S270101105737N19": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-local-stack-toolchain-maintenance-pilot-20270101.md",
+    "S270101111606N01": "sources/research/offlinePilotFollowUpsBatch720270101.md",
+    "S270101111606N02": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-typed-instruction-projection-freshness-pilot-20270101.md",
+    "S270101111606N03": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-closure-reserve-under-imperfect-bounds-pilot-20270101.md",
+    "S270101111606N04": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-static-footprint-acquisition-merge-pilot-20270101.md",
+    "S270101111606N05": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-equal-budget-contract-edge-probe-pilot-20270101.md",
+    "S270101111606N06": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-incomplete-alternative-clarification-gate-pilot-20270101.md",
+    "S270101111606N07": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-routine-coverage-reserve-version-screen-pilot-20270101.md",
+    "S270101111606N08": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-selective-mixed-effect-attestation-pilot-20270101.md",
+    "S270101111606N09": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-local-parallel-resource-crossover-pilot-20270101.md",
+    "S270101111606N10": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-bounded-early-decision-timing-receipts-pilot-20270101.md",
+    "S270101111606N11": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-typed-resource-receipts-validation-pilot-20270101.md",
+    "S270101111606N12": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-common-divergent-rule-ownership-pilot-20270101.md",
+    "S270101111606N13": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-live-direct-source-guard-trace-expansion-pilot-20270101.md",
+    "S270101111606N14": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-live-version-pinned-structured-rename-fallback-pilot-20270101.md",
+    "S270101111606N15": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-actual-process-progress-shadow-monitor-pilot-20270101.md",
+    "S270101111606N16": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-live-graph-scoped-state-factorial-pilot-20270101.md"
   },
   "files": {
     ".gitattributes": [
@@ -2348,6 +2364,13 @@
       "D270101071203N01"
     ],
     "collaboration/tasks/task270101105737.json": [
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
+    ],
+    "collaboration/tasks/task270101111606.json": [
       "D006",
       "D297162547456N01",
       "D821604731592N01",
