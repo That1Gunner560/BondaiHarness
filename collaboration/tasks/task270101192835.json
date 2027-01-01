@@ -5,7 +5,7 @@
   "Agent": "Dot",
   "BaseCommit": "be9cb5673b7b2da94d102f645e4663238e40cc06",
   "Updated": "2027-01-01",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Deduplicate 365 granular comparisons against prior standalone pilots; record indexed dispositions and prioritized candidates; run highest impact eligible bounded standalone tests (no higher-tier models) and archive independently verified results. Topics experimentBacklog, verification, retrieval, memory, revisionHistory, evaluation. D006, D297162547456N01, D821604731592N01–N02, D270101071203N01. No live G1 trial, native Codex probe, paid calls, model escalation, product defaults, new E IDs, lead inbox, parked tasks, subjective ratings, or governance changes. Preserve Q001/P001/P002 and held E23. Append backlog and evidence; verify pinned sources, graph, regression and CI.",
   "Paths": [
     "docs/experiments/backlog.md",
@@ -51,12 +51,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "Identify distinct untested mechanisms rather than duplicate family pilots.",
-    "Assumptions": "Standalone local/available lower tier only.",
-    "Checks": "Pending",
-    "Risks": "Bounded fixtures do not establish G1 efficacy.",
-    "NextStep": "Audit and freeze matched tests.",
-    "References": "Prior batch seven S270101111606N01–N16."
+    "Completed": "Audited all 365 granular comparisons, recorded deduplicated dispositions and 17 standalone pilot notes.",
+    "Rationale": "Prioritize new discriminators; avoid falsely equating family-level evidence with specific tests. Preserve historic registrations and holds.",
+    "Assumptions": "Bounded local-only tests. No official live trial or changes to default policy.",
+    "Checks": "Verified pinned Archive note paths; regenerated graph, base/branch/submitter checks, coordination and regression tests; candidate remote CI and exact diff required before merge.",
+    "Risks": "Authored cases and local measurements do not establish general model or runtime effects. Triage is an evidence review, not an official trial status change.",
+    "NextStep": "Verify exact candidate and CI; pursue remaining distinct eligible standalone clusters only when separately in scope. E23 held.",
+    "References": "S270101192835N01–S270101192835N19; Archive 329eb4adab840e4868046aa5c525c41afc62affb."
   }
 }

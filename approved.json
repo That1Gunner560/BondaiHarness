@@ -1664,7 +1664,26 @@
     "S270101111606N13": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-live-direct-source-guard-trace-expansion-pilot-20270101.md",
     "S270101111606N14": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-live-version-pinned-structured-rename-fallback-pilot-20270101.md",
     "S270101111606N15": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-actual-process-progress-shadow-monitor-pilot-20270101.md",
-    "S270101111606N16": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-live-graph-scoped-state-factorial-pilot-20270101.md"
+    "S270101111606N16": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-live-graph-scoped-state-factorial-pilot-20270101.md",
+    "S270101192835N01": "sources/research/offlinePilotGranularBatch820270101.md",
+    "S270101192835N02": "sources/research/granularComparisonTriage20270101.md",
+    "S270101192835N03": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-merged-snapshot-check-reuse-pilot-20270101.md",
+    "S270101192835N04": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-granular-source-slicing-pilot-20270101.md",
+    "S270101192835N05": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-current-check-contract-receipts-pilot-20270101.md",
+    "S270101192835N06": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-bitemporal-fact-store-withdrawal-pilot-20270101.md",
+    "S270101192835N07": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-incremental-verified-derivation-replay-pilot-20270101.md",
+    "S270101192835N08": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-inflight-immutable-read-coalescing-pilot-20270101.md",
+    "S270101192835N09": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-bounded-relational-rule-counterexample-pilot-20270101.md",
+    "S270101192835N10": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-index-population-completeness-pilot-20270101.md",
+    "S270101192835N11": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-current-observation-replay-merge-pilot-20270101.md",
+    "S270101192835N12": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-dirty-during-processing-reconciliation-pilot-20270101.md",
+    "S270101192835N13": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-conflict-invariant-recommendations-pilot-20270101.md",
+    "S270101192835N14": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-atomic-field-owned-intent-merge-pilot-20270101.md",
+    "S270101192835N15": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-ordered-dependency-rediscovery-output-cutoff-pilot-20270101.md",
+    "S270101192835N16": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-repair-discriminating-check-replay-pilot-20270101.md",
+    "S270101192835N17": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-stable-mutation-panel-retention-pilot-20270101.md",
+    "S270101192835N18": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-binding-matched-return-pilot-20270101.md",
+    "S270101192835N19": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-configured-dependency-extraction-pilot-20270101.md"
   },
   "files": {
     ".gitattributes": [
@@ -2377,6 +2396,13 @@
       "D821604731592N02",
       "D270101071203N01"
     ],
+    "collaboration/tasks/task270101192835.json": [
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
+    ],
     "collaboration/tasks/task297162547456.json": [
       "D297162547456N01",
       "D243359284510N02",
@@ -2727,9 +2753,11 @@
       "D006"
     ],
     "repoGraph/topics/context.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/topics/coordination.md": [
       "D006",
@@ -2758,9 +2786,11 @@
       "D270101071203N01"
     ],
     "repoGraph/topics/governance.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/topics/memory.md": [
       "D270101071203N01",
