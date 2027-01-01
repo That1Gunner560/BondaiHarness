@@ -60,6 +60,7 @@
 - [\#405: Keep the joint query intact; check clauses during reranking](../../sources/research/investigationIssue405.md) `s261231035658n02` · unverified · ← mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md)
 - [\#413: Count verified handoffs before investing in a reusable program](../../sources/research/investigationIssue413.md) `s261231035938n04` · unverified · ← mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md)
 - [\#415 \| Report what the evidence can settle](../../sources/research/investigationIssue415.md) `s261231035938n06` · unverified · ← mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md)
+- [Batch-four bounded pilot evidence and proposed follow-ups](../../sources/research/offlinePilotFollowUpsBatch420270101.md) `s270101102149n01` · unverified · ← mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md)
 - [Bonsai optimization synthesis — eight falsifiable cross-topic hypotheses](../../sources/research/optimizationSynthesis20261227.md) `s261226233100n01` · unverified
 - [Investigation \#53 — recurring traces into validated typed workflows](../../sources/research/investigationIssue53.md) `s261226221400n05` · unverified · → mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md) · ← mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md)
 - [Investigation \#98 — Programming-language choice and agent token consumption](../../sources/research/investigationIssue98.md) `s261226224400n02` · unverified · ← mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md)

@@ -1619,7 +1619,12 @@
     "S270101100453N02": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/aiResearch/research-intermediate-dependency-test-selection-pilot-20270101.md",
     "S270101100453N03": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/aiResearch/research-version-bound-symbol-rename-pilot-20270101.md",
     "S270101100453N04": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/aiResearch/research-dependency-closed-salvage-pilot-20270101.md",
-    "S270101100453N05": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/prompting/prompt-reasoning-effort-maintenance-pilot-20270101.md"
+    "S270101100453N05": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/prompting/prompt-reasoning-effort-maintenance-pilot-20270101.md",
+    "S270101102149N01": "sources/research/offlinePilotFollowUpsBatch420270101.md",
+    "S270101102149N02": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/aiResearch/research-direct-caller-context-matched-pilot-20270101.md",
+    "S270101102149N03": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/aiResearch/research-real-source-selective-checks-pilot-20270101.md",
+    "S270101102149N04": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/aiResearch/research-workspace-receipt-vs-action-cache-pilot-20270101.md",
+    "S270101102149N05": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/knowledgeGraphs/kg-real-source-context-factorial-pilot-20270101.md"
   },
   "files": {
     ".gitattributes": [
@@ -2304,6 +2309,13 @@
       "D821604731592N02",
       "D270101071203N01"
     ],
+    "collaboration/tasks/task270101102149.json": [
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
+    ],
     "collaboration/tasks/task297162547456.json": [
       "D297162547456N01",
       "D243359284510N02",
@@ -2671,9 +2683,11 @@
       "D006"
     ],
     "repoGraph/topics/evaluation.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/topics/experiments.md": [
       "D006",
@@ -2719,9 +2733,11 @@
       "D270101071203N01"
     ],
     "repoGraph/topics/retrieval.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/topics/verification.md": [
       "D006",
