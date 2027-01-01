@@ -3854,5 +3854,157 @@
     "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-live-graph-scoped-state-factorial-pilot-20270101.md",
     "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
     "sha256": null
+  },
+  {
+    "id": "S270101192835N01",
+    "kind": "recommendation",
+    "title": "Granular standalone comparison evidence, batch 8",
+    "path": "sources/research/offlinePilotGranularBatch820270101.md",
+    "origin": "Dot, 2027-01-01 UTC; bounded standalone evidence review and prospective queue, no private transcript or model allocation.",
+    "sha256": "934a4e877636e154556acf9ebda3aaae2fd56dec4be54b166de87f45d950b360"
+  },
+  {
+    "id": "S270101192835N02",
+    "kind": "recommendation",
+    "title": "Granular comparison deduplication and prioritized standalone queue",
+    "path": "sources/research/granularComparisonTriage20270101.md",
+    "origin": "Dot, 2027-01-01 UTC; bounded standalone evidence review and prospective queue, no private transcript or model allocation.",
+    "sha256": "afd824d3771e698f7bd1e356006740d4c31681debe9c59837e63ab16492813fa"
+  },
+  {
+    "id": "S270101192835N03",
+    "kind": "external",
+    "title": "Reusing verification receipts at an integrated snapshot",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-merged-snapshot-check-reuse-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N04",
+    "kind": "external",
+    "title": "Bounded statement slices for code-context retrieval",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-granular-source-slicing-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N05",
+    "kind": "external",
+    "title": "Verifying check receipts against the current acceptance contract",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-current-check-contract-receipts-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N06",
+    "kind": "external",
+    "title": "Bitemporal fact stores under late correction and source withdrawal",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-bitemporal-fact-store-withdrawal-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N07",
+    "kind": "external",
+    "title": "Incremental verification with exact step receipts",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-incremental-verified-derivation-replay-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N08",
+    "kind": "external",
+    "title": "In-flight coalescing of identical immutable reads",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-inflight-immutable-read-coalescing-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N09",
+    "kind": "external",
+    "title": "Bounded counterexample generation for relational rule rewrites",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-bounded-relational-rule-counterexample-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N10",
+    "kind": "external",
+    "title": "Independent completeness receipts for negative index evidence",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-index-population-completeness-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N11",
+    "kind": "external",
+    "title": "Current-state predicate replay before publishing speculative changes",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-current-observation-replay-merge-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N12",
+    "kind": "external",
+    "title": "Dirty-while-processing reconciliation and selective predicate wakes",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-dirty-during-processing-reconciliation-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N13",
+    "kind": "external",
+    "title": "Invariant recommendations across admissible conflicting observations",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-conflict-invariant-recommendations-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N14",
+    "kind": "external",
+    "title": "Atomic field-scoped intents for concurrent configuration edits",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-atomic-field-owned-intent-merge-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N15",
+    "kind": "external",
+    "title": "Ordered dependency rediscovery and exact-output propagation cutoffs",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-ordered-dependency-rediscovery-output-cutoff-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N16",
+    "kind": "external",
+    "title": "Exact pre-fix replay for repair-discriminating checks",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-repair-discriminating-check-replay-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N17",
+    "kind": "external",
+    "title": "Stable mutation identities and witness retention across test changes",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-stable-mutation-panel-retention-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N18",
+    "kind": "external",
+    "title": "Separate name bindings from matched call-return edges",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-binding-matched-return-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101192835N19",
+    "kind": "external",
+    "title": "Configured dependencies versus source-level dependency union",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-configured-dependency-extraction-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
+    "sha256": null
   }
 ]
