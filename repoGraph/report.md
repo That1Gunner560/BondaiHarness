@@ -3,23 +3,24 @@
 
 [Browse](index.md)
 
-Input and builder fingerprint `1217e8459a04ee850123eb624a1807f496a4e8c4c5b8cb9fc51afdf018d3c1dc`
+Input and builder fingerprint `26739c959c407b95a692a13c55bdb5066fe0131af10d9d01e8e9c4db39526e23`
 
-354 records · 0 metadata-only · 390 directed links
+355 records · 0 metadata-only · 392 directed links
 
 ## Inference and pruning
 
 Counts describe this build. Source text and explicit links are never edited.
 
-- common terms ignored · 91
+- common terms ignored · 92
 - redundant mentions · 2
 - related pairs retained · 18
-- weak pairs · 60183
+- weak pairs · 60450
 
 ## Notices
 
 - `n-4b9bedef3dd264b6` · unresolved path collaboration/taskRegister.md
 - `n-4b9bedef3dd264b6` · unresolved path collaboration/tasks/task261226213200.json
+- `n-4b9bedef3dd264b6` · unresolved path collaboration/tasks/task270101094225.json
 - `n-4b9bedef3dd264b6` · unresolved path collaboration/workflow.md
 - `n-4b9bedef3dd264b6` · unresolved path docs/autonomousProgress.md
 - `n-4b9bedef3dd264b6` · unresolved path docs/researchProtocol.md
@@ -63,6 +64,7 @@ Counts describe this build. Source text and explicit links are never edited.
 - `s261226152759n01` · unresolved path sources/registry.json
 - `s261226152759n02` · unresolved path governance/queue.md
 - `s261226221100n04` · unresolved path sources/archive/harnessImplementation.md
+- `s270101094225n01` · unresolved path collaboration/tasks/task270101094225.json
 
 ## Inactive entries
 

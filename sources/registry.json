@@ -3398,5 +3398,61 @@
     "path": "https://github.com/That1Gunner560/Tool-Belt/blob/main/tools/research/SKILL.md",
     "origin": "Canonical living Tool Belt research methodology, to be read at task time.",
     "sha256": null
+  },
+  {
+    "id": "S270101094225N01",
+    "kind": "recommendation",
+    "title": "Offline pilot evidence and discriminating follow-ups",
+    "path": "sources/research/offlinePilotFollowUps20270101.md",
+    "origin": "Dot synthesis, 2027-01-01 UTC. Derivative proposal based on the six pinned Archive pilot notes; full method, fixtures, and limitations stay in their original records. No private chats or raw sessions.",
+    "sha256": "64565b14d756bdc01478f7accd61e38894784dc80d696530e5798de8157ed858"
+  },
+  {
+    "id": "S270101094225N02",
+    "kind": "external",
+    "title": "Combined context mechanisms offline pilot",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/knowledgeGraphs/kg-combined-context-mechanisms-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned original pilot evidence with method, observed results, and scope limitations; not a Bonsai live trial or adoption decision.",
+    "sha256": null
+  },
+  {
+    "id": "S270101094225N03",
+    "kind": "external",
+    "title": "Explicit obligation targeted expansion offline pilot",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/knowledgeGraphs/kg-explicit-obligation-targeted-expansion-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned original pilot evidence with method, observed results, and scope limitations; not a Bonsai live trial or adoption decision.",
+    "sha256": null
+  },
+  {
+    "id": "S270101094225N04",
+    "kind": "external",
+    "title": "Cause-aware stall observation offline pilot",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/aiResearch/research-cause-aware-stall-observer-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned original pilot evidence with method, observed results, and scope limitations; not a Bonsai live trial or adoption decision.",
+    "sha256": null
+  },
+  {
+    "id": "S270101094225N05",
+    "kind": "external",
+    "title": "Selective local parallel scheduling offline pilot",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/aiResearch/research-local-parallel-admission-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned original pilot evidence with method, observed results, and scope limitations; not a Bonsai live trial or adoption decision.",
+    "sha256": null
+  },
+  {
+    "id": "S270101094225N06",
+    "kind": "external",
+    "title": "Selective tool effect validation offline pilot",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/aiResearch/research-selective-tool-effect-validation-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned original pilot evidence with method, observed results, and scope limitations; not a Bonsai live trial or adoption decision.",
+    "sha256": null
+  },
+  {
+    "id": "S270101094225N07",
+    "kind": "external",
+    "title": "Reasoning effort ceiling pilot",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/prompting/prompt-reasoning-effort-ceiling-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned original pilot evidence with method, observed results, and scope limitations; not a Bonsai live trial or adoption decision.",
+    "sha256": null
   }
 ]
