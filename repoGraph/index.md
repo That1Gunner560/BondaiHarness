@@ -1,7 +1,7 @@
 <!-- repo-graph-generated v1 -->
 # Repository knowledge graph
 
-364 current entries · 16 topics · 54 notices
+366 current entries · 16 topics · 55 notices
 
 Choose a topic, then follow a source. Similarity is a search hint only. Check scope, status and exceptions before relying on a claim.
 
@@ -11,15 +11,15 @@ Choose a topic, then follow a source. Similarity is a search hint only. Check sc
 - [architecture](topics/architecture.md) · 68
 - [compaction](topics/compaction.md) · 32
 - [context](topics/context.md) · 49
-- [coordination](topics/coordination.md) · 92
-- [efficiency](topics/efficiency.md) · 38
-- [evaluation](topics/evaluation.md) · 91
-- [experiments](topics/experiments.md) · 73
-- [governance](topics/governance.md) · 107
+- [coordination](topics/coordination.md) · 93
+- [efficiency](topics/efficiency.md) · 39
+- [evaluation](topics/evaluation.md) · 92
+- [experiments](topics/experiments.md) · 74
+- [governance](topics/governance.md) · 108
 - [memory](topics/memory.md) · 10
 - [prompting](topics/prompting.md) · 15
 - [reasoning](topics/reasoning.md) · 13
 - [recovery](topics/recovery.md) · 118
-- [research](topics/research.md) · 362
+- [research](topics/research.md) · 364
 - [retrieval](topics/retrieval.md) · 83
-- [verification](topics/verification.md) · 79
+- [verification](topics/verification.md) · 80

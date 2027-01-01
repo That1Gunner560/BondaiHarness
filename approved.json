@@ -1686,7 +1686,10 @@
     "S270101192835N19": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-configured-dependency-extraction-pilot-20270101.md",
     "S270101195135N01": "sources/research/offlinePilotGranularBatch920270101.md",
     "S270101195135N02": "sources/research/granularQueueDispositionBatch920270101.md",
-    "S270101195135N03": "https://github.com/That1Gunner560/The-Archive/tree/aebb8fcb9a9785bd381e14d96ac31c79e5ba92ce/tests/granular-pilots/2027-01-01-batch9"
+    "S270101195135N03": "https://github.com/That1Gunner560/The-Archive/tree/aebb8fcb9a9785bd381e14d96ac31c79e5ba92ce/tests/granular-pilots/2027-01-01-batch9",
+    "S270101202320N01": "sources/research/offlinePilotGranularBatch1020270101.md",
+    "S270101202320N02": "sources/research/granularQueueDispositionBatch1020270101.md",
+    "S270101202320N03": "https://github.com/That1Gunner560/The-Archive/tree/b4061691add7b887b89c97ae34ed6cb52f34ada4/tests/granular-pilots/2027-01-01-batch10"
   },
   "files": {
     ".gitattributes": [
@@ -2413,6 +2416,13 @@
       "D821604731592N02",
       "D270101071203N01"
     ],
+    "collaboration/tasks/task270101202320.json": [
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
+    ],
     "collaboration/tasks/task297162547456.json": [
       "D297162547456N01",
       "D243359284510N02",
@@ -2777,9 +2787,11 @@
       "D270101071203N01"
     ],
     "repoGraph/topics/efficiency.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/topics/evaluation.md": [
       "D006",

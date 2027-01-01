@@ -5,7 +5,7 @@
   "Agent": "ChatGPT Work",
   "BaseCommit": "65ac86ba43f78dc17ff27a206337336473c11186",
   "Updated": "2027-01-01",
-  "Status": "Active",
+  "Status": "Review",
   "Scope": "Integrate verified offline standalone comparisons from the batch-nine residual queue. Check whether each common control and candidate actually distinguish the stated mechanism, archive neutral reproducible evidence, and append an exact independently numbered disposition. Topics experimentBacklog, evidenceValidity, verification, coordination, recovery, contextRetrieval, evaluation. Decisions D006, D297162547456N01, D821604731592N01–N02, D270101071203N01. Preserve E23, Q001/P001/P002, existing ledgers, official live statuses and defaults. No new model routing, native or production trials, provider spending, inbox operations, governance changes or overlapping parked work.",
   "Paths": [
     "docs/experiments/backlog.md",
@@ -51,12 +51,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Published the sole integration claim and checked current open PRs and semantic overlap. Independently reproduced the initial graph, diagnostic and representative fixtures from the active lanes.",
-    "Rationale": "Use independent offline results to dispose only the mechanisms directly tested.",
-    "Assumptions": "Worker lanes hold separate fixture directories. Shared repository changes are limited to this evidence and generated views.",
-    "Checks": "Verified main, branch claim and current task board. Reviewed frozen controls and reproduced eligible outcomes before assigning final numbers.",
-    "Risks": "Some results cover one component of a broader candidate. Actual model, provider and production effects remain unobserved.",
-    "NextStep": "Wait for lane manifests and residuals. Verify the full accepted evidence set, then publish the Archive before pinning Bonsai.",
-    "References": "Bonsai PR #494 and Archive PR #52."
+    "Completed": "Verified 73 offline standalone comparisons and linked their exact Archive revision.",
+    "Rationale": "Retain exact local findings and unresolved discriminators for further independent comparison.",
+    "Assumptions": "Synthetic or closely scoped fixtures and explicit deterministic replays.",
+    "Checks": "Inspected each comparison, reproduced recorded results on representative eligible fixtures, verified Archive pin and manifest, checked append-only ledgers and backlog prefix, built and checked graph, ran governance and repository regression tests. Verify exact candidate CI before merge.",
+    "Risks": "Authored fixtures, constrained workloads and limited inference from controlled replays.",
+    "NextStep": "Pursue queued distinct comparisons once their listed prerequisites are met.",
+    "References": "S270101202320N01, S270101202320N02, S270101202320N03 and Archive b4061691add7b887b89c97ae34ed6cb52f34ada4."
   }
 }

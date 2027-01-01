@@ -94,6 +94,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2027-01-01 · C270101202320N01
+
+Archive 73 verified standalone comparisons with exact residual dispositions.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task270101202320.json) (GitHub ID 246554485) · **Agent** ChatGPT Work
+
+Type **research** · Generation **shared** · System **experimentBacklog** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D297162547456N01, D821604731592N01, D821604731592N02, D270101071203N01
+
+Verified bounded comparisons and immutable Archive evidence. Built and audited repo graph; validated append-only prefixes, governance, task and regression suite before checking matching PR head CI.
+
 ### Change · 2027-01-01 · C270101195135N01
 
 Archive 108 bounded granular standalone comparisons and exact residual dispositions; retain model and live trial holds.

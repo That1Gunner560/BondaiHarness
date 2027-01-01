@@ -510,3 +510,6 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S270101195135N01** · recommendation · [Batch-nine granular standalone pilot evidence](research/offlinePilotGranularBatch920270101.md)
 - **S270101195135N02** · recommendation · [Batch-nine granular comparison dispositions and residual queue](research/granularQueueDispositionBatch920270101.md)
 - **S270101195135N03** · external · [Pinned Archive batch-nine standalone evidence tree](https://github.com/That1Gunner560/The-Archive/tree/aebb8fcb9a9785bd381e14d96ac31c79e5ba92ce/tests/granular-pilots/2027-01-01-batch9)
+- **S270101202320N01** · recommendation · [Batch-ten standalone experiment evidence](research/offlinePilotGranularBatch1020270101.md)
+- **S270101202320N02** · recommendation · [Batch-ten comparison dispositions and residual queue](research/granularQueueDispositionBatch1020270101.md)
+- **S270101202320N03** · external · [Pinned Archive batch-ten evidence](https://github.com/That1Gunner560/The-Archive/tree/b4061691add7b887b89c97ae34ed6cb52f34ada4/tests/granular-pilots/2027-01-01-batch10)
