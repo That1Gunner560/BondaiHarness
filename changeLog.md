@@ -94,6 +94,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2027-01-01 · C270101100453N01
+
+Record three distinct proposed/unrun follow-up comparisons for intermediate dependency testing, pinned rename and validated salvage. Preserve existing IDs and register the E01 ceiling result without adding a duplicate.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task270101100453.json) (GitHub ID 246554485) · **Agent** Dot
+
+Type **research** · Generation **shared** · System **experimentBacklog** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D297162547456N01, D821604731592N01, D821604731592N02, D270101071203N01
+
+Pinned Archive evidence review; staged graph build/check and navigation audit; governance seal/base, branch/submitter and regression checks; scope/prefix audit. Remote CI required. No runtime changes or live trials.
+
 ### Change · 2027-01-01 · C270101094225N01
 
 Record six warranted follow-up refinements in existing experiment families with pinned offline evidence and refreshed graph views, leaving experiments unrun.

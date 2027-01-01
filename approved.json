@@ -1614,7 +1614,12 @@
     "S270101094225N04": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/aiResearch/research-cause-aware-stall-observer-pilot-20270101.md",
     "S270101094225N05": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/aiResearch/research-local-parallel-admission-pilot-20270101.md",
     "S270101094225N06": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/aiResearch/research-selective-tool-effect-validation-pilot-20270101.md",
-    "S270101094225N07": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/prompting/prompt-reasoning-effort-ceiling-pilot-20270101.md"
+    "S270101094225N07": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/prompting/prompt-reasoning-effort-ceiling-pilot-20270101.md",
+    "S270101100453N01": "sources/research/offlinePilotFollowUpsBatch320270101.md",
+    "S270101100453N02": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/aiResearch/research-intermediate-dependency-test-selection-pilot-20270101.md",
+    "S270101100453N03": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/aiResearch/research-version-bound-symbol-rename-pilot-20270101.md",
+    "S270101100453N04": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/aiResearch/research-dependency-closed-salvage-pilot-20270101.md",
+    "S270101100453N05": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/prompting/prompt-reasoning-effort-maintenance-pilot-20270101.md"
   },
   "files": {
     ".gitattributes": [
@@ -2292,6 +2297,13 @@
       "D821604731592N02",
       "D270101071203N01"
     ],
+    "collaboration/tasks/task270101100453.json": [
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
+    ],
     "collaboration/tasks/task297162547456.json": [
       "D297162547456N01",
       "D243359284510N02",
@@ -2681,9 +2693,11 @@
       "D006"
     ],
     "repoGraph/topics/prompting.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "repoGraph/topics/reasoning.md": [
       "D006",
@@ -2710,9 +2724,11 @@
       "D006"
     ],
     "repoGraph/topics/verification.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
     ],
     "state.md": [
       "D001",

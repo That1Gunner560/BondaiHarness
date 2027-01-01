@@ -5,8 +5,8 @@
   "Agent": "Dot",
   "BaseCommit": "fad124c7950b1de3478f0cb4b3464bb323545ec1",
   "Updated": "2027-01-01",
-  "Status": "Claimed",
-  "Scope": "Record only distinct proposed/unrun follow-up comparisons warranted by batch-three standalone experiment evidence under existing E identifiers. Topics experimentBacklog, salvage, verification, refactoring, reasoningEffort. D006, D297162547456N01, D821604731592N01\u2013N02, D270101071203N01. No changes to parked claims, project holds (Q001/P001 deferred; P002 existing authorized redacted traces only), product, governance, lead inbox, budgets, or defaults; no execution. Reserve generated evidence routes and preserve prior history.",
+  "Status": "Review",
+  "Scope": "Record only distinct proposed/unrun follow-up comparisons warranted by batch-three standalone experiment evidence under existing E identifiers. Topics experimentBacklog, salvage, verification, refactoring, reasoningEffort. D006, D297162547456N01, D821604731592N01–N02, D270101071203N01. No changes to parked claims, project holds (Q001/P001 deferred; P002 existing authorized redacted traces only), product, governance, lead inbox, budgets, or defaults; no execution. Reserve generated evidence routes and preserve prior history.",
   "Paths": [
     "docs/experiments/backlog.md",
     "sources/research/offlinePilotFollowUpsBatch320270101.md",
@@ -50,12 +50,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Three distinct strengthened-control proposed/unrun refinements under existing E10/E12/E17 plus linked Archive evidence for E01 tie only. Refreshed evidence graph views.",
+    "Rationale": "Local fixture measurements motivate stronger held-out controls, not live deployment estimates; E01 already has a matched-effort follow-up, so no duplicate.",
+    "Assumptions": "Standalone fixtures and bounded fresh model sessions are not G1 or live Bonsai results. Q001/P001 deferred, P002 only existing authorized accessible redacted trace measurement. No runtime/default, trial, budget or authority change.",
+    "Checks": "Compared pinned Archive notes and exact current main tree; staged graph build/check and navigation audit, governance seal/base and branch/submitter check, existing regression suite and exact scoped append-only diff. Pre-seal claim alone was unaccounted as expected; final sealed candidate checks govern delivery. Remote CI required.",
+    "Risks": "E10 fixture dependencies not generalizable; structured rename did not exceed pinned exact edit coverage; E17 retained-work count does not show cost gain; E01 ceiling and usage unknown. Graph may report known out-of-scope links. No protected test or uncertain effect gate relaxed.",
+    "NextStep": "Refresh remote base and claims, verify remote CI and eligible scoped candidate before merge. Separate authorized trial plan, budget and pinned inputs required before any execution.",
+    "References": "S270101100453N01–N05; D006, D297162547456N01, D821604731592N01–N02, D270101071203N01; Archive commit ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05."
   }
 }
