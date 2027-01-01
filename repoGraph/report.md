@@ -3,19 +3,20 @@
 
 [Browse](index.md)
 
-Input and builder fingerprint `957b5740e63bbe98f3f348d1d2569a0182b63997ffb6f8a982b75f810f2ebdda`
+Input and builder fingerprint `a867f00eb47d60ded0fa9f8b4a381040ae7163ae5b973f0b235a09d44630950f`
 
-366 records · 0 metadata-only · 409 directed links
+368 records · 0 metadata-only · 414 directed links
 
 ## Inference and pruning
 
 Counts describe this build. Source text and explicit links are never edited.
 
-- already linked · 1
+- already linked · 2
 - common terms ignored · 97
 - redundant mentions · 2
-- related pairs retained · 21
-- weak pairs · 64032
+- redundant triangles · 1
+- related pairs retained · 23
+- weak pairs · 64751
 
 ## Notices
 
@@ -30,6 +31,7 @@ Counts describe this build. Source text and explicit links are never edited.
 - `n-4b9bedef3dd264b6` · unresolved path collaboration/tasks/task270101192835.json
 - `n-4b9bedef3dd264b6` · unresolved path collaboration/tasks/task270101195135.json
 - `n-4b9bedef3dd264b6` · unresolved path collaboration/tasks/task270101202320.json
+- `n-4b9bedef3dd264b6` · unresolved path collaboration/tasks/task270101205353.json
 - `n-4b9bedef3dd264b6` · unresolved path collaboration/workflow.md
 - `n-4b9bedef3dd264b6` · unresolved path docs/autonomousProgress.md
 - `n-4b9bedef3dd264b6` · unresolved path docs/researchProtocol.md

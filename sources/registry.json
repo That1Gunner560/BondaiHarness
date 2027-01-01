@@ -4054,5 +4054,29 @@
     "path": "https://github.com/That1Gunner560/The-Archive/tree/b4061691add7b887b89c97ae34ed6cb52f34ada4/tests/granular-pilots/2027-01-01-batch10",
     "origin": "The Archive at b4061691add7b887b89c97ae34ed6cb52f34ada4. Exact evidence files from bounded standalone comparisons.",
     "sha256": null
+  },
+  {
+    "id": "S270101205353N01",
+    "kind": "recommendation",
+    "title": "Batch-eleven standalone experiment evidence",
+    "path": "sources/research/offlinePilotGranularBatch1120270101.md",
+    "origin": "ChatGPT Dot, 2027-01-01 UTC. Verified bounded local evidence and precise remaining comparisons.",
+    "sha256": "ac0d6f85cdccbb0fa792f4a66c63fb060d9f34a0bbdd041d49c44c178a4e5a64"
+  },
+  {
+    "id": "S270101205353N02",
+    "kind": "recommendation",
+    "title": "Batch-eleven comparison dispositions and residual queue",
+    "path": "sources/research/granularQueueDispositionBatch1120270101.md",
+    "origin": "ChatGPT Dot, 2027-01-01 UTC. Verified bounded local evidence and precise remaining comparisons.",
+    "sha256": "a4f9d568ec5f2517b9f4d3779719f7f9c2340f6ba9341de8f0194b7463758ea1"
+  },
+  {
+    "id": "S270101205353N03",
+    "kind": "external",
+    "title": "Pinned Archive batch-eleven evidence",
+    "path": "https://github.com/That1Gunner560/The-Archive/tree/89ca90e37668c48e6fc8ec9939add274e7598b41/tests/granular-pilots/2027-01-01-batch11",
+    "origin": "The Archive at 89ca90e37668c48e6fc8ec9939add274e7598b41. Exact evidence files from bounded standalone comparisons.",
+    "sha256": null
   }
 ]
