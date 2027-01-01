@@ -94,6 +94,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2027-01-01 · C270101103640N01
+
+Record two distinct proposed/unrun refinements for invariant ownership under divergent changes and contract-informed early seam samples. Preserve negative E13 and E16 evidence without duplicate comparisons.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task270101103640.json) (GitHub ID 246554485) · **Agent** Dot
+
+Type **research** · Generation **shared** · System **experimentBacklog** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D297162547456N01, D821604731592N01, D821604731592N02, D270101071203N01
+
+Pinned Archive review; staged graph build/check (358 entries, 16 regions), navigation audit; governance seal/base, branch/submitter and coordinate check; 70/70 existing regression tests passed. Final scoped append-only candidate verification and remote CI required. No live G1 trials or product changes.
+
 ### Change · 2027-01-01 · C270101102149N01
 
 Record two distinct proposed/unrun follow-up refinements for direct-caller accounting and typed intermediate test dependency observations. Preserve E17 and context-factorial negative evidence without duplicate comparisons.

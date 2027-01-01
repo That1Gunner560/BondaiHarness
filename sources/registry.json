@@ -3534,5 +3534,45 @@
     "path": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/knowledgeGraphs/kg-real-source-context-factorial-pilot-20270101.md",
     "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
     "sha256": null
+  },
+  {
+    "id": "S270101103640N01",
+    "kind": "recommendation",
+    "title": "Batch-five bounded pilot evidence and proposed follow-ups",
+    "path": "sources/research/offlinePilotFollowUpsBatch520270101.md",
+    "origin": "Dot synthesis, 2027-01-01 UTC. Derivative proposals grounded in four pinned Archive experiments, with methods and limitations. No private chat or raw session traces.",
+    "sha256": "364ec8b270d2db50c1034ece19c345fdd8309df9eee50e857c493597c7855635"
+  },
+  {
+    "id": "S270101103640N02",
+    "kind": "external",
+    "title": "Centralizing shared invariant ownership",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/7347052cda67208ffecec1ca0df51620fb0d67a7/notes/aiResearch/research-shared-invariant-maintenance-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101103640N03",
+    "kind": "external",
+    "title": "Conditional differential function coverage",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/7347052cda67208ffecec1ca0df51620fb0d67a7/notes/aiResearch/research-conditional-differential-fault-localization-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101103640N04",
+    "kind": "external",
+    "title": "Early boundary probes and risk-first ordering",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/7347052cda67208ffecec1ca0df51620fb0d67a7/notes/aiResearch/research-early-integration-probe-ordering-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101103640N05",
+    "kind": "external",
+    "title": "Changed-line receipt review gate",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/7347052cda67208ffecec1ca0df51620fb0d67a7/notes/aiResearch/research-review-receipt-line-coverage-gate-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
   }
 ]
