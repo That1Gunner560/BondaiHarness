@@ -1653,3 +1653,10 @@ E23 remains incomplete and held until explicit owner release of the higher-model
 Completed 108 further bounded standalone pilots (#75–#182), 181 total. Of 291 previously eligible candidate lead entries, 137 now have a direct batch-nine bounded pilot; both queued #148/#376 and #475 refinements exercised. 154 entries in 87 candidate campaign groups remain without a direct batch-nine result, plus materially distinct untested facets of exercised entries. The groups are not an experiment count; consult the individual evidence and avoid duplicated variants. Retain all 37 prior blocked lead entries, original E IDs and official trial states. Do not adopt defaults from these local results. No new distinct E proposals were necessary: next comparisons are represented by the explicit retained queue and residual refinements.
 
 **E23 remains incomplete and deferred until explicit owner release of higher-tier hold.** No higher-tier model/provider call or actual G1 trial executed. E01/E02 require complete actual accounting; Q001/P001 deferred; P002 existing accessible authorized redacted traces only. No implementation or release follows.
+
+
+## Granular standalone continuation (2027-01-01, batch 10)
+
+[Verified pilot evidence](../../sources/research/offlinePilotGranularBatch1020270101.md) (S270101202320N01) · [Remaining entries and residual conditions](../../sources/research/granularQueueDispositionBatch1020270101.md) (S270101202320N02) · [Scoped task](../../collaboration/tasks/task270101202320.json).
+
+Completed 73 bounded standalone comparisons (#183–#255), 254 total. 67 prior entries received direct bounded evidence. 87 entries in 47 prior campaign groups remain, with distinct residual conditions in the disposition. Prior dispositions and official trial states remain in force. E23 is held. E01/E02 require actual accounting. Q001/P001 remain deferred. P002 permits existing accessible authorized redacted traces only.

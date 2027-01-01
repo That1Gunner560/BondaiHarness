@@ -3848,5 +3848,66 @@
       "Generation": "shared",
       "System": "experimentBacklog"
     }
+  },
+  {
+    "id": "C270101202320N01",
+    "date": "2027-01-01",
+    "summary": "Archive 73 verified standalone comparisons with exact residual dispositions.",
+    "decisions": [
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
+    ],
+    "sources": [
+      "S270101202320N01",
+      "S270101202320N02",
+      "S270101202320N03"
+    ],
+    "verification": "Verified bounded comparisons and immutable Archive evidence. Built and audited repo graph; validated append-only prefixes, governance, task and regression suite before checking matching PR head CI.",
+    "files": {
+      "collaboration/tasks/task270101202320.json": "326d5a485de17e465675549e3c28ce832c05365af664a20534ed53bae8a873b2",
+      "docs/experiments/backlog.md": "9f572a2bfd1cbf9bae745f300f375675f420f0c903d8b25a5b54a2bae09bd212",
+      "repoGraph/graph.jsonl": "4d975a253e12ea9da728ba33ccf78587783534bb750bd1d381c261bef06513a9",
+      "repoGraph/index.md": "4c230b5f7041b7bf4577544ca4d9d55fa2ca0b08856445872455b7b9e0efc89b",
+      "repoGraph/regions/agents.jsonl": "8ee3d24667b034a9f41fbda1d1da0fe3c2d2b5d437436a65ae7dfb6186cbb38f",
+      "repoGraph/regions/architecture.jsonl": "7d8742be78facaff1696f70299e5b24eda637dc1d5fd5bbe04842f346e99cb46",
+      "repoGraph/regions/compaction.jsonl": "0139f931b0f5fa09077a9952380c5f87ba4998c6d7327a5a2137d9eac84a88b8",
+      "repoGraph/regions/context.jsonl": "23d146bda55b7bb4c53e3f11beb25c28806d6ac2552e428bb5f936c64fc4769e",
+      "repoGraph/regions/coordination.jsonl": "04e022b7acf66987644112b522d4c9d9bef8bd6d7832547dfafb521bf21d01b9",
+      "repoGraph/regions/efficiency.jsonl": "f9c1c1d5c6abadaf5c686f43f0426b72f062eeb319d324bc3f89969304e9d7b1",
+      "repoGraph/regions/evaluation.jsonl": "935b1bc97a74b36f93fcfdd04008d39290c705f5173135ede3ee78d6717db851",
+      "repoGraph/regions/experiments.jsonl": "da5f0385465c8b7945b8d19bba9ce7a2a684aadcddd5f618040544c00e86ed24",
+      "repoGraph/regions/governance.jsonl": "785a8f10b90478319d45748386684d9f3a82eaaf9a867949a7567bbfda0ac2ab",
+      "repoGraph/regions/memory.jsonl": "170fe1cf74b383d50b2db64d011e20f60c73cf83ba307b68f6f020bb70d19c50",
+      "repoGraph/regions/prompting.jsonl": "d41f8eda6fb397d72f51e0fc1b5200815bab45f87756a66a64d07d1556e6bc2a",
+      "repoGraph/regions/reasoning.jsonl": "e1cb19ef2a114f93f0a7ad19b33ee9c59e31b1c56aeeb757df915cf0cab7d187",
+      "repoGraph/regions/recovery.jsonl": "2d816b9c6e90995eb08dd3a603d233ddbb72ab37d593fb03b37fdbf7daa5eaea",
+      "repoGraph/regions/research.jsonl": "b03bebad655eaa99f94588bf6202771b7a7be412d191a9f1d7187f703e81dade",
+      "repoGraph/regions/retrieval.jsonl": "dbf7b19c51cf831e115242abfe5ee53a896d313c65d2e78917d0c9526d133530",
+      "repoGraph/regions/verification.jsonl": "deb5125092d981a723368abdf75fa2cecb374b85e9b4fea9720000d8bfd06b75",
+      "repoGraph/report.md": "8472501206f110cc8ff8498141a5556ccb662b7f672bb5be5f0abb6ea25304f1",
+      "repoGraph/routes/index.md": "a36763effec3d38b3838058333124aafcca45851782f25db875c25fb077d88cd",
+      "repoGraph/topics/agents.md": "b13fd1a16aea8f1a488fb7202b2040d6c86656daa898b4f42e4c8d3c0e730694",
+      "repoGraph/topics/coordination.md": "63d3a7651bf201b0c9d6804bc6fbcf8d317b04ba621060fba9df1f81f72da6ef",
+      "repoGraph/topics/efficiency.md": "caa8d6ded9dc4a2241e29e5a0729de5ebc8ee91600adf2510e25a74a32eb860e",
+      "repoGraph/topics/evaluation.md": "9dd8c8d1a1c0407441efdb7529edad2fab84cd32dc44b6706d8cf578ded04fa4",
+      "repoGraph/topics/experiments.md": "b70dcaefa60d5b2a8308932cdd1ed8233c756fab159c9fa23ae8009cf2b19da0",
+      "repoGraph/topics/governance.md": "da3e1b65ed153bf7783c2c9618bb56cb6a27faf39fe68b6431c96c9f492d6c04",
+      "repoGraph/topics/reasoning.md": "a5d0c41046007bb7aca844557f5010e65d6328782072453fbb0b7800b25a1efc",
+      "repoGraph/topics/recovery.md": "703d3ba2b7e9c9497b047e04765b02e126f8050d109113d9b71d0e779dfe72ac",
+      "repoGraph/topics/research.md": "8008abfd791bb833e9285f87bedce5c68d0ee9845270568cb61017e98471ba46",
+      "repoGraph/topics/retrieval.md": "f7181eba54764de9bf714a2ece3e27d431d4035b0681965239f1695aecb9a07e",
+      "repoGraph/topics/verification.md": "f9d8313322b5d0001fd4c6b2c426a1cbfdab49a89ecbd8355654b81f0ae67cc7"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "ChatGPT Work",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "experimentBacklog"
+    }
   }
 ]
