@@ -5,7 +5,7 @@
   "Agent": "Dot",
   "BaseCommit": "b038b163930258d90f6c8b1633317b030cb4375d",
   "Updated": "2027-01-01",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Continue remaining eligible granular comparison campaigns from the batch-eight triage. Use low-cost shared independent fixtures where they address actual distinct discriminators; test bounded standalone scenarios, including #475 and #148/#376 refinements, document measured outcomes and any conditions that require deferred real sources. Topics experimentBacklog, evidenceValidity, contextRetrieval, verification, coordination, recovery, memory, evaluation. D006, D297162547456N01, D821604731592N01–N02, D270101071203N01. No higher-model dispatch, G1/native Codex trials, paid API, provider spend, product defaults, new E IDs, lead inbox, parked tasks, subjective ratings, or governance changes. Preserve Q001/P001/P002 and E23 hold. Scope append records, graph and backlog only.",
   "Paths": [
     "docs/experiments/backlog.md",
@@ -51,12 +51,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "Continue eligible residual discriminators rather than repeat broad pilots; retain blocked and untested cases.",
-    "Assumptions": "Ordinary local and available lower-tier only, no G1 or higher routes.",
-    "Checks": "Pending",
-    "Risks": "Standalone bounds and missing production telemetry.",
-    "NextStep": "Freeze matched tests and publish evidence.",
-    "References": "Batch-eight S270101192835N01–N19."
+    "Completed": "Archived 108 bounded standalone pilots and disposition of 137 candidate entries; retained 87 candidate groups and precise residual mechanisms.",
+    "Rationale": "Continue eligible discriminators, avoid claiming arbitrary user/model/production behavior from bounded local cases. Consolidated evidence index links every exact note.",
+    "Assumptions": "Ordinary local fixtures and explicitly labeled deterministic replays; no higher-tier/provider/G1 trials or changes to defaults.",
+    "Checks": "Verified note manifests, exact pinned Archive evidence, append-only prefixes, regenerated graph, governance, coordination and full regression checks; verify exact remote candidate and CI.",
+    "Risks": "Authored cases, known labels, imposed schedules, missing actual account and provider measurement. A tested bounded component does not close a broader trial.",
+    "NextStep": "Pursue remaining eligible distinct mechanisms in new scoped continuation; preserve blocked/held tests.",
+    "References": "S270101195135N01, S270101195135N02, S270101195135N03; Archive aebb8fcb9a9785bd381e14d96ac31c79e5ba92ce."
   }
 }

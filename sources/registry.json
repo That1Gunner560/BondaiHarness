@@ -4006,5 +4006,29 @@
     "path": "https://github.com/That1Gunner560/The-Archive/blob/329eb4adab840e4868046aa5c525c41afc62affb/notes/aiResearch/research-configured-dependency-extraction-pilot-20270101.md",
     "origin": "The Archive, 2027-01-01 UTC; pinned standalone experiment evidence, not live Bonsai trial or adoption authority.",
     "sha256": null
+  },
+  {
+    "id": "S270101195135N01",
+    "kind": "recommendation",
+    "title": "Batch-nine granular standalone pilot evidence",
+    "path": "sources/research/offlinePilotGranularBatch920270101.md",
+    "origin": "Dot, 2027-01-01 UTC; verified generalizable bounded local evidence, no private transcript, model allocations or product adoption.",
+    "sha256": "adc3278d51d9859269f28362d16f8da7f96b7650043d43b7da9bdc7d7b4d91c9"
+  },
+  {
+    "id": "S270101195135N02",
+    "kind": "recommendation",
+    "title": "Batch-nine granular comparison dispositions and residual queue",
+    "path": "sources/research/granularQueueDispositionBatch920270101.md",
+    "origin": "Dot, 2027-01-01 UTC; verified generalizable bounded local evidence, no private transcript, model allocations or product adoption.",
+    "sha256": "95d1ace868e4f0b89a1caeee62eb56e8da34e15bf99404e82f01547edcb4eea6"
+  },
+  {
+    "id": "S270101195135N03",
+    "kind": "external",
+    "title": "Pinned Archive batch-nine standalone evidence tree",
+    "path": "https://github.com/That1Gunner560/The-Archive/tree/aebb8fcb9a9785bd381e14d96ac31c79e5ba92ce/tests/granular-pilots/2027-01-01-batch9",
+    "origin": "The Archive 2027-01-01 UTC; exact evidence manifests and note URLs pinned in local source, not actual Bonsai trials or adoption authority.",
+    "sha256": null
   }
 ]
