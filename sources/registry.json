@@ -3454,5 +3454,45 @@
     "path": "https://github.com/That1Gunner560/The-Archive/blob/c2dbd337f8394f344dbd6c68735bcfedf9943e9e/notes/prompting/prompt-reasoning-effort-ceiling-pilot-20270101.md",
     "origin": "The Archive, 2027-01-01 UTC, pinned original pilot evidence with method, observed results, and scope limitations; not a Bonsai live trial or adoption decision.",
     "sha256": null
+  },
+  {
+    "id": "S270101100453N01",
+    "kind": "recommendation",
+    "title": "Batch-three bounded pilot evidence and proposed follow-ups",
+    "path": "sources/research/offlinePilotFollowUpsBatch320270101.md",
+    "origin": "Dot synthesis, 2027-01-01 UTC. Derivative proposals grounded in four pinned Archive experiments, with methods and limits in original records. No private chat or raw session traces.",
+    "sha256": "38164696f55d644bd43b34888e91022921cacc5552bc6819ee3d9e3d90199ed0"
+  },
+  {
+    "id": "S270101100453N02",
+    "kind": "external",
+    "title": "Intermediate dependency test selection pilot",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/aiResearch/research-intermediate-dependency-test-selection-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101100453N03",
+    "kind": "external",
+    "title": "Version-bound symbol rename pilot",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/aiResearch/research-version-bound-symbol-rename-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101100453N04",
+    "kind": "external",
+    "title": "Dependency-closed salvage pilot",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/aiResearch/research-dependency-closed-salvage-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101100453N05",
+    "kind": "external",
+    "title": "Matched reasoning-effort maintenance pilot",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/prompting/prompt-reasoning-effort-maintenance-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
   }
 ]

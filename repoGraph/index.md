@@ -1,13 +1,13 @@
 <!-- repo-graph-generated v1 -->
 # Repository knowledge graph
 
-355 current entries · 16 topics · 47 notices
+356 current entries · 16 topics · 48 notices
 
 Choose a topic, then follow a source. Similarity is a search hint only. Check scope, status and exceptions before relying on a claim.
 
 [Routing directory](routes/index.md) · [Health and history](report.md) · [Graph records](graph.jsonl) · [Usage and metadata guide](../tools/repoGraph/guide.md)
 
-- [agents](topics/agents.md) · 211
+- [agents](topics/agents.md) · 212
 - [architecture](topics/architecture.md) · 66
 - [compaction](topics/compaction.md) · 32
 - [context](topics/context.md) · 48
@@ -17,9 +17,9 @@ Choose a topic, then follow a source. Similarity is a search hint only. Check sc
 - [experiments](topics/experiments.md) · 70
 - [governance](topics/governance.md) · 106
 - [memory](topics/memory.md) · 10
-- [prompting](topics/prompting.md) · 14
+- [prompting](topics/prompting.md) · 15
 - [reasoning](topics/reasoning.md) · 13
 - [recovery](topics/recovery.md) · 116
-- [research](topics/research.md) · 353
+- [research](topics/research.md) · 354
 - [retrieval](topics/retrieval.md) · 80
-- [verification](topics/verification.md) · 76
+- [verification](topics/verification.md) · 77
