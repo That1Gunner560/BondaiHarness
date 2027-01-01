@@ -94,6 +94,18 @@ A shared contributor guide and per-user update check are now available. Both age
 
 ## Work history
 
+### Change · 2027-01-01 · C270101195135N01
+
+Archive 108 bounded granular standalone comparisons and exact residual dispositions; retain model and live trial holds.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task270101195135.json) (GitHub ID 246554485) · **Agent** Dot
+
+Type **research** · Generation **shared** · System **experimentBacklog** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D006, D297162547456N01, D821604731592N01, D821604731592N02, D270101071203N01
+
+Exact pinned Archive evidence, unchanged backlog prefix and previous ledgers, scoped graph build/check/navigation audit, governance base/branch/submitter and coordination checks, full regression and exact candidate CI before merge. No live G1/product tests apply.
+
 ### Change · 2027-01-01 · C270101192835N01
 
 Deduplicate 365 granular comparisons and archive 17 bounded standalone pilot results; retain all historic lead IDs and held scopes.
