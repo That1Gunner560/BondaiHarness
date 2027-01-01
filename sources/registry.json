@@ -3494,5 +3494,45 @@
     "path": "https://github.com/That1Gunner560/The-Archive/blob/ed1430653d4007fccb3ab3bfcde98f7ac4ccdd05/notes/prompting/prompt-reasoning-effort-maintenance-pilot-20270101.md",
     "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
     "sha256": null
+  },
+  {
+    "id": "S270101102149N01",
+    "kind": "recommendation",
+    "title": "Batch-four bounded pilot evidence and proposed follow-ups",
+    "path": "sources/research/offlinePilotFollowUpsBatch420270101.md",
+    "origin": "Dot synthesis, 2027-01-01 UTC. Derivative proposals grounded in four pinned Archive experiments, with original methods and limits. No private chat or raw session traces.",
+    "sha256": "f375b45386ea746f0f8e2046fa51e81aa46a9d6741d5785c85eb59cb2603d420"
+  },
+  {
+    "id": "S270101102149N02",
+    "kind": "external",
+    "title": "Direct caller evidence in a matched coding-agent pilot",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/aiResearch/research-direct-caller-context-matched-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101102149N03",
+    "kind": "external",
+    "title": "Selective testing on real package source",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/aiResearch/research-real-source-selective-checks-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101102149N04",
+    "kind": "external",
+    "title": "Workspace receipt reuse versus content-addressed action caching",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/aiResearch/research-workspace-receipt-vs-action-cache-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101102149N05",
+    "kind": "external",
+    "title": "Real-source retrieval depth and version-scoped packet caching",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/knowledgeGraphs/kg-real-source-context-factorial-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
+    "sha256": null
   }
 ]

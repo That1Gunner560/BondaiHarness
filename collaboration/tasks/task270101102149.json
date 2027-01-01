@@ -5,7 +5,7 @@
   "Agent": "Dot",
   "BaseCommit": "768f0f23d8e224815a8f3873154a0d9764b4eaab",
   "Updated": "2027-01-01",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Record batch-four standalone experiment evidence and only distinct warranted proposed/unrun refinements under existing experiment IDs. Topics experimentBacklog, callerContext, contextRetrieval, verification, recovery, dependencyCaching. D006, D297162547456N01, D821604731592N01–N02, D270101071203N01. No changes to parked tasks, Q001/P001 deferred, P002 existing accessible authorized redacted trace only, product, governance, lead inbox, budgets or defaults; no trial execution or subjective ratings. Preserve prior history and reserve generated evidence routes.",
   "Paths": [
     "docs/experiments/backlog.md",
@@ -50,12 +50,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Scope reserved; verify distinct follow-up proposals and pinned Archive findings before drafting.",
-    "Rationale": "Archive evidence from standalone pilots without implying G1 performance or adoption.",
-    "Assumptions": "No new paid or live runs; existing holds preserved.",
-    "Checks": "Current main, connected identity, all remote Task refs and parked PRs checked; prior local staged tree matches actual main blob by blob.",
-    "Risks": "Evidence is bounded; some comparisons measured only partial telemetry or held-out source proxies. Preserve negative results and avoid speculative duplication.",
-    "NextStep": "Await verified Archive commit; draft only warranted refinements and evidence, then transfer to writable agent for graph regeneration, governance seal and review.",
-    "References": "D006, D297162547456N01, D821604731592N01–N02, D270101071203N01; Q001/P001/P002; batch-four Archive evidence pending."
+    "Completed": "Two distinct proposed/unrun refinements under existing E02 and E10 plus linked Archive evidence for E17 and E18/E19/E22/E28 only. Refreshed evidence graph views.",
+    "Rationale": "Coverage-limited caller logs and post-hoc typed-input evidence motivate only stronger independent tests; ordinary action cache and simple retrieval baseline have no demonstrated disadvantage that warrants redundant proposals.",
+    "Assumptions": "Standalone fixtures, real-source proxies and bounded model sessions are not G1 or live Bonsai results. Q001/P001 deferred, P002 only authorized accessible existing redacted trace measurement. No runtime/default, trial, budget or authority change.",
+    "Checks": "Pinned Archive notes, account, current main tree and exact published claim verified; staged graph build/check (357 entries, 16 regions; only valid preexisting scope notices plus the new excluded task-receipt path) and navigation audit passed; governance seal/base, branch/submitter and coordinate checks passed; all 70 existing regression tests passed; exact preserved prior backlog bytes, prior ledger entries, and scoped append-only diff verified. Remote CI required.",
+    "Risks": "E02 incomplete voluntary logs, one run per arm and tied quality; E10 replay timing, authored probes/changes and post-hoc typed ablation; E17 tiny storage fixture and noisy timing; context factorial proxy only, scope overhead dominates at tested density. No final-check or uncertain-effect gate relaxed.",
+    "NextStep": "Verify sealed candidate, refresh remote base and claims, pass remote CI and inspect scope before eligible merge. Any experiment requires a separate authorized plan and resources.",
+    "References": "S270101102149N01–N05; D006, D297162547456N01, D821604731592N01–N02, D270101071203N01; pinned Archive commit cdb7538d34a89f605ec6704803d76a2a8b438712."
   }
 }

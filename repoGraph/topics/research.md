@@ -229,6 +229,7 @@
 - [\#91 — Compact documentation fidelity, not blanket instruction injection](../../sources/research/investigationIssue91.md) `s261226224200n01` · unverified · ← mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md)
 - [\#97 — Physical host resource admission for concurrent local builds/tools](../../sources/research/investigationIssue97.md) `s261226224400n01` · unverified · ← mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md)
 - [Apply revised rules without certifying unchecked history](../../sources/research/investigationIssue164.md) `s261231181445n01` · unverified · → mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md) · ← mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md)
+- [Batch-four bounded pilot evidence and proposed follow-ups](../../sources/research/offlinePilotFollowUpsBatch420270101.md) `s270101102149n01` · unverified · ← mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md)
 - [Batch-three bounded pilot evidence and proposed follow-ups](../../sources/research/offlinePilotFollowUpsBatch320270101.md) `s270101100453n01` · unverified · ← mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md)
 - [Bonsai \#265 \| Separate picking a plan from following it](../../sources/research/investigationIssue265.md) `s261231025820n06` · unverified · ← mentions [n-4b9bedef3dd264b6](../../docs/experiments/backlog.md)
 - [Bonsai optimization synthesis — eight falsifiable cross-topic hypotheses](../../sources/research/optimizationSynthesis20261227.md) `s261226233100n01` · unverified
