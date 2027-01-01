@@ -3366,5 +3366,21 @@
     "path": "sources/research/investigationIssue476.md",
     "origin": "Bounded external methods review, Task261231194316, 2026-12-31, https://github.com/That1Gunner560/BondaiHarness/issues/476. Evidence, limitations and unrun comparison in note.",
     "sha256": "9d5aba5403e35b70ab935e5d6594d7acc95a433c38e9029c7c46039ddde6c194"
+  },
+  {
+    "id": "S270101071203N01",
+    "kind": "owner",
+    "title": "Repository graph adoption scope",
+    "path": "sources/owner/repoGraphAdoptionRequest.txt",
+    "origin": "Owner project requests, 2026-12-31; project-only excerpts.",
+    "sha256": "95f8062e6fd1a9ce583d88187bf0654af6023ae3c0f8342e74996f200b2a5df7"
+  },
+  {
+    "id": "S270101071203N02",
+    "kind": "external",
+    "title": "Tool Belt Repository Organization v1.0 (pinned kit)",
+    "path": "https://github.com/That1Gunner560/Tool-Belt/tree/5d909cab00074ee7f27102086ae611ff931bf689/tools/repo-organization/kit",
+    "origin": "Reviewed pinned Tool Belt implementation; seven blob IDs verified against GitHub.",
+    "sha256": null
   }
 ]

@@ -31,10 +31,12 @@ Both agents have bounded [autonomous progress](docs/autonomousProgress.md) autho
 
 1. **Check who is working where.** Read the [task register](collaboration/taskRegister.md) and open pull requests. Ask your AI to publish a claim before editing. Before sustained thinking or editing, claim the goal, topics and planned paths. If paths or topics overlap, coordinate directly with the other contributor; pause only the overlap and queue unresolved decisions.
 2. **Use LCC (lowerCamelCase).** Write `docs/retryPolicy.md`, `tests/testRetryPolicy.py` and `nextStep`. Preserve `README.md`, `AGENTS.md`, GitHub paths, existing schema keys and original evidence bytes. See [naming and placement](docs/naming.md).
-3. **Keep the record straight.** Add research to [Sources](sources/README.md), pending work to the queue and approved decisions to the ledger. Let the tools rebuild summaries. Follow the [worked example](docs/examples.md) for task IDs, commands and checks.
+3. **Navigate evidence efficiently.** Start with the [research graph routes](repoGraph/routes/index.md) or the [local graph commands](docs/repoGraph.md); use global search if a topic misses evidence. Open the linked original before relying on a finding. Add new research to the canonical [source registry](sources/README.md), pending decisions to the queue and approved decisions to the ledger. Refresh derived graph and governance views within the claimed task. Follow the [worked example](docs/examples.md) for task IDs, commands and checks.
 4. **Verify and merge.** Self-check routine work and merge after checks; peer review only when concurrently editing overlapping scope. Leave progress, tests, risks and next steps in the task handoff. Refresh main and recheck after concurrent edits. See the [review and merge rules](collaboration/workflow.md).
 
 ## Experiments and research
+
+For evidence discovery, use [repoGraph](docs/repoGraph.md) rather than reading every research report or the complete source index. The graph is data, not governance; consult the actual decision, hold and notice records before taking action. The existing Bonsai research policy remains in force while its possible retirement awaits a separate owner decision.
 
 If the answer depends on our model, tasks, code or costs, start in the [experiment backlog](docs/experiments/backlog.md). Add a comparison and the observation that would change the decision. Use the [trial template](docs/experiments/trialTemplate.md) when planning a run. A backlog entry alone grants no permission to run it.
 

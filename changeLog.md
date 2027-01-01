@@ -8,6 +8,12 @@ Working history. See [approvals](approved.md) for design scope.
 
 See the [contributor guide](contributorGuide.md) for current conventions.
 
+### 2027-01-01 · C270101071203N01
+
+Research and experiment evidence now has scoped graph routes and source-ID retrieval. Reduce context overhead without duplicating or changing canonical evidence or permissions.
+
+**Next step** — Start evidence discovery at repoGraph/routes/index.md; verify originals, fallback globally, retain current research coordination and approval checks.
+
 ### 2026-12-27 · C261226161928N01
 
 Optional verified requester provenance is approved for prospective recording, separate from contributor, agent and scope authority. Prevent conflation of requester with submitting identity while preserving existing attribution and immutable history.
@@ -81,6 +87,18 @@ A shared contributor guide and per-user update check are now available. Both age
 **Next step** — Add the prompt from ContributorGuide.md to your AI’s project instructions with your GitHub login.
 
 ## Work history
+
+### Change · 2027-01-01 · C270101071203N01
+
+Install scoped graph navigation for existing research and experiment evidence and streamline discovery guidance without changing source bytes or approval rules.
+
+**Contributor** [That1Gunner560](collaboration/tasks/task270101071203.json) (GitHub ID 246554485) · **Agent** Dot
+
+Type **implementation** · Generation **shared** · System **dataNavigation** · [Scope authority](governance/contributors.json) 246554485
+
+Scope — D270101071203N01, D270101071203N02, D006
+
+Graph build/check and navigation audit; baseline and candidate regression suite; exact source preservation and conflict check.
 
 ### Change · 2026-12-31 · C261231194316N01
 

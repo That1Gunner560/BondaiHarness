@@ -427,3 +427,5 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261231194316N08** · recommendation · [Issue 474 — Make task-seeded ranking explainable within a hard context budget](research/investigationIssue474.md)
 - **S261231194316N09** · recommendation · [Issue 475 — Use statement dependencies when a symbol leaves the decisive evidence out](research/investigationIssue475.md)
 - **S261231194316N10** · recommendation · [Issue 476 — Keep project facts traceable across late corrections and source withdrawal](research/investigationIssue476.md)
+- **S270101071203N01** · owner · [Repository graph adoption scope](owner/repoGraphAdoptionRequest.txt)
+- **S270101071203N02** · external · [Tool Belt Repository Organization v1.0 (pinned kit)](https://github.com/That1Gunner560/Tool-Belt/tree/5d909cab00074ee7f27102086ae611ff931bf689/tools/repo-organization/kit)

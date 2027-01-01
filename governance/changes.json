@@ -3206,5 +3206,83 @@
       "collaboration/tasks/task261231194316.json": "269028e19ca4ddcb9ff429620af32e9bc64f61bed62dc20d8e60002b3b7d5225",
       "docs/experiments/backlog.md": "e35d97722d40c3d637d06b1c6c24cc92a836903ab915f0c4f647432cca7cda14"
     }
+  },
+  {
+    "id": "C270101071203N01",
+    "date": "2027-01-01",
+    "summary": "Install scoped graph navigation for existing research and experiment evidence and streamline discovery guidance without changing source bytes or approval rules.",
+    "decisions": [
+      "D270101071203N01",
+      "D270101071203N02",
+      "D006"
+    ],
+    "sources": [
+      "S270101071203N01",
+      "S270101071203N02"
+    ],
+    "verification": "Graph build/check and navigation audit; baseline and candidate regression suite; exact source preservation and conflict check.",
+    "files": {
+      "collaboration/tasks/task270101071203.json": "5e4fef474f3a69a6a91986d6c2df9e2da9cd378b794312a08530d5e7a2dfdbff",
+      "contributorGuide.md": "132e8df2f8e58131dfff1cf3f7b530d138c1babe9553f0544e8fbf7ccafdf028",
+      "docs/repoGraph.md": "b74a1c003cf4a204bec7e789fab520deb4bf8e19abfdbbc1bce9f69ba45824b4",
+      "repoGraph/graph.jsonl": "2a279a96993a8726b86976f0137de7e9360129a713fb50edf2f279388a5b9cc5",
+      "repoGraph/index.md": "ced3b58b27d48f9e18a900604ee789c91c4dc750d7a260f43d0d9ef2b6ebcc89",
+      "repoGraph/regions/agents.jsonl": "59cbc05914f73eff3caab199231558742ed18eb63ab12c5bcfe0ad4fe5b53ec8",
+      "repoGraph/regions/architecture.jsonl": "6f7edec6ef291c6fe38ada760a781e246aaffdd99bee8909588cca6cc716d966",
+      "repoGraph/regions/compaction.jsonl": "d443b77048779091331a1ff44b3cf8597c61df9b9e9cafd2a273877fd4cc2d53",
+      "repoGraph/regions/context.jsonl": "7fa5e870f525762a6333310fae2f0f5b6096d527adf87aa1fc9359f92b10313f",
+      "repoGraph/regions/coordination.jsonl": "2dcf44d2cb61eaafc510a16ea771fcdd9ea2868044781a179691638eb0f7c716",
+      "repoGraph/regions/efficiency.jsonl": "18304810614e3dcda33f8edf2741babfe6b9f161e8f145222379cbb70316f9fc",
+      "repoGraph/regions/evaluation.jsonl": "6c238d5478000106f119fcb4215ce1e26dffe11bb00ddaebe69293e58c0dbcf2",
+      "repoGraph/regions/experiments.jsonl": "9f19858ab6ba16ea3f3ff4797a1863eb9592ae352c5f51624e5cb10c844a1379",
+      "repoGraph/regions/governance.jsonl": "b55726b521129484ceefdaff37d6ae43e764cf117ec078c40c1db2645d905582",
+      "repoGraph/regions/memory.jsonl": "32e68527a36fbaf0fee0b9036a03ca8993d5b3c7a6cfab964404ca6bb13a867b",
+      "repoGraph/regions/prompting.jsonl": "a2481767d9bfa1fea918533979d2bb114658dfd74b17570f8607c90428bba47b",
+      "repoGraph/regions/reasoning.jsonl": "9227dc2d5976536cd38d02c4ab4f5d276d4ebba43e5804f97956c67110f7058e",
+      "repoGraph/regions/recovery.jsonl": "ce83f6f1dfdc9f90562b9859a5281fd64a60ea9d68350e984497c9fc0d5e9c45",
+      "repoGraph/regions/research.jsonl": "0449f7aa8871d65db5cb3379d830246027ab51b038aba48734bc36fa4ff91d35",
+      "repoGraph/regions/retrieval.jsonl": "a7928e4126c72d77ac8bb1e193bd1020e414b03e5dfc214d8b527c8024a39ea8",
+      "repoGraph/regions/verification.jsonl": "bc0d5696594f20bb6374fb624d33a7ccd70587d0572983f1da8e6e4ce10473da",
+      "repoGraph/report.md": "655d746a3d81477b727099317f872158e3e04545051d9a683c7800d7eabd1298",
+      "repoGraph/routes/index.md": "67e9fb8459a47ef3780a47688c651b12ff28e7ac5e6b98e656b54a7922be2960",
+      "repoGraph/topics/agents.md": "ba757a474535cd28bd60b2a13d93319b7fd9883279fb05590637e8a07c0b5ff4",
+      "repoGraph/topics/architecture.md": "0a977bf1d0ef5413fb478b863e35c85d3684e40c3df650f745632c7f193246d8",
+      "repoGraph/topics/compaction.md": "987cfea13a8e60d4cd2ef969d4f541d26f0dba99db01f8ad64b1f51b8430690f",
+      "repoGraph/topics/context.md": "045b51db3bcfc3f4041618b5efd14457549ebcbb93800f15473dfa5aa2ed906f",
+      "repoGraph/topics/coordination.md": "74684d1a9f75c139757526b1e1f8007feb000b150c1d7287eeb0e906b8382467",
+      "repoGraph/topics/efficiency.md": "ba4e641cb6ed3987f7662fd3346bdf75e9fedbb976ca7aaf2c6a5ea63eda3439",
+      "repoGraph/topics/evaluation.md": "dc0db349becfe2a6eff2fcebbb3e73471f2e03ef06f18544368fa3306d2fb39c",
+      "repoGraph/topics/experiments.md": "9254690fd3b98bd6363061d3f4be1f3e2a79d2a2b9828737843d3555b51ddfd3",
+      "repoGraph/topics/governance.md": "ea9169c50098fd7e1e66f762e152c71206453101843a50842ae57d3a5c08250a",
+      "repoGraph/topics/memory.md": "01edf0f074f5d08b68e2d38c920eaf3a8af1e8ecedc06f8ecae54fc8df284440",
+      "repoGraph/topics/prompting.md": "01587bd4d55e75ada1d33eb7c7dd086607f83bb7b3ce143357b84c18db82c83b",
+      "repoGraph/topics/reasoning.md": "1c8f31b4d6c7fbf45145e4a8fb439cb8e991db8e2a89cb88956cd3d55e362faf",
+      "repoGraph/topics/recovery.md": "c120a7ea5d8995d7c32ef93010f48e4ed9bab95022cf9d44a3e75140f1777697",
+      "repoGraph/topics/research.md": "6c735a634aa98674e5ab70df4e7f1e2f88f9fd5bec99f27e413a089293de9c1e",
+      "repoGraph/topics/retrieval.md": "98fb4163cb241a02a1c7c6b15631714dfd3a653d4833ac34fbcfa632a7e5e236",
+      "repoGraph/topics/verification.md": "9c8cc5a33fded0e8c816aaaee9ea080e4133c1430364f15504bc1ca627ab91d0",
+      "tests/testRepoGraph.py": "569a016f655ac8c4f747d4ad0a343a0dbd42ced60788c3c8b36717f496d1597f",
+      "tools/repoGraph/auditNavigation.py": "1fb9187e17bf6f2d33d9454a025ddc9934f4daab2de86cb3c74fe98b7cb9336b",
+      "tools/repoGraph/catalog.py": "f3d6c25a8f3644708469940c98feff4db6b674b062c1b2a68ff4bafedd95705c",
+      "tools/repoGraph/config.json": "5e0189cedf8e654ad9cda0c134ed88f8634bdb5990c7e0c5c59bead56b8350ad",
+      "tools/repoGraph/graph.py": "36274ff421d01476ee8b22ba5640c5ecec51d9eba8f6af6b5bbc37319ccab753",
+      "tools/repoGraph/guide.md": "0ade3cad08879bf71f394be22639b5798079df81eb44bc01df55df7e6cc1d16b",
+      "tools/repoGraph/navigation.py": "7f45961caf889d2bd746cb0e9ea24c2d3794532fdfbb65f9ac62136bca0d35b8",
+      "tools/repoGraph/repoGraph.py": "2b8f3571b7680e2ab49820e37d76e6e2263fd8a9f8c80980f0bc9e423717d8ac",
+      "tools/repoGraph/settings.py": "dfb3169bcbdd98298838af18a624fff925fe780be21b916018818777b65a44a9"
+    },
+    "Notice": {
+      "WhatChanged": "Research and experiment evidence now has scoped graph routes and source-ID retrieval.",
+      "Why": "Reduce context overhead without duplicating or changing canonical evidence or permissions.",
+      "Action": "Start evidence discovery at repoGraph/routes/index.md; verify originals, fallback globally, retain current research coordination and approval checks."
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Dot",
+      "ChangeType": "implementation",
+      "Generation": "shared",
+      "System": "dataNavigation"
+    }
   }
 ]
