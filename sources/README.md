@@ -429,3 +429,5 @@ Browse the [research bibliography](research/sources.csv) or follow the links ins
 - **S261231194316N10** · recommendation · [Issue 476 — Keep project facts traceable across late corrections and source withdrawal](research/investigationIssue476.md)
 - **S270101071203N01** · owner · [Repository graph adoption scope](owner/repoGraphAdoptionRequest.txt)
 - **S270101071203N02** · external · [Tool Belt Repository Organization v1.0 (pinned kit)](https://github.com/That1Gunner560/Tool-Belt/tree/5d909cab00074ee7f27102086ae611ff931bf689/tools/repo-organization/kit)
+- **S270101073410N01** · owner · [Owner request: opt-in scouting and Tool Belt research](owner/optInScoutingRequest.txt)
+- **S270101073410N02** · external · [Tool Belt Smart Research protocol (current source)](https://github.com/That1Gunner560/Tool-Belt/blob/main/tools/research/SKILL.md)

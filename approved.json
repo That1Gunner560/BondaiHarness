@@ -15,23 +15,17 @@
     "D575724158200N03",
     "D784848072419N01",
     "D784848072419N02",
-    "D243359284510N02",
-    "D243359284510N03",
     "D297162547456N01",
-    "D994120099885N02",
-    "D860017756807N02",
-    "D360865548426N01",
     "D609671560904N01",
     "D609671560904N02",
     "D821604731592N01",
     "D821604731592N02",
-    "D821604731592N03",
     "D821604731592N04",
     "D261226213500N01",
     "D261226213500N02",
     "D261226161928N01",
     "D270101071203N01",
-    "D270101071203N02"
+    "D270101073410N01"
   ],
   "superseded_by": {
     "D008": "D784848072419N01",
@@ -39,7 +33,14 @@
     "D860017756807N03": "D360865548426N01",
     "D243359284510N01": "D821604731592N01",
     "D994120099885N01": "D821604731592N03",
-    "D860017756807N01": "D821604731592N04"
+    "D860017756807N01": "D821604731592N04",
+    "D243359284510N02": "D270101073410N01",
+    "D243359284510N03": "D270101073410N01",
+    "D994120099885N02": "D270101073410N01",
+    "D860017756807N02": "D270101073410N01",
+    "D360865548426N01": "D270101073410N01",
+    "D821604731592N03": "D270101073410N01",
+    "D270101071203N02": "D270101073410N01"
   },
   "history": [
     {
@@ -1065,6 +1066,49 @@
       "checks": [
         "tests/testRepoGraph.py"
       ]
+    },
+    {
+      "id": "D270101073410N01",
+      "date": "2027-01-01",
+      "area": "governance",
+      "permission": "implementation",
+      "action": "replace",
+      "title": "Use Tool Belt research and opt-in scouting only",
+      "requirement": "For all authorized research retrieve and apply the current Tool Belt Smart Research protocol directly regardless of client instructions; use scoped graph discovery and verify originals. Scouting, lead intake, creation, investigation, routing, closure, follow-up checking, posting and additional allocation require a specifically requested operation within explicit scope; no default profile, mandatory routine queue checks, automatic continuation or delegated self-approval. Retain optional bounded profiles, priority, deduplication, durable evidence/lead history, ordinary authorization, holds, notices, source integrity, task claims and local experiment gates. Preserve parked proposals without adopting them.",
+      "evidence": [
+        {
+          "source": "S270101073410N01",
+          "quote": "You can still include the scout/lead stuff but it shouldn’t be automatic, only if the user requests scouting specifically"
+        },
+        {
+          "source": "S270101073410N01",
+          "quote": "Also have the repo specifically tell the agent to use the toolbelt smart research protocol in case it isn’t already instructed to do so client side"
+        }
+      ],
+      "replaces": [
+        "D243359284510N02",
+        "D243359284510N03",
+        "D994120099885N02",
+        "D860017756807N02",
+        "D360865548426N01",
+        "D821604731592N03",
+        "D270101071203N02"
+      ],
+      "required_files": [
+        "AGENTS.md",
+        "README.md",
+        "collaboration/workflow.md",
+        "contributorGuide.md",
+        "docs/autonomousProgress.md",
+        "docs/repoGraph.md",
+        "docs/researchPriority.md",
+        "docs/researchProtocol.md",
+        "governance/researchPolicy.json",
+        "tools/govern.py"
+      ],
+      "checks": [
+        "tests/testGovern.py"
+      ]
     }
   ],
   "source_register": "sources/registry.json",
@@ -1561,7 +1605,9 @@
     "S261231194316N09": "sources/research/investigationIssue475.md",
     "S261231194316N10": "sources/research/investigationIssue476.md",
     "S270101071203N01": "sources/owner/repoGraphAdoptionRequest.txt",
-    "S270101071203N02": "https://github.com/That1Gunner560/Tool-Belt/tree/5d909cab00074ee7f27102086ae611ff931bf689/tools/repo-organization/kit"
+    "S270101071203N02": "https://github.com/That1Gunner560/Tool-Belt/tree/5d909cab00074ee7f27102086ae611ff931bf689/tools/repo-organization/kit",
+    "S270101073410N01": "sources/owner/optInScoutingRequest.txt",
+    "S270101073410N02": "https://github.com/That1Gunner560/Tool-Belt/blob/main/tools/research/SKILL.md"
   },
   "files": {
     ".gitattributes": [
@@ -1600,16 +1646,14 @@
       "D006"
     ],
     "AGENTS.md": [
-      "D821604731592N01",
-      "D821604731592N02",
-      "D821604731592N03",
-      "D821604731592N04"
+      "D270101073410N01",
+      "D609671560904N01",
+      "D297162547456N01"
     ],
     "README.md": [
-      "D821604731592N01",
-      "D821604731592N02",
-      "D821604731592N03",
-      "D821604731592N04"
+      "D270101073410N01",
+      "D609671560904N01",
+      "D297162547456N01"
     ],
     "collaboration/taskRegister.md": [
       "D821604731592N01",
@@ -2229,6 +2273,11 @@
       "D270101071203N02",
       "D006"
     ],
+    "collaboration/tasks/task270101073410.json": [
+      "D270101073410N01",
+      "D609671560904N01",
+      "D297162547456N01"
+    ],
     "collaboration/tasks/task297162547456.json": [
       "D297162547456N01",
       "D243359284510N02",
@@ -2299,32 +2348,19 @@
       "D994120099885N02"
     ],
     "collaboration/workflow.md": [
-      "D007",
-      "D575724158200N03",
-      "D001",
-      "D004",
-      "D005",
-      "D006",
-      "D784848072419N01",
-      "D784848072419N02",
-      "D860017756807N02",
-      "D360865548426N01",
-      "D821604731592N01",
-      "D821604731592N02",
-      "D821604731592N03",
-      "D821604731592N04",
-      "D261226161928N01"
+      "D270101073410N01",
+      "D609671560904N01",
+      "D297162547456N01"
     ],
     "contributorGuide.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D270101073410N01",
+      "D609671560904N01",
+      "D297162547456N01"
     ],
     "docs/autonomousProgress.md": [
-      "D821604731592N01",
-      "D821604731592N02",
-      "D821604731592N03",
-      "D821604731592N04"
+      "D270101073410N01",
+      "D609671560904N01",
+      "D297162547456N01"
     ],
     "docs/examples.md": [
       "D007",
@@ -2380,22 +2416,19 @@
       "D821604731592N04"
     ],
     "docs/repoGraph.md": [
-      "D270101071203N01",
-      "D270101071203N02",
-      "D006"
+      "D270101073410N01",
+      "D609671560904N01",
+      "D297162547456N01"
     ],
     "docs/researchPriority.md": [
-      "D243359284510N03",
-      "D297162547456N01",
-      "D860017756807N02",
+      "D270101073410N01",
       "D609671560904N01",
-      "D609671560904N02"
+      "D297162547456N01"
     ],
     "docs/researchProtocol.md": [
-      "D821604731592N01",
-      "D821604731592N02",
-      "D821604731592N03",
-      "D821604731592N04"
+      "D270101073410N01",
+      "D609671560904N01",
+      "D297162547456N01"
     ],
     "docs/teamUpdates.md": [
       "D007",
@@ -2431,8 +2464,9 @@
       "D261226213500N02"
     ],
     "governance/researchPolicy.json": [
-      "D860017756807N02",
-      "D360865548426N01"
+      "D270101073410N01",
+      "D609671560904N01",
+      "D297162547456N01"
     ],
     "repoGraph/graph.jsonl": [
       "D270101071203N01",
@@ -2641,21 +2675,9 @@
       "D261226161928N01"
     ],
     "tests/testGovern.py": [
-      "D007",
-      "D575724158200N03",
-      "D001",
-      "D004",
-      "D005",
-      "D006",
-      "D784848072419N01",
-      "D784848072419N02",
-      "D860017756807N02",
-      "D360865548426N01",
-      "D821604731592N01",
-      "D821604731592N02",
-      "D821604731592N03",
-      "D821604731592N04",
-      "D261226161928N01"
+      "D270101073410N01",
+      "D609671560904N01",
+      "D297162547456N01"
     ],
     "tests/testRepoGraph.py": [
       "D270101071203N01",
@@ -2704,21 +2726,9 @@
       "D261226161928N01"
     ],
     "tools/govern.py": [
-      "D007",
-      "D575724158200N03",
-      "D001",
-      "D004",
-      "D005",
-      "D006",
-      "D784848072419N01",
-      "D784848072419N02",
-      "D860017756807N02",
-      "D360865548426N01",
-      "D821604731592N01",
-      "D821604731592N02",
-      "D821604731592N03",
-      "D821604731592N04",
-      "D261226161928N01"
+      "D270101073410N01",
+      "D609671560904N01",
+      "D297162547456N01"
     ],
     "tools/repoGraph/auditNavigation.py": [
       "D270101071203N01",

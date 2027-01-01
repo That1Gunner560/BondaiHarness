@@ -1,6 +1,6 @@
 # Research lead priority
 
-This contributor guide supplement applies to both agents and every new or follow-up [research lead](researchProtocol.md#shared-lead-queue). The [GitHub inbox](https://github.com/That1Gunner560/BondaiHarness/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+researchLead) is the shared queue.
+Only during explicitly requested scouting or lead operations, this contributor guide supplement applies to both agents and every new or follow-up [research lead](researchProtocol.md#shared-lead-queue). The [GitHub inbox](https://github.com/That1Gunner560/BondaiHarness/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+researchLead) is the shared queue.
 
 ## Assign importance when filing
 
@@ -21,6 +21,8 @@ For example, use `[researchLead] [high] Which changes need a full rebuild?` and 
 Check title, body and rationale before publishing, then verify the saved issue. Keep each external question on one issue. Existing issues with a reasoned body priority and no title tag keep their rank. If importance changes, update the existing issue, keep its history and explain why. Flag missing, duplicated, conflicting or invalid values for correction before selecting that lead. Never silently assume a level.
 
 ## Select the next lead
+
+Only when specifically requested to select or work on leads; ordinary repository access and ordinary research never activate this queue.
 
 1. Refresh open issues, comments, reports and active claims. Present leads in order of **high → normal → low**. Within each level take the lowest GitHub issue number first, regardless of recent edits.
 2. Apply the [research protocol](researchProtocol.md) to each candidate in that order. Check assignment scope, profile, permission, personal limits, remaining allocation, holds, dependencies and duplicate work. Exclude experiments, closed leads and other agents' active claims. Surface pending decisions separately.

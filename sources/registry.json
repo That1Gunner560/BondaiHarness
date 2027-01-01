@@ -3382,5 +3382,21 @@
     "path": "https://github.com/That1Gunner560/Tool-Belt/tree/5d909cab00074ee7f27102086ae611ff931bf689/tools/repo-organization/kit",
     "origin": "Reviewed pinned Tool Belt implementation; seven blob IDs verified against GitHub.",
     "sha256": null
+  },
+  {
+    "id": "S270101073410N01",
+    "kind": "owner",
+    "title": "Owner request: opt-in scouting and Tool Belt research",
+    "path": "sources/owner/optInScoutingRequest.txt",
+    "origin": "Owner project-only requests, 2026-12-31.",
+    "sha256": "f2e97fe37419be03aca5be6f48249cc7669b735d0599033bdbb1be997eeb728e"
+  },
+  {
+    "id": "S270101073410N02",
+    "kind": "external",
+    "title": "Tool Belt Smart Research protocol (current source)",
+    "path": "https://github.com/That1Gunner560/Tool-Belt/blob/main/tools/research/SKILL.md",
+    "origin": "Canonical living Tool Belt research methodology, to be read at task time.",
+    "sha256": null
   }
 ]

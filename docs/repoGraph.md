@@ -11,7 +11,7 @@ python3 -E -s tools/repoGraph/repoGraph.py find "context allocation"
 python3 -E -s tools/repoGraph/repoGraph.py show S261226200021N01
 ```
 
-Check active decisions, holds, task claims, account-scoped budget and team notices independently. The registry and immutable source bytes remain canonical; original source paths and IDs remain intact. The graph has no power to submit issues, approve spending, edit evidence, acquire additional permissions or merge changes. Research methods are available directly from the [Tool Belt research tool](https://github.com/That1Gunner560/Tool-Belt/blob/main/tools/research/SKILL.md); Bonsai's existing research coordination rules remain authoritative pending explicit owner review.
+Check active decisions, holds, task claims, account-scoped budget and team notices independently. The registry and immutable source bytes remain canonical; original source paths and IDs remain intact. The graph has no power to submit issues, approve spending, edit evidence, acquire additional permissions or merge changes. Every authorized research task must retrieve and apply the current [Tool Belt Smart Research protocol](https://github.com/That1Gunner560/Tool-Belt/blob/main/tools/research/SKILL.md) directly. Bonsai [scouting and lead coordination](researchProtocol.md) applies only on explicit request; ordinary evidence retrieval does not activate the lead queue.
 
 ## Refresh
 
