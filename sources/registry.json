@@ -3726,5 +3726,133 @@
     "path": "https://github.com/That1Gunner560/The-Archive/blob/9c7fd7416ee7ebc579416f3afe871bb8d2b88578/notes/aiResearch/research-local-stack-toolchain-maintenance-pilot-20270101.md",
     "origin": "The Archive, 2027-01-01 UTC, pinned general experiment evidence; bounded findings and limitations, not live Bonsai trials or adoption authority.",
     "sha256": null
+  },
+  {
+    "id": "S270101111606N01",
+    "kind": "recommendation",
+    "title": "Batch-seven standalone follow-up evidence and held E23 escalation",
+    "path": "sources/research/offlinePilotFollowUpsBatch720270101.md",
+    "origin": "Dot, 2027-01-01 UTC; bounded standalone evidence disposition with verified pinned Archive notes. Aggregated measurements and limits; no private transcript or model allocation.",
+    "sha256": "91a5b9704134649d1293cb5233159f979adb3dd81157f10147ab57b615359fe0"
+  },
+  {
+    "id": "S270101111606N02",
+    "kind": "external",
+    "title": "Material-change projection for versioned instruction pins",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-typed-instruction-projection-freshness-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N03",
+    "kind": "external",
+    "title": "Closure reserves with correlated bounds errors and atomic work shocks",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-closure-reserve-under-imperfect-bounds-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N04",
+    "kind": "external",
+    "title": "Acquiring reliable dependency footprints for merge preflight",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-static-footprint-acquisition-merge-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N05",
+    "kind": "external",
+    "title": "Contract-informed early integration samples at a fixed probe budget",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-equal-budget-contract-edge-probe-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N06",
+    "kind": "external",
+    "title": "Independent alternative completeness checks before skipping clarification",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-incomplete-alternative-clarification-gate-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N07",
+    "kind": "external",
+    "title": "Rotating ordinary coverage within a fixed compatibility-screen budget",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-routine-coverage-reserve-version-screen-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N08",
+    "kind": "external",
+    "title": "Selective attestation for mixed tool effects and immutable reads",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-selective-mixed-effect-attestation-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N09",
+    "kind": "external",
+    "title": "Measured local work-size and resource-pressure crossover",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-local-parallel-resource-crossover-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N10",
+    "kind": "external",
+    "title": "Exact early decisions for a fixed paired-timing receipt",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-bounded-early-decision-timing-receipts-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N11",
+    "kind": "external",
+    "title": "Typed resource receipts for selecting intermediate validation",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-typed-resource-receipts-validation-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N12",
+    "kind": "external",
+    "title": "Shared and local rule ownership across common and divergent changes",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-common-divergent-rule-ownership-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N13",
+    "kind": "external",
+    "title": "Direct-source guard and directed trace expansion in live repair",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-live-direct-source-guard-trace-expansion-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N14",
+    "kind": "external",
+    "title": "Version-pinned structured rename with bounded fallback",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-live-version-pinned-structured-rename-fallback-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N15",
+    "kind": "external",
+    "title": "Actual process traces for cause-aware progress monitoring",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-actual-process-progress-shadow-monitor-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
+  },
+  {
+    "id": "S270101111606N16",
+    "kind": "external",
+    "title": "Graph-assisted retrieval and scoped state with live downstream repair",
+    "path": "https://github.com/That1Gunner560/The-Archive/blob/c8657612cc51efb145da4eb21aa7d6dedbad4d03/notes/aiResearch/research-live-graph-scoped-state-factorial-pilot-20270101.md",
+    "origin": "The Archive, 2027-01-01 UTC; pinned experiment evidence, not live Bonsai trials or adoption authority.",
+    "sha256": null
   }
 ]

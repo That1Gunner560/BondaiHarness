@@ -5,7 +5,7 @@
   "Agent": "Dot",
   "BaseCommit": "07913e3f6a9bce4eeafee33f43b4f3b22644bd63",
   "Updated": "2027-01-01",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Archive batch-seven standalone follow-up evidence, record outcomes against the 19 existing offline follow-up comparisons, and keep E23 incomplete and deferred under its existing ID until explicit owner release of the higher-model hold. Topics experimentBacklog, benchmarkVerification, instructionFreshness, clarification, budgetReserve, versionCompatibility, parallelConflicts, modelEscalation. D006, D297162547456N01, D821604731592N01–N02, D270101071203N01. Append-only scope; no new E IDs, G1 trial, model spending, product defaults, lead inbox, parked tasks, private ratings, or governance changes. Preserve Q001/P001/P002 scopes. Verify exact pinned evidence, regenerated graph and candidate checks.",
   "Paths": [
     "docs/experiments/backlog.md",
@@ -48,5 +48,14 @@
     "repoGraph/topics/verification.md"
   ],
   "DependsOn": [],
-  "Blockers": []
+  "Blockers": [],
+  "Handoff": {
+    "Completed": "Recorded 15 batch-seven bounded standalone follow-ups and dispositions for all 19 prior offline follow-up comparisons. E23 remains incomplete and deferred under its existing ID until explicit owner release of higher-tier-model hold; no additional prior model-admission case found.",
+    "Rationale": "Preserve observed effects and null results, distinguish the intervention actually measured from reserved live comparisons, and avoid duplicating previously queued work or mistaking an unavailable route for model quality.",
+    "Assumptions": "Only bounded available-route and local fixtures; no live G1, native Codex probe, paid API or higher-tier model execution. Q001/P001 deferred and P002 existing accessible authorized redacted traces only.",
+    "Checks": "Verified exact pinned Archive notes, unchanged prior records and backlog prefix, rebuilt and audited navigation, and checked candidate governance and regression suite. Reverify exact remote commit and CI before eligible merge.",
+    "Risks": "Bounded authored and local real-source workloads, correlated grouped checks and missing complete model/tool accounting constrain generalization. Executed local traces do not expose actual agent reasoning.",
+    "NextStep": "Verify exact candidate paths, pinned evidence and CI before eligible merge. Keep E23 held until explicit release and re-evaluate only with discriminating eligible route/tasks. No broader trial or default change.",
+    "References": "S270101111606N01–N16; S270101102149N03–N05; S270101105737N06; D006, D297162547456N01, D821604731592N01, D821604731592N02, D270101071203N01; Archive pin c8657612cc51efb145da4eb21aa7d6dedbad4d03."
+  }
 }
