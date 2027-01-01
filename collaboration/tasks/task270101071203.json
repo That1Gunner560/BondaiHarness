@@ -5,7 +5,7 @@
   "Agent": "Dot",
   "BaseCommit": "c308b2c1a037bc44521f7576a69bf63ee1946829",
   "Updated": "2027-01-01",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Owner requested Archive-style repo organization and authorized replacement of redundant data/search guidance. Adopt a non-destructive repo-local graph navigation layer for approved registered research and experiment documentation, with LCC-compatible vendored tool paths, scoped topics, typed evidence and generated views. Preserve all original files, immutable source evidence, approvals/holds, task claims, release/research budgets and old parked drafts; do not modify AGENTS.md, README.md, docs/protocol.md, tools/govern.py or redaction-claimed research files. Exclude chat-only rating redaction scope from index. Topics repoGraph, dataNavigation, evidenceRetrieval, governancePreservation. D006 and D821604731592N03, explicit new owner implementation request; no external research or harness trials. Back up original revision and test exact candidate through graph/governance checks.",
   "Paths": [
     "contributorGuide.md",
@@ -60,12 +60,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "",
-    "Rationale": "",
-    "Assumptions": "",
-    "Checks": "",
-    "Risks": "",
-    "NextStep": "",
-    "References": ""
+    "Completed": "Installed pinned graph adapter, generated scoped research/experiment views and updated evidence navigation; originals preserved.",
+    "Rationale": "Reduce full-registry reads while retaining source authority and governance.",
+    "Assumptions": "Existing research coordination stays unchanged pending separate owner review; park other drafts unchanged.",
+    "Checks": "Baseline 65 tests; graph build/check and navigation audit; scoped/global/source retrieval; sealed candidate and full regression suite required before merge.",
+    "Risks": "Inferred topics can miss evidence; use global fallback. Excluded redaction scope remains excluded until separately approved.",
+    "NextStep": "Review exact candidate and remote checks, merge only if no active conflict; separate owner verification for research protocol retirement.",
+    "References": "D270101071203N01-N02, S270101071203N01-N02; Tool Belt pin 5d909cab00074ee7f27102086ae611ff931bf689."
   }
 }

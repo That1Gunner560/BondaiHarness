@@ -1,0 +1,2 @@
+I want to apply this new system to the bonsai archive.
+You can replace or update redundant governance in that repo, especially anything about data management and searching.

@@ -926,5 +926,101 @@
       "tests/testTeam.py",
       "tests/testGovern.py"
     ]
+  },
+  {
+    "id": "D270101071203N01",
+    "date": "2027-01-01",
+    "area": "product",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Adopt repository-local research evidence graph",
+    "requirement": "Maintain deterministic repo-local scoped navigation, source IDs, regional and global retrieval, and typed advisory links over authorized research and experiment evidence; do not alter original source material or grant runtime, governance, approval or release authority. Refresh graph outputs under the existing claim and ledger process.",
+    "evidence": [
+      {
+        "source": "S270101071203N01",
+        "quote": "I want to apply this new system to the bonsai archive."
+      },
+      {
+        "source": "S270101071203N01",
+        "quote": "You can replace or update redundant governance in that repo, especially anything about data management and searching."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "tools/repoGraph/auditNavigation.py",
+      "tools/repoGraph/catalog.py",
+      "tools/repoGraph/config.json",
+      "tools/repoGraph/graph.py",
+      "tools/repoGraph/guide.md",
+      "tools/repoGraph/navigation.py",
+      "tools/repoGraph/repoGraph.py",
+      "tools/repoGraph/settings.py",
+      "repoGraph/graph.jsonl",
+      "repoGraph/index.md",
+      "repoGraph/regions/agents.jsonl",
+      "repoGraph/regions/architecture.jsonl",
+      "repoGraph/regions/compaction.jsonl",
+      "repoGraph/regions/context.jsonl",
+      "repoGraph/regions/coordination.jsonl",
+      "repoGraph/regions/efficiency.jsonl",
+      "repoGraph/regions/evaluation.jsonl",
+      "repoGraph/regions/experiments.jsonl",
+      "repoGraph/regions/governance.jsonl",
+      "repoGraph/regions/memory.jsonl",
+      "repoGraph/regions/prompting.jsonl",
+      "repoGraph/regions/reasoning.jsonl",
+      "repoGraph/regions/recovery.jsonl",
+      "repoGraph/regions/research.jsonl",
+      "repoGraph/regions/retrieval.jsonl",
+      "repoGraph/regions/verification.jsonl",
+      "repoGraph/report.md",
+      "repoGraph/routes/index.md",
+      "repoGraph/topics/agents.md",
+      "repoGraph/topics/architecture.md",
+      "repoGraph/topics/compaction.md",
+      "repoGraph/topics/context.md",
+      "repoGraph/topics/coordination.md",
+      "repoGraph/topics/efficiency.md",
+      "repoGraph/topics/evaluation.md",
+      "repoGraph/topics/experiments.md",
+      "repoGraph/topics/governance.md",
+      "repoGraph/topics/memory.md",
+      "repoGraph/topics/prompting.md",
+      "repoGraph/topics/reasoning.md",
+      "repoGraph/topics/recovery.md",
+      "repoGraph/topics/research.md",
+      "repoGraph/topics/retrieval.md",
+      "repoGraph/topics/verification.md"
+    ],
+    "checks": [
+      "tests/testRepoGraph.py"
+    ]
+  },
+  {
+    "id": "D270101071203N02",
+    "date": "2027-01-01",
+    "area": "governance",
+    "permission": "implementation",
+    "action": "adopt",
+    "title": "Use the graph for evidence discovery",
+    "requirement": "Replace redundant whole-registry navigation with scoped graph discovery and original-source verification, preserving current authority, notices, research coordination, approval gates, holds and task procedures. Research protocol retirement requires separate owner verification.",
+    "evidence": [
+      {
+        "source": "S270101071203N01",
+        "quote": "I want to apply this new system to the bonsai archive."
+      },
+      {
+        "source": "S270101071203N01",
+        "quote": "You can replace or update redundant governance in that repo, especially anything about data management and searching."
+      }
+    ],
+    "replaces": [],
+    "required_files": [
+      "contributorGuide.md",
+      "docs/repoGraph.md"
+    ],
+    "checks": [
+      "tests/testRepoGraph.py"
+    ]
   }
 ]
