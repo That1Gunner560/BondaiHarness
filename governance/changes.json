@@ -3503,5 +3503,63 @@
       "Generation": "shared",
       "System": "experimentBacklog"
     }
+  },
+  {
+    "id": "C270101103640N01",
+    "date": "2027-01-01",
+    "summary": "Record two distinct proposed/unrun refinements for invariant ownership under divergent changes and contract-informed early seam samples. Preserve negative E13 and E16 evidence without duplicate comparisons.",
+    "decisions": [
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
+    ],
+    "sources": [
+      "S270101103640N01",
+      "S270101103640N02",
+      "S270101103640N03",
+      "S270101103640N04",
+      "S270101103640N05"
+    ],
+    "verification": "Pinned Archive review; staged graph build/check (358 entries, 16 regions), navigation audit; governance seal/base, branch/submitter and coordinate check; 70/70 existing regression tests passed. Final scoped append-only candidate verification and remote CI required. No live G1 trials or product changes.",
+    "files": {
+      "collaboration/tasks/task270101103640.json": "c349b49119288c894ad75d748a7f17feeb0b95d467ee74954c55c9644758be6a",
+      "docs/experiments/backlog.md": "935d6466fdd008f6c7742cd138563c50491fe8582002d5fc764d2bddc65397b1",
+      "repoGraph/graph.jsonl": "c587134aea2f1d119415f5324dd5d1d4afa0b3bd9978468f281ab9d04283defc",
+      "repoGraph/index.md": "7fc62b42aed7775adf352811b248187164aeb240d85be7b1d3b52ca560273284",
+      "repoGraph/regions/agents.jsonl": "fbec261156de33d4a3bde46cf4399217570aaa8c729ce677927f9e7aac275c29",
+      "repoGraph/regions/architecture.jsonl": "e40b104f14e4eea34a698325c408ed9ca65b99008a2739030383e0f49205265e",
+      "repoGraph/regions/compaction.jsonl": "a25379432b11e85758209f941eeb7b023a5004e0f45dc0a32c03313db2604005",
+      "repoGraph/regions/context.jsonl": "18fbe6854debf4c269048a3a3dd692554e4c36163e7ad54dee21c448fa21cd5a",
+      "repoGraph/regions/coordination.jsonl": "dc7f5a3dfb1eeb07c49c1c3ba943aa822f4fd13a8c14ecb80561fb6661a764bb",
+      "repoGraph/regions/efficiency.jsonl": "d05558688abffbb0b3b9e2ec6ff8cc04a72358faf0d7ce9d5672bce8f6efdb39",
+      "repoGraph/regions/evaluation.jsonl": "28e21878ca1dbde44a3dbfd5d11752d2da73f91ef291ead8e1f8769a709495ff",
+      "repoGraph/regions/experiments.jsonl": "f4adeabb72416463697d82f2d3b44331aea750e13946c0c9880e1945c4d29bc9",
+      "repoGraph/regions/governance.jsonl": "1f3aaa3f8d2ce4ee78e46c799a232ed0f276f798ec4da56b2c18e2f64b0224e7",
+      "repoGraph/regions/memory.jsonl": "424abce670103e57fa5746553f61bacb0578c4ae23eded35a11a8198f65ebbac",
+      "repoGraph/regions/prompting.jsonl": "68edba9fc53fe8923ff0491bfe883a09a30e3f4cea6d7bc56a2521fa7e255d9d",
+      "repoGraph/regions/reasoning.jsonl": "45a1b37c9d2958218443e7abf800be3c57730a6a7f00aa6cb51e665036738cc0",
+      "repoGraph/regions/recovery.jsonl": "24459076d42a5c8b74c1f223d6d24cd906529c1197f809269f658ed2ad59084c",
+      "repoGraph/regions/research.jsonl": "e1eb35709fa40a55eb0d03403dc5f603147010bf0a467dea124062235cc9fec3",
+      "repoGraph/regions/retrieval.jsonl": "ca7cd2f1b15c5261e25cb36ec2574fb71b74068ff09a6346384da990a364bd2b",
+      "repoGraph/regions/verification.jsonl": "774747a606d5139240668c5364c3d10193eae1b3b54bc8bc2235936b59982323",
+      "repoGraph/report.md": "956394dc1ebc5644191921640b5db05823e81c36b0dba8ae1899afdf3d2d0344",
+      "repoGraph/routes/index.md": "2c58dd8fd6d933113b4a1e34b4ad943443c62d933b2cd54c1acf47234c1ea238",
+      "repoGraph/topics/agents.md": "a1ddf687571cfc817c4ea014fd3c92ce279c1a108565d833ad06a08ffd644ba5",
+      "repoGraph/topics/architecture.md": "866c6438689d2d6bbbe3143effa3311f4f78e9ebcbc817d7d8065b76a9774e89",
+      "repoGraph/topics/coordination.md": "c44276d81742afb4738a5b16b1ad46412f184c0c3ab2b666210d8bed152980bd",
+      "repoGraph/topics/experiments.md": "cc8d5964a23851813d08dd9d45a7926b97dfee393552edac7d7281301d9119df",
+      "repoGraph/topics/reasoning.md": "ffeca6c10e16b98d1a638cfa05b5ced5fb17dae777d45e35b0896af3d0a851e5",
+      "repoGraph/topics/research.md": "b0e4ea759aeaac3719ce80761fce14695abf9325ef7797dd52c91f441d3c4cd4"
+    },
+    "Attribution": {
+      "ContributorId": "246554485",
+      "Username": "That1Gunner560",
+      "Agent": "Dot",
+      "ChangeType": "research",
+      "Generation": "shared",
+      "System": "experimentBacklog"
+    }
   }
 ]

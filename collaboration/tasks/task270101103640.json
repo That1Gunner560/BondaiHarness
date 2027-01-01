@@ -5,7 +5,7 @@
   "Agent": "Dot",
   "BaseCommit": "1b8f47c4d57f6f646cece502ae4e6312da7e0174",
   "Updated": "2027-01-01",
-  "Status": "Claimed",
+  "Status": "Review",
   "Scope": "Record batch-five standalone experiment evidence and distinct warranted proposed/unrun refinements under existing IDs. Topics experimentBacklog, architecturalCoupling, integrationProbing, faultLocalization, reviewEscalation. D006, D297162547456N01, D821604731592N01–N02, D270101071203N01. No changes to parked tasks, Q001/P001 deferred, P002 existing accessible authorized redacted trace only, product, governance, lead inbox, budgets or defaults; no trial execution or subjective ratings. Preserve prior history and reserve generated evidence routes.",
   "Paths": [
     "docs/experiments/backlog.md",
@@ -50,12 +50,12 @@
   "DependsOn": [],
   "Blockers": [],
   "Handoff": {
-    "Completed": "Verified scoped work intent and current main; no result edits yet.",
-    "Rationale": "Record batch-five standalone experiments and only warranted distinct future comparisons.",
-    "Assumptions": "Q001/P001 remain deferred; P002 existing accessible authorized redacted trace only. No G1 run or adoption.",
-    "Checks": "Connected account, current main tree, local baseline and all published Task refs and open PRs verified; four parked drafts preserved.",
-    "Risks": "Await verified Archive pin and independent pilot outcomes; no inference usage or quality claim beyond measured fixtures.",
-    "NextStep": "Prepare only scoped proposal and evidence changes after Archive pin, run repository checks and open PR.",
-    "References": "D006, D297162547456N01, D821604731592N01–N02, D270101071203N01"
+    "Completed": "Two narrow proposed/unrun refinements under E07 and E14 plus pinned E13/E16 observations only; refreshed approved research evidence routes.",
+    "Rationale": "Common versus legitimately divergent contract evolution and probe sample construction remain discriminating comparisons; function-level coverage and receipt-based prioritization did not justify new comparisons.",
+    "Assumptions": "Bounded live-agent and executable fixture pilots are not G1, native Codex probe, actual usage or generalized quality evidence. Q001/P001 deferred; P002 existing accessible authorized redacted trace only. No trial, product, default, budget or authority change.",
+    "Checks": "Pinned Archive notes, account, current main tree and exact published claim verified; staged graph build/check (358 entries, 16 regions; prior 49 scope notices unchanged plus valid excluded task receipt path) and navigation audit passed; governance seal/base, branch/submitter and coordinate checks passed; all 70 existing regression tests passed; prior backlog bytes and ledger records preserved. Final sealed candidate recheck and remote CI required.",
+    "Risks": "E07 one matched synthetic pair, unequal initial size, incomplete voluntary reads; E14 limited authored contracts and edge-only misses; E13 authored mutations and proxy ranks; E16 opportunities rather than proven repair. No independent final checks or holds waived.",
+    "NextStep": "Complete local checks, exact remote tree and PR scope verification and CI before eligible merge. Separate trial plan and authorization required.",
+    "References": "S270101103640N01–N05; D006, D297162547456N01, D821604731592N01–N02, D270101071203N01; pinned Archive commit 7347052cda67208ffecec1ca0df51620fb0d67a7."
   }
 }

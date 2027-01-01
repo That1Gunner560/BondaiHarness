@@ -1624,7 +1624,12 @@
     "S270101102149N02": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/aiResearch/research-direct-caller-context-matched-pilot-20270101.md",
     "S270101102149N03": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/aiResearch/research-real-source-selective-checks-pilot-20270101.md",
     "S270101102149N04": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/aiResearch/research-workspace-receipt-vs-action-cache-pilot-20270101.md",
-    "S270101102149N05": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/knowledgeGraphs/kg-real-source-context-factorial-pilot-20270101.md"
+    "S270101102149N05": "https://github.com/That1Gunner560/The-Archive/blob/cdb7538d34a89f605ec6704803d76a2a8b438712/notes/knowledgeGraphs/kg-real-source-context-factorial-pilot-20270101.md",
+    "S270101103640N01": "sources/research/offlinePilotFollowUpsBatch520270101.md",
+    "S270101103640N02": "https://github.com/That1Gunner560/The-Archive/blob/7347052cda67208ffecec1ca0df51620fb0d67a7/notes/aiResearch/research-shared-invariant-maintenance-pilot-20270101.md",
+    "S270101103640N03": "https://github.com/That1Gunner560/The-Archive/blob/7347052cda67208ffecec1ca0df51620fb0d67a7/notes/aiResearch/research-conditional-differential-fault-localization-pilot-20270101.md",
+    "S270101103640N04": "https://github.com/That1Gunner560/The-Archive/blob/7347052cda67208ffecec1ca0df51620fb0d67a7/notes/aiResearch/research-early-integration-probe-ordering-pilot-20270101.md",
+    "S270101103640N05": "https://github.com/That1Gunner560/The-Archive/blob/7347052cda67208ffecec1ca0df51620fb0d67a7/notes/aiResearch/research-review-receipt-line-coverage-gate-pilot-20270101.md"
   },
   "files": {
     ".gitattributes": [
@@ -2310,6 +2315,13 @@
       "D270101071203N01"
     ],
     "collaboration/tasks/task270101102149.json": [
+      "D006",
+      "D297162547456N01",
+      "D821604731592N01",
+      "D821604731592N02",
+      "D270101071203N01"
+    ],
+    "collaboration/tasks/task270101103640.json": [
       "D006",
       "D297162547456N01",
       "D821604731592N01",
